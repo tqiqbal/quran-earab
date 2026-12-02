@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Patterns · Sarf | Bayān</title>
+    <meta name="description" content="Learn Arabic roots, weak verbs, and plural patterns through lessons, conjugation drills, and Quranic examples.">
+    <script src="script.js"></script>
+    <script src="sarf-drills.js" defer></script>
+    <script src="sarf-course.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-to-main">Skip to content</a>
+    <header class="top-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo" aria-label="Bayān home">
+                <span class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C9.4 4.6 6 4.4 3 5.6v12.8c3-1.2 6.4-1 9 .9 2.6-1.9 6-2.1 9-.9V5.6c-3-1.2-6.4-1-9 .9Zm0 0v12.8"/></svg></span>
+                Bayān
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="nahw.html" class="nav-item">Nahw</a>
+                <a href="sarf-learn.html" class="nav-item" aria-current="page">Sarf</a>
+            </nav>
+            <button type="button" class="theme-toggle" aria-label="Toggle dark theme" aria-pressed="false" hidden>
+                <span class="moon-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14.1A9 9 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/></svg></span>
+                <span class="sun-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="app-container" id="main-content" tabindex="-1">
+        <section class="study-hero" id="course-intro" aria-labelledby="learn-title">
+            <div class="hero-copy">
+                <p class="hero-kicker">Quranic Arabic · Sarf lessons</p>
+                <h1 id="learn-title">Learn Arabic <em>word patterns</em></h1>
+                <p class="page-description">Learn to recognize verb patterns, trace weak letters back to their roots, and conjugate the forms you meet in the Quran.</p>
+                <div class="lesson-actions">
+                    <a class="btn btn-primary hero-action" id="course-start" href="#roots">Start with roots</a>
+                    <a class="btn btn-secondary" id="course-drills" href="#drills">Go to drills</a>
+                </div>
+            </div>
+            <div class="term-panel">
+                <span class="hero-arabic" lang="ar" dir="rtl">الصَّرْف</span>
+                <span class="hero-term">Arabic morphology</span>
+            </div>
+        </section>
+
+        <nav class="workspace-nav course-nav" aria-label="Sarf study views" hidden>
+            <a href="#course">Course home</a>
+            <a href="#drills">Drills</a>
+            <a href="#practice">Quranic practice</a>
+            <a href="#sources">Sources</a>
+        </nav>
+
+        <section class="course-index" id="course" aria-labelledby="course-title">
+            <div class="course-heading">
+                <h2 id="course-title" tabindex="-1">Choose a lesson</h2>
+                <p class="page-description">Start with the foundations or jump to a topic you want to review.</p>
+            </div>
+            <div class="course-grid">
+                <a class="card course-card" href="#roots"><h3>Roots and patterns</h3><p>Find the letters a family of words shares.</p></a>
+                <a class="card course-card" href="#families"><h3>Verb families</h3><p>Compare Form I with the augmented patterns.</p></a>
+                <a class="card course-card" href="#members"><h3>Conjugating a family</h3><p>Compare tenses, commands, and participles.</p></a>
+                <a class="card course-card" href="#weak-verbs"><h3>Weak verbs</h3><p>Trace letters that change or disappear.</p></a>
+                <a class="card course-card" href="#hamza-doubling"><h3>Hamza and doubling</h3><p>Recognize roots with hamza or repeated letters.</p></a>
+                <a class="card course-card" href="#quadriliterals"><h3>Four-letter verbs</h3><p>Recognize basic and augmented quadriliterals.</p></a>
+                <a class="card course-card" href="#derived-nouns"><h3>Derived nouns in use</h3><p>Connect a word’s form to its role in a sentence.</p></a>
+                <a class="card course-card" href="#plurals"><h3>Plural patterns</h3><p>Compare sound and broken plurals.</p></a>
+            </div>
+        </section>
+
+        <div class="course-lesson-controls" id="course-lesson-controls" hidden>
+            <div class="form-group">
+                <label for="course-lesson-picker">Jump to a lesson</label>
+                <select id="course-lesson-picker"></select>
+            </div>
+            <p id="course-lesson-position" class="field-hint"></p>
+        </div>
+
+        <div class="learn-lessons">
+            <section class="card lesson" id="roots" aria-labelledby="roots-title">
+                <h2 id="roots-title">Roots and patterns</h2>
+                <p>A <strong>root</strong> <bdi class="arabic-term" lang="ar" dir="rtl">جَذْر</bdi> is a set of consonants shared by related words. A <strong>pattern</strong> <bdi class="arabic-term" lang="ar" dir="rtl">وَزْن</bdi> shows where those consonants go and which vowels, extra letters, or doubled consonants help shape the word.</p>
+                <p>In a three-letter pattern, <bdi class="arabic-text" lang="ar" dir="rtl">ف، ع، ل</bdi> stand for the first, second, and third root consonants. Match each position to the root <bdi class="arabic-text" lang="ar" dir="rtl">ع ل م</bdi> in these examples:</p>
+                <dl class="lesson-examples">
+                    <div>
+                        <dt lang="ar" dir="rtl">عَلِمَ</dt>
+                        <dd>He knew</dd>
+                        <dd><bdi lang="ar" dir="rtl">فَعِلَ</bdi></dd>
+                    </div>
+                    <div>
+                        <dt lang="ar" dir="rtl">عَلَّمَ</dt>
+                        <dd>He taught</dd>
+                        <dd><bdi lang="ar" dir="rtl">فَعَّلَ</bdi></dd>
+                    </div>
+                    <div>
+                        <dt lang="ar" dir="rtl">تَعَلَّمَ</dt>
+                        <dd>He learned</dd>
+                        <dd><bdi lang="ar" dir="rtl">تَفَعَّلَ</bdi></dd>
+                    </div>
+                </dl>
+                <p>In <bdi class="arabic-text" lang="ar" dir="rtl">تَعَلَّمَ</bdi>, the first <bdi class="arabic-text" lang="ar" dir="rtl">ت</bdi> belongs to the pattern. The shadda doubles <bdi class="arabic-text" lang="ar" dir="rtl">ل</bdi>, the second root consonant.</p>
+            </section>
+
+            <section class="card lesson" id="families" aria-labelledby="families-title">
+                <h2 id="families-title">Verb families</h2>
+                <p>A verb family <bdi class="arabic-term" lang="ar" dir="rtl">بَاب</bdi> groups related patterns. For a three-letter root, the basic family is Form I <bdi class="arabic-term" lang="ar" dir="rtl">ثُلَاثِيٌّ مُجَرَّدٌ</bdi>. Forms II–X are augmented <bdi class="arabic-term" lang="ar" dir="rtl">مَزِيدٌ فِيهِ</bdi>. Compare their third-person masculine singular past forms to spot the additions.</p>
+
+                <details class="lesson-details" open>
+                    <summary>Form I · Six vowel patterns</summary>
+                    <p>Form I verbs can share a past pattern and differ in the imperfect. Compare the vowel on the middle root consonant in the first three rows, then learn each past and imperfect as a pair.</p>
+                    <table class="lesson-table">
+                        <thead><tr><th scope="col">Past</th><th scope="col">Imperfect</th><th scope="col">Meaning</th></tr></thead>
+                        <tbody>
+                            <tr><td lang="ar" dir="rtl">نَصَرَ</td><td lang="ar" dir="rtl">يَنْصُرُ</td><td>Help</td></tr>
+                            <tr><td lang="ar" dir="rtl">فَتَحَ</td><td lang="ar" dir="rtl">يَفْتَحُ</td><td>Open</td></tr>
+                            <tr><td lang="ar" dir="rtl">ضَرَبَ</td><td lang="ar" dir="rtl">يَضْرِبُ</td><td>Strike</td></tr>
+                            <tr><td lang="ar" dir="rtl">سَمِعَ</td><td lang="ar" dir="rtl">يَسْمَعُ</td><td>Hear</td></tr>
+                            <tr><td lang="ar" dir="rtl">حَسِبَ</td><td lang="ar" dir="rtl">يَحْسِبُ</td><td>Reckon</td></tr>
+                            <tr><td lang="ar" dir="rtl">كَرُمَ</td><td lang="ar" dir="rtl">يَكْرُمُ</td><td>Be noble</td></tr>
+                        </tbody>
+                    </table>
+                </details>
+
+                <details class="lesson-details">
+                    <summary>Forms II–X · Augmented patterns</summary>
+                    <p>Use the pattern as a clue, then check the meaning of the individual verb in context. Some roots occur in only a few forms.</p>
+                    <table class="lesson-table">
+                        <thead><tr><th scope="col">Form</th><th scope="col">Past pattern</th><th scope="col">Example</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">II</th><td lang="ar" dir="rtl">فَعَّلَ</td><td><bdi lang="ar" dir="rtl">عَلَّمَ</bdi> taught</td></tr>
+                            <tr><th scope="row">III</th><td lang="ar" dir="rtl">فَاعَلَ</td><td><bdi lang="ar" dir="rtl">قَاتَلَ</bdi> fought</td></tr>
+                            <tr><th scope="row">IV</th><td lang="ar" dir="rtl">أَفْعَلَ</td><td><bdi lang="ar" dir="rtl">أَسْلَمَ</bdi> submitted</td></tr>
+                            <tr><th scope="row">V</th><td lang="ar" dir="rtl">تَفَعَّلَ</td><td><bdi lang="ar" dir="rtl">تَعَلَّمَ</bdi> learned</td></tr>
+                            <tr><th scope="row">VI</th><td lang="ar" dir="rtl">تَفَاعَلَ</td><td><bdi lang="ar" dir="rtl">تَعَاوَنَ</bdi> cooperated</td></tr>
+                            <tr><th scope="row">VII</th><td lang="ar" dir="rtl">اِنْفَعَلَ</td><td><bdi lang="ar" dir="rtl">اِنْقَلَبَ</bdi> turned back</td></tr>
+                            <tr><th scope="row">VIII</th><td lang="ar" dir="rtl">اِفْتَعَلَ</td><td><bdi lang="ar" dir="rtl">اِقْتَرَبَ</bdi> drew near</td></tr>
+                            <tr><th scope="row">IX</th><td lang="ar" dir="rtl">اِفْعَلَّ</td><td><bdi lang="ar" dir="rtl">اِبْيَضَّ</bdi> became white</td></tr>
+                            <tr><th scope="row">X</th><td lang="ar" dir="rtl">اِسْتَفْعَلَ</td><td><bdi lang="ar" dir="rtl">اِسْتَغْفَرَ</bdi> sought forgiveness</td></tr>
+                        </tbody>
+                    </table>
+                </details>
+            </section>
+
+            <section class="card lesson" id="members" aria-labelledby="members-title">
+                <h2 id="members-title">Conjugating a family</h2>
+                <p>The family tells you which set of patterns to expect. The word form <bdi class="arabic-term" lang="ar" dir="rtl">صِيغَة</bdi> tells you what this particular word is doing. Compare a Form I verb with a Form II verb.</p>
+                <table class="lesson-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Word form</th>
+                            <th scope="col">Form I <bdi lang="ar" dir="rtl">نَصَرَ</bdi></th>
+                            <th scope="col">Form II <bdi lang="ar" dir="rtl">عَلَّمَ</bdi></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Past</th><td lang="ar" dir="rtl">نَصَرَ</td><td lang="ar" dir="rtl">عَلَّمَ</td></tr>
+                        <tr><th scope="row">Imperfect</th><td lang="ar" dir="rtl">يَنْصُرُ</td><td lang="ar" dir="rtl">يُعَلِّمُ</td></tr>
+                        <tr><th scope="row">Passive past</th><td lang="ar" dir="rtl">نُصِرَ</td><td lang="ar" dir="rtl">عُلِّمَ</td></tr>
+                        <tr><th scope="row">Passive imperfect</th><td lang="ar" dir="rtl">يُنْصَرُ</td><td lang="ar" dir="rtl">يُعَلَّمُ</td></tr>
+                        <tr><th scope="row">Command</th><td lang="ar" dir="rtl">اُنْصُرْ</td><td lang="ar" dir="rtl">عَلِّمْ</td></tr>
+                        <tr><th scope="row">Prohibition</th><td lang="ar" dir="rtl">لَا تَنْصُرْ</td><td lang="ar" dir="rtl">لَا تُعَلِّمْ</td></tr>
+                        <tr><th scope="row">Verbal noun <bdi lang="ar" dir="rtl">مَصْدَر</bdi></th><td lang="ar" dir="rtl">نَصْرٌ</td><td lang="ar" dir="rtl">تَعْلِيمٌ</td></tr>
+                        <tr><th scope="row">Active participle <bdi lang="ar" dir="rtl">اِسْمُ فَاعِلٍ</bdi></th><td lang="ar" dir="rtl">نَاصِرٌ</td><td lang="ar" dir="rtl">مُعَلِّمٌ</td></tr>
+                        <tr><th scope="row">Passive participle <bdi lang="ar" dir="rtl">اِسْمُ مَفْعُولٍ</bdi></th><td lang="ar" dir="rtl">مَنْصُورٌ</td><td lang="ar" dir="rtl">مُعَلَّمٌ</td></tr>
+                    </tbody>
+                </table>
+                <p>Say <bdi class="arabic-text" lang="ar" dir="rtl">مُعَلِّمٌ</bdi> (one who teaches) and <bdi class="arabic-text" lang="ar" dir="rtl">مُعَلَّمٌ</bdi> (one who is taught). A single vowel on the doubled <bdi class="arabic-text" lang="ar" dir="rtl">ل</bdi> distinguishes the active and passive participles.</p>
+                <p>A family can also yield a noun of time or place. For example, <bdi class="arabic-text" lang="ar" dir="rtl">مَدْخَلٌ</bdi> is a place of entering, an entrance, from <bdi class="arabic-text" lang="ar" dir="rtl">دَخَلَ</bdi> (“he entered”).</p>
+            </section>
+
+            <section class="card lesson" id="weak-verbs" aria-labelledby="weak-title">
+                <h2 id="weak-title">Weak verbs <bdi class="arabic-term" lang="ar" dir="rtl">الْمُعْتَلّ</bdi></h2>
+                <p>When <bdi lang="ar" dir="rtl">و</bdi> or <bdi lang="ar" dir="rtl">ي</bdi> is a root consonant, its spelling can change across forms or disappear altogether. Compare a past form, an imperfect, and a command before deciding which letters belong to the root.</p>
+
+                <details class="lesson-details" open>
+                    <summary>Initial weak <bdi lang="ar" dir="rtl">مِثَال</bdi></summary>
+                    <p>The first root consonant is weak. In the Form I pair <bdi lang="ar" dir="rtl">وَعَدَ</bdi> and <bdi lang="ar" dir="rtl">يَعِدُ</bdi>, “to promise,” the initial <bdi lang="ar" dir="rtl">و</bdi> drops from the imperfect and the command <bdi lang="ar" dir="rtl">عِدْ</bdi>. Some verbs retain it, as in <bdi lang="ar" dir="rtl">وَجِلَ</bdi> and <bdi lang="ar" dir="rtl">يَوْجَلُ</bdi>. Initial <bdi lang="ar" dir="rtl">ي</bdi> is typically retained in the Form I active imperfect.</p>
+                    <p>In some augmented patterns, the weak letter changes instead. In Form VIII <bdi lang="ar" dir="rtl">اِتَّصَلَ</bdi>, the initial <bdi lang="ar" dir="rtl">و</bdi> of <bdi lang="ar" dir="rtl">و ص ل</bdi> merges with the pattern’s <bdi lang="ar" dir="rtl">ت</bdi>.</p>
+                </details>
+
+                <details class="lesson-details" open>
+                    <summary>Hollow <bdi lang="ar" dir="rtl">أَجْوَف</bdi></summary>
+                    <p>The middle root consonant is weak. In Form I the singular past often has <bdi lang="ar" dir="rtl">ا</bdi>, as in <bdi lang="ar" dir="rtl">قَالَ</bdi> and <bdi lang="ar" dir="rtl">بَاعَ</bdi>. The imperfect and short forms help you recover the root and its vowel pattern.</p>
+                    <table class="lesson-table weak-table">
+                        <thead><tr><th scope="col">Root</th><th scope="col">Past</th><th scope="col">Imperfect</th><th scope="col">Command</th></tr></thead>
+                        <tbody>
+                            <tr><td lang="ar" dir="rtl">ق و ل</td><td lang="ar" dir="rtl">قَالَ</td><td lang="ar" dir="rtl">يَقُولُ</td><td lang="ar" dir="rtl">قُلْ</td></tr>
+                            <tr><td lang="ar" dir="rtl">ب ي ع</td><td lang="ar" dir="rtl">بَاعَ</td><td lang="ar" dir="rtl">يَبِيعُ</td><td lang="ar" dir="rtl">بِعْ</td></tr>
+                            <tr><td lang="ar" dir="rtl">خ و ف</td><td lang="ar" dir="rtl">خَافَ</td><td lang="ar" dir="rtl">يَخَافُ</td><td lang="ar" dir="rtl">خَفْ</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Compare <bdi lang="ar" dir="rtl">قَالَ</bdi> with <bdi lang="ar" dir="rtl">قُلْتُ</bdi> (“I said”) and <bdi lang="ar" dir="rtl">لَمْ يَقُلْ</bdi> (“he did not say”). The long vowel shortens before the closed syllable. In Form X, compare <bdi lang="ar" dir="rtl">اِسْتَعَانَ</bdi> with <bdi lang="ar" dir="rtl">يَسْتَعِينُ</bdi>, both from <bdi lang="ar" dir="rtl">ع و ن</bdi>.</p>
+                </details>
+
+                <details class="lesson-details" open>
+                    <summary>Final weak <bdi lang="ar" dir="rtl">نَاقِص</bdi></summary>
+                    <p>The weak root consonant is at the end. Compare the singular forms for “call” and “throw.”</p>
+                    <table class="lesson-table weak-table">
+                        <thead><tr><th scope="col">Root</th><th scope="col">Past</th><th scope="col">Imperfect</th><th scope="col">Command</th></tr></thead>
+                        <tbody>
+                            <tr><td lang="ar" dir="rtl">د ع و</td><td lang="ar" dir="rtl">دَعَا</td><td lang="ar" dir="rtl">يَدْعُو</td><td lang="ar" dir="rtl">اُدْعُ</td></tr>
+                            <tr><td lang="ar" dir="rtl">ر م ي</td><td lang="ar" dir="rtl">رَمَى</td><td lang="ar" dir="rtl">يَرْمِي</td><td lang="ar" dir="rtl">اِرْمِ</td></tr>
+                        </tbody>
+                    </table>
+                    <p>The final weak letter returns before <bdi lang="ar" dir="rtl">ـتُ</bdi> in <bdi lang="ar" dir="rtl">دَعَوْتُ</bdi> and <bdi lang="ar" dir="rtl">رَمَيْتُ</bdi>. In the singular jussive after <bdi lang="ar" dir="rtl">لَمْ</bdi>, it drops: <bdi lang="ar" dir="rtl">لَمْ يَدْعُ</bdi> and <bdi lang="ar" dir="rtl">لَمْ يَرْمِ</bdi>. In Form IV, compare <bdi lang="ar" dir="rtl">أَعْطَى</bdi>, <bdi lang="ar" dir="rtl">يُعْطِي</bdi>, and <bdi lang="ar" dir="rtl">أَعْطِ</bdi>.</p>
+                </details>
+
+                <details class="lesson-details">
+                    <summary>Double weak <bdi lang="ar" dir="rtl">لَفِيف</bdi></summary>
+                    <p><strong>Separated</strong> <bdi class="arabic-term" lang="ar" dir="rtl">مَفْرُوق</bdi> has weak letters in positions one and three. In <bdi lang="ar" dir="rtl">وَقَى</bdi>, <bdi lang="ar" dir="rtl">يَقِي</bdi>, and <bdi lang="ar" dir="rtl">قِ</bdi>, the first <bdi lang="ar" dir="rtl">و</bdi> drops in the imperfect. The final <bdi lang="ar" dir="rtl">ي</bdi> also drops in the singular command, leaving just <bdi lang="ar" dir="rtl">ق</bdi>.</p>
+                    <p><strong>Adjacent</strong> <bdi class="arabic-term" lang="ar" dir="rtl">مَقْرُون</bdi> has weak letters in positions two and three. <bdi lang="ar" dir="rtl">لَوَى</bdi>, <bdi lang="ar" dir="rtl">يَلْوِي</bdi>, and <bdi lang="ar" dir="rtl">اِلْوِ</bdi> follow the final-weak pattern here, with the middle <bdi lang="ar" dir="rtl">و</bdi> still visible.</p>
+                </details>
+            </section>
+
+            <section class="card lesson" id="hamza-doubling" aria-labelledby="hamza-title">
+                <h2 id="hamza-title">Hamza and doubling</h2>
+                <p><strong>Hamzated</strong> <bdi class="arabic-term" lang="ar" dir="rtl">مَهْمُوز</bdi> verbs have hamza in the root. In <bdi lang="ar" dir="rtl">سَأَلَ</bdi> and <bdi lang="ar" dir="rtl">يَسْأَلُ</bdi>, the middle consonant is hamza, even when it sits on an alif. A few common commands lose a root hamza, as in <bdi lang="ar" dir="rtl">أَكَلَ</bdi> → <bdi lang="ar" dir="rtl">كُلْ</bdi> and <bdi lang="ar" dir="rtl">أَخَذَ</bdi> → <bdi lang="ar" dir="rtl">خُذْ</bdi>.</p>
+                <p><strong>Doubled</strong> <bdi class="arabic-term" lang="ar" dir="rtl">مُضَاعَف</bdi> triliteral verbs have identical second and third root consonants. In <bdi lang="ar" dir="rtl">مَدَّ</bdi>, the shadda represents the two dāls of <bdi lang="ar" dir="rtl">م د د</bdi>. They separate before <bdi lang="ar" dir="rtl">ـتُ</bdi> in <bdi lang="ar" dir="rtl">مَدَدْتُ</bdi>. Some commands allow both contracted and separated forms, such as <bdi lang="ar" dir="rtl">رُدَّ</bdi> and <bdi lang="ar" dir="rtl">اُرْدُدْ</bdi>.</p>
+                <p>A shadda may also come from the pattern. Form II <bdi lang="ar" dir="rtl">عَلَّمَ</bdi> doubles the middle root consonant, while the root itself has three different letters <bdi lang="ar" dir="rtl">ع ل م</bdi>.</p>
+            </section>
+
+            <section class="card lesson" id="quadriliterals" aria-labelledby="quadriliterals-title">
+                <h2 id="quadriliterals-title">Four-letter verbs <bdi class="arabic-term" lang="ar" dir="rtl">رُبَاعِيّ</bdi></h2>
+                <p>The basic quadriliteral past pattern <bdi lang="ar" dir="rtl">فَعْلَلَ</bdi> has four root positions. In <bdi lang="ar" dir="rtl">وَسْوَسَ</bdi> and <bdi lang="ar" dir="rtl">يُوَسْوِسُ</bdi>, all four consonants belong to the root <bdi lang="ar" dir="rtl">و س و س</bdi>. <bdi lang="ar" dir="rtl">زَلْزَلَ</bdi> (“he shook”) follows the same basic pattern.</p>
+                <p>Augmented quadriliterals add material to the four-letter base. Compare <bdi lang="ar" dir="rtl">دَحْرَجَ</bdi> (“he rolled something”) and <bdi lang="ar" dir="rtl">تَدَحْرَجَ</bdi> (“it rolled”). The added <bdi lang="ar" dir="rtl">تَـ</bdi> gives the pattern <bdi lang="ar" dir="rtl">تَفَعْلَلَ</bdi>. The textbook also shows the augmented pattern <bdi lang="ar" dir="rtl">اِفْعَلَلَّ</bdi>, as in <bdi lang="ar" dir="rtl">اِقْشَعَرَّ</bdi> (“it shivered”).</p>
+            </section>
+
+            <section class="card lesson" id="derived-nouns" aria-labelledby="derived-title">
+                <h2 id="derived-title">Derived nouns in use</h2>
+                <p>Morphology identifies the word form. Nahw explains how that form works in the sentence.</p>
+                <ul>
+                    <li><strong>Description.</strong> An active participle can describe someone doing an action. A passive participle describes someone or something affected by it. A descriptive adjective <bdi class="arabic-term" lang="ar" dir="rtl">صِفَة مُشَبَّهَة</bdi> often expresses a quality, as in <bdi lang="ar" dir="rtl">كَرِيمٌ</bdi> (“generous”).</li>
+                    <li><strong>Verb-like use.</strong> A participle or verbal noun can govern another word. In 26:3, the active participle <bdi lang="ar" dir="rtl">بَاخِعٌ</bdi> takes the object <bdi lang="ar" dir="rtl">نَفْسَكَ</bdi>. In 4:161, the verbal noun <bdi lang="ar" dir="rtl">أَكْل</bdi> has an attached pronoun for the doer and <bdi lang="ar" dir="rtl">أَمْوَالَ</bdi> as its object.</li>
+                    <li><strong>Cognate accusative</strong> <bdi class="arabic-term" lang="ar" dir="rtl">مَفْعُول مُطْلَق</bdi>. A related verbal noun can emphasize the action or specify its kind or number. In 73:8, <bdi lang="ar" dir="rtl">تَبْتِيلًا</bdi> reinforces the command <bdi lang="ar" dir="rtl">تَبَتَّلْ</bdi>.</li>
+                    <li><strong>Reason or purpose</strong> <bdi class="arabic-term" lang="ar" dir="rtl">مَفْعُول لِأَجْلِهِ</bdi>. A verbal noun can explain why an action happens. In 43:58, <bdi lang="ar" dir="rtl">جَدَلًا</bdi> expresses the purpose of raising the comparison: to argue.</li>
+                    <li><strong>Noun-like clause</strong> <bdi class="arabic-term" lang="ar" dir="rtl">مَصْدَر مُؤَوَّل</bdi>. <bdi lang="ar" dir="rtl">أَنْ</bdi> with a verb or <bdi lang="ar" dir="rtl">أَنَّ</bdi> with a subject and predicate can function as a noun phrase. In 2:184, <bdi lang="ar" dir="rtl">أَنْ تَصُومُوا</bdi> (“that you fast”) is what the sentence calls better.</li>
+                </ul>
+            </section>
+
+            <section class="card lesson" id="plurals" aria-labelledby="plurals-title">
+                <h2 id="plurals-title">Plural patterns</h2>
+                <p>Sound plurals retain the stem and add endings. Compare <bdi lang="ar" dir="rtl">مُؤْمِنٌ</bdi> with nominative <bdi lang="ar" dir="rtl">مُؤْمِنُونَ</bdi> and accusative or genitive <bdi lang="ar" dir="rtl">مُؤْمِنِينَ</bdi>. The sound feminine plural uses <bdi lang="ar" dir="rtl">ـَات</bdi>, as in <bdi lang="ar" dir="rtl">مُؤْمِنَاتٌ</bdi>.</p>
+                <p>Broken plurals change the stem internally. Learn the singular and plural together: the plural pattern alone does not identify a unique singular.</p>
+                <table class="lesson-table">
+                    <thead><tr><th scope="col">Singular</th><th scope="col">Plural</th><th scope="col">Plural pattern</th></tr></thead>
+                    <tbody>
+                        <tr><td lang="ar" dir="rtl">شَهْرٌ</td><td lang="ar" dir="rtl">أَشْهُرٌ</td><td lang="ar" dir="rtl">أَفْعُل</td></tr>
+                        <tr><td lang="ar" dir="rtl">عَمَلٌ</td><td lang="ar" dir="rtl">أَعْمَالٌ</td><td lang="ar" dir="rtl">أَفْعَال</td></tr>
+                        <tr><td lang="ar" dir="rtl">رَسُولٌ</td><td lang="ar" dir="rtl">رُسُلٌ</td><td lang="ar" dir="rtl">فُعُل</td></tr>
+                        <tr><td lang="ar" dir="rtl">شَدِيدٌ</td><td lang="ar" dir="rtl">شِدَادٌ</td><td lang="ar" dir="rtl">فِعَال</td></tr>
+                        <tr><td lang="ar" dir="rtl">صَاعِقَةٌ</td><td lang="ar" dir="rtl">صَوَاعِقُ</td><td lang="ar" dir="rtl">فَوَاعِل</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="card lesson" id="drills" aria-labelledby="drills-title">
+                <h2 id="drills-title">Conjugation drills</h2>
+                <a class="study-link lesson-return" hidden></a>
+                <p>Type the requested form in Arabic. The drills check spelling and show the fully vocalized answer. You can leave out the vowel marks.</p>
+                <noscript><p>Enable JavaScript to use the drills. The lessons and Quranic examples are available without it.</p></noscript>
+                <div id="drill-workspace" hidden>
+                    <div class="form-group drill-filter">
+                        <label for="drill-topic">Practice topic</label>
+                        <select id="drill-topic">
+                            <option value="weak">All weak verbs</option>
+                            <option value="initial">Initial weak · Mithāl</option>
+                            <option value="hollow">Hollow · Ajwaf</option>
+                            <option value="final">Final weak · Nāqiṣ</option>
+                            <option value="double">Double weak · Lafīf</option>
+                            <option value="hamza">Hamzated verbs</option>
+                            <option value="doubled">Doubled verbs</option>
+                            <option value="four">Four-letter verbs</option>
+                            <option value="roots">Roots and patterns</option>
+                            <option value="families">Verb families</option>
+                            <option value="members">Conjugating a family</option>
+                            <option value="derived-nouns">Derived nouns</option>
+                            <option value="plurals">Plural patterns</option>
+                            <option value="all">Mixed review</option>
+                        </select>
+                    </div>
+                    <p id="drill-progress" class="section-label" role="status"></p>
+                    <form id="drill-question" class="drill-question">
+                        <p id="drill-stem" class="drill-stem" lang="ar" dir="rtl"></p>
+                        <div class="form-group">
+                            <label id="drill-prompt" for="drill-answer"></label>
+                            <input type="text" id="drill-answer" lang="ar" dir="rtl" class="arabic-text"
+                                autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="drill-feedback">
+                        </div>
+                        <div class="drill-actions">
+                            <button class="btn btn-primary" id="drill-check" type="submit">Check answer</button>
+                            <button class="btn btn-secondary" id="drill-reveal" type="button">Show answer</button>
+                            <button class="btn btn-primary" id="drill-next" type="button" hidden>Next question</button>
+                        </div>
+                    </form>
+                    <div id="drill-feedback" role="status" aria-atomic="true"></div>
+                    <div class="drill-actions" id="drill-results" hidden>
+                        <button class="btn btn-primary" id="drill-retry" type="button" hidden>Retry missed questions</button>
+                        <button class="btn btn-secondary" id="drill-restart" type="button">Practice again</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card lesson" id="practice" aria-labelledby="practice-title">
+                <h2 id="practice-title">Quranic practice</h2>
+                <a class="study-link lesson-return" hidden></a>
+                <p>Say your answer before opening each question. Then check how the root and pattern account for the form you see.</p>
+                <details class="lesson-details" data-lessons="roots families hamza-doubling">
+                    <summary>Al-ʿAlaq 96:4 · What marks <bdi lang="ar" dir="rtl">عَلَّمَ</bdi> as Form II?</summary>
+                    <p>The shadda doubles <bdi class="arabic-text" lang="ar" dir="rtl">ل</bdi>, the middle consonant of <bdi class="arabic-text" lang="ar" dir="rtl">ع ل م</bdi>. It matches the past pattern <bdi class="arabic-text" lang="ar" dir="rtl">فَعَّلَ</bdi> and means “he taught” here.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=96&amp;ayah=4&amp;word=2#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(96:4:2)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="families members weak-verbs">
+                    <summary>Al-Fātiḥah 1:5 · Who is asking for help in <bdi lang="ar" dir="rtl">نَسْتَعِينُ</bdi>?</summary>
+                    <p>“We” are asking. The initial <bdi class="arabic-text" lang="ar" dir="rtl">نَـ</bdi> marks the first-person plural imperfect. The verb is Form X, from the hollow root <bdi class="arabic-text" lang="ar" dir="rtl">ع و ن</bdi>. The long <em>ī</em> in the surface form reflects a change involving the weak middle root letter.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=1&amp;ayah=5&amp;word=4#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(1:5:4)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="roots families members">
+                    <summary>An-Naṣr 110:3 · Find the command inside <bdi lang="ar" dir="rtl">وَاسْتَغْفِرْهُ</bdi></summary>
+                    <p>The command is <bdi class="arabic-text" lang="ar" dir="rtl">اِسْتَغْفِرْ</bdi>, “seek forgiveness.” It is Form X from <bdi class="arabic-text" lang="ar" dir="rtl">غ ف ر</bdi>. The initial <bdi class="arabic-text" lang="ar" dir="rtl">وَ</bdi> means “and,” and the attached <bdi class="arabic-text" lang="ar" dir="rtl">ـهُ</bdi> refers to Him.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=110&amp;ayah=3&amp;word=4#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(110:3:4)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="roots weak-verbs">
+                    <summary>An-Nisāʾ 4:95 · What is the weak letter in <bdi lang="ar" dir="rtl">وَعَدَ</bdi>?</summary>
+                    <p>The root is <bdi class="arabic-text" lang="ar" dir="rtl">و ع د</bdi>. Initial <bdi class="arabic-text" lang="ar" dir="rtl">و</bdi> is visible in this past form (“promised”), but it drops from the familiar imperfect <bdi class="arabic-text" lang="ar" dir="rtl">يَعِدُ</bdi>.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=4&amp;ayah=95&amp;word=24#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(4:95:24)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="roots weak-verbs">
+                    <summary>Al-Baqarah 2:30 · What root lies behind <bdi lang="ar" dir="rtl">قَالَ</bdi>?</summary>
+                    <p>The root is <bdi class="arabic-text" lang="ar" dir="rtl">ق و ل</bdi>. Compare the past <bdi class="arabic-text" lang="ar" dir="rtl">قَالَ</bdi> (“said”) with <bdi class="arabic-text" lang="ar" dir="rtl">يَقُولُ</bdi>. The imperfect shows the middle <bdi class="arabic-text" lang="ar" dir="rtl">و</bdi> that appears as <bdi class="arabic-text" lang="ar" dir="rtl">ا</bdi> in the past.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=2&amp;ayah=30&amp;word=2#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(2:30:2)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="weak-verbs">
+                    <summary>Fuṣṣilat 41:33 · Which weak letter does <bdi lang="ar" dir="rtl">دَعَا</bdi> hide?</summary>
+                    <p>The root is <bdi class="arabic-text" lang="ar" dir="rtl">د ع و</bdi>. The verse uses the perfect “invited.” The final <bdi class="arabic-text" lang="ar" dir="rtl">ا</bdi> of <bdi class="arabic-text" lang="ar" dir="rtl">دَعَا</bdi> corresponds to the weak <bdi class="arabic-text" lang="ar" dir="rtl">و</bdi> seen in the imperfect <bdi class="arabic-text" lang="ar" dir="rtl">يَدْعُو</bdi>.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=41&amp;ayah=33&amp;word=5#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(41:33:5)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="weak-verbs">
+                    <summary>Al-Baqarah 2:24 · Which parts of the root are weak in <bdi lang="ar" dir="rtl">فَاتَّقُوا</bdi>?</summary>
+                    <p>Root <bdi class="arabic-text" lang="ar" dir="rtl">و ق ي</bdi> is weak at both ends. The verse has a Form VIII plural command, with prefixed <bdi class="arabic-text" lang="ar" dir="rtl">فَ</bdi> (“then”) and the masculine plural ending <bdi class="arabic-text" lang="ar" dir="rtl">ـُوا</bdi>. Its Form I relatives include <bdi class="arabic-text" lang="ar" dir="rtl">وَقَى</bdi> and <bdi class="arabic-text" lang="ar" dir="rtl">يَقِي</bdi>.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=2&amp;ayah=24&amp;word=6#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(2:24:6)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="weak-verbs">
+                    <summary>Āl ʿImrān 3:78 · What does the long ū in <bdi lang="ar" dir="rtl">يَلْوُونَ</bdi> mark?</summary>
+                    <p>The root is <bdi class="arabic-text" lang="ar" dir="rtl">ل و ي</bdi>, with adjacent weak letters. The verb is masculine plural (“they twist”). The long <em>ū</em> is the plural ending. Compare the singular <bdi class="arabic-text" lang="ar" dir="rtl">يَلْوِي</bdi>, where the final root <bdi class="arabic-text" lang="ar" dir="rtl">ي</bdi> is visible.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=3&amp;ayah=78&amp;word=4#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(3:78:4)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="hamza-doubling">
+                    <summary>Al-Baqarah 2:186 · What is left when you remove the object suffix from <bdi lang="ar" dir="rtl">سَأَلَكَ</bdi>?</summary>
+                    <p><bdi class="arabic-text" lang="ar" dir="rtl">سَأَلَ</bdi> remains. The root <bdi class="arabic-text" lang="ar" dir="rtl">س أ ل</bdi> has a middle hamza, and <bdi class="arabic-text" lang="ar" dir="rtl">ـكَ</bdi> is the object pronoun “you.”</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=2&amp;ayah=186&amp;word=2#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(2:186:2)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="hamza-doubling members">
+                    <summary>Luqmān 31:19 · Why does <bdi lang="ar" dir="rtl">وَاغْضُضْ</bdi> show two letters ض?</summary>
+                    <p>The root is <bdi class="arabic-text" lang="ar" dir="rtl">غ ض ض</bdi>. The verse uses the separated singular command <bdi class="arabic-text" lang="ar" dir="rtl">اُغْضُضْ</bdi>, so both occurrences of <bdi class="arabic-text" lang="ar" dir="rtl">ض</bdi> are written. Compare the contracted past <bdi class="arabic-text" lang="ar" dir="rtl">غَضَّ</bdi>.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=31&amp;ayah=19&amp;word=4#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(31:19:4)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="quadriliterals">
+                    <summary>Qāf 50:16 · Which four consonants make up the root of <bdi lang="ar" dir="rtl">تُوَسْوِسُ</bdi>?</summary>
+                    <p>The root is <bdi class="arabic-text" lang="ar" dir="rtl">و س و س</bdi>. The preceding <bdi class="arabic-text" lang="ar" dir="rtl">تُـ</bdi> is the third-person feminine singular imperfect prefix here, matching <bdi class="arabic-text" lang="ar" dir="rtl">نَفْسُهُ</bdi> (“his soul”).</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=50&amp;ayah=16&amp;word=6#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(50:16:6)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="derived-nouns members">
+                    <summary>Ash-Shuʿarāʾ 26:3 · Which word is governed by <bdi lang="ar" dir="rtl">بَاخِعٌ</bdi>?</summary>
+                    <p>The active participle <bdi class="arabic-text" lang="ar" dir="rtl">بَاخِعٌ</bdi> governs the following object <bdi class="arabic-text" lang="ar" dir="rtl">نَفْسَكَ</bdi> (“yourself”). The participle functions like a verb while retaining its noun form.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=26&amp;ayah=3&amp;word=2#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(26:3:2)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="derived-nouns members">
+                    <summary>Al-Muzzammil 73:8 · What is the function of <bdi lang="ar" dir="rtl">تَبْتِيلًا</bdi>?</summary>
+                    <p>It is a verbal noun from the same root <bdi class="arabic-text" lang="ar" dir="rtl">ب ت ل</bdi> as the command <bdi class="arabic-text" lang="ar" dir="rtl">تَبَتَّلْ</bdi>. It reinforces the action as a cognate accusative, though it takes a different derived pattern.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=73&amp;ayah=8&amp;word=6#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(73:8:6)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="derived-nouns">
+                    <summary>Al-Baqarah 2:184 · How does <bdi lang="ar" dir="rtl">أَنْ تَصُومُوا</bdi> function as a noun clause?</summary>
+                    <p>The clause “that you fast” serves as the subject of <bdi class="arabic-text" lang="ar" dir="rtl">خَيْرٌ</bdi> (“better”). After <bdi class="arabic-text" lang="ar" dir="rtl">أَنْ</bdi>, the imperfect is subjunctive, so the final <bdi class="arabic-text" lang="ar" dir="rtl">ن</bdi> of <bdi class="arabic-text" lang="ar" dir="rtl">تَصُومُونَ</bdi> drops.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=2&amp;ayah=184&amp;word=27#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(2:184:27)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="plurals">
+                    <summary>Āl ʿImrān 3:184 · How is the plural <bdi lang="ar" dir="rtl">رُسُلٌ</bdi> formed?</summary>
+                    <p>It is the broken plural of <bdi class="arabic-text" lang="ar" dir="rtl">رَسُولٌ</bdi>, on the pattern <bdi class="arabic-text" lang="ar" dir="rtl">فُعُل</bdi>. The internal vowels change and the singular’s long <bdi class="arabic-text" lang="ar" dir="rtl">و</bdi> is absent.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=3&amp;ayah=184&amp;word=5#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(3:184:5)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+                <details class="lesson-details" data-lessons="plurals">
+                    <summary>Al-Muʾminūn 23:1 · What ending makes <bdi lang="ar" dir="rtl">الْمُؤْمِنُونَ</bdi> a sound plural?</summary>
+                    <p><bdi class="arabic-text" lang="ar" dir="rtl">ـُونَ</bdi> marks the nominative sound masculine plural. The singular stem <bdi class="arabic-text" lang="ar" dir="rtl">مُؤْمِن</bdi> stays intact.</p>
+                    <div class="example-links">
+                        <a class="study-link" href="nahw.html?surah=23&amp;ayah=1&amp;word=3#word-meanings-title">Open word in Ayah Study</a>
+                        <a class="study-link" href="https://corpus.quran.com/wordmorphology.jsp?location=(23:1:3)">Check the word in the Quranic Arabic Corpus</a>
+                    </div>
+                </details>
+            </section>
+
+            <section class="card lesson" id="sources" aria-labelledby="sources-title">
+                <h2 id="sources-title">Sources</h2>
+                <ul>
+                    <li><cite>2. Sarf</cite>, chapters 1–13, for the lesson sequence and the explanations of verb and noun patterns.</li>
+                    <li><cite>Sarf Families</cite> by Jawaad Waheed, for the worked base-family paradigms used in the lessons and drills.</li>
+                    <li><cite>Full Sarf Breakdown</cite> by Jawaad Waheed, for the side-by-side comparison of perfect, imperfect, command, and derived forms.</li>
+                    <li><a href="https://corpus.quran.com/documentation/verbforms.jsp">Quranic Arabic Corpus</a>, for verse-level examples and Roman-numeral form labels.</li>
+                </ul>
+            </section>
+        </div>
+        <nav class="navigation-buttons course-lesson-navigation" id="course-lesson-navigation" aria-label="Lesson navigation" hidden>
+            <a class="btn btn-secondary" id="course-lesson-previous">Previous lesson</a>
+            <a class="btn btn-primary" id="course-lesson-next">Next lesson</a>
+        </nav>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <span class="footer-brand">Bayān</span>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="about.html">About</a>
+                <a href="haadi.html">Haadi</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>

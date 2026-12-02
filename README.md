@@ -1,6 +1,8 @@
-# Quran E'arab Learning Application
+# Bayān · Quranic Arabic Study
 
 A web application for learning Arabic grammatical analysis (E'arab/إعراب) of Quranic verses with integrated translations and morphological analysis (Sarf/صرف).
+
+Project domain: `baynastudy.com`.
 
 ## Disclaimer
 
@@ -13,7 +15,7 @@ This application is an educational tool created for learning purposes only. User
 - The content is fetched from:
   - **quranapi.pages.dev** - for Surah lists and translations
   - **surahquran.com** - for E'arab (grammatical analysis) content
-  - **aratools.com** - for morphological analysis (Sarf)
+  - **api.quran.com** - for English word-by-word meanings
 - These services are independent and may change, become unavailable, or modify their content at any time
 
 ### Content Ownership
@@ -61,14 +63,14 @@ This application is an educational tool created for learning purposes only. User
 
 ### Privacy
 - This application runs entirely in the user's browser (client-side)
-- No user data is collected, stored, or transmitted by this application
+- Study progress and preferences are saved locally in the browser
 - However, requests to third-party APIs and proxy services are subject to their respective privacy policies
 
 ### Recommendation
 For the most authentic and reliable content, users are encouraged to visit the source websites directly:
 - [surahquran.com](https://surahquran.com) - for E'arab analysis
 - [quranapi.pages.dev](https://quranapi.pages.dev) - for Quran data and translations
-- [aratools.com](https://aratools.com) - for morphological analysis
+- [Quran.com](https://quran.com) - for English word-by-word meanings
 
 **By using this application, you acknowledge that you have read and understood this disclaimer.**
 
@@ -76,19 +78,19 @@ For the most authentic and reliable content, users are encouraged to visit the s
 
 ## Features
 
-### E'arab Analysis (index.html)
+### Ayah Study (nahw.html)
 - **Surah Selection**: Dropdown menu with all 114 Surahs (Arabic and English names)
 - **Ayah Input**: Smart validation preventing invalid ayah numbers
 - **E'arab Display**: Grammatical analysis fetched and displayed from surahquran.com
 - **Translations**: English and Urdu translations for selected verses
+- **Word by Word**: Arabic words paired with English meanings. Select a word to open its root, Sarf form, and grammatical role.
 - **Navigation**: Previous/Next buttons for seamless ayah browsing
 
-### Morphology Analysis (sarf.html)
-- **Arabic Word Input**: Enter any Arabic word for morphological analysis
-- **Comprehensive Analysis**: Displays vocalized form, meaning, part of speech, root, and measure
-- **Multiple Forms**: Shows all possible morphological interpretations
-- **Table Display**: Clean tabular format for easy comparison
-- **Real-time API**: Fetches data from aratools.com API
+### Sarf Study (sarf-learn.html)
+- PDF-based lessons on roots, patterns, weak verbs, derived nouns, and plurals
+- Interactive conjugation drills with answer explanations
+- Resume the same drill question, draft answer, or missed-question retry round after a refresh or tab close
+- Worked Quranic examples with references to the Quranic Arabic Corpus
 
 ### Common Features
 - **Responsive Design**: Mobile-friendly layout with optimized spacing
@@ -225,40 +227,11 @@ See [scraper/README.md](scraper/README.md) for detailed documentation.
 
 **Access Method**: Fetched via CORS proxies (see Technical Architecture)
 
-### 4. Morphology API (Sarf)
-**Endpoint**: `https://aratools.com/api/v1/dictionary/lookup/ar/{word}?filter_diacritics=true&_={timestamp}`
+### 4. English word meanings
 
-**Purpose**: Fetches morphological analysis for Arabic words
+Nahw calls the Quran.com verse endpoint with `words=true&language=en&word_fields=text_uthmani`. The reader uses the returned Arabic word and English meaning together, skipping end-of-ayah markers. The panel offers a retry and a Quranic Arabic Corpus link if the service is unavailable.
 
-**Example**: `https://aratools.com/api/v1/dictionary/lookup/ar/رددنا?filter_diacritics=true&_=1763286324737`
-
-**Response Structure**:
-```json
-{
-  "words": [
-    {
-      "form": "رددنا",
-      "voc_form": "رَدَدْنا",
-      "gloss": "answer;reply;return we <verb>",
-      "nice_gloss": "we answer;reply;return",
-      "pos": "radad/VERB_PERFECT+nA/PVSUFF_SUBJ:1P",
-      "pos_abbr": "VERB_PERFECT_PVSUFF_SUBJ:1P",
-      "pos_nice": "Perfect tense verb, suffixed subject (1. person, plural)",
-      "lemma": "rad~-u_1",
-      "root": "رد",
-      "measure": "I",
-      "tags": [...]
-    }
-  ]
-}
-```
-
-**Usage**: Displays morphological breakdown in tabular format showing:
-- Form: Vocalized Arabic form
-- Gloss: English translation
-- POS: Part of speech description
-- Root: Arabic root letters
-- Measure: Verb form (I-X)
+The current static site uses the unauthenticated endpoint while it remains available. The supported Quran Foundation replacement requires server-side credentials. [Migration guide](https://api-docs.quran.com/docs/quickstart/migration/)
 
 ## Technical Architecture
 
@@ -329,41 +302,29 @@ function navigateAyah(direction) {
 
 ## How to Use
 
-### E'arab Analysis (index.html)
+### Ayah Study (nahw.html)
 
 1. **Select a Surah**: Choose from the dropdown menu (shows Arabic and English names)
 2. **Enter Ayah Number**: Type the ayah number (validated against total ayahs)
 3. **Click "عرض الإعراب"**: Displays E'arab content and translations
 4. **Navigate**: Use Previous/Next buttons to browse sequential ayahs
 5. **View Source**: Click "عرض الصفحة الأصلية" to open original page
-6. **Switch to Sarf**: Click the "صرف القرآن (Morphology) →" button to analyze word morphology
+6. **Study word meanings**: The Word by word panel appears below the selected ayah
 
-### Morphology Analysis (sarf.html)
+### Sarf Study (sarf-learn.html)
 
-1. **Enter Arabic Word**: Type any Arabic word (e.g., رددنا)
-2. **Click "تحليل الصرف"**: Analyzes and displays morphological breakdown
-3. **View Results**: Table shows form, gloss, POS, root, and measure for all possible interpretations
-4. **Switch to E'arab**: Click "← إعراب القرآن (E'arab)" to return to verse analysis
+Open **Sarf** in the navigation to read the lessons, practice conjugation, and work through Quranic examples.
 
 ## Project Structure
 
 ### Application Files
-The application consists of two standalone HTML files:
 
-**`index.html`** - E'arab Analysis Page
-- Surah and Ayah selection interface
-- E'arab content display
-- Translation display (English and Urdu)
-- Navigation between ayahs
-- Embedded CSS and JavaScript
-- No external dependencies
-
-**`sarf.html`** - Morphology Analysis Page
-- Arabic word input interface
-- Morphological analysis display
-- Table-based result presentation
-- Embedded CSS and JavaScript
-- No external dependencies
+- `index.html` is the Bayān homepage.
+- `nahw.html` serves Ayah Study with ayah selection, word meanings, analysis, and translations.
+- `word-meanings.js` loads and displays the English word meanings.
+- `word-analysis.js` opens the selected word’s annotations from the [Quranic Arabic Corpus and MASAQ indexes](data/word-analysis-sources.md).
+- `sarf-learn.html` serves the PDF-based Sarf course. The previous `sarf.html` URL forwards here.
+- `sarf-drills.js` runs the conjugation drills.
 
 ### Key Components
 
@@ -527,7 +488,7 @@ Potential features for future development:
 **Data Sources**:
 - Surah and Translation API: [quranapi.pages.dev](https://quranapi.pages.dev)
 - E'arab Content: [surahquran.com](https://surahquran.com)
-- Morphology API: [aratools.com](https://aratools.com)
+- Word-by-word meanings: [Quran.com](https://quran.com)
 
 **CORS Proxies**:
 - api.allorigins.win

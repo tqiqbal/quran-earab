@@ -4,36 +4,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Quran Grammar</title>
+    <title>About - Bayān</title>
+    <script src="script.js"></script>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Amiri:wght@400;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap"
         rel="stylesheet">
 </head>
 
 <body>
-    <!-- Desktop Navigation -->
-    <nav class="top-nav">
+    <a href="#main-content" class="skip-to-main">Skip to content</a>
+    <header class="top-nav">
         <div class="nav-container">
-            <div class="nav-logo">
-                <span>Quran Grammar</span>
-            </div>
-            <div class="nav-links">
-                <a href="index.html" class="nav-item">E'arab</a>
-                <a href="sarf.html" class="nav-item">Sarf</a>
-                <a href="about.html" class="nav-item active">About</a>
-            </div>
+            <a href="index.html" class="nav-logo" aria-label="Bayān home">
+                <span class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C9.4 4.6 6 4.4 3 5.6v12.8c3-1.2 6.4-1 9 .9 2.6-1.9 6-2.1 9-.9V5.6c-3-1.2-6.4-1-9 .9Zm0 0v12.8"/></svg></span>
+                Bayān
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="nahw.html" class="nav-item">Nahw</a>
+                <a href="sarf-learn.html" class="nav-item">Sarf</a>
+            </nav>
+            <button type="button" class="theme-toggle" aria-label="Toggle dark theme" aria-pressed="false" hidden>
+                <span class="moon-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14.1A9 9 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/></svg></span>
+                <span class="sun-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></span>
+            </button>
         </div>
-    </nav>
+    </header>
 
-    <div class="app-container">
-        <section class="page-hero">
-            <h1>About Quran Grammar</h1>
+    <main class="app-container" id="main-content" tabindex="-1">
+        <section class="page-hero about-hero">
+            <h1>About Bayān</h1>
             <p class="page-description">Learn Arabic grammar through Quranic text analysis and morphology</p>
         </section>
 
-        <div class="card">
-
+        <div class="card about-card">
             <div class="disclaimer-box">
                 <h2>Disclaimer</h2>
                 <p>
@@ -68,13 +75,15 @@
                     </div>
 
                     <div class="source-card">
-                        <h3>Sarf (Morphology Analysis)</h3>
+                        <h3>Word meanings and Sarf study</h3>
                         <ul>
                             <li>
-                                <strong>AraTools</strong> - <a href="https://aratools.com" target="_blank"
-                                    rel="noopener">aratools.com</a>
-                                <span class="source-description">Provides Arabic
-                                    morphological analysis including root, form, and grammatical details</span>
+                                <a href="https://quran.com" target="_blank" rel="noopener">Quran.com</a>
+                                <span class="source-description">Supplies English word-by-word meanings for Quranic verses.</span>
+                            </li>
+                            <li>
+                                <a href="sarf-learn.html#sources">Sarf course references</a>
+                                <span class="source-description">The PDFs inform the lessons and drills. The Quranic Arabic Corpus supports the worked verse examples.</span>
                             </li>
                         </ul>
                     </div>
@@ -90,7 +99,7 @@
                         </svg>
                         <div class="feature-content">
                             <div class="feature-title">E'arab Analysis</div>
-                            <div class="feature-description">Detailed grammatical breakdown of Quranic verses with English and Urdu translations</div>
+                            <div class="feature-description">Grammatical analysis, English word meanings, and complete English and Urdu translations.</div>
                         </div>
                     </div>
                     <div class="feature-item">
@@ -98,8 +107,8 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
                         </svg>
                         <div class="feature-content">
-                            <div class="feature-title">Sarf Analysis</div>
-                            <div class="feature-description">Morphological analysis of Arabic words including root derivation and grammatical forms</div>
+                            <div class="feature-title">Sarf Study</div>
+                            <div class="feature-description">PDF-based lessons, conjugation drills, and worked Quranic examples.</div>
                         </div>
                     </div>
                     <div class="feature-item">
@@ -126,8 +135,7 @@
             <div class="about-section">
                 <h2>Privacy & Data</h2>
                 <p>
-                    This application runs entirely in your browser and does not collect, store, or transmit any personal
-                    data.
+                    Bayān saves study progress and preferences in your browser, including Sarf drill drafts and results.
                     All requests are made directly to third-party APIs from your device. Please refer to the privacy
                     policies
                     of the source websites for information about how they handle requests.
@@ -155,31 +163,18 @@
                 </p>
             </div>
         </div>
-    </div>
+    </main>
 
-    <!-- Mobile Bottom Navigation -->
-    <nav class="bottom-nav">
-        <a href="index.html" class="bottom-nav-item">
-            <svg class="bottom-nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-            </svg>
-            <span>E'arab</span>
-        </a>
-        <a href="sarf.html" class="bottom-nav-item">
-            <svg class="bottom-nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129" />
-            </svg>
-            <span>Sarf</span>
-        </a>
-        <a href="about.html" class="bottom-nav-item active">
-            <svg class="bottom-nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-            <span>About</span>
-        </a>
-    </nav>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <span class="footer-brand">Bayān</span>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="about.html" aria-current="page">About</a>
+                <a href="haadi.html">Haadi</a>
+            </nav>
+        </div>
+    </footer>
 
-    <script src="script.js"></script>
 </body>
 
 </html>

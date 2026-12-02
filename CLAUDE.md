@@ -23,19 +23,19 @@ npx http-server
 
 ### Three Main Pages
 
-**[index.html](index.html)** - E'arab (grammatical analysis) tool
+**[index.html](index.html)** - Bayān homepage
+
+**[nahw.html](nahw.html)** - Ayah Study (Nahw and Iʿrab)
 - Surah/Ayah selection interface
 - **Loads E'arab data from local JSON files** (pre-scraped via Python scraper)
 - Fallback to CORS proxies if local data unavailable
-- Displays English/Urdu translations from local data
+- Displays English/Urdu translations from local data and live English word-by-word meanings
 - Sequential navigation between ayahs
 - Embedded page-specific JavaScript
 
-**[sarf.html](sarf.html)** - Morphology analysis tool
-- Arabic word input
-- Fetches morphological breakdown from aratools.com API
-- Displays form, gloss, POS, root, and measure in table format
-- Embedded page-specific JavaScript
+**[sarf-learn.html](sarf-learn.html)** - PDF-based Sarf study
+- Lessons, examples, and interactive conjugation drills
+- The previous Sarf URL forwards to the study course
 
 **[about.html](about.html)** - Information page
 - Data source attribution
@@ -162,10 +162,10 @@ python scraper.py --surah 1
 - Extracts: title with `id="e3rab"` and first two `.card.mt-3` elements
 - Uses DOMParser API for HTML parsing
 
-**4. Morphology API**
-- Pattern: `https://aratools.com/api/v1/dictionary/lookup/ar/{word}?filter_diacritics=true&_={timestamp}`
-- Returns JSON with `words` array containing morphological data
-- Fetched via CORS proxies with same fallback strategy
+**4. English word meanings**
+- Quran.com verse endpoint with `words=true&language=en&word_fields=text_uthmani`
+- Maps the selected ayah to Arabic words paired with English meanings
+- On failure, offers a retry and the Quranic Arabic Corpus reading link
 
 ### HTML Parsing Pattern
 
@@ -185,7 +185,7 @@ const firstTwoCards = Array.from(cards).slice(0, 2);
 - Desktop: Top navigation bar with logo and page links
 - Mobile: Bottom navigation bar (≤768px) with icons and labels
 - Active page highlighting via [script.js](script.js)
-- Navigation links: E'arab (index.html), Sarf (sarf.html), About (about.html)
+- Navigation links include Home (index.html), Nahw (nahw.html), Sarf (sarf-learn.html), and About (about.html)
 
 **Ayah Browsing (E'arab page):**
 - Previous/Next buttons with boundary detection
@@ -196,7 +196,7 @@ const firstTwoCards = Array.from(cards).slice(0, 2);
 ## Important Context
 
 **Third-Party Dependencies:**
-- All content fetched from external sources (surahquran.com, quranapi.pages.dev, aratools.com)
+- All content fetched from external sources (surahquran.com, quranapi.pages.dev, api.quran.com)
 - Service availability not guaranteed
 - CORS proxies are third-party services with their own terms
 - See comprehensive disclaimer in [README.md](README.md) lines 6-73
@@ -220,7 +220,7 @@ const firstTwoCards = Array.from(cards).slice(0, 2);
 ## Key Files
 
 ### Web Application
-- [index.html](index.html) - E'arab analysis page (main entry point)
+- [index.html](index.html) - Bayān homepage (main entry point)
 - [sarf.html](sarf.html) - Morphology analysis page
 - [about.html](about.html) - About page with data sources and contact info
 - [style.css](style.css) - Shared stylesheet with CSS variables and responsive design
