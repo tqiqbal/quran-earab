@@ -4,7 +4,7 @@ import { RouterLink } from 'vue-router';
 import { NCard, NGrid, NGi, NStatistic, NProgress, NHeatmap, NDataTable, NButton, NEmpty, NSpace, NTag, useDialog, useMessage } from 'naive-ui';
 import { useCourse } from '../lib/useCourse.js';
 import { drillKind } from '../lib/course.js';
-import { progress, streak, longestStreak, xp, resetProgress, auth } from '../store/progress.js';
+import { progress, streak, longestStreak, xp, resetProgress, auth, review } from '../store/progress.js';
 
 const { tracks, lessons, doneCount } = useCourse();
 const dialog = useDialog();
@@ -109,7 +109,7 @@ function confirmReset() {
                     <n-statistic label="Balāghah drill accuracy" :value="spotDrills.accuracy"><template #suffix>% of {{ spotDrills.total }} answers</template></n-statistic>
                     <n-statistic label="Quizzes taken" :value="quizzesTaken" />
                     <div>
-                        <n-statistic label="Questions to review" :value="Object.keys(progress.missed).length" />
+                        <n-statistic label="Due for review" :value="review.due.length"><template #suffix>of {{ review.total }} in review</template></n-statistic>
                         <router-link to="/practice"><n-button size="small" secondary type="primary" style="margin-top: .5rem">Open review</n-button></router-link>
                     </div>
                 </n-space>
