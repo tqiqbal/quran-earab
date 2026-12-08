@@ -54,8 +54,48 @@ export const SPOT_SETS = {
 export const loadSpotDrills = set => getJSON(SPOT_SETS[set].file);
 export const spotSetOf = track => Object.keys(SPOT_SETS).find(key => SPOT_SETS[key].track === track);
 export const TERM_PREFIX = 'term:';
-export const drillKind = id => id.startsWith(TERM_PREFIX) ? 'term'
+export const PARSE_PREFIX = 'parse:';
+export const drillKind = id => id.startsWith(TERM_PREFIX) ? 'term' : id.startsWith(PARSE_PREFIX) ? 'parse'
     : Object.keys(SPOT_SETS).find(key => id.startsWith(SPOT_SETS[key].prefix)) || 'sarf';
+
+// Whole-ayah parsing: one question per part of a word, asked in reading order. Ism roles come from the Nahw drill labels,
+// afʿāl and ḥurūf from irab-drills.json. A part with a status asks for role and status together.
+export const loadParseDrills = () => getJSON('course/irab-drills.json');
+export const parseLabels = (data, roles) => ({ ...roles.labels, ...data.labels });
+// The status a wrong role is shown with: its usual one, or for followers the same as the answer's.
+const ROLE_STATUS = { mubtada: 'raf', khabar: 'raf', fail: 'raf', naib: 'raf', ismKana: 'raf', khabarKana: 'nasb', ismInna: 'nasb', mudafIlayh: 'jarr', majrur: 'jarr', munada: 'nasb' };
+export function parseName(data, roles, key, status) {
+    const name = parseLabels(data, roles)[key].name;
+    return status ? `${name} · ${data.statuses[status]}` : name;
+}
+export function parseQuestion(ayah, n, data, roles) {
+    const labels = parseLabels(data, roles);
+    const part = ayah.parts[n];
+    const word = ayah.ar.split(' ')[part.at];
+    const name = (key, status) => parseName(data, roles, key, status);
+    const peers = shuffle(Object.keys(labels).filter(key => key !== part.label && labels[key].branch === labels[part.label].branch));
+    let options;
+    if (!part.status) {
+        options = [name(part.label), ...peers.slice(0, 3).map(key => name(key))];
+    } else if (labels[part.label].branch === 'words') {
+        // A muḍāriʿ: its three statuses, and one ḥarf.
+        options = [name(part.label, part.status), ...['raf', 'nasb', 'jazm'].filter(s => s !== part.status).map(s => name(part.label, s)), name(peers[0])];
+    } else {
+        const other = shuffle(['raf', 'nasb', 'jarr'].filter(s => s !== part.status))[0];
+        const usual = key => ROLE_STATUS[key] || (labels[key].branch === 'mansub' ? 'nasb' : part.status);
+        options = [name(part.label, part.status), name(part.label, other), ...peers.slice(0, 2).map(key => name(key, usual(key)))];
+    }
+    const shown = part.part ? `[[${part.part}]] in [[${word}]]` : `[[${word}]]`;
+    return {
+        q: `${part.status ? 'Role and status of' : 'What is'} ${shown}? (${ayah.surah}:${ayah.ayah})`,
+        ar: ayah.ar,
+        mark: part.at,
+        options,
+        a: 0,
+        why: `**${name(part.label, part.status)}.** ${part.why}`,
+        ref: `${PARSE_PREFIX}${ayah.id}.${n}`
+    };
+}
 
 // Glossary term cards. A few terms appear twice (once in Nahw, once in Sarf or "Beyond the book"),
 // so a card is keyed by its transliteration and lesson. The wrong options come from the same area when it has enough terms.
