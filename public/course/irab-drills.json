@@ -1,0 +1,655 @@
+{
+ "note": "Whole ayahs parsed part by part. Labels here are for afʿāl and ḥurūf; ism roles use the labels in nahw-drills.json.",
+ "branches": {
+  "words": "Afʿāl and ḥurūf"
+ },
+ "labels": {
+  "fiil": {
+   "name": "Fiʿl",
+   "arabic": "فِعْل",
+   "branch": "words",
+   "lessons": [
+    "n6-2-madi",
+    "n7-2-mudari"
+   ]
+  },
+  "jarr": {
+   "name": "Ḥarf jarr",
+   "arabic": "حَرْف جَرّ",
+   "branch": "words",
+   "lessons": [
+    "n2-7-jarr"
+   ]
+  },
+  "nasbHarf": {
+   "name": "Ḥarf of naṣb",
+   "arabic": "حَرْف نَصْب",
+   "branch": "words",
+   "lessons": [
+    "n2-8-nasb"
+   ]
+  },
+  "atf": {
+   "name": "Ḥarf ʿaṭf",
+   "arabic": "حَرْف عَطْف",
+   "branch": "words",
+   "lessons": [
+    "n4-3-atf"
+   ]
+  },
+  "jazm": {
+   "name": "Ḥarf jāzim",
+   "arabic": "حَرْف جَازِم",
+   "branch": "words",
+   "lessons": [
+    "n7-3-light-lightest"
+   ]
+  },
+  "nafy": {
+   "name": "Lā al-nāfiya",
+   "arabic": "لَا النَّافِيَة",
+   "branch": "words",
+   "lessons": [
+    "n9-2-filiyyah"
+   ]
+  },
+  "lamTawkid": {
+   "name": "Lām al-tawkīd",
+   "arabic": "لَام التَّوْكِيد",
+   "branch": "words",
+   "lessons": [
+    "n5-3-labels"
+   ]
+  },
+  "shart": {
+   "name": "Tool of sharṭ",
+   "arabic": "أَدَاة شَرْط",
+   "branch": "words",
+   "lessons": [
+    "n14-1-intro",
+    "n14-3-ghayr"
+   ]
+  }
+ },
+ "statuses": {
+  "raf": "marfūʿ",
+  "nasb": "manṣūb",
+  "jarr": "majrūr",
+  "jazm": "majzūm"
+ },
+ "ayahs": [
+  {
+   "id": "fatihah-2",
+   "lesson": "q-fatihah",
+   "surah": 1,
+   "ayah": 2,
+   "parts": [
+    {
+     "at": 0,
+     "label": "mubtada",
+     "status": "raf",
+     "why": "It opens the jumla ismiyya: the part before “is” (5.3). Marfūʿ, with a ḍammah."
+    },
+    {
+     "at": 1,
+     "part": "لِـ",
+     "label": "jarr",
+     "why": "A ḥarf jarr joined to the word after it (2.7). With [[اللَّهِ]] it is the mutaʿalliq bil-khabar: “belongs to Allah”."
+    },
+    {
+     "at": 1,
+     "part": "اللَّهِ",
+     "label": "majrur",
+     "status": "jarr",
+     "why": "Majrūr after [[لِـ]], with a kasrah (2.7)."
+    },
+    {
+     "at": 2,
+     "label": "sifah",
+     "status": "jarr",
+     "why": "It describes [[اللَّهِ]] and follows it in status, so it is majrūr (4.1). It is also the muḍāf of an iḍāfah."
+    },
+    {
+     "at": 3,
+     "label": "mudafIlayh",
+     "status": "jarr",
+     "why": "Muḍāf ilayh of [[رَبِّ]], so majrūr. As a masculine plural it shows jarr with [[ـِينَ]] (2.9, 3.2)."
+    }
+   ],
+   "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ"
+  },
+  {
+   "id": "fatihah-4",
+   "lesson": "q-fatihah",
+   "surah": 1,
+   "ayah": 4,
+   "parts": [
+    {
+     "at": 0,
+     "label": "sifah",
+     "status": "jarr",
+     "why": "One more description of [[اللَّهِ]] in 1:2, so majrūr like it (4.1)."
+    },
+    {
+     "at": 1,
+     "label": "mudafIlayh",
+     "status": "jarr",
+     "why": "Muḍāf ilayh of [[مَالِكِ]], majrūr. It is a muḍāf in turn (2.9)."
+    },
+    {
+     "at": 2,
+     "label": "mudafIlayh",
+     "status": "jarr",
+     "why": "The last link of the iḍāfah chain: it has [[ال]] and is majrūr (2.9)."
+    }
+   ],
+   "ar": "مَـٰلِكِ يَوْمِ ٱلدِّينِ"
+  },
+  {
+   "id": "fatihah-5",
+   "lesson": "q-fatihah",
+   "surah": 1,
+   "ayah": 5,
+   "parts": [
+    {
+     "at": 0,
+     "label": "mafulBihi",
+     "status": "nasb",
+     "why": "The mafʿūl bihi, brought before its fiʿl (7.6). It is non-flexible, so it is in the place of naṣb (6.4)."
+    },
+    {
+     "at": 1,
+     "label": "fiil",
+     "status": "raf",
+     "why": "A muḍāriʿ with no ḥarf acting on it, so marfūʿ (7.3). Its fāʿil, “we”, is inside it."
+    },
+    {
+     "at": 2,
+     "part": "وَ",
+     "label": "atf",
+     "why": "A ḥarf ʿaṭf joining the second sentence to the first (4.3)."
+    },
+    {
+     "at": 2,
+     "part": "إِيَّاكَ",
+     "label": "mafulBihi",
+     "status": "nasb",
+     "why": "Again the mafʿūl bihi brought forward, in the place of naṣb. Putting it first gives “You alone” (7.6)."
+    },
+    {
+     "at": 3,
+     "label": "fiil",
+     "status": "raf",
+     "why": "A muḍāriʿ, marfūʿ with a ḍammah; the fāʿil “we” is inside it (7.3)."
+    }
+   ],
+   "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ"
+  },
+  {
+   "id": "fatihah-6",
+   "lesson": "q-fatihah",
+   "surah": 1,
+   "ayah": 6,
+   "parts": [
+    {
+     "at": 0,
+     "part": "اهْدِ",
+     "label": "fiil",
+     "why": "A fiʿl amr: a command, here a prayer (7.4). Its fāʿil, “You”, is inside it."
+    },
+    {
+     "at": 0,
+     "part": "نَا",
+     "label": "mafulBihi",
+     "status": "nasb",
+     "why": "The attached “us” receives the action: the mafʿūl bihi, in the place of naṣb (2.5, 6.4)."
+    },
+    {
+     "at": 1,
+     "label": "mafulBihi",
+     "status": "nasb",
+     "why": "The second mafʿūl bihi of [[اهْدِ]]: guide us to what? Manṣūb, with a fatḥah (6.4)."
+    },
+    {
+     "at": 2,
+     "label": "sifah",
+     "status": "nasb",
+     "why": "It describes [[الصِّرَاطَ]] and matches it: manṣūb, with [[ال]] (4.1)."
+    }
+   ],
+   "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ"
+  },
+  {
+   "id": "ikhlas-1",
+   "lesson": "q-ikhlas",
+   "surah": 112,
+   "ayah": 1,
+   "parts": [
+    {
+     "at": 0,
+     "label": "fiil",
+     "why": "A fiʿl amr; what follows is the quote (6.7). A fiʿl amr is not marfūʿ, manṣūb or majzūm."
+    },
+    {
+     "at": 1,
+     "label": "mubtada",
+     "status": "raf",
+     "why": "An independent pronoun opening the quoted jumla ismiyya (5.2). Pronouns are non-flexible, so it is in the place of rafʿ (2.5)."
+    },
+    {
+     "at": 2,
+     "label": "khabar",
+     "status": "raf",
+     "why": "The khabar, marfūʿ with a ḍammah (5.2)."
+    },
+    {
+     "at": 3,
+     "label": "khabar",
+     "status": "raf",
+     "why": "A second khabar, also marfūʿ, here with tanwīn."
+    }
+   ],
+   "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ"
+  },
+  {
+   "id": "ikhlas-2",
+   "lesson": "q-ikhlas",
+   "surah": 112,
+   "ayah": 2,
+   "parts": [
+    {
+     "at": 0,
+     "label": "mubtada",
+     "status": "raf",
+     "why": "The mubtadaʾ, marfūʿ (5.1)."
+    },
+    {
+     "at": 1,
+     "label": "khabar",
+     "status": "raf",
+     "why": "The khabar: the invisible “is” falls between the two (5.2). Marfūʿ."
+    }
+   ],
+   "ar": "ٱللَّهُ ٱلصَّمَدُ"
+  },
+  {
+   "id": "ikhlas-3",
+   "lesson": "q-ikhlas",
+   "surah": 112,
+   "ayah": 3,
+   "parts": [
+    {
+     "at": 0,
+     "label": "jazm",
+     "why": "A ḥarf jāzim: it negates the past and makes the muḍāriʿ lightest (7.3, 9.1)."
+    },
+    {
+     "at": 1,
+     "label": "fiil",
+     "status": "jazm",
+     "why": "A muḍāriʿ after [[لَمْ]], so lightest (majzūm), with a sukūn (7.3)."
+    },
+    {
+     "at": 2,
+     "part": "وَ",
+     "label": "atf",
+     "why": "A ḥarf ʿaṭf joining the second negated fiʿl to the first (4.3)."
+    },
+    {
+     "at": 2,
+     "part": "لَمْ",
+     "label": "jazm",
+     "why": "The same ḥarf jāzim again (9.1)."
+    },
+    {
+     "at": 3,
+     "label": "fiil",
+     "status": "jazm",
+     "why": "Majzūm after [[لَمْ]]. It is passive: “nor was He begotten” (8.2)."
+    }
+   ],
+   "ar": "لَمْ يَلِدْ وَلَمْ يُولَدْ"
+  },
+  {
+   "id": "asr-1",
+   "lesson": "q-asr",
+   "surah": 103,
+   "ayah": 1,
+   "parts": [
+    {
+     "at": 0,
+     "part": "وَ",
+     "label": "jarr",
+     "why": "The wāw of oath, a ḥarf jarr (Oaths, 2.7)."
+    },
+    {
+     "at": 0,
+     "part": "الْعَصْرِ",
+     "label": "majrur",
+     "status": "jarr",
+     "why": "What is sworn by is majrūr after the oath letter, with a kasrah."
+    }
+   ],
+   "ar": "وَٱلْعَصْرِ"
+  },
+  {
+   "id": "asr-2",
+   "lesson": "q-asr",
+   "surah": 103,
+   "ayah": 2,
+   "parts": [
+    {
+     "at": 0,
+     "label": "nasbHarf",
+     "why": "A ḥarf of naṣb (2.8). With its ism it makes up the mubtadaʾ (5.3)."
+    },
+    {
+     "at": 1,
+     "label": "ismInna",
+     "status": "nasb",
+     "why": "The ism of [[إِنَّ]], manṣūb with a fatḥah (2.8)."
+    },
+    {
+     "at": 2,
+     "part": "لَـ",
+     "label": "lamTawkid",
+     "why": "Lām al-tawkīd on the part after “is”. It adds emphasis and changes no status (5.3)."
+    },
+    {
+     "at": 2,
+     "part": "فِي",
+     "label": "jarr",
+     "why": "A ḥarf jarr. [[فِي خُسْرٍ]] is the mutaʿalliq bil-khabar (5.3)."
+    },
+    {
+     "at": 3,
+     "label": "majrur",
+     "status": "jarr",
+     "why": "Majrūr after [[فِي]], with a double kasrah (tanwīn) (2.7)."
+    }
+   ],
+   "ar": "إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ"
+  },
+  {
+   "id": "kawthar-1",
+   "lesson": "q-kawthar",
+   "surah": 108,
+   "ayah": 1,
+   "parts": [
+    {
+     "at": 0,
+     "part": "إِنَّ",
+     "label": "nasbHarf",
+     "why": "A ḥarf of naṣb with an attached pronoun (2.8)."
+    },
+    {
+     "at": 0,
+     "part": "نَا",
+     "label": "ismInna",
+     "status": "nasb",
+     "why": "The attached “we” is the ism of [[إِنَّ]]. It is non-flexible, so it is in the place of naṣb (2.5, 2.8)."
+    },
+    {
+     "at": 1,
+     "part": "أَعْطَى",
+     "label": "fiil",
+     "why": "A fiʿl māḍī, which never changes its form (7.3). The sentence it opens is the khabar of [[إِنَّ]] (5.6)."
+    },
+    {
+     "at": 1,
+     "part": "نَا",
+     "label": "fail",
+     "status": "raf",
+     "why": "The attached “we” does the action: the fāʿil, in the place of rafʿ (6.3)."
+    },
+    {
+     "at": 1,
+     "part": "كَ",
+     "label": "mafulBihi",
+     "status": "nasb",
+     "why": "The attached “you” receives the gift: the first mafʿūl bihi, in the place of naṣb (6.4)."
+    },
+    {
+     "at": 2,
+     "label": "mafulBihi",
+     "status": "nasb",
+     "why": "What was given: the second mafʿūl bihi of [[أَعْطَى]], manṣūb with a fatḥah (8.4)."
+    }
+   ],
+   "ar": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ"
+  },
+  {
+   "id": "nasr-1",
+   "lesson": "q-nasr",
+   "surah": 110,
+   "ayah": 1,
+   "parts": [
+    {
+     "at": 0,
+     "label": "shart",
+     "why": "A tool of sharṭ with no effect on the fiʿl (14.3). The sentence after it is the sharṭ."
+    },
+    {
+     "at": 1,
+     "label": "fiil",
+     "why": "A fiʿl māḍī. After [[إِذَا]] it is translated as future: “when … comes” (14.1)."
+    },
+    {
+     "at": 2,
+     "label": "fail",
+     "status": "raf",
+     "why": "The outside fāʿil, marfūʿ with a ḍammah (6.3)."
+    },
+    {
+     "at": 3,
+     "label": "mudafIlayh",
+     "status": "jarr",
+     "why": "Muḍāf ilayh of [[نَصْرُ]], majrūr (2.9)."
+    },
+    {
+     "at": 4,
+     "part": "وَ",
+     "label": "atf",
+     "why": "A ḥarf ʿaṭf (4.3)."
+    },
+    {
+     "at": 4,
+     "part": "الْفَتْحُ",
+     "label": "matuf",
+     "status": "raf",
+     "why": "Maʿṭūf on [[نَصْرُ]], so marfūʿ like it (4.3)."
+    }
+   ],
+   "ar": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ"
+  },
+  {
+   "id": "falaq-2",
+   "lesson": "q-falaq",
+   "surah": 113,
+   "ayah": 2,
+   "parts": [
+    {
+     "at": 0,
+     "label": "jarr",
+     "why": "A ḥarf jarr. [[مِنْ شَرِّ]] is a second mutaʿalliq of [[أَعُوذُ]] in 113:1."
+    },
+    {
+     "at": 1,
+     "label": "majrur",
+     "status": "jarr",
+     "why": "Majrūr after [[مِنْ]], and the muḍāf of what follows (2.7)."
+    },
+    {
+     "at": 2,
+     "label": "mudafIlayh",
+     "status": "jarr",
+     "why": "An ism mawṣūl, muḍāf ilayh of [[شَرِّ]]. It is non-flexible, so it is in the place of jarr (12.3)."
+    },
+    {
+     "at": 3,
+     "label": "fiil",
+     "why": "A fiʿl māḍī opening the ṣilah. Its fāʿil, “He”, is inside it and its ʿāʾid is implied (12.5)."
+    }
+   ],
+   "ar": "مِن شَرِّ مَا خَلَقَ"
+  },
+  {
+   "id": "nas-1",
+   "lesson": "q-nas",
+   "surah": 114,
+   "ayah": 1,
+   "parts": [
+    {
+     "at": 0,
+     "label": "fiil",
+     "why": "A fiʿl amr; the quote follows (6.7)."
+    },
+    {
+     "at": 1,
+     "label": "fiil",
+     "status": "raf",
+     "why": "A muḍāriʿ with no ḥarf acting on it, so marfūʿ; its fāʿil “I” is inside it (7.3)."
+    },
+    {
+     "at": 2,
+     "part": "بِـ",
+     "label": "jarr",
+     "why": "A ḥarf jarr. [[بِرَبِّ]] is the mutaʿalliq bil-fiʿl of [[أَعُوذُ]]."
+    },
+    {
+     "at": 2,
+     "part": "رَبِّ",
+     "label": "majrur",
+     "status": "jarr",
+     "why": "Majrūr after [[بِـ]], with a kasrah (2.7)."
+    },
+    {
+     "at": 3,
+     "label": "mudafIlayh",
+     "status": "jarr",
+     "why": "Muḍāf ilayh of [[رَبِّ]], majrūr (2.9)."
+    }
+   ],
+   "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ"
+  },
+  {
+   "id": "kafirun-2",
+   "lesson": "q-kafirun",
+   "surah": 109,
+   "ayah": 2,
+   "parts": [
+    {
+     "at": 0,
+     "label": "nafy",
+     "why": "Lā al-nāfiya: it negates and has no effect on the fiʿl (9.2)."
+    },
+    {
+     "at": 1,
+     "label": "fiil",
+     "status": "raf",
+     "why": "Still marfūʿ, because lā al-nāfiya has no effect (7.3, 9.2). Its fāʿil “I” is inside it."
+    },
+    {
+     "at": 2,
+     "label": "mafulBihi",
+     "status": "nasb",
+     "why": "An ism mawṣūl as the mafʿūl bihi. It is non-flexible, so it is in the place of naṣb (12.3)."
+    },
+    {
+     "at": 3,
+     "label": "fiil",
+     "status": "raf",
+     "why": "Marfūʿ, shown by its [[ن]] (7.3). Its wāw is the fāʿil, and the sentence is the ṣilah of [[مَا]]."
+    }
+   ],
+   "ar": "لَآ أَعْبُدُ مَا تَعْبُدُونَ"
+  },
+  {
+   "id": "quraysh-1",
+   "lesson": "q-quraysh",
+   "surah": 106,
+   "ayah": 1,
+   "parts": [
+    {
+     "at": 0,
+     "part": "لِـ",
+     "label": "jarr",
+     "why": "A ḥarf jarr (2.7). What this jārr-majrūr attaches to is discussed by the scholars."
+    },
+    {
+     "at": 0,
+     "part": "إِيلَافِ",
+     "label": "majrur",
+     "status": "jarr",
+     "why": "Majrūr after [[لِـ]], and the muḍāf of [[قُرَيْشٍ]]."
+    },
+    {
+     "at": 1,
+     "label": "mudafIlayh",
+     "status": "jarr",
+     "why": "Muḍāf ilayh of [[إِيلَافِ]], majrūr with tanwīn (2.9)."
+    }
+   ],
+   "ar": "لِإِيلَـٰفِ قُرَيْشٍ"
+  },
+  {
+   "id": "qadr-1",
+   "lesson": "q-qadr",
+   "surah": 97,
+   "ayah": 1,
+   "parts": [
+    {
+     "at": 0,
+     "part": "إِنَّ",
+     "label": "nasbHarf",
+     "why": "A ḥarf of naṣb with an attached pronoun (2.8)."
+    },
+    {
+     "at": 0,
+     "part": "نَا",
+     "label": "ismInna",
+     "status": "nasb",
+     "why": "The attached “We” is the ism of [[إِنَّ]], in the place of naṣb (2.8)."
+    },
+    {
+     "at": 1,
+     "part": "أَنْزَلَ",
+     "label": "fiil",
+     "why": "A fiʿl māḍī. [[أَنْزَلْنَاهُ]] is the khabar of [[إِنَّ]] (2.8)."
+    },
+    {
+     "at": 1,
+     "part": "نَا",
+     "label": "fail",
+     "status": "raf",
+     "why": "The attached “We” is the fāʿil, in the place of rafʿ (6.3)."
+    },
+    {
+     "at": 1,
+     "part": "هُ",
+     "label": "mafulBihi",
+     "status": "nasb",
+     "why": "The attached “it”, the Quran, is the mafʿūl bihi, in the place of naṣb (6.4)."
+    },
+    {
+     "at": 2,
+     "label": "jarr",
+     "why": "A ḥarf jarr: when? on a night (2.7)."
+    },
+    {
+     "at": 3,
+     "label": "majrur",
+     "status": "jarr",
+     "why": "Majrūr after [[فِي]], and the muḍāf of [[الْقَدْرِ]]."
+    },
+    {
+     "at": 4,
+     "label": "mudafIlayh",
+     "status": "jarr",
+     "why": "Muḍāf ilayh, majrūr with a kasrah (2.9)."
+    }
+   ],
+   "ar": "إِنَّآ أَنزَلْنَـٰهُ فِى لَيْلَةِ ٱلْقَدْرِ"
+  }
+ ]
+}

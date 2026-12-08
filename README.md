@@ -25,7 +25,7 @@ Built with [Vue 3](https://vuejs.org), [Naive UI](https://www.naiveui.com) and [
 | Home | `#/` | Landing page for new learners; dashboard with next lesson, stats and the number of questions due for review for returning ones |
 | Course | `#/learn` | 5 studies, 27 levels, 186 lessons, 775 quiz questions, one tab per study. Each lesson has a five-question check; 80% completes it |
 | Lesson | `#/learn/:id` | Lesson content, Quranic practice questions linked to Ayah Study, writing drills (Sarf), spot-the-role drills (Nahw), spot-the-device drills (Balāghah), quiz, and Iʿrab passages |
-| Practice | `#/practice` | Spaced review of missed questions, glossary terms and spot drills (due today, then after 1, 3, 7 and 21 days), mixed quizzes by scope, glossary term cards (Arabic → meaning or back) by area, spot drills (56 Nahw roles, 41 Balāghah devices) by branch, 96 Sarf writing drills by topic. `?tab=spot` opens a tab directly |
+| Practice | `#/practice` | Spaced review of missed questions, glossary terms and spot drills (due today, then after 1, 3, 7 and 21 days), mixed quizzes by scope, glossary term cards (Arabic → meaning or back) by area, whole-ayah parsing (16 ayahs from the Iʿrab passages, every word part named with its role and status), spot drills (56 Nahw roles, 41 Balāghah devices) by branch, 96 Sarf writing drills by topic. `?tab=spot` opens a tab directly |
 | Ayah Study | `#/ayah/:surah/:ayah` | Translation, word-by-word meanings, word analysis (root, form, role) and the full Iʿrab |
 | Progress | `#/progress` | Streaks, XP, activity calendar, progress by level, quiz history |
 | Glossary | `#/glossary` | Grammar terms with meanings and links to their lessons, and a link to practise them. `?q=` prefills the filter |
@@ -51,7 +51,7 @@ src/
   lib/quran.js          Ayah data, Iʿrab sanitising, word meanings, word analysis
   lib/search.js         Course search index, matching and snippets
 public/
-  course/               curriculum.json, level-1…27.json, drills.json, nahw-drills.json, balaghah-drills.json, glossary.json
+  course/               curriculum.json, level-1…27.json, drills.json, nahw-drills.json, balaghah-drills.json, irab-drills.json, glossary.json
   data/                 Pre-scraped ayah data and word annotation indexes
   sw.js                 Offline support (network first, cache fallback)
 scripts/check-course.mjs
@@ -65,7 +65,7 @@ scraper/                Python scraper for public/data
 
 - `blocks`: `p`, `h`, `note`, `examples` (`items` of `ar`, `tr`, `en`), `table` (`head`, `rows`), or `html` (course-authored HTML only). In text, wrap Arabic in `[[...]]` and emphasis in `**...**`.
 - `quiz`: five questions of `q`, four `options`, the answer index `a`, and `why`.
-- `progress.missed` is the review queue: `{ step, due, misses, seen }` per quiz question (`lesson#index`), spot drill (`role:id`, `spot:id`) or glossary term (`term:tr@lesson`). A miss sets step 0, due today. A correct answer to a due item moves it on by `REVIEW_DAYS` (1, 3, 7, 21) and retires it after the last; an early answer changes nothing. Older saves with a miss count convert to due-today entries. Syncing keeps the entry answered most recently, and Practice drops keys whose question no longer exists.
+- `progress.missed` is the review queue: `{ step, due, misses, seen }` per quiz question (`lesson#index`), spot drill (`role:id`, `spot:id`) glossary term (`term:tr@lesson`) or parsed word part (`parse:ayahId.n`). A miss sets step 0, due today. A correct answer to a due item moves it on by `REVIEW_DAYS` (1, 3, 7, 21) and retires it after the last; an early answer changes nothing. Older saves with a miss count convert to due-today entries. Syncing keeps the entry answered most recently, and Practice drops keys whose question no longer exists.
 - `nahw-drills.json` and `balaghah-drills.json` share one shape: `branches`, `labels` (name, Arabic, branch, and the lessons that show them) and `drills` (`label`, `surah`, `ayah`, optional `to`, `ar`, `why`, plus `mark`, the index of the word to name in Nahw, or `look`, what to read for in Balāghah). The wrong choices come from the label's own branch. `ar` must be cut exactly from `public/data/surah-N.json`; `check:course` compares it with that text. Answers are stored in `progress.drills` as `role:<id>` (Nahw) or `spot:<id>` (Balāghah).
 - Optional `practice` (Quranic questions `q`/`a` with `surah`, `ayah` and optional `word`, linking into Ayah Study; set `rich: true` to write them with `[[...]]` markup instead of HTML), `drills` (drill topics from `drills.json`), or `passage` (`[surah, from, to]`, completed by studying each ayah).
 

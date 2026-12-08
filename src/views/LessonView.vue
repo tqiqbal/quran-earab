@@ -6,7 +6,7 @@ import {
     NIcon, NTabs, NTabPane, NAlert, NProgress, useMessage
 } from 'naive-ui';
 import { ArrowBack, ArrowForward, CheckmarkCircle, EllipseOutline, OpenOutline } from '@vicons/ionicons5';
-import { loadCurriculum, findLesson, loadLessonContent, loadDrills, loadSpotDrills, spotQuestion, spotSetOf, SPOT_SETS, shuffle, rich, label, levelName, trackOf } from '../lib/course.js';
+import { loadCurriculum, findLesson, loadLessonContent, loadDrills, loadSpotDrills, loadParseDrills, spotQuestion, spotSetOf, SPOT_SETS, shuffle, rich, label, levelName, trackOf } from '../lib/course.js';
 import { progress, recordQuiz, recordDrill, setLessonDone, PASS_MARK } from '../store/progress.js';
 import LessonBlocks from '../components/LessonBlocks.vue';
 import QuizRunner from '../components/QuizRunner.vue';
@@ -24,6 +24,7 @@ const spotRound = ref(0);
 let spotData = null;
 const spotSet = ref(null);
 const failed = ref(false);
+const parseAyahs = ref([]);
 const tab = ref('quiz');
 const result = ref(null);
 
@@ -46,6 +47,7 @@ async function load() {
             tab.value = 'quiz';
         }
         spot.value = [];
+        parseAyahs.value = content.value.passage ? (await loadParseDrills()).ayahs.filter(ayah => ayah.lesson === lesson.value.id) : [];
         spotSet.value = spotSetOf(lesson.value.level.track) || null;
         if (spotSet.value) {
             spotData = await loadSpotDrills(spotSet.value);
@@ -152,6 +154,14 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
                         </n-button>
                     </router-link>
                 </div>
+                <template v-if="parseAyahs.length">
+                    <p class="muted note parse-note">Then test yourself: parse {{ parseAyahs.length === 1 ? 'this ayah' : 'these ayahs' }} word by word, naming each role and status.</p>
+                    <div class="ayah-chips">
+                        <router-link v-for="item in parseAyahs" :key="item.id" :to="`/practice?tab=parse&ayah=${item.id}`">
+                            <n-button secondary type="primary">Parse {{ item.surah }}:{{ item.ayah }}</n-button>
+                        </router-link>
+                    </div>
+                </template>
             </n-card>
 
             <!-- Quranic practice -->
@@ -249,6 +259,7 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
 .crumbs a { color: inherit; text-decoration: none; }
 .section-card { margin-top: 1.25rem; }
 .note { margin: .6rem 0 .9rem; font-size: .9rem; }
+.parse-note { margin-top: 1.25rem; }
 .ayah-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
 .practice-q :deep(bdi) { font-family: var(--font-ar); font-size: 1.25em; }
 .practice-link { display: inline-block; margin-top: .75rem; }

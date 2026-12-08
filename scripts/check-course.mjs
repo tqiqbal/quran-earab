@@ -91,8 +91,40 @@ for (const [name, file] of [['Nahw', 'course/nahw-drills.json'], ['Balāghah', '
     }
 }
 
+// Whole-ayah parsing: every word covered, known labels and statuses, lessons that exist and are passages, and the local ayah text.
+const parse = read('course/irab-drills.json');
+const parseLabels = { ...read('course/nahw-drills.json').labels, ...parse.labels };
+const parseIds = new Set();
+let parseParts = 0;
+for (const [key, label] of Object.entries(parse.labels)) {
+    if (!parse.branches[label.branch]) problems.push(`Parse label ${key} has unknown branch ${label.branch}`);
+    for (const lesson of label.lessons) if (!ids.has(lesson)) problems.push(`Parse label ${key} links to missing lesson ${lesson}`);
+}
+if (Object.keys(parse.labels).length < 4) problems.push('Parse labels need four for the options');
+for (const ayah of parse.ayahs) {
+    const where = `Parse ayah ${ayah.id}`;
+    if (parseIds.has(ayah.id)) problems.push(`Duplicate ${where}`);
+    parseIds.add(ayah.id);
+    if (!ids.has(ayah.lesson)) problems.push(`${where} links to missing lesson ${ayah.lesson}`);
+    const words = String(ayah.ar).split(' ');
+    const local = localAyah(ayah.surah, ayah.ayah).split(/\s+/);
+    if (!words.every(word => local.includes(word))) problems.push(`${where}: text does not match ${ayah.surah}:${ayah.ayah}`);
+    const covered = new Set();
+    let last = 0;
+    for (const part of ayah.parts) {
+        parseParts += 1;
+        if (!parseLabels[part.label]) problems.push(`${where} has unknown label ${part.label}`);
+        if (part.status && !parse.statuses[part.status]) problems.push(`${where} has unknown status ${part.status}`);
+        if (!part.why) problems.push(`${where} has a part with no why`);
+        if (!(Number.isInteger(part.at) && part.at >= last && part.at < words.length)) problems.push(`${where}: part out of order or range`);
+        last = part.at ?? last;
+        covered.add(part.at);
+    }
+    words.forEach((word, i) => { if (!covered.has(i)) problems.push(`${where}: word ${word} has no part`); });
+}
+
 if (problems.length) {
     console.error(problems.join('\n'));
     process.exit(1);
 }
-console.log(`Course OK: ${curriculum.levels.length} levels, ${lessons} lessons, ${questions} quiz questions, ${drills.drills.length} Sarf drills, ${spotCounts.Nahw} Nahw and ${spotCounts['Balāghah']} Balāghah spot drills, ${glossary.length} glossary terms.`);
+console.log(`Course OK: ${curriculum.levels.length} levels, ${lessons} lessons, ${questions} quiz questions, ${drills.drills.length} Sarf drills, ${spotCounts.Nahw} Nahw and ${spotCounts['Balāghah']} Balāghah spot drills, ${parse.ayahs.length} ayahs to parse (${parseParts} parts), ${glossary.length} glossary terms.`);

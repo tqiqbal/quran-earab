@@ -2,7 +2,7 @@
 import { computed, onMounted, ref, watch } from 'vue';
 import { RouterLink, useRoute } from 'vue-router';
 import { NCard, NTabs, NTabPane, NButton, NSpace, NResult, NSelect, NEmpty, NSkeleton, NRadioGroup, NRadioButton, NTag } from 'naive-ui';
-import { loadAllContent, loadDrills, loadSpotDrills, loadGlossary, spotQuestion, termQuestion, termKey, shuffle, curriculum, SPOT_SETS, TERM_PREFIX, drillKind } from '../lib/course.js';
+import { loadAllContent, loadDrills, loadSpotDrills, loadGlossary, loadParseDrills, spotQuestion, termQuestion, termKey, parseQuestion, parseName, shuffle, curriculum, SPOT_SETS, TERM_PREFIX, PARSE_PREFIX, drillKind } from '../lib/course.js';
 import { progress, recordReview, recordDrill, review, REVIEW_DAYS } from '../store/progress.js';
 import QuizRunner from '../components/QuizRunner.vue';
 import DrillRunner from '../components/DrillRunner.vue';
@@ -11,17 +11,19 @@ const content = ref(null);
 const drillData = ref(null);
 const spotData = ref({});
 const glossary = ref([]);
+const parseData = ref(null);
 const failed = ref(false);
 const route = useRoute();
-const tab = ref(['review', 'mixed', 'terms', 'spot', 'drills'].includes(route.query.tab) ? route.query.tab : 'review');
+const tab = ref(['review', 'mixed', 'terms', 'parse', 'spot', 'drills'].includes(route.query.tab) ? route.query.tab : 'review');
 
 async function load() {
     failed.value = false;
     try {
-        let nahw, balaghah, terms, all;
-        [all, drillData.value, nahw, balaghah, terms] = await Promise.all([loadAllContent(), loadDrills(), loadSpotDrills('nahw'), loadSpotDrills('balaghah'), loadGlossary()]);
+        let nahw, balaghah, terms, parse, all;
+        [all, drillData.value, nahw, balaghah, terms, parse] = await Promise.all([loadAllContent(), loadDrills(), loadSpotDrills('nahw'), loadSpotDrills('balaghah'), loadGlossary(), loadParseDrills()]);
         spotData.value = { nahw, balaghah };
         glossary.value = terms;
+        parseData.value = parse;
         content.value = all;
     } catch {
         failed.value = true;
@@ -33,6 +35,11 @@ const titles = computed(() => Object.fromEntries((curriculum.value?.levels || []
 const levelOf = computed(() => Object.fromEntries((curriculum.value?.levels || []).flatMap(level => level.lessons.map(lesson => [lesson.id, level.id]))));
 
 const question = key => {
+    if (key.startsWith(PARSE_PREFIX)) {
+        const [id, n] = key.slice(PARSE_PREFIX.length).split('.');
+        const ayah = parseData.value?.ayahs.find(item => item.id === id);
+        return ayah?.parts[Number(n)] && parseQuestion(ayah, Number(n), parseData.value, spotData.value.nahw);
+    }
     if (key.startsWith(TERM_PREFIX)) {
         const term = glossary.value.find(item => termKey(item) === key);
         return term && termQuestion(term, glossary.value, Math.random() < 0.5 ? 'ar' : 'en');
@@ -124,6 +131,25 @@ function startTerms() {
 }
 watch([glossary, termScope, termArea, termDirection], startTerms);
 
+/* ---------- parse a whole ayah, word by word ---------- */
+const parseId = ref(route.query.ayah || null);
+const parseRound = ref(0);
+const parseOptions = computed(() => (parseData.value?.ayahs || []).map(ayah => ({ label: `${titles.value[ayah.lesson] || ''} ${ayah.surah}:${ayah.ayah}`.trim(), value: ayah.id })));
+const parseAyah = computed(() => parseData.value?.ayahs.find(ayah => ayah.id === parseId.value));
+const parseSet = computed(() => parseAyah.value && spotData.value.nahw
+    ? parseAyah.value.parts.map((_, n) => parseQuestion(parseAyah.value, n, parseData.value, spotData.value.nahw)) : []);
+const parseTable = computed(() => parseAyah.value ? parseAyah.value.parts.map(part => ({
+    shown: part.part || parseAyah.value.ar.split(' ')[part.at],
+    role: parseName(parseData.value, spotData.value.nahw, part.label, part.status)
+})) : []);
+function nextParse(step = 1) {
+    const list = parseData.value.ayahs;
+    const at = list.findIndex(ayah => ayah.id === parseId.value);
+    parseId.value = list[(at + step + list.length) % list.length].id;
+    parseRound.value += 1;
+}
+watch(parseData, data => { if (data && !parseAyah.value) parseId.value = data.ayahs[0].id; });
+
 /* ---------- spot drills: Nahw roles and Balāghah devices ---------- */
 const spotStudy = ref(SPOT_SETS[route.query.study] ? route.query.study : 'nahw');
 const spotBranch = ref('all');
@@ -150,7 +176,7 @@ watch([spotCurrent, spotBranch], () => { if (spotCurrent.value) startSpot(); });
         <header class="page-head">
             <p class="kicker">Practice</p>
             <h1>Practise and review</h1>
-            <p>Questions, terms and spot drills you miss come back here on a schedule, until you know them. Mix questions from across the course, test yourself on the glossary terms, spot roles and devices in ayahs, or write Sarf forms by hand.</p>
+            <p>Questions, terms and spot drills you miss come back here on a schedule, until you know them. Mix questions from across the course, test yourself on the glossary terms, parse whole ayahs word by word, spot roles and devices in ayahs, or write Sarf forms by hand.</p>
         </header>
 
         <n-result v-if="failed" status="warning" title="Practice could not load">
@@ -249,6 +275,33 @@ watch([spotCurrent, spotBranch], () => { if (spotCurrent.value) startSpot(); });
                     </template>
                 </n-tab-pane>
 
+                <n-tab-pane name="parse" tab="Parse an ayah">
+                    <n-space align="center" class="drill-bar">
+                        <n-select v-model:value="parseId" :options="parseOptions" class="parse-select" :consistent-menu-width="false" @update:value="parseRound += 1" />
+                        <n-button @click="nextParse(1)">Next ayah</n-button>
+                    </n-space>
+                    <p class="muted hint">Go through the ayah in order and label every word, and every part of a joined word, with its role and status. Parts you miss join Review.</p>
+                    <quiz-runner v-if="parseSet.length" :key="`${parseId}-${parseRound}`" :questions="parseSet" @answer="answer => recordDrill(answer.ref, answer.right)">
+                        <template #result="{ answers }">
+                            <n-result :status="answers.every(a => a.right) ? 'success' : 'info'" :title="`${answers.filter(a => a.right).length} of ${answers.length} parts right`" />
+                            <p class="quran parse-ayah" lang="ar" dir="rtl">{{ parseAyah.ar }}</p>
+                            <table class="parse-table">
+                                <tbody>
+                                    <tr v-for="(row, i) in parseTable" :key="i" :class="{ missed: answers[i] && !answers[i].right }">
+                                        <td class="ar-cell" lang="ar" dir="rtl">{{ row.shown }}</td>
+                                        <td>{{ row.role }}</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <n-space justify="center" style="margin-top: 1rem">
+                                <n-button type="primary" @click="nextParse(1)">Next ayah</n-button>
+                                <n-button @click="parseRound += 1">Try again</n-button>
+                                <router-link :to="`/learn/${parseAyah.lesson}`"><n-button quaternary>Open the passage</n-button></router-link>
+                            </n-space>
+                        </template>
+                    </quiz-runner>
+                </n-tab-pane>
+
                 <n-tab-pane name="spot" tab="Spot drills">
                     <n-radio-group v-model:value="spotStudy" class="drill-bar">
                         <n-radio-button v-for="(set, key) in SPOT_SETS" :key="key" :value="key">{{ set.name }}</n-radio-button>
@@ -283,4 +336,10 @@ watch([spotCurrent, spotBranch], () => { if (spotCurrent.value) startSpot(); });
 <style scoped>
 .hint { margin: .25rem 0 1rem; font-size: .9rem; }
 .drill-bar { margin-bottom: 1rem; }
+.parse-select { width: 18rem; max-width: calc(100vw - 13rem); }
+.parse-ayah { text-align: center; margin: .5rem 0 .75rem; }
+.parse-table { width: 100%; max-width: 30rem; margin: 0 auto; border-collapse: collapse; font-size: .92rem; }
+.parse-table td { padding: .4rem .6rem; border-bottom: 1px solid var(--line); }
+.parse-table .ar-cell { font: 1.25rem/1.5 var(--font-ar); width: 40%; text-align: right; color: var(--ink); }
+.parse-table tr.missed td:last-child::after { content: ' · missed'; color: var(--accent); font-weight: 600; }
 </style>
