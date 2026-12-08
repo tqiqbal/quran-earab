@@ -5,6 +5,7 @@ const routes = [
     { path: '/', name: 'home', component: () => import('./views/HomeView.vue'), meta: { title: 'Home' } },
     { path: '/learn', name: 'learn', component: () => import('./views/LearnView.vue'), meta: { title: 'Course' } },
     { path: '/learn/:id', name: 'lesson', component: () => import('./views/LessonView.vue'), meta: { title: 'Course' } },
+    { path: '/checkpoint/:level', name: 'checkpoint', component: () => import('./views/CheckpointView.vue'), meta: { title: 'Course' } },
     { path: '/practice', name: 'practice', component: () => import('./views/PracticeView.vue'), meta: { title: 'Practice' } },
     { path: '/ayah/:surah?/:ayah?', name: 'ayah', component: () => import('./views/AyahView.vue'), meta: { title: 'Ayah Study' } },
     { path: '/progress', name: 'progress', component: () => import('./views/ProgressView.vue'), meta: { title: 'Progress' } },
@@ -23,7 +24,7 @@ const router = createRouter({
 
 router.afterEach(to => {
     // Lessons set their own title once their content loads.
-    if (to.name === 'lesson') return;
+    if (to.name === 'lesson' || to.name === 'checkpoint') return;
     document.title = to.meta.title === 'Home' ? 'Bayān | Quranic Arabic Study' : `${to.meta.title} | Bayān`;
 });
 

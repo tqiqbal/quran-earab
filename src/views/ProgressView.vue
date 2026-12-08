@@ -3,7 +3,7 @@ import { computed, h } from 'vue';
 import { RouterLink } from 'vue-router';
 import { NCard, NGrid, NGi, NStatistic, NProgress, NHeatmap, NDataTable, NButton, NEmpty, NSpace, NTag, useDialog, useMessage } from 'naive-ui';
 import { useCourse } from '../lib/useCourse.js';
-import { drillKind } from '../lib/course.js';
+import { drillKind, hasCheckpoint, curriculum } from '../lib/course.js';
 import { progress, streak, longestStreak, xp, resetProgress, auth, review } from '../store/progress.js';
 
 const { tracks, lessons, doneCount } = useCourse();
@@ -23,6 +23,8 @@ const heatmap = computed(() => {
 const activeDays = computed(() => Object.keys(progress.activity).length);
 const ayahs = computed(() => Object.keys(progress.ayahs).length);
 const quizzesTaken = computed(() => progress.attempts.length);
+const checkpointLevels = computed(() => (curriculum.value?.levels || []).filter(hasCheckpoint).length);
+const mastered = computed(() => (curriculum.value?.levels || []).filter(level => hasCheckpoint(level) && progress.levels[level.id]?.passed).length);
 const average = computed(() => progress.attempts.length
     ? Math.round(progress.attempts.reduce((sum, attempt) => sum + attempt.score, 0) / progress.attempts.length * 100) : 0);
 const accuracy = entries => {
@@ -96,7 +98,7 @@ function confirmReset() {
                 <div v-for="track in tracks" :key="track.id" class="track-block">
                     <router-link :to="`/learn?track=${track.id}`" class="track-name">{{ track.name }} · {{ track.done }}/{{ track.total }}</router-link>
                     <div v-for="level in track.levels" :key="level.id" class="level-row">
-                        <router-link :to="`/learn?level=${level.id}`">Level {{ level.number }} · {{ level.title }}</router-link>
+                        <router-link :to="`/learn?level=${level.id}`">Level {{ level.number }} · {{ level.title }}<n-tag v-if="progress.levels[level.id]?.passed" type="success" size="tiny" round :bordered="false" class="mastered">Mastered</n-tag></router-link>
                         <n-progress type="line" :percentage="level.percent" :height="10" indicator-placement="outside">
                             {{ level.done }}/{{ level.total }}
                         </n-progress>
@@ -112,6 +114,7 @@ function confirmReset() {
                     <n-statistic label="Iʿrab parsing accuracy" :value="parseDrills.accuracy"><template #suffix>% of {{ parseDrills.total }} parts</template></n-statistic>
                     <n-statistic label="Glossary term accuracy" :value="termCards.accuracy"><template #suffix>% of {{ termCards.total }} answers</template></n-statistic>
                     <n-statistic label="Quizzes taken" :value="quizzesTaken" />
+                    <n-statistic label="Levels mastered" :value="mastered"><template #suffix>of {{ checkpointLevels }}</template></n-statistic>
                     <div>
                         <n-statistic label="Due for review" :value="review.due.length"><template #suffix>of {{ review.total }} in review</template></n-statistic>
                         <router-link to="/practice"><n-button size="small" secondary type="primary" style="margin-top: .5rem">Open review</n-button></router-link>
@@ -139,6 +142,7 @@ function confirmReset() {
 .heatmap-scroll { overflow-x: auto; width: 0; min-width: 100%; }
 .two-col { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 1rem; }
 .level-row + .level-row { margin-top: .8rem; }
+.mastered { margin-inline-start: .5rem; vertical-align: 1px; }
 .level-row a { display: block; margin-bottom: .2rem; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .9rem; }
 @media (max-width: 800px) { .two-col { grid-template-columns: minmax(0, 1fr); } }
 </style>

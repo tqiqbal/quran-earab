@@ -24,7 +24,7 @@ const addDays = (days, from = new Date()) => {
     return date.toLocaleDateString('en-CA');
 };
 
-const blank = () => ({ lessons: {}, days: [], activity: {}, missed: {}, ayahs: {}, drills: {}, attempts: [] });
+const blank = () => ({ lessons: {}, levels: {}, days: [], activity: {}, missed: {}, ayahs: {}, drills: {}, attempts: [] });
 
 function normalise(data) {
     const state = { ...blank(), ...(data || {}) };
@@ -74,6 +74,28 @@ export function recordQuiz(lessonId, answers) {
     logActivity(answers.length);
     return progress.lessons[lessonId];
 }
+
+/* ---------- level checkpoints ---------- */
+
+// progress.levels[levelId] = { passed, best, tries, at (first pass), last }. A pass is kept for good, like a completed lesson.
+export function recordCheckpoint(levelId, answers) {
+    const right = answers.filter(answer => answer.right).length;
+    const score = answers.length ? right / answers.length : 0;
+    const previous = progress.levels[levelId] || {};
+    const now = new Date().toISOString();
+    progress.levels[levelId] = {
+        passed: Boolean(previous.passed || score >= PASS_MARK),
+        best: Math.max(previous.best || 0, score),
+        tries: (previous.tries || 0) + 1,
+        at: previous.at || (score >= PASS_MARK ? now : undefined),
+        last: now
+    };
+    // Missed questions join the review queue; a right answer leaves the schedule alone, as in a lesson check.
+    for (const answer of answers) if (!answer.right) schedule(answer.ref, false);
+    logActivity(answers.length);
+    return progress.levels[levelId];
+}
+export const isMastered = id => Boolean(progress.levels[id]?.passed);
 
 /* ---------- spaced review ---------- */
 
@@ -185,7 +207,8 @@ export const longestStreak = computed(() => {
 export const xp = computed(() => {
     const lessons = Object.values(progress.lessons).filter(lesson => lesson.done).length;
     const drills = Object.values(progress.drills).reduce((sum, drill) => sum + drill.right, 0);
-    return lessons * 50 + drills * 5 + Object.keys(progress.ayahs).length * 2
+    const mastered = Object.values(progress.levels).filter(level => level.passed).length;
+    return lessons * 50 + mastered * 100 + drills * 5 + Object.keys(progress.ayahs).length * 2
         + Object.values(progress.activity).reduce((sum, value) => sum + value, 0);
 });
 
@@ -223,6 +246,16 @@ function merge(a, b) {
         const ours = out.lessons[id];
         out.lessons[id] = !ours ? theirs : {
             done: Boolean(ours.done || theirs.done),
+            best: Math.max(ours.best || 0, theirs.best || 0),
+            tries: Math.max(ours.tries || 0, theirs.tries || 0),
+            at: [ours.at, theirs.at].filter(Boolean).sort()[0],
+            last: [ours.last, theirs.last].filter(Boolean).sort().at(-1)
+        };
+    }
+    for (const [id, theirs] of Object.entries(b.levels || {})) {
+        const ours = out.levels[id];
+        out.levels[id] = !ours ? theirs : {
+            passed: Boolean(ours.passed || theirs.passed),
             best: Math.max(ours.best || 0, theirs.best || 0),
             tries: Math.max(ours.tries || 0, theirs.tries || 0),
             at: [ours.at, theirs.at].filter(Boolean).sort()[0],

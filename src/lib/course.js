@@ -45,6 +45,22 @@ export async function loadAllContent() {
 
 export const loadDrills = () => getJSON('course/drills.json');
 
+// Level checkpoints: one test per level, drawn evenly from its lessons' checks. Iʿrab passages have no checks,
+// and a level of one lesson would only repeat that lesson's check.
+export const CHECKPOINT_SIZE = 15;
+export const hasCheckpoint = level => level.track !== 'Iʿrab' && level.lessons.length >= 2;
+export async function buildCheckpoint(level) {
+    const file = await getJSON(level.file);
+    // Shuffle each lesson's questions, then take one from each lesson in turn until the test is full.
+    const pools = shuffle(level.lessons).map(lesson => shuffle((file.lessons[lesson.id]?.quiz || [])
+        .map((item, index) => ({ ...item, ref: `${lesson.id}#${index}`, lesson: lesson.id }))));
+    const picked = [];
+    while (picked.length < CHECKPOINT_SIZE && pools.some(pool => pool.length)) {
+        for (const pool of pools) if (pool.length && picked.length < CHECKPOINT_SIZE) picked.push(pool.pop());
+    }
+    return shuffle(picked);
+}
+
 // Spot drills, shown as quiz questions: name the Nahw role of a marked word, or the Balāghah device in an ayah.
 // The three wrong options always come from the same branch. Answers are stored in progress.drills under `prefix + id`.
 export const SPOT_SETS = {

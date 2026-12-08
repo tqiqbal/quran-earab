@@ -6,7 +6,7 @@ import {
     NIcon, NTabs, NTabPane, NAlert, NProgress, useMessage
 } from 'naive-ui';
 import { ArrowBack, ArrowForward, CheckmarkCircle, EllipseOutline, OpenOutline } from '@vicons/ionicons5';
-import { loadCurriculum, findLesson, loadLessonContent, loadDrills, loadSpotDrills, loadParseDrills, spotQuestion, spotSetOf, SPOT_SETS, shuffle, rich, label, levelName, trackOf } from '../lib/course.js';
+import { loadCurriculum, findLesson, loadLessonContent, loadDrills, loadSpotDrills, loadParseDrills, spotQuestion, spotSetOf, SPOT_SETS, shuffle, rich, label, levelName, trackOf, hasCheckpoint } from '../lib/course.js';
 import { progress, recordQuiz, recordDrill, setLessonDone, PASS_MARK } from '../store/progress.js';
 import LessonBlocks from '../components/LessonBlocks.vue';
 import QuizRunner from '../components/QuizRunner.vue';
@@ -62,6 +62,10 @@ watch(() => route.params.id, load, { immediate: true });
 const siblings = computed(() => lesson.value?.level.lessons || []);
 const position = computed(() => siblings.value.findIndex(item => item.id === lesson.value?.id));
 const record = computed(() => progress.lessons[lesson.value?.id] || {});
+// Once every lesson in the level is complete, point to the level checkpoint until it is passed.
+const checkpointReady = computed(() => lesson.value && hasCheckpoint(lesson.value.level)
+    && !progress.levels[lesson.value.level.id]?.passed
+    && lesson.value.level.lessons.every(item => progress.lessons[item.id]?.done));
 
 const previousLesson = ref(null);
 const nextLesson = ref(null);
@@ -212,8 +216,11 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
                                 >
                                     <template #footer>
                                         <n-space justify="center">
+                                            <router-link v-if="checkpointReady" :to="`/checkpoint/${lesson.level.id}`">
+                                                <n-button type="primary">Take the level checkpoint</n-button>
+                                            </router-link>
                                             <router-link v-if="result?.done && nextLesson" :to="`/learn/${nextLesson.id}`">
-                                                <n-button type="primary">Next: {{ nextLesson.title }}</n-button>
+                                                <n-button :type="checkpointReady ? 'default' : 'primary'">Next: {{ nextLesson.title }}</n-button>
                                             </router-link>
                                             <n-button :type="result?.done ? 'default' : 'primary'" @click="restart(); result = null">Try again</n-button>
                                         </n-space>
