@@ -5,17 +5,18 @@ import { NButton, NCard, NStatistic, NProgress, NGrid, NGi, NIcon, NTag, NSkelet
 import { SchoolOutline, BarbellOutline, BookOutline, StatsChartOutline, ArrowForward, RefreshOutline } from '@vicons/ionicons5';
 import { useCourse } from '../lib/useCourse.js';
 import { levelName } from '../lib/course.js';
-import { progress, streak, xp, lastAyah, auth, accountsEnabled } from '../store/progress.js';
+import { progress, streak, xp, lastAyah, auth, accountsEnabled, review as reviewQueue } from '../store/progress.js';
 
 const { tracks, lessons, doneCount, next, started, loaded } = useCourse();
-const review = computed(() => Object.keys(progress.missed).length);
+const review = computed(() => reviewQueue.value.due.length);
+const reviewLater = computed(() => reviewQueue.value.later);
 const ayahsStudied = computed(() => Object.keys(progress.ayahs).length);
 const resume = computed(() => lastAyah());
 const percent = computed(() => lessons.value.length ? Math.round(doneCount.value / lessons.value.length * 100) : 0);
 
 const features = [
     { icon: SchoolOutline, title: 'A complete course', text: 'Separate studies of Nahw, Sarf and Balāghah, each following its book, from the alphabet to full Iʿrab.', to: '/learn' },
-    { icon: BarbellOutline, title: 'Quizzes and drills', text: 'Check every lesson, write conjugations by hand, and review your mistakes.', to: '/practice' },
+    { icon: BarbellOutline, title: 'Quizzes and drills', text: 'Check every lesson, write conjugations by hand, and bring back what you missed on a schedule.', to: '/practice' },
     { icon: BookOutline, title: 'Ayah Study', text: 'Any ayah word by word, with roots, grammatical roles and the classical Iʿrab.', to: '/ayah' },
     { icon: StatsChartOutline, title: 'Track your progress', text: 'Streaks, an activity calendar, scores and what to study next.', to: '/progress' }
 ];
@@ -64,10 +65,11 @@ const features = [
                     <p class="muted small">Next: {{ next ? `${next.title} · ${levelName(next.level)}` : 'You have completed every lesson.' }}</p>
                 </n-card>
                 <router-link to="/practice" class="card-link">
-                    <n-card size="small" title="Review mistakes">
+                    <n-card size="small" title="Review">
                         <template #header-extra><n-icon><refresh-outline /></n-icon></template>
-                        <p v-if="review"><n-tag type="warning" round :bordered="false">{{ review }}</n-tag> questions to review</p>
-                        <p v-else class="muted">Nothing to review. Missed quiz questions will collect here.</p>
+                        <p v-if="review"><n-tag type="warning" round :bordered="false">{{ review }}</n-tag> due today</p>
+                        <p v-else-if="reviewLater" class="muted">Nothing due today. {{ reviewLater }} scheduled for later.</p>
+                        <p v-else class="muted">Nothing to review. Questions and drills you miss will come back here.</p>
                     </n-card>
                 </router-link>
                 <router-link v-if="resume" :to="`/ayah/${resume[0]}/${resume[1]}`" class="card-link">

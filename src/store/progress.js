@@ -1,5 +1,5 @@
 /*
- * Learner progress: lessons, quiz attempts, missed questions, drills, ayahs
+ * Learner progress: lessons, quiz attempts, the review queue, drills, ayahs
  * studied and daily activity. Saved in the browser and, when accounts are
  * configured, synced to Supabase so it follows the learner between devices.
  */
@@ -17,12 +17,23 @@ const config = {
 export const accountsEnabled = Boolean(config.url && config.key);
 export const googleSignIn = config.google;
 
+const today = () => new Date().toLocaleDateString('en-CA');
+const addDays = (days, from = new Date()) => {
+    const date = new Date(from);
+    date.setDate(date.getDate() + days);
+    return date.toLocaleDateString('en-CA');
+};
+
 const blank = () => ({ lessons: {}, days: [], activity: {}, missed: {}, ayahs: {}, drills: {}, attempts: [] });
 
 function normalise(data) {
     const state = { ...blank(), ...(data || {}) };
     // Older saves only recorded study days.
     for (const day of state.days) state.activity[day] ??= 1;
+    // Older saves kept a miss count per question; those questions are due now.
+    for (const [key, value] of Object.entries(state.missed)) {
+        if (typeof value === 'number') state.missed[key] = { step: 0, due: today(), misses: value, seen: '' };
+    }
     return state;
 }
 
@@ -36,8 +47,6 @@ function load() {
 
 export const progress = reactive(load());
 export const auth = reactive({ user: null, client: null, ready: false, syncing: false });
-
-const today = () => new Date().toLocaleDateString('en-CA');
 
 function logActivity(points = 1) {
     const day = today();
@@ -59,22 +68,54 @@ export function recordQuiz(lessonId, answers) {
         at: previous.at || (score >= PASS_MARK ? new Date().toISOString() : undefined),
         last: new Date().toISOString()
     };
-    for (const { index, right: correct } of answers) {
-        const key = `${lessonId}#${index}`;
-        if (correct) delete progress.missed[key];
-        else progress.missed[key] = (progress.missed[key] || 0) + 1;
-    }
+    for (const { index, right: correct } of answers) schedule(`${lessonId}#${index}`, correct);
     progress.attempts.unshift({ lesson: lessonId, score, at: new Date().toISOString() });
     progress.attempts.splice(200);
     logActivity(answers.length);
     return progress.lessons[lessonId];
 }
 
+/* ---------- spaced review ---------- */
+
+// Days until a question comes back after each correct review. A correct answer at the last step retires it.
+export const REVIEW_DAYS = [1, 3, 7, 21];
+
+// progress.missed[key] = { step, due, misses, seen }. Keys are quiz questions (`lesson#index`) or spot drills (`role:id`, `spot:id`).
+// A miss puts the question at step 0, due today. A correct answer moves a due question one step on; answering early changes nothing.
+function schedule(key, right) {
+    const entry = progress.missed[key];
+    const seen = new Date().toISOString();
+    if (!right) {
+        progress.missed[key] = { step: 0, due: today(), misses: (entry?.misses || 0) + 1, seen };
+        return;
+    }
+    if (!entry || entry.due > today()) return;
+    if (entry.step >= REVIEW_DAYS.length) {
+        delete progress.missed[key];
+        return;
+    }
+    progress.missed[key] = { ...entry, step: entry.step + 1, due: addDays(REVIEW_DAYS[entry.step]), seen };
+}
+
 export function recordReview(key, right) {
-    if (right) delete progress.missed[key];
-    else progress.missed[key] = (progress.missed[key] || 0) + 1;
+    schedule(key, right);
     logActivity();
 }
+
+// What a correct answer to a due question does: the number of days until it returns, or 0 when it is retired.
+export const nextGap = key => {
+    const entry = progress.missed[key];
+    if (!entry) return 0;
+    return entry.step >= REVIEW_DAYS.length ? 0 : REVIEW_DAYS[entry.step];
+};
+
+export const review = computed(() => {
+    const now = today();
+    const entries = Object.entries(progress.missed);
+    const due = entries.filter(([, entry]) => entry.due <= now).map(([key]) => key);
+    const later = entries.filter(([, entry]) => entry.due > now).map(([, entry]) => entry.due).sort();
+    return { due, later: later.length, next: later[0] || null, total: entries.length };
+});
 
 export function setLessonDone(lessonId, done) {
     if (done) {
@@ -92,6 +133,8 @@ export const isDone = id => Boolean(progress.lessons[id]?.done);
 export function recordDrill(id, right) {
     const entry = progress.drills[id] || { right: 0, wrong: 0 };
     progress.drills[id] = { ...entry, [right ? 'right' : 'wrong']: entry[right ? 'right' : 'wrong'] + 1, last: right };
+    // Spot drills (Nahw roles, Balāghah devices) join the review queue; Sarf writing drills keep their own retry.
+    if (id.includes(':')) schedule(id, right);
     logActivity();
 }
 
@@ -193,7 +236,11 @@ function merge(a, b) {
         const ours = out.drills[id];
         out.drills[id] = !ours ? value : { right: Math.max(ours.right, value.right), wrong: Math.max(ours.wrong, value.wrong), last: ours.last };
     }
-    out.missed = { ...b.missed, ...out.missed };
+    // The review entry answered most recently wins; a question retired on one device can return from the other.
+    for (const [key, theirs] of Object.entries(normalise({ missed: b.missed || {} }).missed)) {
+        const ours = out.missed[key];
+        if (!ours || (theirs.seen || '') > (ours.seen || '')) out.missed[key] = theirs;
+    }
     out.attempts = [...out.attempts, ...(b.attempts || [])]
         .filter((item, index, all) => all.findIndex(other => other.at === item.at && other.lesson === item.lesson) === index)
         .sort((x, y) => y.at.localeCompare(x.at)).slice(0, 200);

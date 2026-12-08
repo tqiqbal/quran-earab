@@ -3,7 +3,7 @@ import { computed, onMounted, ref, watch } from 'vue';
 import { RouterLink, useRoute } from 'vue-router';
 import { NCard, NTabs, NTabPane, NButton, NSpace, NResult, NSelect, NEmpty, NSkeleton, NRadioGroup, NRadioButton, NTag } from 'naive-ui';
 import { loadAllContent, loadDrills, loadSpotDrills, spotQuestion, shuffle, curriculum, SPOT_SETS, drillKind } from '../lib/course.js';
-import { progress, recordReview, recordDrill } from '../store/progress.js';
+import { progress, recordReview, recordDrill, review, REVIEW_DAYS } from '../store/progress.js';
 import QuizRunner from '../components/QuizRunner.vue';
 import DrillRunner from '../components/DrillRunner.vue';
 
@@ -30,20 +30,36 @@ const titles = computed(() => Object.fromEntries((curriculum.value?.levels || []
 const levelOf = computed(() => Object.fromEntries((curriculum.value?.levels || []).flatMap(level => level.lessons.map(lesson => [lesson.id, level.id]))));
 
 const question = key => {
+    const set = Object.keys(SPOT_SETS).find(name => key.startsWith(SPOT_SETS[name].prefix));
+    if (set) {
+        const data = spotData.value[set];
+        const item = data?.drills.find(drill => SPOT_SETS[set].prefix + drill.id === key);
+        return item && spotQuestion(item, data, set);
+    }
     const [lesson, index] = key.split('#');
     const item = content.value?.[lesson]?.quiz?.[Number(index)];
     return item && { ...item, ref: key, lesson };
 };
 
-/* ---------- review mistakes ---------- */
+/* ---------- spaced review: questions and spot drills that are due ---------- */
 const reviewSet = ref([]);
 const reviewRound = ref(0);
-const missedKeys = computed(() => Object.keys(progress.missed));
+const dueCount = computed(() => review.value.due.length);
+const dateLabel = day => new Date(`${day}T12:00:00`).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+const laterText = computed(() => review.value.later
+    ? `${review.value.later} more scheduled, the next on ${dateLabel(review.value.next)}.`
+    : '');
+const gaps = REVIEW_DAYS.join(', ');
 function startReview() {
-    reviewSet.value = shuffle(missedKeys.value.map(question).filter(Boolean)).slice(0, 10);
+    reviewSet.value = shuffle(review.value.due.map(question).filter(Boolean)).slice(0, 10);
     reviewRound.value += 1;
 }
-watch(content, value => { if (value) startReview(); });
+// Once every lesson and drill file has loaded, drop review keys whose question no longer exists in the course.
+watch(content, value => {
+    if (!value) return;
+    for (const key of Object.keys(progress.missed)) if (!question(key)) delete progress.missed[key];
+    startReview();
+});
 
 /* ---------- mixed quiz ---------- */
 const scope = ref('done');
@@ -100,7 +116,6 @@ function startSpot() {
 watch(spotStudy, () => { spotBranch.value = 'all'; });
 watch([spotCurrent, spotBranch], () => { if (spotCurrent.value) startSpot(); });
 
-const missedFor = key => progress.missed[key];
 </script>
 
 <template>
@@ -108,7 +123,7 @@ const missedFor = key => progress.missed[key];
         <header class="page-head">
             <p class="kicker">Practice</p>
             <h1>Practise and review</h1>
-            <p>Questions you miss in lesson checks come back here until you answer them correctly. Mix questions from across the course, or write Sarf forms by hand.</p>
+            <p>Questions and spot drills you miss come back here on a schedule, until you know them. Mix questions from across the course, spot roles and devices in ayahs, or write Sarf forms by hand.</p>
         </header>
 
         <n-result v-if="failed" status="warning" title="Practice could not load">
@@ -119,18 +134,18 @@ const missedFor = key => progress.missed[key];
         <n-card v-else>
             <n-tabs v-model:value="tab" type="line" animated>
                 <n-tab-pane name="review">
-                    <template #tab>Review mistakes <n-tag v-if="missedKeys.length" size="small" round type="warning" :bordered="false" style="margin-inline-start: .4rem">{{ missedKeys.length }}</n-tag></template>
-                    <n-empty v-if="!reviewSet.length" description="Nothing to review. Questions you miss in a lesson check will collect here." style="padding: 2rem 0">
+                    <template #tab>Review <n-tag v-if="dueCount" size="small" round type="warning" :bordered="false" style="margin-inline-start: .4rem">{{ dueCount }}</n-tag></template>
+                    <n-empty v-if="!reviewSet.length" :description="review.total ? `Nothing due today. ${laterText}` : 'Nothing to review. Questions and spot drills you miss will collect here.'" style="padding: 2rem 0">
                         <template #extra><router-link to="/learn"><n-button>Go to the course</n-button></router-link></template>
                     </n-empty>
                     <template v-else>
-                        <p class="muted hint">A correct answer removes the question from your review list.</p>
+                        <p class="muted hint">{{ dueCount }} due today. {{ laterText }} Answer correctly and a question comes back after {{ gaps }} days, then it is retired; a miss starts it over.</p>
                         <quiz-runner :key="reviewRound" :questions="reviewSet" @answer="answer => recordReview(answer.ref, answer.right)">
                             <template #result="{ answers }">
                                 <n-result status="success" :title="`${answers.filter(a => a.right).length} of ${answers.length} correct`"
-                                    :description="missedKeys.length ? `${missedKeys.length} questions still to review.` : 'Your review list is clear.'">
+                                    :description="dueCount ? `${dueCount} still due today.` : `Nothing else is due today. ${laterText}`">
                                     <template #footer>
-                                        <n-button v-if="missedKeys.length" type="primary" @click="startReview">Review more</n-button>
+                                        <n-button v-if="dueCount" type="primary" @click="startReview">Review more</n-button>
                                     </template>
                                 </n-result>
                             </template>
