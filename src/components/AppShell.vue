@@ -1,16 +1,27 @@
 <script setup>
-import { computed, h, ref } from 'vue';
-import { RouterLink, RouterView, useRoute } from 'vue-router';
+import { computed, h, onBeforeUnmount, onMounted, ref } from 'vue';
+import { RouterLink, RouterView, useRoute, useRouter } from 'vue-router';
 import { NLayout, NLayoutSider, NLayoutHeader, NLayoutContent, NMenu, NButton, NIcon, NDrawer, NDrawerContent, NTooltip, NTag } from 'naive-ui';
 import {
     HomeOutline, SchoolOutline, BarbellOutline, BookOutline, StatsChartOutline, LibraryOutline,
-    PersonCircleOutline, InformationCircleOutline, MoonOutline, SunnyOutline, MenuOutline, FlameOutline
+    PersonCircleOutline, InformationCircleOutline, MoonOutline, SunnyOutline, MenuOutline, FlameOutline, SearchOutline
 } from '@vicons/ionicons5';
 import { theme, toggleTheme } from '../lib/theme.js';
 import { auth, displayName, streak, accountsEnabled } from '../store/progress.js';
 import BrandMark from './BrandMark.vue';
 
 const route = useRoute();
+const router = useRouter();
+
+// "/" opens search from anywhere, unless the learner is typing in a field.
+function onKey(event) {
+    if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey) return;
+    if (event.target.closest?.('input, textarea, select, [contenteditable="true"]')) return;
+    event.preventDefault();
+    if (route.name !== 'search') router.push('/search');
+}
+onMounted(() => window.addEventListener('keydown', onKey));
+onBeforeUnmount(() => window.removeEventListener('keydown', onKey));
 const collapsed = ref(false);
 const drawer = ref(false);
 
@@ -74,6 +85,16 @@ const mobileTabs = items.slice(0, 5);
                 </router-link>
                 <span class="header-title desktop-only">{{ route.meta.title }}</span>
                 <div class="header-actions">
+                    <n-tooltip>
+                        <template #trigger>
+                            <router-link to="/search" aria-label="Search the course" class="search-link">
+                                <n-button quaternary circle tabindex="-1" aria-hidden="true">
+                                    <template #icon><n-icon><search-outline /></n-icon></template>
+                                </n-button>
+                            </router-link>
+                        </template>
+                        Search (press /)
+                    </n-tooltip>
                     <n-tooltip>
                         <template #trigger>
                             <n-tag round :bordered="false" type="warning" class="streak-tag">

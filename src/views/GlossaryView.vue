@@ -1,11 +1,11 @@
 <script setup>
 import { computed, onMounted, ref } from 'vue';
-import { RouterLink } from 'vue-router';
+import { RouterLink, useRoute } from 'vue-router';
 import { NInput, NCard, NTag, NSpace, NEmpty, NSkeleton, NIcon, NButton } from 'naive-ui';
 import { SearchOutline } from '@vicons/ionicons5';
 
 const terms = ref(null);
-const query = ref('');
+const query = ref(String(useRoute().query.q || ''));
 const area = ref('All');
 
 onMounted(async () => {
