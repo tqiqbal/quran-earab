@@ -53,7 +53,28 @@ export const SPOT_SETS = {
 };
 export const loadSpotDrills = set => getJSON(SPOT_SETS[set].file);
 export const spotSetOf = track => Object.keys(SPOT_SETS).find(key => SPOT_SETS[key].track === track);
-export const drillKind = id => Object.keys(SPOT_SETS).find(key => id.startsWith(SPOT_SETS[key].prefix)) || 'sarf';
+export const TERM_PREFIX = 'term:';
+export const drillKind = id => id.startsWith(TERM_PREFIX) ? 'term'
+    : Object.keys(SPOT_SETS).find(key => id.startsWith(SPOT_SETS[key].prefix)) || 'sarf';
+
+// Glossary term cards. A few terms appear twice (once in Nahw, once in Sarf or "Beyond the book"),
+// so a card is keyed by its transliteration and lesson. The wrong options come from the same area when it has enough terms.
+export const loadGlossary = () => getJSON('course/glossary.json');
+export const termKey = term => `${TERM_PREFIX}${term.tr}@${term.lesson}`;
+export function termQuestion(term, all, direction) {
+    const pool = all.filter(other => other.ar !== term.ar && other.tr !== term.tr && other.en !== term.en);
+    const near = shuffle(pool.filter(other => other.area === term.area));
+    const others = [...near, ...shuffle(pool.filter(other => other.area !== term.area))].slice(0, 3);
+    const toArabic = direction === 'en';
+    return {
+        q: toArabic ? `Which term means “${term.en.replace(/\.$/, '')}”?` : `What does [[${term.ar}]] (${term.tr}) mean?`,
+        options: [term, ...others].map(item => toArabic ? `[[${item.ar}]]` : item.en),
+        a: 0,
+        why: `[[${term.ar}]] (${term.tr}): ${term.en}`,
+        lesson: term.lesson,
+        ref: termKey(term)
+    };
+}
 export function spotQuestion(item, data, set) {
     const label = data.labels[item.label];
     const others = shuffle(Object.keys(data.labels).filter(key => key !== item.label && data.labels[key].branch === label.branch)).slice(0, 3);

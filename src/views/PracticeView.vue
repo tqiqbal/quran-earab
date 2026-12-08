@@ -2,7 +2,7 @@
 import { computed, onMounted, ref, watch } from 'vue';
 import { RouterLink, useRoute } from 'vue-router';
 import { NCard, NTabs, NTabPane, NButton, NSpace, NResult, NSelect, NEmpty, NSkeleton, NRadioGroup, NRadioButton, NTag } from 'naive-ui';
-import { loadAllContent, loadDrills, loadSpotDrills, spotQuestion, shuffle, curriculum, SPOT_SETS, drillKind } from '../lib/course.js';
+import { loadAllContent, loadDrills, loadSpotDrills, loadGlossary, spotQuestion, termQuestion, termKey, shuffle, curriculum, SPOT_SETS, TERM_PREFIX, drillKind } from '../lib/course.js';
 import { progress, recordReview, recordDrill, review, REVIEW_DAYS } from '../store/progress.js';
 import QuizRunner from '../components/QuizRunner.vue';
 import DrillRunner from '../components/DrillRunner.vue';
@@ -10,16 +10,19 @@ import DrillRunner from '../components/DrillRunner.vue';
 const content = ref(null);
 const drillData = ref(null);
 const spotData = ref({});
+const glossary = ref([]);
 const failed = ref(false);
 const route = useRoute();
-const tab = ref(['review', 'mixed', 'spot', 'drills'].includes(route.query.tab) ? route.query.tab : 'review');
+const tab = ref(['review', 'mixed', 'terms', 'spot', 'drills'].includes(route.query.tab) ? route.query.tab : 'review');
 
 async function load() {
     failed.value = false;
     try {
-        let nahw, balaghah;
-        [content.value, drillData.value, nahw, balaghah] = await Promise.all([loadAllContent(), loadDrills(), loadSpotDrills('nahw'), loadSpotDrills('balaghah')]);
+        let nahw, balaghah, terms, all;
+        [all, drillData.value, nahw, balaghah, terms] = await Promise.all([loadAllContent(), loadDrills(), loadSpotDrills('nahw'), loadSpotDrills('balaghah'), loadGlossary()]);
         spotData.value = { nahw, balaghah };
+        glossary.value = terms;
+        content.value = all;
     } catch {
         failed.value = true;
     }
@@ -30,6 +33,10 @@ const titles = computed(() => Object.fromEntries((curriculum.value?.levels || []
 const levelOf = computed(() => Object.fromEntries((curriculum.value?.levels || []).flatMap(level => level.lessons.map(lesson => [lesson.id, level.id]))));
 
 const question = key => {
+    if (key.startsWith(TERM_PREFIX)) {
+        const term = glossary.value.find(item => termKey(item) === key);
+        return term && termQuestion(term, glossary.value, Math.random() < 0.5 ? 'ar' : 'en');
+    }
     const set = Object.keys(SPOT_SETS).find(name => key.startsWith(SPOT_SETS[name].prefix));
     if (set) {
         const data = spotData.value[set];
@@ -97,6 +104,26 @@ const drillStats = computed(() => {
     return { tried: entries.length, mastered: entries.filter(entry => entry.last).length };
 });
 
+/* ---------- glossary term cards ---------- */
+const termScope = ref(route.query.area ? 'all' : 'done');
+const termArea = ref(route.query.area || 'all');
+const termDirection = ref('ar');
+const termSet = ref([]);
+const termRound = ref(0);
+const areaOptions = computed(() => [
+    { label: 'All areas', value: 'all' },
+    ...[...new Set(glossary.value.map(term => term.area))].map(area => ({ label: area, value: area }))
+]);
+const termPool = computed(() => glossary.value.filter(term =>
+    (termScope.value === 'all' || progress.lessons[term.lesson]?.done) &&
+    (termArea.value === 'all' || term.area === termArea.value)));
+function startTerms() {
+    termSet.value = shuffle(termPool.value).slice(0, 10).map(term =>
+        termQuestion(term, glossary.value, termDirection.value === 'mixed' ? (Math.random() < 0.5 ? 'ar' : 'en') : termDirection.value));
+    termRound.value += 1;
+}
+watch([glossary, termScope, termArea, termDirection], startTerms);
+
 /* ---------- spot drills: Nahw roles and Balāghah devices ---------- */
 const spotStudy = ref(SPOT_SETS[route.query.study] ? route.query.study : 'nahw');
 const spotBranch = ref('all');
@@ -123,7 +150,7 @@ watch([spotCurrent, spotBranch], () => { if (spotCurrent.value) startSpot(); });
         <header class="page-head">
             <p class="kicker">Practice</p>
             <h1>Practise and review</h1>
-            <p>Questions and spot drills you miss come back here on a schedule, until you know them. Mix questions from across the course, spot roles and devices in ayahs, or write Sarf forms by hand.</p>
+            <p>Questions, terms and spot drills you miss come back here on a schedule, until you know them. Mix questions from across the course, test yourself on the glossary terms, spot roles and devices in ayahs, or write Sarf forms by hand.</p>
         </header>
 
         <n-result v-if="failed" status="warning" title="Practice could not load">
@@ -135,7 +162,7 @@ watch([spotCurrent, spotBranch], () => { if (spotCurrent.value) startSpot(); });
             <n-tabs v-model:value="tab" type="line" animated>
                 <n-tab-pane name="review">
                     <template #tab>Review <n-tag v-if="dueCount" size="small" round type="warning" :bordered="false" style="margin-inline-start: .4rem">{{ dueCount }}</n-tag></template>
-                    <n-empty v-if="!reviewSet.length" :description="review.total ? `Nothing due today. ${laterText}` : 'Nothing to review. Questions and spot drills you miss will collect here.'" style="padding: 2rem 0">
+                    <n-empty v-if="!reviewSet.length" :description="review.total ? `Nothing due today. ${laterText}` : 'Nothing to review. Questions, terms and spot drills you miss will collect here.'" style="padding: 2rem 0">
                         <template #extra><router-link to="/learn"><n-button>Go to the course</n-button></router-link></template>
                     </n-empty>
                     <template v-else>
@@ -180,6 +207,46 @@ watch([spotCurrent, spotBranch], () => { if (spotCurrent.value) startSpot(); });
                             </n-result>
                         </template>
                     </quiz-runner>
+                </n-tab-pane>
+
+                <n-tab-pane name="terms" tab="Terms">
+                    <n-space vertical class="drill-bar">
+                        <n-space align="center" size="small">
+                            <span class="muted">Answer with</span>
+                            <n-radio-group v-model:value="termDirection">
+                                <n-radio-button value="ar">Meaning</n-radio-button>
+                                <n-radio-button value="en">Arabic term</n-radio-button>
+                                <n-radio-button value="mixed">Both</n-radio-button>
+                            </n-radio-group>
+                        </n-space>
+                        <n-radio-group v-model:value="termScope">
+                            <n-radio-button value="done">From completed lessons</n-radio-button>
+                            <n-radio-button value="all">All terms</n-radio-button>
+                        </n-radio-group>
+                        <n-space align="center" justify="space-between">
+                            <n-select v-model:value="termArea" :options="areaOptions" style="width: 18rem; max-width: 100%" />
+                            <span class="muted">{{ termPool.length }} term{{ termPool.length === 1 ? '' : 's' }}</span>
+                        </n-space>
+                    </n-space>
+                    <n-empty v-if="!termSet.length" :description="termScope === 'done' ? 'No terms yet from the lessons you have completed. Choose All terms, or finish a lesson first.' : 'No terms in this area.'" style="padding: 2rem 0">
+                        <template #extra><n-button v-if="termScope === 'done'" @click="termScope = 'all'">Show all terms</n-button></template>
+                    </n-empty>
+                    <template v-else>
+                        <p class="muted hint">Ten glossary terms at a time. Terms you miss join your review list.</p>
+                        <quiz-runner :key="termRound" :questions="termSet" @answer="answer => recordDrill(answer.ref, answer.right)">
+                            <template #result="{ answers }">
+                                <n-result :status="answers.filter(a => a.right).length >= 8 ? 'success' : 'info'" :title="`${answers.filter(a => a.right).length} of ${answers.length} correct`"
+                                    :description="answers.some(a => !a.right) ? 'The terms you missed are in Review, due today.' : 'Every term right.'">
+                                    <template #footer>
+                                        <n-space justify="center">
+                                            <n-button type="primary" @click="startTerms">Another round</n-button>
+                                            <router-link to="/glossary"><n-button>Open the glossary</n-button></router-link>
+                                        </n-space>
+                                    </template>
+                                </n-result>
+                            </template>
+                        </quiz-runner>
+                    </template>
                 </n-tab-pane>
 
                 <n-tab-pane name="spot" tab="Spot drills">

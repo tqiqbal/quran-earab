@@ -40,6 +40,15 @@ for (const level of curriculum.levels) {
 
 const glossary = read('course/glossary.json');
 for (const term of glossary) if (!ids.has(term.lesson)) problems.push(`Glossary term ${term.tr} links to missing lesson ${term.lesson}`);
+// Practice keys a term card as tr@lesson, and gives the English as an answer option, so both must be unique.
+const termKeys = new Set(), meanings = new Set();
+for (const term of glossary) {
+    const key = `${term.tr}@${term.lesson}`;
+    if (termKeys.has(key)) problems.push(`Glossary term ${key} appears twice`);
+    if (meanings.has(term.en)) problems.push(`Glossary meaning of ${term.tr} repeats another term's`);
+    termKeys.add(key); meanings.add(term.en);
+    if (term.en.includes('[[')) problems.push(`Glossary meaning of ${term.tr} uses [[ ]], which term cards do not expect`);
+}
 
 const drills = read('course/drills.json');
 const drillIds = new Set();

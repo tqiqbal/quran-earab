@@ -34,6 +34,7 @@ const drillEntries = kind => Object.entries(progress.drills).filter(([id]) => dr
 const drills = computed(() => accuracy(drillEntries('sarf')));
 const roleDrills = computed(() => accuracy(drillEntries('nahw')));
 const spotDrills = computed(() => accuracy(drillEntries('balaghah')));
+const termCards = computed(() => accuracy(drillEntries('term')));
 const titles = computed(() => Object.fromEntries(lessons.value.map(lesson => [lesson.id, lesson.title])));
 
 const columns = [
@@ -107,6 +108,7 @@ function confirmReset() {
                     <n-statistic label="Sarf drill accuracy" :value="drills.accuracy"><template #suffix>% of {{ drills.total }} answers</template></n-statistic>
                     <n-statistic label="Nahw drill accuracy" :value="roleDrills.accuracy"><template #suffix>% of {{ roleDrills.total }} answers</template></n-statistic>
                     <n-statistic label="Balāghah drill accuracy" :value="spotDrills.accuracy"><template #suffix>% of {{ spotDrills.total }} answers</template></n-statistic>
+                    <n-statistic label="Glossary term accuracy" :value="termCards.accuracy"><template #suffix>% of {{ termCards.total }} answers</template></n-statistic>
                     <n-statistic label="Quizzes taken" :value="quizzesTaken" />
                     <div>
                         <n-statistic label="Due for review" :value="review.due.length"><template #suffix>of {{ review.total }} in review</template></n-statistic>
