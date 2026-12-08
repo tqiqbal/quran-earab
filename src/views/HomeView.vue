@@ -13,7 +13,7 @@ const resume = computed(() => lastAyah());
 const percent = computed(() => lessons.value.length ? Math.round(doneCount.value / lessons.value.length * 100) : 0);
 
 const features = [
-    { icon: SchoolOutline, title: 'A complete course', text: 'Eighteen levels and over 130 lessons, from the alphabet through Nahw and Sarf to full Iʿrab.', to: '/learn' },
+    { icon: SchoolOutline, title: 'A complete course', text: 'Twenty levels and over 140 lessons, from the alphabet through Nahw and Sarf to full Iʿrab.', to: '/learn' },
     { icon: BarbellOutline, title: 'Quizzes and drills', text: 'Check every lesson, write conjugations by hand, and review your mistakes.', to: '/practice' },
     { icon: BookOutline, title: 'Ayah Study', text: 'Any ayah word by word, with roots, grammatical roles and the classical Iʿrab.', to: '/ayah' },
     { icon: StatsChartOutline, title: 'Track your progress', text: 'Streaks, an activity calendar, scores and what to study next.', to: '/progress' }
@@ -80,7 +80,7 @@ const features = [
             </p>
         </template>
 
-        <h2 class="section-title">One path, {{ levels.length || 18 }} levels</h2>
+        <h2 class="section-title">One path, {{ levels.length || 20 }} levels</h2>
         <div v-if="!loaded" class="grid-auto"><n-skeleton v-for="i in 7" :key="i" height="120px" :sharp="false" /></div>
         <div v-else class="grid-auto">
             <router-link v-for="level in levels" :key="level.id" :to="`/learn?level=${level.id}`" class="card-link">

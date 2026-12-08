@@ -230,7 +230,7 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
 .aside-list .n-icon { flex: none; color: var(--ink-3); }
 .aside-list .n-icon.ok { color: var(--right); }
 @media (max-width: 1000px) {
-    .lesson-layout { grid-template-columns: 1fr; }
+    .lesson-layout { grid-template-columns: minmax(0, 1fr); }
     .lesson-aside { position: static; }
 }
 </style>

@@ -189,7 +189,7 @@
           ],
           "compact": true
         },
-        { "t": "note", "x": "The [[أَسْلَمَ]] family (Form IV) keeps an alif with a fatḥah: [[أَقِيمُوا الصَّلَاةَ]] “establish the prayer”." },
+        { "t": "note", "x": "The [[أَسْلَمَ]] family (Family IV) keeps an alif with a fatḥah: [[أَقِيمُوا الصَّلَاةَ]] “establish the prayer”." },
         { "t": "h", "x": "Commanding someone absent" },
         { "t": "p", "x": "For the third person use [[لِـ]] + lightest (“let him…”): [[فَلْيَعْبُدُوا]]. To forbid someone absent, use [[لَا]] + the lightest third-person form." }
       ],
@@ -208,7 +208,7 @@
         },
         {
           "q": "Why does [[قُلْ]] need no helper alif?",
-          "options": ["It is past", "After removing ت it can already be read", "It is Form IV", "It is a pair"],
+          "options": ["It is past", "After removing ت it can already be read", "It is Family IV", "It is a pair"],
           "a": 1,
           "why": "It starts with a vowelled letter."
         },
@@ -216,7 +216,7 @@
           "q": "[[أَقِيمُوا]] begins with أَ because…",
           "options": ["it is a question", "it is from the أَسْلَمَ family", "it is a pair", "it is past"],
           "a": 1,
-          "why": "Form IV."
+          "why": "Family IV."
         },
         {
           "q": "“Let them worship” is…",
@@ -227,7 +227,7 @@
       ],
       "practice": [
         { "q": "How is [[اهْدِنَا]] built?", "a": "From [[تَهْدِي]] “you guide”: lightest [[تَهْدِ]], remove [[تَـ]], add a helper alif with kasrah: [[اِهْدِ]], plus [[نَا]] “us”. A command used as a duʿāʾ.", "surah": 1, "ayah": 6, "rich": true },
-        { "q": "Why does [[أَقِيمُوا]] start with [[أَ]]?", "a": "It is from [[أَقَامَ]], the [[أَسْلَمَ]] family (Form IV), whose command keeps an alif with fatḥah.", "surah": 2, "ayah": 43, "rich": true }
+        { "q": "Why does [[أَقِيمُوا]] start with [[أَ]]?", "a": "It is from [[أَقَامَ]], the [[أَسْلَمَ]] family (Family IV), whose command keeps an alif with fatḥah.", "surah": 2, "ayah": 43, "rich": true }
       ]
     },
     "n7-6-abnormal": {

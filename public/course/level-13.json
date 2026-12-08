@@ -1,424 +1,578 @@
 {
   "lessons": {
-    "n12-1-intro": {
+    "s5-mahmuz": {
+      "drills": ["hamza"],
       "blocks": [
-        { "t": "p", "x": "The most common compound ism in the Quran is made of two parts: **al-ism al-mawṣūl** [[الِاسْم الْمَوْصُول]] and its **ṣilah** [[الصِّلَة]]." },
+        { "t": "h", "x": "5.1 Introduction" },
+        { "t": "p", "x": "A root hamzah behaves like any other letter, **except when it meets another hamzah or an alif**. Then the two merge into a long vowel." },
+        { "t": "h", "x": "5.2 Mazīd fīh" },
+        { "t": "p", "x": "Only a few families are affected, and only with **mahmūz al-fāʾ**:" },
         {
           "t": "table",
-          "head": ["Part", "What it is"],
+          "head": ["Family", "What happens", "Example"],
           "rows": [
-            ["Ism mawṣūl", "an ism that is incomplete in meaning, so it never appears alone"],
-            ["Ṣilah", "the full sentence that comes directly after it; it ends where that sentence ends"]
-          ]
-        },
-        { "t": "p", "x": "The two cannot be separated in grammar or in meaning, so together they are treated as **one ism**." },
-        { "t": "h", "x": "The relative isms" },
-        {
-          "t": "table",
-          "head": ["", "Masculine", "Feminine"],
-          "rows": [
-            ["Singular: the one who", "[[الَّذِي]]", "[[الَّتِي]]"],
-            ["Pair: the two who", "[[اللَّذَانِ / اللَّذَيْنِ]]", "[[اللَّتَانِ / اللَّتَيْنِ]]"],
-            ["Plural: those who", "[[الَّذِينَ]]", "[[اللَّاتِي / اللَّائِي]]"]
+            ["III", "Hamzah + alif → [[آ]]", "[[آخَذَ يُؤَاخِذُ]]"],
+            ["IV", "Hamzah + hamzah → [[آ]] in the māḍī; [[ي]] in the maṣdar", "[[آمَنَ يُؤْمِنُ إِيمَانًا]]"],
+            ["VIII", "The hamzah and the [[ت]] merge into [[تّ]]", "[[اِتَّخَذَ يَتَّخِذُ]]"]
           ]
         },
         {
           "t": "examples",
           "items": [
-            { "ar": "مَنْ", "en": "whoever, the one who (people)" },
-            { "ar": "مَا", "en": "whatever, that which (things)" }
+            { "ar": "لَا يُؤَاخِذُكُمُ اللَّهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ", "tr": "yuʾākhidhukum", "en": "Allah does not take you to account for thoughtless words in your oaths. (2:225)" },
+            { "ar": "ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِن بَعْدِهِ", "tr": "ittakhadhtum", "en": "Then you took the calf after him. (2:51)" }
+          ]
+        },
+        { "t": "h", "x": "5.3 Mujarrad" },
+        {
+          "t": "table",
+          "head": ["Root hamzah", "Change", "Example"],
+          "rows": [
+            ["First letter", "Ism fāʿil: [[آ]]", "[[آكِل]]"],
+            ["First letter", "Ism tafḍīl: [[آ]]", "[[آخَر]] from [[أ خ ر]]"],
+            ["First letter", "Amr: the hamzah and the alif drop", "[[كُلْ]], [[خُذْ]]"],
+            ["Second letter", "Amr: the hamzah drops", "[[سَلْ]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كُلُوا وَاشْرَبُوا مِن رِّزْقِ اللَّهِ", "tr": "kulū", "en": "Eat and drink from the provision of Allah. (2:60)" },
+            { "ar": "سَلْ بَنِي إِسْرَائِيلَ", "tr": "sal", "en": "Ask the Children of Israel. (2:211)" }
+          ]
+        },
+        { "t": "h", "x": "5.4 Ṣarf kabīr" },
+        { "t": "p", "x": "In the full conjugation, the **[[أَنَا]] form of the muḍāriʿ** brings two hamzahs together: [[أَأْكُلُ]] becomes [[آكُلُ]] “I eat”." }
+      ],
+      "practice": [
+        { "q": "Which family is [[اتَّخَذْتُمُ]], and what happened to its root hamzah?", "a": "**Family VIII** from [[أ خ ذ]]; the hamzah merged with the [[ت]] into [[تّ]].", "surah": 2, "ayah": 51, "rich": true },
+        { "q": "Give the jidhr of [[سَلْ]] and say what dropped.", "a": "Jidhr [[س أ ل]]; the **second-letter hamzah** dropped in the amr.", "surah": 2, "ayah": 211, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "When does a root hamzah change?",
+          "options": ["When it meets another hamzah or an alif", "Always", "Only in the maṣdar", "Only in the majhūl"],
+          "a": 0,
+          "why": "Otherwise it acts normally."
+        },
+        {
+          "q": "What is the māḍī of Family IV from [[أ م ن]]?",
+          "options": ["آمَنَ", "أَأْمَنَ", "أَمَّنَ", "اِئْتَمَنَ"],
+          "a": 0,
+          "why": "Two hamzahs merge into آ."
+        },
+        {
+          "q": "What is the amr of [[أَكَلَ]]?",
+          "options": ["كُلْ", "اُؤْكُلْ", "أْكُلْ", "آكِلْ"],
+          "a": 0,
+          "why": "The hamzah and alif drop."
+        },
+        {
+          "q": "What happens in Family VIII from [[أ خ ذ]]?",
+          "options": ["The hamzah merges with ت into تّ", "The hamzah becomes و", "Nothing changes", "The ت drops"],
+          "a": 0,
+          "why": "[[اِتَّخَذَ]]."
+        },
+        {
+          "q": "What is the أَنَا form of the muḍāriʿ of [[أَكَلَ]]?",
+          "options": ["آكُلُ", "أَأْكُلُ", "أُكُلُ", "أَكُلُ"],
+          "a": 0,
+          "why": "Two hamzahs merge."
+        }
+      ]
+    },
+    "s6-mithal": {
+      "drills": ["initial"],
+      "blocks": [
+        { "t": "h", "x": "6.1 Wāwī and yāʾī" },
+        { "t": "p", "x": "A **mithāl** root has a weak **first** letter. **Wāwī** mithāl ([[و ع د]]) is common; **yāʾī** ([[ي س ر]]) is rare." },
+        { "t": "h", "x": "6.2 Mujarrad" },
+        {
+          "t": "table",
+          "head": ["Rule", "Example"],
+          "rows": [
+            ["Wāwī: the [[و]] **drops** in the muḍāriʿ and the amr", "[[وَعَدَ يَعِدُ]], amr [[عِدْ]]"],
+            ["Wāwī: a [[و]] with sukūn after a kasrah (the “ew” sound) becomes [[ي]]", "[[مِوْعَاد]] → [[مِيعَاد]]; also [[مِيزَان]], [[مِيثَاق]]"],
+            ["Wāwī: there are **always two maṣdars**", "[[وَعْد]] and [[عِدَة]]"],
+            ["Yāʾī behaves normally; only the muḍāriʿ majhūl changes", "[[يُوسَرُ]]: the [[ي]] becomes [[و]] after ḍammah"]
+          ]
+        },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[وَعَدَ يَعِدُ وَعْدًا وَعِدَةً فَهُوَ وَاعِدٌ]]"],
+            ["Majhūl", "[[وُعِدَ يُوعَدُ وَعْدًا وَعِدَةً فَهُوَ مَوْعُودٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ عِدْ وَالنَّهْيُ عَنْهُ لَا تَعِدْ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِيعَدٌ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَوْعِدٌ]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "الشَّيْطَانُ يَعِدُكُمُ الْفَقْرَ", "tr": "yaʿidukum", "en": "Satan threatens you with poverty. (2:268)" }
+          ]
+        },
+        { "t": "h", "x": "6.3 Mazīd fīh" },
+        { "t": "p", "x": "In the mazīd fīh families the weak letter stays, but bends to the vowel before it: a [[و]] or [[ي]] with sukūn becomes [[و]] after ḍammah and [[ي]] after kasrah." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَوْجَسَ يُوجِسُ إِيجَاسًا", "en": "IV, wāwī" },
+            { "ar": "أَيْقَنَ يُوقِنُ إِيقَانًا", "en": "IV, yāʾī" },
+            { "ar": "اِسْتَيْقَنَ يَسْتَيْقِنُ", "en": "X, yāʾī" }
           ],
           "compact": true
         },
-        { "t": "note", "x": "The relative isms are non-flexible, except the pair forms, which are fully flexible like any pair." }
-      ],
-      "quiz": [
-        {
-          "q": "What are the two parts of this compound ism?",
-          "options": ["Muḍāf and muḍāf ilayh", "Ism mawṣūl and ṣilah", "Mubtadaʾ and khabar", "Fiʿl and fāʿil"],
-          "a": 1,
-          "why": "The relative ism and its ṣilah."
-        },
-        {
-          "q": "Can an ism mawṣūl appear without its ṣilah?",
-          "options": ["Yes, often", "No, it is incomplete in meaning", "Only مَنْ", "Only in poetry"],
-          "a": 1,
-          "why": "It always has a ṣilah."
-        },
-        {
-          "q": "Where does the ṣilah end?",
-          "options": ["After one word", "Where its sentence ends", "At the next ḥarf", "At the end of the ayah"],
-          "a": 1,
-          "why": "The ṣilah is one full sentence."
-        },
-        {
-          "q": "Which relative ism is fully flexible?",
-          "options": ["[[الَّذِينَ]]", "[[اللَّذَانِ]]", "[[الَّتِي]]", "[[مَا]]"],
-          "a": 1,
-          "why": "The pair forms change like any pair."
-        },
-        {
-          "q": "[[مَنْ]] as a relative ism is used for…",
-          "options": ["things", "people", "places", "times"],
-          "a": 1,
-          "why": "“Whoever, the one who”."
-        }
-      ]
-    },
-    "n12-2-usage": {
-      "blocks": [
-        { "t": "p", "x": "Once it is built, the compound ism (ism mawṣūl + ṣilah) can play most of the roles a normal ism plays." },
-        {
-          "t": "table",
-          "head": ["Role", "Example"],
-          "rows": [
-            ["Mubtadaʾ", "[[وَمِنَ النَّاسِ مَنْ يَقُولُ آمَنَّا]] (mubtadaʾ muʾakhkhar)"],
-            ["Khabar", "[[هُوَ الَّذِي خَلَقَ لَكُمْ مَا فِي الْأَرْضِ]]"],
-            ["Fāʿil", "[[قَالَ الَّذِينَ اسْتَكْبَرُوا]]"],
-            ["Mafʿūl bihi", "[[يَعْلَمُ مَا تُسِرُّونَ]]"],
-            ["Muḍāf ilayh", "[[صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ]]"],
-            ["Majrūr", "[[بِالَّذِي آمَنْتُمْ بِهِ]]"],
-            ["Ṣifah", "[[رَبِّكَ الَّذِي خَلَقَ]]"]
-          ]
-        },
-        { "t": "p", "x": "On the sentence level it can be a mubtadaʾ, khabar, fāʿil or mafʿūl. On the fragment level it can be a muḍāf ilayh, a majrūr, a ṣifah, or the ism of a ḥarf of naṣb." }
-      ],
-      "quiz": [
-        {
-          "q": "In [[قَالَ الَّذِينَ اسْتَكْبَرُوا]], [[الَّذِينَ]] + ṣilah is…",
-          "options": ["mafʿūl bihi", "fāʿil", "mubtadaʾ", "ṣifah"],
-          "a": 1,
-          "why": "It follows [[قَالَ]] as the doer."
-        },
-        {
-          "q": "In [[صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ]], [[الَّذِينَ]] is…",
-          "options": ["muḍāf ilayh", "fāʿil", "khabar", "ḥāl"],
-          "a": 0,
-          "why": "After a light muḍāf with no ال."
-        },
-        {
-          "q": "In [[هُوَ الَّذِي خَلَقَ]], [[الَّذِي]] + ṣilah is…",
-          "options": ["mubtadaʾ", "khabar", "fāʿil", "majrūr"],
-          "a": 1,
-          "why": "It comes after the mubtadaʾ [[هُوَ]]."
-        },
-        {
-          "q": "In [[يَعْلَمُ مَا تُسِرُّونَ]], [[مَا]] is…",
-          "options": ["fāʿil", "mafʿūl bihi", "a negation", "a question"],
-          "a": 1,
-          "why": "What He knows."
-        },
-        {
-          "q": "In [[رَبِّكَ الَّذِي خَلَقَ]], [[الَّذِي]] is…",
-          "options": ["ṣifah", "badal", "khabar", "mafʿūl"],
-          "a": 0,
-          "why": "It describes a proper word and matches it."
-        }
-      ],
-      "practice": [
-        { "q": "What role does [[مَنْ يَقُولُ آمَنَّا]] play?", "a": "Mubtadaʾ muʾakhkhar; [[مِنَ النَّاسِ]] is the mutaʿalliq bil-khabar muqaddam: “among the people is whoever says, ‘We believe’”.", "surah": 2, "ayah": 8, "rich": true }
-      ]
-    },
-    "n12-3-role": {
-      "blocks": [
-        { "t": "p", "x": "The relative isms are non-flexible, so their ending does not show their role. These tips are hints, not fixed rules." },
-        { "t": "h", "x": "On the fragment level" },
-        {
-          "t": "table",
-          "head": ["If the ism mawṣūl comes…", "it is…"],
-          "rows": [
-            ["after a light ism with no [[ال]]", "muḍāf ilayh"],
-            ["after a proper ism that matches it in number and gender", "ṣifah (never [[مَا]] or [[مَنْ]])"],
-            ["after a ḥarf of naṣb", "part of the mubtadaʾ, with the ḥarf"],
-            ["after a ḥarf of jarr", "majrūr"]
-          ]
-        },
-        { "t": "h", "x": "On the sentence level" },
-        {
-          "t": "table",
-          "head": ["If the ism mawṣūl…", "it is…"],
-          "rows": [
-            ["is the first word of the sentence", "mubtadaʾ"],
-            ["comes after a jārr-majrūr that opens the sentence", "mubtadaʾ (muʾakhkhar)"],
-            ["follows a mubtadaʾ (often a pronoun or pointer)", "khabar"],
-            ["follows a fiʿl not in the [[هُوَ/هِيَ]] form, or a command", "mafʿūl bihi"],
-            ["follows a fiʿl in the [[هُوَ/هِيَ]] form, or [[قَالَ]], or a lāzim fiʿl", "fāʿil"]
-          ]
-        },
-        { "t": "note", "x": "An ism mawṣūl can never be a mushār ilayh." },
-        { "t": "h", "x": "Status and labeling" },
-        { "t": "p", "x": "Its status depends on its role, as for any ism. Because it is non-flexible, it is labeled **in the place of** that status: [[فِي مَحَلّ رَفْع]], [[فِي مَحَلّ نَصْب]] or [[فِي مَحَلّ جَرّ]]. The ṣilah as a whole has **no place** in the labeling ([[لَا مَحَلَّ لَهَا مِنَ الْإِعْرَاب]]), but inside it is a full sentence that you label normally." }
-      ],
-      "quiz": [
-        {
-          "q": "An ism mawṣūl after a light ism with no ال is…",
-          "options": ["ṣifah", "muḍāf ilayh", "fāʿil", "khabar"],
-          "a": 1,
-          "why": "The light word is a muḍāf."
-        },
-        {
-          "q": "Which can never be a ṣifah?",
-          "options": ["[[الَّذِي]]", "[[الَّتِي]]", "[[مَا]]", "[[الَّذِينَ]]"],
-          "a": 2,
-          "why": "[[مَا]] and [[مَنْ]] never appear as ṣifah."
-        },
-        {
-          "q": "How is [[الَّذِينَ]] labeled when it is the fāʿil?",
-          "options": ["marfūʿ by ḍammah", "in the place of rafʿ", "majrūr", "it has no label"],
-          "a": 1,
-          "why": "Non-flexible words are labeled fī maḥall."
-        },
-        {
-          "q": "What is the label of the ṣilah as a whole?",
-          "options": ["Khabar", "It has no place in the labeling", "Mafʿūl bihi", "Ṣifah"],
-          "a": 1,
-          "why": "Lā maḥalla lahā min al-iʿrāb."
-        },
-        {
-          "q": "After a command, an ism mawṣūl is usually…",
-          "options": ["fāʿil", "mafʿūl bihi", "mubtadaʾ", "muḍāf ilayh"],
-          "a": 1,
-          "why": "The command already has its doer."
-        }
-      ],
-      "practice": [
-        { "q": "Label [[الَّذِينَ]] in [[صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ]] and its ṣilah.", "a": "[[الَّذِينَ]]: muḍāf ilayh, in the place of jarr. The ṣilah [[أَنْعَمْتَ عَلَيْهِمْ]] has no place in the labeling; inside it, [[أَنْعَمْتَ]] is fiʿl with the fāʿil [[تَ]], and [[عَلَيْهِمْ]] is mutaʿalliq bil-fiʿl.", "surah": 1, "ayah": 7, "rich": true }
-      ]
-    },
-    "n12-5-aid": {
-      "blocks": [
-        { "t": "h", "x": "12.5 Recognising the ʿāʾid" },
-        { "t": "p", "x": "The **ʿāʾid** [[الْعَائِد]] is a pronoun inside the ṣilah that refers back to the ism mawṣūl. It can be attached, independent, inside a fiʿl, or implied. It always **matches the ism mawṣūl in number and gender**. English has nothing like it, so it is **not translated**." },
         {
           "t": "examples",
           "items": [
-            { "ar": "الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ", "en": "ʿāʾid: [[ـهِمْ]] in [[عَلَيْهِمْ]], plural masculine like [[الَّذِينَ]]: “those You have favoured”" },
-            { "ar": "الَّذِينَ آمَنُوا", "en": "ʿāʾid: the [[ـُوا]] inside [[آمَنُوا]]" }
+            { "ar": "وَبِالْآخِرَةِ هُمْ يُوقِنُونَ", "tr": "yūqinūn", "en": "And of the Hereafter they are certain. (2:4)" }
           ]
         },
-        { "t": "h", "x": "12.6 Constructing the ʿāʾid" },
-        {
-          "t": "table",
-          "head": ["Kind", "When it is used"],
-          "rows": [
-            ["Inside", "the ṣilah is a jumla fiʿliyya whose doer **is** the ism mawṣūl: [[الَّذِي خَلَقَ]]"],
-            ["Attached", "the ism mawṣūl and the doer of the ṣilah are **different**: on the fiʿl if it takes a mafʿūl bihi, on the ḥarf if the fiʿl works through one: [[بِالَّذِي آمَنْتُمْ بِهِ]]"],
-            ["Independent", "only as the mubtadaʾ, when the ṣilah is a jumla ismiyya"]
-          ]
-        },
-        { "t": "h", "x": "When the ʿāʾid may be left out" },
-        { "t": "p", "x": "It is **implied** in two cases: when it would be an attached mafʿūl bihi ([[يَعْلَمُ مَا تُسِرُّونَ]] for [[تُسِرُّونَهُ]]), and when the ṣilah is a pronoun mubtadaʾ + mutaʿalliq bil-khabar ([[مَا فِي السَّمَاوَاتِ]], with an implied [[هُوَ]] before [[فِي]])." }
-      ],
-      "quiz": [
-        {
-          "q": "The ʿāʾid refers back to…",
-          "options": ["the fiʿl", "the ism mawṣūl", "the khabar", "the first word of the ayah"],
-          "a": 1,
-          "why": "It ties the ṣilah to the ism mawṣūl."
-        },
-        {
-          "q": "Is the ʿāʾid translated?",
-          "options": ["Yes, always", "No", "Only if attached", "Only if plural"],
-          "a": 1,
-          "why": "It is disregarded in translation."
-        },
-        {
-          "q": "In [[بِالَّذِي آمَنْتُمْ بِهِ]], the ʿāʾid is…",
-          "options": ["[[ـتُمْ]]", "[[ـهِ]]", "[[الَّذِي]]", "implied"],
-          "a": 1,
-          "why": "Attached to the ḥarf [[بِـ]]."
-        },
-        {
-          "q": "Why is the ʿāʾid attached in [[بِالَّذِي آمَنْتُمْ بِهِ]]?",
-          "options": ["The doer of the ṣilah differs from the ism mawṣūl", "It is a jumla ismiyya", "It is optional", "It is plural"],
-          "a": 0,
-          "why": "“You” believed; the thing believed in is different."
-        },
-        {
-          "q": "In [[مَا فِي السَّمَاوَاتِ]], the ʿāʾid is…",
-          "options": ["[[مَا]]", "an implied [[هُوَ]]", "[[فِي]]", "none is needed"],
-          "a": 1,
-          "why": "An implied pronoun mubtadaʾ."
-        }
+        { "t": "h", "x": "6.4 Summary" },
+        { "t": "p", "x": "Wāwī mujarrad: the [[و]] drops in the muḍāriʿ and amr, turns to [[ي]] after a kasrah, and the fiʿl has two maṣdars. Yāʾī is regular. In mazīd fīh the weak letter follows the vowel before it." }
       ],
       "practice": [
-        { "q": "Find two ism mawṣūls in this ayah and the ʿāʾid of each.", "a": "[[الَّذِينَ اسْتَكْبَرُوا]]: ʿāʾid is the [[ـُوا]] inside the fiʿl. [[بِالَّذِي آمَنْتُمْ بِهِ]]: ʿāʾid is the [[ـهِ]] on [[بِـ]].", "surah": 7, "ayah": 76, "rich": true }
-      ]
-    },
-    "n13-1-types": {
-      "blocks": [
-        { "t": "p", "x": "In 4.1 the ṣifah was a single ism ([[الِاسْم الْمُفْرَد]]). When one word is not enough, a sentence or a fragment can describe an ism instead. This is a **compound ṣifah**." },
-        {
-          "t": "table",
-          "head": ["Type of ṣifah", "Mawṣūf"],
-          "rows": [
-            ["A single ism", "proper or common"],
-            ["An ism mawṣūl (chapter 12)", "proper only"],
-            ["A jumla ismiyya", "common only"],
-            ["A jumla fiʿliyya", "common only"],
-            ["A jārr-majrūr", "common only"],
-            ["An iḍāfah (special muḍāf)", "proper or common"]
-          ]
-        },
-        { "t": "note", "x": "So after a **proper** word, a sentence is not a ṣifah (it may be a ḥāl, chapter 15). After a **common** word, it often is." },
-        { "t": "h", "x": "Translating" },
-        { "t": "p", "x": "A sentence used as a ṣifah usually takes “that” or “who” in English: [[رَسُولًا يَتْلُو عَلَيْهِمْ]] “a messenger **who** recites to them”." }
+        { "q": "Give the jidhr of [[يَعِدُ]] and say what dropped.", "a": "Jidhr [[و ع د]]; the [[و]] **dropped** in the muḍāriʿ.", "surah": 2, "ayah": 268, "rich": true },
+        { "q": "Give the jidhr and family of [[يُوقِنُونَ]]. Why is there a [[و]]?", "a": "Jidhr [[ي ق ن]], **Family IV**; the [[ي]] became [[و]] after the ḍammah.", "surah": 2, "ayah": 4, "rich": true }
       ],
       "quiz": [
         {
-          "q": "A jumla used as a ṣifah describes…",
-          "options": ["a proper mawṣūf", "a common mawṣūf", "either", "a fiʿl"],
-          "a": 1,
-          "why": "Sentences describe common words."
-        },
-        {
-          "q": "An ism mawṣūl as a ṣifah describes…",
-          "options": ["a proper mawṣūf only", "a common mawṣūf only", "either", "a pronoun"],
+          "q": "What is a mithāl root?",
+          "options": ["One with a weak first letter", "One with a weak middle letter", "One with a weak last letter", "One with a hamzah"],
           "a": 0,
-          "why": "It must match a proper word."
+          "why": "Fāʾ al-kalimah is و or ي."
         },
         {
-          "q": "Which ṣifah can describe both proper and common words?",
-          "options": ["Jumla fiʿliyya", "Iḍāfah", "Jārr-majrūr", "Jumla ismiyya"],
-          "a": 1,
-          "why": "An iḍāfah with a special muḍāf."
-        },
-        {
-          "q": "How is a sentence-ṣifah usually translated?",
-          "options": ["With “that” or “who”", "With “of”", "With “is”", "Not at all"],
+          "q": "What is the muḍāriʿ of [[وَعَدَ]]?",
+          "options": ["يَعِدُ", "يَوْعِدُ", "يُوعِدُ", "يَعُودُ"],
           "a": 0,
-          "why": "“A messenger who…”."
+          "why": "The و drops."
         },
         {
-          "q": "The single-ism ṣifah is called…",
-          "options": ["al-ism al-mufrad", "al-ism al-mawṣūl", "jumla", "muḍāf"],
+          "q": "Why is it [[مِيزَان]] and not مِوْزَان?",
+          "options": ["و with sukūn after kasrah becomes ي", "It is yāʾī", "It is a muḍāʿaf", "Family IV"],
           "a": 0,
-          "why": "One word."
+          "why": "The “ew” sound."
+        },
+        {
+          "q": "How many maṣdars does a wāwī mithāl mujarrad have?",
+          "options": ["Two", "One", "Three", "None"],
+          "a": 0,
+          "why": "As [[وَعْد]] and [[عِدَة]]."
+        },
+        {
+          "q": "What is the amr of [[وَعَدَ]]?",
+          "options": ["عِدْ", "اِوْعِدْ", "أَوْعِدْ", "وَعِّدْ"],
+          "a": 0,
+          "why": "One letter dropped."
         }
       ]
     },
-    "n13-2-jumla": {
+    "s7-mudaaf": {
+      "drills": ["doubled"],
       "blocks": [
-        { "t": "p", "x": "A **jumla ismiyya** or **jumla fiʿliyya** can be a ṣifah. Look for three things:" },
+        { "t": "h", "x": "7.1 Fusion" },
+        { "t": "p", "x": "In a **muḍāʿaf** root the ʿayn and lām al-kalimah are the same letter. When nothing separates them, they **fuse** into one letter with a shaddah: [[مَدَدَ]] → [[مَدَّ]]." },
+        { "t": "p", "x": "Fusion happens in **all families except II and V**, where the shaddah already on the ʿayn keeps the two letters apart: [[ظَلَّلَ]]." },
+        { "t": "h", "x": "7.2 Mazīd fīh" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "حَاجَّ يُحَاجُّ", "en": "III" },
+            { "ar": "أَضَلَّ يُضِلُّ", "en": "IV" },
+            { "ar": "اِنْشَقَّ يَنْشَقُّ", "en": "VII" },
+            { "ar": "اِضْطَرَّ يَضْطَرُّ", "en": "VIII" },
+            { "ar": "اِسْتَحَقَّ يَسْتَحِقُّ", "en": "X" }
+          ],
+          "compact": true
+        },
+        { "t": "h", "x": "7.3 Mujarrad" },
         {
           "t": "table",
-          "head": ["", "Sign"],
+          "head": ["Line", "Recitation"],
           "rows": [
-            ["1", "a **common** ism"],
-            ["2", "a sentence that **directly follows** it"],
-            ["3", "an **ʿāʾid** inside that sentence that matches the common ism in number and gender"]
+            ["Maʿlūm", "[[مَدَّ يَمُدُّ مَدًّا فَهُوَ مَادٌّ]]"],
+            ["Majhūl", "[[مُدَّ يُمَدُّ مَدًّا فَهُوَ مَمْدُودٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ مُدَّ وَالنَّهْيُ عَنْهُ لَا تَمُدَّ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِمَدٌّ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَمَدٌّ]]"]
           ]
         },
-        { "t": "h", "x": "13.2 Jumla ismiyya as ṣifah" },
+        { "t": "p", "x": "When a pronoun ending that begins with a consonant is added, the fusion **splits**: [[مَدَدْنَا]] “We spread”." },
         {
           "t": "examples",
           "items": [
-            { "ar": "فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ", "en": "in a day whose measure is fifty thousand years: ʿāʾid [[ـهُ]] refers to [[يَوْمٍ]]" }
+            { "ar": "وَالْأَرْضَ مَدَدْنَاهَا", "tr": "madadnāhā", "en": "And the earth, We spread it out. (15:19)" }
           ]
         },
-        { "t": "h", "x": "13.3 Jumla fiʿliyya as ṣifah" },
+        { "t": "h", "x": "7.4 Naṣb and jazm" },
+        { "t": "p", "x": "The **light** (manṣūb) form follows the normal rules: [[لَنْ يَمُدَّ]]. The **lightest** (majzūm) form has **three versions**: fused with fatḥah, fused with kasrah, or split." },
         {
           "t": "examples",
           "items": [
-            { "ar": "وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ", "en": "and fear a day in which you will be returned to Allah: ʿāʾid [[ـهِ]] in [[فِيهِ]]" },
-            { "ar": "رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ", "en": "a messenger from among them who recites Your verses to them: ʿāʾid inside [[يَتْلُو]]" }
+            { "ar": "وَمَن يَرْتَدِدْ مِنكُمْ عَن دِينِهِ", "tr": "yartadid: split", "en": "And whoever of you turns back from his religion. (2:217)" },
+            { "ar": "مَن يَرْتَدَّ مِنكُمْ عَن دِينِهِ", "tr": "yartadda: fused", "en": "Whoever of you turns back from his religion. (5:54)" }
           ]
         },
-        { "t": "note", "x": "Like the ʿāʾid of a ṣilah, this pronoun is not translated: “a day in which”, not “a day in it”." }
+        { "t": "h", "x": "7.5 Summary" },
+        { "t": "p", "x": "The shaddah stays unbroken in the **ism fāʿil**, **ẓarf** and **āla**: [[الضَّالِّينَ]]. In some families the ism fāʿil and the ism mafʿūl or ẓarf **look the same**, because the vowel that tells them apart sits under the shaddah: [[مُضْطَرّ]]." }
+      ],
+      "practice": [
+        { "q": "Which of the three lightest versions is [[يَرْتَدِدْ]]?", "a": "The **split** version: the two [[د]] are written apart with sukūn on the last.", "surah": 2, "ayah": 217, "rich": true },
+        { "q": "Give the jidhr and ṣīghah of [[الضَّالِّينَ]].", "a": "Jidhr [[ض ل ل]], **ism fāʿil** (plural), with the shaddah unbroken.", "surah": 1, "ayah": 7, "rich": true }
       ],
       "quiz": [
         {
-          "q": "Which is not one of the three signs of a sentence-ṣifah?",
-          "options": ["A common ism", "A sentence directly after it", "An ʿāʾid that matches", "ال on the ism"],
-          "a": 3,
-          "why": "The mawṣūf must be common."
-        },
-        {
-          "q": "In [[يَوْمًا تُرْجَعُونَ فِيهِ]], the ʿāʾid is…",
-          "options": ["[[ـونَ]]", "[[ـهِ]]", "[[يَوْمًا]]", "implied"],
-          "a": 1,
-          "why": "It refers back to [[يَوْمًا]]."
-        },
-        {
-          "q": "[[كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ]] is a ṣifah that is…",
-          "options": ["a jumla fiʿliyya", "a jumla ismiyya", "an iḍāfah", "a jārr-majrūr"],
-          "a": 1,
-          "why": "A kāna sentence is labeled as ismiyya."
-        },
-        {
-          "q": "In [[رَسُولًا … يَتْلُو]], the ʿāʾid is…",
-          "options": ["inside [[يَتْلُو]]", "[[ـهِمْ]]", "[[ـكَ]]", "none"],
+          "q": "What is a muḍāʿaf root?",
+          "options": ["Its ʿayn and lām are the same", "It has a hamzah", "It has a weak letter", "It has four letters"],
           "a": 0,
-          "why": "The “he” of [[يَتْلُو]] is the messenger."
+          "why": "As [[م د د]]."
         },
         {
-          "q": "Must the ʿāʾid match the mawṣūf?",
-          "options": ["Only in status", "In number and gender", "No", "In type only"],
-          "a": 1,
-          "why": "Number and gender."
+          "q": "In which families does fusion not happen?",
+          "options": ["II and V", "III and VI", "IV and X", "VII and VIII"],
+          "a": 0,
+          "why": "The shaddah on the ʿayn keeps them apart."
+        },
+        {
+          "q": "Why is it [[مَدَدْنَا]] and not مَدَّنَا?",
+          "options": ["A consonant pronoun ending splits the fusion", "It is majhūl", "It is Family II", "It is majzūm"],
+          "a": 0,
+          "why": "The last root letter takes sukūn."
+        },
+        {
+          "q": "How many versions does the lightest form have?",
+          "options": ["Three", "One", "Two", "Four"],
+          "a": 0,
+          "why": "Fused with fatḥah, fused with kasrah, or split."
+        },
+        {
+          "q": "Why can مُضْطَرّ be ism fāʿil or ism mafʿūl?",
+          "options": ["The distinguishing vowel is hidden under the shaddah", "It is Family IX", "It is mujarrad", "It has a hamzah"],
+          "a": 0,
+          "why": "مُضْطَرِر and مُضْطَرَر both fuse."
         }
-      ],
-      "practice": [
-        { "q": "Label [[يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ]].", "a": "[[يَوْمًا]]: mafʿūl bihi of [[اتَّقُوا]], the mawṣūf. [[تُرْجَعُونَ فِيهِ إِلَى اللَّهِ]]: a jumla fiʿliyya as its ṣifah; [[ـهِ]] is the ʿāʾid.", "surah": 2, "ayah": 281, "rich": true }
       ]
     },
-    "n13-4-idafah-jarr": {
+    "s8-ajwaf": {
+      "drills": ["hollow"],
       "blocks": [
-        { "t": "h", "x": "13.4 Iḍāfah as ṣifah" },
-        { "t": "p", "x": "Some special muḍāfs serve as a ṣifah: [[غَيْر]] “other than”, [[ذُو]] “having” and [[مِثْل]] “like”. The iḍāfah matches the mawṣūf in **status, number and gender**, but not always in type." },
+        { "t": "h", "x": "8.1 Wāwī and yāʾī" },
+        { "t": "p", "x": "An **ajwaf** (“hollow”) root has a weak **middle** letter: wāwī ([[ق و ل]]) or yāʾī ([[ب ي ع]])." },
+        { "t": "h", "x": "8.2 Mazīd fīh" },
+        { "t": "p", "x": "Only families **IV, VII, VIII and X** change. In the others the [[و]] or [[ي]] acts as a normal consonant: [[قَوَّمَ]] (II), [[جَاوَزَ]] (III), [[تَعَاوَنَ]] (VI)." },
+        {
+          "t": "table",
+          "head": ["Family", "Māḍī", "Muḍāriʿ", "Maṣdar", "Ism fāʿil"],
+          "rows": [
+            ["IV", "[[أَقَامَ]]", "[[يُقِيمُ]]", "[[إِقَامَة]]", "[[مُقِيم]]"],
+            ["VII", "[[اِنْقَادَ]]", "[[يَنْقَادُ]]", "[[اِنْقِيَاد]]", "[[مُنْقَاد]]"],
+            ["VIII", "[[اِخْتَارَ]]", "[[يَخْتَارُ]]", "[[اِخْتِيَار]]", "[[مُخْتَار]]"],
+            ["X", "[[اِسْتَقَامَ]]", "[[يَسْتَقِيمُ]]", "[[اِسْتِقَامَة]]", "[[مُسْتَقِيم]]"]
+          ]
+        },
+        { "t": "note", "x": "In IV and X the weak letter becomes an alif in the māḍī and a long ī in the muḍāriʿ; the maṣdar loses it and takes [[ة]]." },
         {
           "t": "examples",
           "items": [
-            { "ar": "بَشَرٌ مِثْلُنَا", "en": "a human like us: [[مِثْلُ]] is rafʿ like [[بَشَرٌ]]" },
-            { "ar": "إِلَى ظِلٍّ ذِي ثَلَاثِ شُعَبٍ", "en": "to a shade having three branches: [[ذِي]] is jarr like [[ظِلٍّ]]" }
+            { "ar": "الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ", "tr": "yuqīmūn", "en": "Who believe in the unseen and establish prayer. (2:3)" },
+            { "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ", "tr": "al-mustaqīm", "en": "Guide us to the straight path. (1:6)" }
           ]
         },
-        { "t": "note", "x": "[[ذُو]] matches its mawṣūf in all four properties, including type." },
-        { "t": "h", "x": "13.5 Jārr-majrūr as ṣifah" },
-        { "t": "p", "x": "A jārr-majrūr is always a **mutaʿalliq**: it is attached to something. In a jumla ismiyya it was mutaʿalliq bil-khabar; with a fiʿl, mutaʿalliq bil-fiʿl. After a **common** ism it can be attached to that ism as a **ṣifah**, usually with [[مِنْ]]." },
+        { "t": "h", "x": "8.3 Mujarrad" },
         {
-          "t": "examples",
-          "items": [
-            { "ar": "رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ", "en": "[[رَسُولًا]] has two ṣifahs: first [[مِنْهُمْ]], then [[يَتْلُو …]]" }
+          "t": "table",
+          "head": ["Fiʿl", "Weak letter", "Muḍāriʿ vowel", "Amr", "I did …"],
+          "rows": [
+            ["[[قَالَ يَقُولُ]]", "[[و]]", "ḍammah: ū", "[[قُلْ]]", "[[قُلْتُ]]"],
+            ["[[بَاعَ يَبِيعُ]]", "[[ي]]", "kasrah: ī", "[[بِعْ]]", "[[بِعْتُ]]"],
+            ["[[خَافَ يَخَافُ]]", "[[و]]", "fatḥah: ā", "[[خَفْ]]", "[[خِفْتُ]]"]
           ]
         },
-        { "t": "p", "x": "When a jārr-majrūr seems to interrupt a mawṣūf and its ṣifah, it is in fact the **first ṣifah**, and what follows is the second." },
-        { "t": "note", "x": "A mutaʿalliq can come before the word it is attached to without changing the translation." }
+        { "t": "p", "x": "The long vowel **shortens** when the last letter has sukūn: in the amr and before consonant pronoun endings." },
+        { "t": "h", "x": "8.4 Other mujarrad words" },
+        { "t": "p", "x": "The ism fāʿil puts a **hamzah** in place of the weak letter: [[قَائِل]], [[بَائِع]], [[خَائِف]]. The ism mafʿūl is shortened: [[مَقُول]], [[مَبِيع]]." },
+        { "t": "h", "x": "8.5 Summary" },
+        { "t": "p", "x": "Watch for forms that look alike. The plural feminine **māḍī** and **amr** can be identical: [[قُلْنَ]] “they (f.) said” and “say! (f. pl.)”." }
+      ],
+      "practice": [
+        { "q": "Give the family, ṣīghah and jidhr of [[الْمُسْتَقِيمَ]].", "a": "**Family X**, **ism fāʿil**, jidhr [[ق و م]].", "surah": 1, "ayah": 6, "rich": true },
+        { "q": "Which family is [[يُقِيمُونَ]], and what happened to the weak letter?", "a": "**Family IV**; the [[و]] of [[ق و م]] became a long **ī**.", "surah": 2, "ayah": 3, "rich": true }
       ],
       "quiz": [
         {
-          "q": "[[مِثْلُنَا]] in [[بَشَرٌ مِثْلُنَا]] is…",
-          "options": ["khabar", "ṣifah (an iḍāfah)", "badal", "ḥāl"],
-          "a": 1,
-          "why": "A special muḍāf as ṣifah."
+          "q": "Where is the weak letter in an ajwaf root?",
+          "options": ["The middle", "The start", "The end", "Two places"],
+          "a": 0,
+          "why": "ʿAyn al-kalimah."
         },
         {
-          "q": "An iḍāfah-ṣifah must match the mawṣūf in…",
-          "options": ["all four properties always", "status, number and gender", "only status", "nothing"],
-          "a": 1,
-          "why": "Type may differ."
+          "q": "Which mazīd fīh families change with an ajwaf root?",
+          "options": ["IV, VII, VIII and X", "II, III, V and VI", "All nine", "Only IV"],
+          "a": 0,
+          "why": "In the others it acts as a consonant."
         },
         {
-          "q": "Which ḥarf most often makes a jārr-majrūr ṣifah?",
-          "options": ["[[فِي]]", "[[مِنْ]]", "[[إِلَى]]", "[[عَلَى]]"],
-          "a": 1,
-          "why": "Usually [[مِنْ]]."
+          "q": "What is the amr of [[قَالَ]]?",
+          "options": ["قُلْ", "قُولْ", "قَلْ", "قِلْ"],
+          "a": 0,
+          "why": "The long vowel shortens."
         },
         {
-          "q": "In [[رَسُولًا مِنْهُمْ يَتْلُو]], [[مِنْهُمْ]] is…",
-          "options": ["mutaʿalliq bil-fiʿl", "the first ṣifah", "the mubtadaʾ", "mafʿūl bihi"],
-          "a": 1,
-          "why": "Then [[يَتْلُو]] is the second ṣifah."
+          "q": "What is the ism fāʿil of [[بَاعَ]]?",
+          "options": ["بَائِع", "بَايِع", "مَبِيع", "بَيَّاع"],
+          "a": 0,
+          "why": "A hamzah replaces the weak letter."
         },
         {
-          "q": "What status is [[ذِي]] in [[إِلَى ظِلٍّ ذِي ثَلَاثِ شُعَبٍ]]?",
-          "options": ["Rafʿ", "Naṣb", "Jarr", "None"],
-          "a": 2,
-          "why": "It matches [[ظِلٍّ]]."
+          "q": "What is the maṣdar of [[أَقَامَ]]?",
+          "options": ["إِقَامَة", "إِقْوَام", "قِيَام", "تَقْوِيم"],
+          "a": 0,
+          "why": "The weak letter drops and ة is added."
+        }
+      ]
+    },
+    "s9-naqis": {
+      "drills": ["final"],
+      "blocks": [
+        { "t": "h", "x": "9.1 Introduction" },
+        { "t": "p", "x": "A **nāqiṣ** root has a weak **last** letter. It affects **every** ṣīghah, but in **consistent** ways. In the mazīd fīh families, wāwī and yāʾī roots behave the same." },
+        {
+          "t": "table",
+          "head": ["General rule (mazīd fīh)", "Example"],
+          "rows": [
+            ["The māḍī ends in [[ى]]", "[[أَلْقَى]], [[اِشْتَرَى]]"],
+            ["The muḍāriʿ ends in [[ي]], except in the fatḥah families V and VI, where it ends in [[ى]]", "[[يُلْقِي]]; [[يَتَزَكَّى]]"],
+            ["The ism fāʿil ends in [[ـٍ]]", "[[مُلْقٍ]]"],
+            ["The ism mafʿūl ends in [[ـًى]]", "[[مُلْقًى]]"]
+          ]
+        },
+        { "t": "h", "x": "9.2 Mazīd fīh" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ", "tr": "ishtaraw", "en": "Those are the ones who bought error in exchange for guidance. (2:16)" },
+            { "ar": "قَدْ أَفْلَحَ مَن تَزَكَّىٰ", "tr": "tazakkā", "en": "He has succeeded who purifies himself. (87:14)" }
+          ]
+        },
+        { "t": "h", "x": "9.3 Mujarrad" },
+        {
+          "t": "table",
+          "head": ["Fiʿl", "Clan", "Amr", "Ism fāʿil", "Ism mafʿūl"],
+          "rows": [
+            ["[[دَعَا يَدْعُو]]", "نَصَرَ, wāwī", "[[اُدْعُ]]", "[[دَاعٍ]]", "[[مَدْعُوّ]]"],
+            ["[[رَمَى يَرْمِي]]", "ضَرَبَ, yāʾī", "[[اِرْمِ]]", "[[رَامٍ]]", "[[مَرْمِيّ]]"],
+            ["[[رَضِيَ يَرْضَى]]", "سَمِعَ", "[[اِرْضَ]]", "[[رَاضٍ]]", "[[مَرْضِيّ]]"]
+          ]
+        },
+        { "t": "p", "x": "In the amr and the lightest muḍāriʿ the last letter **drops**, leaving the vowel before it." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ", "tr": "udʿu", "en": "Call to the way of your Lord with wisdom. (16:125)" },
+            { "ar": "وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ اللَّهَ رَمَىٰ", "tr": "ramayta … ramā", "en": "And you did not throw when you threw, but it was Allah who threw. (8:17)" }
+          ]
+        },
+        { "t": "h", "x": "9.4 Summary" },
+        { "t": "p", "x": "The weak last letter appears as [[ى]], [[ي]], [[و]] or drops. The patterns stay consistent across ṣiyagh, so learn the endings by family." }
+      ],
+      "practice": [
+        { "q": "Give the jidhr of [[ادْعُ]] and say what dropped.", "a": "Jidhr [[د ع و]]; the last [[و]] **dropped** in the amr.", "surah": 16, "ayah": 125, "rich": true },
+        { "q": "Which family is [[اشْتَرَوُا]], and what is its jidhr?", "a": "**Family VIII**; jidhr [[ش ر ي]].", "surah": 2, "ayah": 16, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "Where is the weak letter in a nāqiṣ root?",
+          "options": ["The end", "The start", "The middle", "Two places"],
+          "a": 0,
+          "why": "Lām al-kalimah."
+        },
+        {
+          "q": "How does a mazīd fīh māḍī end with a nāqiṣ root?",
+          "options": ["In ى", "In و", "In ي with sukūn", "In ة"],
+          "a": 0,
+          "why": "As [[أَلْقَى]]."
+        },
+        {
+          "q": "How does the ism fāʿil end?",
+          "options": ["In ـٍ", "In ـًى", "In ـُو", "In ـِيّ"],
+          "a": 0,
+          "why": "As [[مُلْقٍ]], [[دَاعٍ]]."
+        },
+        {
+          "q": "What is the amr of [[رَمَى]]?",
+          "options": ["اِرْمِ", "اِرْمِي", "اُرْمُ", "رَمِّ"],
+          "a": 0,
+          "why": "The last letter drops."
+        },
+        {
+          "q": "In which families does the muḍāriʿ end in ى?",
+          "options": ["V and VI", "II and IV", "VII and VIII", "All of them"],
+          "a": 0,
+          "why": "The fatḥah families."
+        }
+      ]
+    },
+    "s10-lafif": {
+      "drills": ["double"],
+      "blocks": [
+        { "t": "h", "x": "10.1 Two weak letters" },
+        { "t": "p", "x": "A **lafīf** root has **two** weak letters. Combine the rules you already know." },
+        { "t": "h", "x": "10.2 Lafīf mafrūq" },
+        { "t": "p", "x": "**Mafrūq**, “separated”: the **first and last** letters are weak, as in [[و ق ي]]. Apply the **mithāl** and the **nāqiṣ** rules together. In the amr both weak letters drop, leaving **one letter**: [[قِ]], [[عِ]]." },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[وَقَى يَقِي وِقَايَةً فَهُوَ وَاقٍ]]"],
+            ["Majhūl", "[[وُقِيَ يُوقَى وِقَايَةً فَهُوَ مَوْقِيٌّ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ قِ وَالنَّهْيُ عَنْهُ لَا تَقِ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِيقًى]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَوْقًى]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ", "tr": "qinā", "en": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire. (2:201)" }
+          ]
+        },
+        { "t": "h", "x": "10.3 Lafīf maqrūn" },
+        { "t": "p", "x": "**Maqrūn**, “joined”: the **second and third** letters are weak, as in [[ط و ي]]. It behaves like **nāqiṣ**; the middle letter stays a consonant." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "يَوْمَ نَطْوِي السَّمَاءَ كَطَيِّ السِّجِلِّ لِلْكُتُبِ", "tr": "naṭwī", "en": "The Day We fold the heaven like the folding of a scroll for records. (21:104)" }
+          ]
+        },
+        { "t": "p", "x": "When both weak letters are [[ي]], the root can be treated as **nāqiṣ** or as **muḍāʿaf**: [[حَيِيَ]] or [[حَيَّ]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَيَحْيَىٰ مَنْ حَيَّ عَن بَيِّنَةٍ", "tr": "ḥayya", "en": "And those who lived would live by clear evidence. (8:42)" }
+          ]
         }
       ],
       "practice": [
-        { "q": "Find the mawṣūf and its two ṣifahs in [[وَابْعَثْ فِيهِمْ رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ]].", "a": "Mawṣūf [[رَسُولًا]]; first ṣifah the jārr-majrūr [[مِنْهُمْ]]; second ṣifah the jumla fiʿliyya [[يَتْلُو عَلَيْهِمْ آيَاتِكَ]].", "surah": 2, "ayah": 129, "rich": true }
+        { "q": "Give the jidhr of [[قِ]] in [[وَقِنَا]], and which kind of lafīf it is.", "a": "Jidhr [[و ق ي]], **lafīf mafrūq**: both weak letters dropped in the amr.", "surah": 2, "ayah": 201, "rich": true },
+        { "q": "How is the root [[ح ي ي]] treated in [[حَيَّ]]?", "a": "As **muḍāʿaf**: the two [[ي]] fuse with a shaddah.", "surah": 8, "ayah": 42, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is lafīf mafrūq?",
+          "options": ["First and last letters weak", "Second and third letters weak", "All three weak", "One weak letter and a hamzah"],
+          "a": 0,
+          "why": "As [[و ق ي]]."
+        },
+        {
+          "q": "What is the amr of [[وَقَى]]?",
+          "options": ["قِ", "اِوْقِ", "قِي", "وَقِّ"],
+          "a": 0,
+          "why": "One letter."
+        },
+        {
+          "q": "Lafīf maqrūn behaves like …",
+          "options": ["nāqiṣ", "mithāl", "ajwaf", "mahmūz"],
+          "a": 0,
+          "why": "The middle letter stays a consonant."
+        },
+        {
+          "q": "What is the muḍāriʿ of [[طَوَى]]?",
+          "options": ["يَطْوِي", "يَطُوِي", "يَطِي", "يُطَوِّي"],
+          "a": 0,
+          "why": "Like nāqiṣ."
+        },
+        {
+          "q": "A root with ي ي can be treated as …",
+          "options": ["nāqiṣ or muḍāʿaf", "mithāl or ajwaf", "mahmūz", "rubāʿī"],
+          "a": 0,
+          "why": "[[حَيِيَ]] or [[حَيَّ]]."
+        }
+      ]
+    },
+    "s11-rubai": {
+      "drills": ["four"],
+      "blocks": [
+        { "t": "h", "x": "11.1 Four root letters" },
+        { "t": "p", "x": "A **rubāʿī** root has four letters. The placeholder becomes [[فعلل]], with two lāms." },
+        { "t": "h", "x": "11.2 Rubāʿī mujarrad (R1)" },
+        { "t": "p", "x": "Like Family II, it is a **ḍammah family**. Many rubāʿī roots repeat two letters: [[ز ل ز ل]], [[و س و س]]." },
+        {
+          "t": "table",
+          "head": ["Ṣīghah", "Pattern", "Example"],
+          "rows": [
+            ["Māḍī", "[[فَعْلَلَ]]", "[[زَلْزَلَ]]"],
+            ["Muḍāriʿ", "[[يُفَعْلِلُ]]", "[[يُزَلْزِلُ]]"],
+            ["Maṣdar", "[[فِعْلَال]], [[فَعْلَلَة]]", "[[زِلْزَال]], [[زَلْزَلَة]]"],
+            ["Ism fāʿil", "[[مُفَعْلِل]]", "[[مُزَلْزِل]]"],
+            ["Ism mafʿūl", "[[مُفَعْلَل]]", "[[مُزَلْزَل]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا", "tr": "zulzilat … zilzālahā", "en": "When the earth is shaken with its final quake. (99:1)" },
+            { "ar": "فَوَسْوَسَ إِلَيْهِ الشَّيْطَانُ", "tr": "waswasa", "en": "Then Satan whispered to him. (20:120)" }
+          ]
+        },
+        { "t": "h", "x": "11.3 Rubāʿī mazīd fīh (R2)" },
+        { "t": "p", "x": "It begins with hamzat al-waṣl and ends with a **shaddah** on the last root letter: [[اِفْعَلَلَّ]]. Its **amr and nahy work like muḍāʿaf**." },
+        {
+          "t": "table",
+          "head": ["Ṣīghah", "Pattern", "Example"],
+          "rows": [
+            ["Māḍī", "[[اِفْعَلَلَّ]]", "[[اِطْمَأَنَّ]]"],
+            ["Muḍāriʿ", "[[يَفْعَلِلُّ]]", "[[يَطْمَئِنُّ]]"],
+            ["Maṣdar", "[[اِفْعِلَّال]]", "[[اِطْمِئْنَان]]"],
+            ["Ism fāʿil", "[[مُفْعَلِلّ]]", "[[مُطْمَئِنّ]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ", "tr": "taṭmaʾinnu", "en": "Truly, in the remembrance of Allah hearts find rest. (13:28)" },
+            { "ar": "تَقْشَعِرُّ مِنْهُ جُلُودُ الَّذِينَ يَخْشَوْنَ رَبَّهُمْ", "tr": "taqshaʿirru", "en": "The skins of those who fear their Lord shiver from it. (39:23)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Give the ṣīghah of [[زُلْزِلَتِ]] and of [[زِلْزَالَهَا]].", "a": "[[زُلْزِلَتِ]], **fiʿl māḍī majhūl** of R1; [[زِلْزَالَ]], its **maṣdar** on [[فِعْلَال]].", "surah": 99, "ayah": 1, "rich": true },
+        { "q": "Which ṣīghah and family is [[الْمُطْمَئِنَّةُ]]?", "a": "**Ism fāʿil** (feminine) of **rubāʿī mazīd fīh**, from [[ط م أ ن]].", "surah": 89, "ayah": 27, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "How many letters does a rubāʿī root have?",
+          "options": ["Four", "Three", "Five", "Two"],
+          "a": 0,
+          "why": "Placeholder فعلل."
+        },
+        {
+          "q": "Which prefix vowel does the R1 muḍāriʿ take?",
+          "options": ["Ḍammah", "Fatḥah", "Kasrah", "Sukūn"],
+          "a": 0,
+          "why": "[[يُزَلْزِلُ]]."
+        },
+        {
+          "q": "What is the maṣdar of [[زَلْزَلَ]] on فِعْلَال?",
+          "options": ["زِلْزَال", "تَزَلْزُل", "مُزَلْزَل", "زُلْزِلَ"],
+          "a": 0,
+          "why": "Also [[زَلْزَلَة]]."
+        },
+        {
+          "q": "What is the muḍāriʿ of [[اِطْمَأَنَّ]]?",
+          "options": ["يَطْمَئِنُّ", "يُطَمْئِنُ", "يَتَطَمْأَنُ", "يَطْمَأَنُّ"],
+          "a": 0,
+          "why": "Pattern [[يَفْعَلِلُّ]]."
+        },
+        {
+          "q": "The R2 amr and nahy work like …",
+          "options": ["muḍāʿaf", "nāqiṣ", "mithāl", "Family IV"],
+          "a": 0,
+          "why": "Because of the final shaddah."
+        }
       ]
     }
   }
