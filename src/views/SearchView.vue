@@ -28,6 +28,15 @@ watch(query, value => {
     shown.value = { lesson: 12, term: 12, surah: 6 };
     timer = setTimeout(() => router.replace({ query: value.trim() ? { q: value } : {} }), 250);
 });
+// The page stays mounted while its address changes, so follow a new ?q= from outside (the header button, back and forward).
+watch(() => route.query.q, value => {
+    const wanted = String(value || '');
+    if (wanted.trim() !== query.value.trim()) {
+        clearTimeout(timer);
+        query.value = wanted;
+    }
+    input.value?.focus();
+});
 
 const ayah = computed(() => index.value ? ayahRef(index.value, query.value) : null);
 const hits = computed(() => index.value && !ayah.value ? search(index.value, query.value) : []);

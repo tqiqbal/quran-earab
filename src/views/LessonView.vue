@@ -47,7 +47,9 @@ async function load() {
             tab.value = 'quiz';
         }
         spot.value = [];
-        parseAyahs.value = content.value.passage ? (await loadParseDrills()).ayahs.filter(ayah => ayah.lesson === lesson.value.id) : [];
+        // The parse buttons are extra: the passage still opens if their file cannot load.
+        parseAyahs.value = content.value.passage
+            ? (await loadParseDrills().catch(() => ({ ayahs: [] }))).ayahs.filter(ayah => ayah.lesson === lesson.value.id) : [];
         spotSet.value = spotSetOf(lesson.value.level.track) || null;
         if (spotSet.value) {
             spotData = await loadSpotDrills(spotSet.value);

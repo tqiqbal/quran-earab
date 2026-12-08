@@ -119,7 +119,8 @@ const mobileTabs = items.slice(0, 5);
 
             <n-layout-content class="shell-content" content-class="shell-content-inner">
                 <router-view v-slot="{ Component }">
-                    <component :is="Component" :key="route.name === 'ayah' ? 'ayah' : route.fullPath" />
+                    <!-- Pages that keep their own state in the address (Ayah Study, Search) stay mounted as it changes. -->
+                    <component :is="Component" :key="['ayah', 'search'].includes(route.name) ? route.name : route.fullPath" />
                 </router-view>
                 <footer class="shell-footer">
                     <span>Bayān · Quranic Arabic study</span>
