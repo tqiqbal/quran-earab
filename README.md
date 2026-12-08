@@ -28,7 +28,8 @@ Built with [Vue 3](https://vuejs.org), [Naive UI](https://www.naiveui.com) and [
 | Practice | `#/practice` | Spaced review of missed questions, glossary terms and spot drills (due today, then after 1, 3, 7 and 21 days), mixed quizzes by scope, glossary term cards (Arabic → meaning or back) by area, spot drills (56 Nahw roles, 41 Balāghah devices) by branch, 96 Sarf writing drills by topic. `?tab=spot` opens a tab directly |
 | Ayah Study | `#/ayah/:surah/:ayah` | Translation, word-by-word meanings, word analysis (root, form, role) and the full Iʿrab |
 | Progress | `#/progress` | Streaks, XP, activity calendar, progress by level, quiz history |
-| Glossary | `#/glossary` | Grammar terms with meanings and links to their lessons, and a link to practise them |
+| Glossary | `#/glossary` | Grammar terms with meanings and links to their lessons, and a link to practise them. `?q=` prefills the filter |
+| Search | `#/search` | Lessons (titles, summaries and body text), glossary terms and surahs, ignoring vowel marks and accents. `2:255` opens that ayah. Press `/` anywhere, or use the header button |
 | Account | `#/account` | Optional sign-in and cross-device sync |
 
 The studies, each numbered from level 1: **Reading** (1 level) · **Nahw** (13: chapters 1–20, the extra chapters on Quranic style, and topics beyond the book) · **Sarf** (6: chapters 1–13 and nisbah) · **Balāghah** (4: chapters 1–13) · **Iʿrab** (3: famous short surahs and ayahs, the rest of Juz ʿAmma, and longer passages; notes cite Nahw, Sarf and Balāghah sections). `curriculum.json` lists the studies under `tracks`; each level has a `track` and a `number` within it, and its `id` names its file. Each study follows its book chapter by chapter, using the book's terms and labels: in Nahw, mubtadaʾ, khabar and mutaʿalliq bil-khabar, the six kinds of mafʿūl, normal, light and lightest; in Sarf, jidhr, bāb and ṣīghah, the ṣarf ṣaghīr and Families II–X by their bāb names; in Balāghah, the four components of tashbīh, istiʿārah taṣrīḥiyyah and makniyyah, majāz mursal and ʿaqlī, khabar and inshāʾ, ījāz and iṭnāb, through to jinās, sajʿ and tahakkum. Explanations and examples are original; examples are taken from the Quran.
@@ -48,6 +49,7 @@ src/
   store/progress.js     Learner progress, streaks, XP and Supabase sync
   lib/course.js         Course data loading and text formatting
   lib/quran.js          Ayah data, Iʿrab sanitising, word meanings, word analysis
+  lib/search.js         Course search index, matching and snippets
 public/
   course/               curriculum.json, level-1…27.json, drills.json, nahw-drills.json, balaghah-drills.json, glossary.json
   data/                 Pre-scraped ayah data and word annotation indexes

@@ -8,6 +8,7 @@ const routes = [
     { path: '/practice', name: 'practice', component: () => import('./views/PracticeView.vue'), meta: { title: 'Practice' } },
     { path: '/ayah/:surah?/:ayah?', name: 'ayah', component: () => import('./views/AyahView.vue'), meta: { title: 'Ayah Study' } },
     { path: '/progress', name: 'progress', component: () => import('./views/ProgressView.vue'), meta: { title: 'Progress' } },
+    { path: '/search', name: 'search', component: () => import('./views/SearchView.vue'), meta: { title: 'Search' } },
     { path: '/glossary', name: 'glossary', component: () => import('./views/GlossaryView.vue'), meta: { title: 'Glossary' } },
     { path: '/account', name: 'account', component: () => import('./views/AccountView.vue'), meta: { title: 'Account' } },
     { path: '/about', name: 'about', component: () => import('./views/AboutView.vue'), meta: { title: 'About' } },
