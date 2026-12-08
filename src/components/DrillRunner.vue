@@ -2,7 +2,7 @@
 /* Typed conjugation drills: the learner writes the Arabic form. */
 import { computed, nextTick, ref, watch } from 'vue';
 import { NInput, NButton, NSpace, NAlert, NResult, NTag, NProgress } from 'naive-ui';
-import { spelling, shuffle } from '../lib/course.js';
+import { spelling, shuffle, rich } from '../lib/course.js';
 import { recordDrill } from '../store/progress.js';
 import ArabicKeyboard from './ArabicKeyboard.vue';
 
@@ -95,7 +95,7 @@ watch(() => props.drills, () => start(), { immediate: true });
                 <n-alert v-else-if="state === 'right' || state === 'revealed'" :type="state === 'right' ? 'success' : 'info'" style="margin-top: .75rem"
                     :title="state === 'right' ? 'Correct' : 'Answer'">
                     <p class="ar-big" lang="ar" dir="rtl" style="margin: 0">{{ current.answer }}</p>
-                    <p>{{ current.why }}</p>
+                    <p v-html="rich(current.why)" />
                 </n-alert>
                 <n-space style="margin-top: .9rem">
                     <template v-if="state === 'ask' || state === 'wrong'">

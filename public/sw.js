@@ -1,8 +1,9 @@
 /* Offline support: network first, falling back to the last saved copy. */
-const CACHE = 'bayan-v3';
+const CACHE = 'bayan-v4';
 const SHELL = ['./', 'index.html', 'surah.json', 'course/curriculum.json', 'course/drills.json', 'course/glossary.json',
     'course/level-1.json', 'course/level-2.json', 'course/level-3.json', 'course/level-4.json',
-    'course/level-5.json', 'course/level-6.json', 'course/level-7.json', 'manifest.webmanifest', 'icons/icon.svg'];
+    'course/level-5.json', 'course/level-6.json', 'course/level-7.json', 'course/level-8.json', 'course/level-9.json',
+    'course/level-10.json', 'course/level-11.json', 'manifest.webmanifest', 'icons/icon.svg'];
 
 self.addEventListener('install', event => {
     event.waitUntil(caches.open(CACHE)

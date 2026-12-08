@@ -45,7 +45,7 @@ watch(content, value => { if (value) startReview(); });
 const scope = ref('done');
 const mixedLevel = ref(null);
 const mixedSet = ref([]);
-const levelOptions = computed(() => (curriculum.value?.levels || []).filter(level => level.id !== 7).map(level => ({ label: `Level ${level.id}: ${level.title}`, value: level.id })));
+const levelOptions = computed(() => (curriculum.value?.levels || []).filter(level => level.track !== 'Iʿrab').map(level => ({ label: `Level ${level.id}: ${level.title}`, value: level.id })));
 const mixedPool = computed(() => {
     if (!content.value) return [];
     return Object.entries(content.value).filter(([id, lesson]) => {

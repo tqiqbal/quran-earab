@@ -4,12 +4,13 @@ import { RouterLink, useRoute } from 'vue-router';
 import { NCollapse, NCollapseItem, NProgress, NIcon, NTag, NButton, NResult, NSkeleton, NSpace } from 'naive-ui';
 import { CheckmarkCircle, EllipseOutline, PlayCircleOutline } from '@vicons/ionicons5';
 import { useCourse } from '../lib/useCourse.js';
+import { label } from '../lib/course.js';
 
 const route = useRoute();
 const { levels, lessons, doneCount, next, error, reload, loaded } = useCourse();
 const expanded = ref([]);
 
-const tracks = { 1: 'Reading', 2: 'Nahw', 3: 'Nahw', 4: 'Nahw', 5: 'Sarf', 6: 'Nahw', 7: 'Iʿrab' };
+const trackType = { Reading: 'default', Nahw: 'success', Sarf: 'warning', 'Iʿrab': 'info' };
 
 watch([loaded, () => route.query.level], () => {
     if (!loaded.value) return;
@@ -28,7 +29,7 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
             <div>
                 <p class="kicker">Course</p>
                 <h1>From the alphabet to Iʿrab</h1>
-                <p>Seven levels, each made of short lessons. Every lesson ends with a five-question check; score 80% to complete it. Sarf lessons add writing drills, and the Iʿrab level is completed by studying each ayah of a passage.</p>
+                <p>{{ levels.length || 'Eleven' }} levels of short lessons covering reading, Nahw, Sarf and Quranic style. Every lesson ends with a five-question check; score 80% to complete it. Many lessons add Quranic practice questions, Sarf lessons add writing drills, and the Iʿrab level is completed by studying each ayah of a passage.</p>
             </div>
             <div class="course-ring">
                 <n-progress type="circle" :percentage="percent" :stroke-width="9" style="width: 110px" />
@@ -49,7 +50,7 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
                         <div>
                             <div class="level-title">
                                 {{ level.title }}
-                                <n-tag size="small" round :bordered="false" :type="level.id === 5 ? 'warning' : level.id === 7 ? 'info' : 'success'">{{ tracks[level.id] }}</n-tag>
+                                <n-tag size="small" round :bordered="false" :type="trackType[level.track] || 'success'">{{ level.track }}</n-tag>
                             </div>
                             <n-progress type="line" :percentage="level.percent" :height="5" :show-indicator="false" class="level-bar" />
                         </div>
@@ -59,7 +60,7 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
                     <span class="level-ar" lang="ar" dir="rtl">{{ level.arabic }}</span>
                     <span class="muted level-count">{{ level.done }}/{{ level.total }}</span>
                 </template>
-                <p class="level-summary">{{ level.summary }}</p>
+                <p class="level-summary" v-html="label(level.summary)" />
                 <ol class="lesson-list">
                     <li v-for="(lesson, index) in level.lessons" :key="lesson.id">
                         <router-link :to="`/learn/${lesson.id}`" class="lesson-row" :class="{ done: lesson.done, next: next?.id === lesson.id }">
@@ -69,8 +70,8 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
                                 <ellipse-outline v-else />
                             </n-icon>
                             <span class="lesson-main">
-                                <span class="lesson-title">{{ index + 1 }}. {{ lesson.title }}</span>
-                                <span class="lesson-summary">{{ lesson.summary }}</span>
+                                <span class="lesson-title" v-html="`${index + 1}. ${label(lesson.title)}`" />
+                                <span class="lesson-summary" v-html="label(lesson.summary)" />
                             </span>
                             <span class="lesson-meta">
                                 <template v-if="lesson.best !== undefined">Best {{ Math.round(lesson.best * 100) }}%</template>
@@ -93,7 +94,7 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
 .level-num { display: grid; place-items: center; flex: none; width: 2.3rem; height: 2.3rem; border-radius: 50%; background: var(--brand-soft); color: var(--brand); font-weight: 700; }
 .level-title { display: flex; align-items: center; gap: .5rem; font: 500 1.2rem var(--font-display); color: var(--ink); }
 .level-bar { width: min(14rem, 40vw); margin-top: .35rem; }
-.level-ar { color: var(--accent); font: 1.3rem var(--font-ar); margin-inline-end: .8rem; }
+.level-ar { color: var(--accent); font: 1.3rem var(--font-ar); margin-right: .8rem; }
 .level-count { font-size: .85rem; white-space: nowrap; }
 .level-summary { color: var(--ink-2); margin: .25rem 0 .75rem; max-width: 48rem; line-height: 1.6; }
 .lesson-list { list-style: none; margin: 0; padding: 0; }

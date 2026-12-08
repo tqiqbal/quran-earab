@@ -3,59 +3,101 @@
     "p-jarr": {
       "blocks": [
         { "t": "p", "x": "A **ḥarf of jarr** [[حَرْفُ الْجَرِّ]] is a small word like “in”, “from” or “to”. It always comes before an ism and puts that ism into jarr. The pair is called **jārr and majrūr** [[الْجَارُّ وَالْمَجْرُورُ]]." },
-        { "t": "examples", "compact": true, "items": [
-          { "ar": "مِنْ", "en": "from" },
-          { "ar": "إِلَى", "en": "to" },
-          { "ar": "عَنْ", "en": "about, away from" },
-          { "ar": "عَلَى", "en": "on, upon" },
-          { "ar": "فِي", "en": "in" },
-          { "ar": "بِـ", "en": "with, by" },
-          { "ar": "لِـ", "en": "for, belonging to" },
-          { "ar": "كَـ", "en": "like" },
-          { "ar": "حَتَّى", "en": "until" }
-        ] },
+        {
+          "t": "examples",
+          "compact": true,
+          "items": [
+            { "ar": "مِنْ", "en": "from" },
+            { "ar": "إِلَى", "en": "to" },
+            { "ar": "عَنْ", "en": "about, away from" },
+            { "ar": "عَلَى", "en": "on, upon" },
+            { "ar": "فِي", "en": "in" },
+            { "ar": "بِـ", "en": "with, by" },
+            { "ar": "لِـ", "en": "for, belonging to" },
+            { "ar": "كَـ", "en": "like" },
+            { "ar": "حَتَّى", "en": "until" }
+          ]
+        },
         { "t": "p", "x": "The one-letter ḥarfs [[بِـ]], [[لِـ]] and [[كَـ]] are written joined to the next word." },
         { "t": "h", "x": "In the Quran" },
-        { "t": "examples", "items": [
-          { "ar": "فِي الْأَرْضِ", "tr": "fi l-arḍi", "en": "in the earth" },
-          { "ar": "مِنَ السَّمَاءِ", "tr": "mina s-samāʾi", "en": "from the sky" },
-          { "ar": "إِلَى النُّورِ", "tr": "ila n-nūri", "en": "to the light" },
-          { "ar": "عَلَى الْعَرْشِ", "tr": "ʿala l-ʿarshi", "en": "upon the Throne" },
-          { "ar": "بِالْحَقِّ", "tr": "bil-ḥaqqi", "en": "with the truth" },
-          { "ar": "لِلنَّاسِ", "tr": "lin-nāsi", "en": "for the people" }
-        ] },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فِي الْأَرْضِ", "tr": "fi l-arḍi", "en": "in the earth" },
+            { "ar": "مِنَ السَّمَاءِ", "tr": "mina s-samāʾi", "en": "from the sky" },
+            { "ar": "إِلَى النُّورِ", "tr": "ila n-nūri", "en": "to the light" },
+            { "ar": "عَلَى الْعَرْشِ", "tr": "ʿala l-ʿarshi", "en": "upon the Throne" },
+            { "ar": "بِالْحَقِّ", "tr": "bil-ḥaqqi", "en": "with the truth" },
+            { "ar": "لِلنَّاسِ", "tr": "lin-nāsi", "en": "for the people" }
+          ]
+        },
         { "t": "p", "x": "When [[لِـ]] meets [[الـ]], the alif is dropped in writing: [[لِـ]] + [[النَّاسِ]] becomes [[لِلنَّاسِ]]." },
         { "t": "h", "x": "With attached pronouns" },
-        { "t": "examples", "items": [
-          { "ar": "لَهُ", "en": "for him, his" },
-          { "ar": "فِيهِ", "en": "in it" },
-          { "ar": "مِنْهُمْ", "en": "from them" },
-          { "ar": "إِلَيْكَ", "en": "to you" },
-          { "ar": "عَلَيْهِمْ", "en": "upon them" }
-        ] }
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لَهُ", "en": "for him, his" },
+            { "ar": "فِيهِ", "en": "in it" },
+            { "ar": "مِنْهُمْ", "en": "from them" },
+            { "ar": "إِلَيْكَ", "en": "to you" },
+            { "ar": "عَلَيْهِمْ", "en": "upon them" }
+          ]
+        }
       ],
       "quiz": [
-        { "q": "What status does an ism take after a ḥarf of jarr?", "options": ["Rafʿ", "Naṣb", "Jarr", "Any status"], "a": 2, "why": "That is how these ḥarfs get their name." },
-        { "q": "Which of these is correct?", "options": ["[[فِي الْأَرْضِ]]", "[[فِي الْأَرْضُ]]", "[[فِي الْأَرْضَ]]", "[[فِي الْأَرْضٌ]]"], "a": 0, "why": "After [[فِي]] the word must end in kasrah." },
-        { "q": "What does [[مِنْهُمْ]] mean?", "options": ["to them", "from them", "from him", "in them"], "a": 1, "why": "[[مِنْ]] is “from” and [[ـهُمْ]] is “them”." },
-        { "q": "What does [[إِلَى النُّورِ]] mean?", "options": ["in the light", "from the light", "like the light", "to the light"], "a": 3, "why": "[[إِلَى]] means “to” or “towards”." },
-        { "q": "Which ḥarf of jarr is inside [[لِلنَّاسِ]]?", "options": ["[[لِـ]]", "[[بِـ]]", "[[فِي]]", "[[عَلَى]]"], "a": 0, "why": "It is [[لِـ]] joined to [[النَّاسِ]], with the alif dropped." }
+        {
+          "q": "What status does an ism take after a ḥarf of jarr?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "Any status"],
+          "a": 2,
+          "why": "That is how these ḥarfs get their name."
+        },
+        {
+          "q": "Which of these is correct?",
+          "options": ["[[فِي الْأَرْضِ]]", "[[فِي الْأَرْضُ]]", "[[فِي الْأَرْضَ]]", "[[فِي الْأَرْضٌ]]"],
+          "a": 0,
+          "why": "After [[فِي]] the word must end in kasrah."
+        },
+        {
+          "q": "What does [[مِنْهُمْ]] mean?",
+          "options": ["to them", "from them", "from him", "in them"],
+          "a": 1,
+          "why": "[[مِنْ]] is “from” and [[ـهُمْ]] is “them”."
+        },
+        {
+          "q": "What does [[إِلَى النُّورِ]] mean?",
+          "options": ["in the light", "from the light", "like the light", "to the light"],
+          "a": 3,
+          "why": "[[إِلَى]] means “to” or “towards”."
+        },
+        {
+          "q": "Which ḥarf of jarr is inside [[لِلنَّاسِ]]?",
+          "options": ["[[لِـ]]", "[[بِـ]]", "[[فِي]]", "[[عَلَى]]"],
+          "a": 0,
+          "why": "It is [[لِـ]] joined to [[النَّاسِ]], with the alif dropped."
+        }
       ]
     },
     "p-idafah": {
       "blocks": [
         { "t": "p", "x": "English says “the book of Allah” or “Allah’s book”. Arabic places the two isms side by side with no word between them. This is **iḍāfah** [[الْإِضَافَة]]." },
-        { "t": "table", "head": ["Part", "Arabic", "Role", "Rules"], "rows": [
-          ["First word", "[[مُضَاف]]", "The thing possessed", "No [[الـ]] and no tanwīn. Its status depends on the sentence."],
-          ["Second word", "[[مُضَافٌ إِلَيْهِ]]", "The owner", "Always jarr."]
-        ] },
-        { "t": "examples", "items": [
-          { "ar": "كِتَابُ اللَّهِ", "tr": "kitābu llāhi", "en": "the book of Allah" },
-          { "ar": "رَسُولُ اللَّهِ", "tr": "rasūlu llāhi", "en": "the Messenger of Allah" },
-          { "ar": "رَبِّ الْعَالَمِينَ", "tr": "rabbi l-ʿālamīna", "en": "Lord of the worlds (1:2)" },
-          { "ar": "يَوْمِ الدِّينِ", "tr": "yawmi d-dīni", "en": "the Day of Judgment (1:4)" },
-          { "ar": "أَهْلَ الْكِتَابِ", "tr": "ahla l-kitābi", "en": "People of the Book" }
-        ] },
+        {
+          "t": "table",
+          "head": ["Part", "Arabic", "Role", "Rules"],
+          "rows": [
+            ["First word", "[[مُضَاف]]", "The thing possessed", "No [[الـ]] and no tanwīn. Its status depends on the sentence."],
+            ["Second word", "[[مُضَافٌ إِلَيْهِ]]", "The owner", "Always jarr."]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كِتَابُ اللَّهِ", "tr": "kitābu llāhi", "en": "the book of Allah" },
+            { "ar": "رَسُولُ اللَّهِ", "tr": "rasūlu llāhi", "en": "the Messenger of Allah" },
+            { "ar": "رَبِّ الْعَالَمِينَ", "tr": "rabbi l-ʿālamīna", "en": "Lord of the worlds (1:2)" },
+            { "ar": "يَوْمِ الدِّينِ", "tr": "yawmi d-dīni", "en": "the Day of Judgment (1:4)" },
+            { "ar": "أَهْلَ الْكِتَابِ", "tr": "ahla l-kitābi", "en": "People of the Book" }
+          ]
+        },
         { "t": "p", "x": "The first word takes its definiteness from the second. [[كِتَابُ اللَّهِ]] is “**the** book of Allah” although [[كِتَابُ]] has no [[الـ]]." },
         { "t": "h", "x": "Three things to watch for" },
         { "t": "p", "x": "**The final nūn drops.** A dual or masculine plural loses its [[ن]] when it is the first word: [[بَنِينَ]] (sons) becomes [[بَنِي إِسْرَائِيلَ]], “the Children of Isrāʾīl”." },
@@ -63,101 +105,370 @@
         { "t": "p", "x": "**Chains are possible.** In [[مَالِكِ يَوْمِ الدِّينِ]] (“Master of the Day of Judgment”), [[يَوْمِ]] is the owner of [[مَالِكِ]] and at the same time the thing possessed by [[الدِّينِ]]." }
       ],
       "quiz": [
-        { "q": "What status does the second word of an iḍāfah take?", "options": ["Rafʿ", "Naṣb", "The same as the first word", "Jarr"], "a": 3, "why": "The owner is always jarr, whatever the first word is doing." },
-        { "q": "Which is the correct way to write “the book of Allah”?", "options": ["[[الْكِتَابُ اللَّهِ]]", "[[كِتَابُ اللَّهِ]]", "[[كِتَابٌ اللَّهِ]]", "[[كِتَابُ اللَّهُ]]"], "a": 1, "why": "The first word has no [[الـ]] and no tanwīn, and the second is jarr." },
-        { "q": "What does [[رَبِّ الْعَالَمِينَ]] mean?", "options": ["the Lord and the worlds", "a lord in the worlds", "Lord of the worlds", "the worlds of the Lord"], "a": 2, "why": "The first word is what is possessed and the second is the owner." },
-        { "q": "In [[يَوْمِ الدِّينِ]], which word is the muḍāf (the first part)?", "options": ["[[يَوْمِ]]", "[[الدِّينِ]]", "Both", "Neither"], "a": 0, "why": "[[يَوْمِ]] comes first and has neither [[الـ]] nor tanwīn." },
-        { "q": "Why is it [[بَنِي إِسْرَائِيلَ]] and not [[بَنِينَ إِسْرَائِيلَ]]?", "options": ["The word is in rafʿ", "It is a different word", "The first word of an iḍāfah drops its final nūn", "It follows a ḥarf of jarr"], "a": 2, "why": "Duals and masculine plurals lose their nūn as the first word of an iḍāfah." }
+        {
+          "q": "What status does the second word of an iḍāfah take?",
+          "options": ["Rafʿ", "Naṣb", "The same as the first word", "Jarr"],
+          "a": 3,
+          "why": "The owner is always jarr, whatever the first word is doing."
+        },
+        {
+          "q": "Which is the correct way to write “the book of Allah”?",
+          "options": ["[[الْكِتَابُ اللَّهِ]]", "[[كِتَابُ اللَّهِ]]", "[[كِتَابٌ اللَّهِ]]", "[[كِتَابُ اللَّهُ]]"],
+          "a": 1,
+          "why": "The first word has no [[الـ]] and no tanwīn, and the second is jarr."
+        },
+        {
+          "q": "What does [[رَبِّ الْعَالَمِينَ]] mean?",
+          "options": ["the Lord and the worlds", "a lord in the worlds", "Lord of the worlds", "the worlds of the Lord"],
+          "a": 2,
+          "why": "The first word is what is possessed and the second is the owner."
+        },
+        {
+          "q": "In [[يَوْمِ الدِّينِ]], which word is the muḍāf (the first part)?",
+          "options": ["[[يَوْمِ]]", "[[الدِّينِ]]", "Both", "Neither"],
+          "a": 0,
+          "why": "[[يَوْمِ]] comes first and has neither [[الـ]] nor tanwīn."
+        },
+        {
+          "q": "Why is it [[بَنِي إِسْرَائِيلَ]] and not [[بَنِينَ إِسْرَائِيلَ]]?",
+          "options": ["The word is in rafʿ", "It is a different word", "The first word of an iḍāfah drops its final nūn", "It follows a ḥarf of jarr"],
+          "a": 2,
+          "why": "Duals and masculine plurals lose their nūn as the first word of an iḍāfah."
+        }
       ]
     },
     "p-sifah": {
       "blocks": [
         { "t": "p", "x": "In Arabic the adjective comes **after** the noun it describes. The noun is the **mawṣūf** [[مَوْصُوف]] and the adjective is the **ṣifah** [[صِفَة]]." },
         { "t": "p", "x": "The ṣifah copies all four properties of its noun: status, number, gender and definiteness." },
-        { "t": "examples", "items": [
-          { "ar": "صِرَاطٌ مُسْتَقِيمٌ", "tr": "ṣirāṭun mustaqīmun", "en": "a straight path" },
-          { "ar": "الصِّرَاطَ الْمُسْتَقِيمَ", "tr": "aṣ-ṣirāṭa l-mustaqīma", "en": "the straight path (1:6)" },
-          { "ar": "عَذَابٌ عَظِيمٌ", "tr": "ʿadhābun ʿaẓīmun", "en": "a great punishment" },
-          { "ar": "الْفَوْزُ الْعَظِيمُ", "tr": "al-fawzu l-ʿaẓīmu", "en": "the great success" },
-          { "ar": "جَنَّةٍ عَالِيَةٍ", "tr": "jannatin ʿāliyatin", "en": "a lofty garden (69:22)" },
-          { "ar": "قَوْلًا كَرِيمًا", "tr": "qawlan karīman", "en": "a noble word (17:23)" }
-        ] },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "صِرَاطٌ مُسْتَقِيمٌ", "tr": "ṣirāṭun mustaqīmun", "en": "a straight path" },
+            { "ar": "الصِّرَاطَ الْمُسْتَقِيمَ", "tr": "aṣ-ṣirāṭa l-mustaqīma", "en": "the straight path (1:6)" },
+            { "ar": "عَذَابٌ عَظِيمٌ", "tr": "ʿadhābun ʿaẓīmun", "en": "a great punishment" },
+            { "ar": "الْفَوْزُ الْعَظِيمُ", "tr": "al-fawzu l-ʿaẓīmu", "en": "the great success" },
+            { "ar": "جَنَّةٍ عَالِيَةٍ", "tr": "jannatin ʿāliyatin", "en": "a lofty garden (69:22)" },
+            { "ar": "قَوْلًا كَرِيمًا", "tr": "qawlan karīman", "en": "a noble word (17:23)" }
+          ]
+        },
         { "t": "p", "x": "Look at [[جَنَّةٍ عَالِيَةٍ]]. The noun is feminine, singular, indefinite and jarr, so the adjective is too." },
         { "t": "note", "x": "A non-human plural takes a feminine singular adjective: [[أَيَّامًا مَعْدُودَةً]], “a few numbered days” (2:80)." },
         { "t": "h", "x": "Phrase or sentence?" },
         { "t": "p", "x": "Definiteness is the test. [[الْكِتَابُ الْمُبِينُ]] matches in all four properties, so it is a phrase: “the clear book”. In [[الْكِتَابُ مُبِينٌ]] the second word is indefinite, so it is not a ṣifah. It is a full sentence: “The book is clear.” Level 4 begins there." }
       ],
       "quiz": [
-        { "q": "Where does an Arabic adjective stand?", "options": ["Before its noun", "After its noun", "Either side", "At the end of the sentence"], "a": 1, "why": "The ṣifah always follows its mawṣūf." },
-        { "q": "Which phrase correctly says “the straight path”?", "options": ["[[الصِّرَاطُ مُسْتَقِيمٌ]]", "[[صِرَاطُ الْمُسْتَقِيمِ]]", "[[الْمُسْتَقِيمُ الصِّرَاطُ]]", "[[الصِّرَاطُ الْمُسْتَقِيمُ]]"], "a": 3, "why": "Both words are definite, both are rafʿ, and the adjective comes second." },
-        { "q": "What does [[عَذَابٌ عَظِيمٌ]] mean?", "options": ["a great punishment", "the great punishment", "the punishment is great", "punishment of the great"], "a": 0, "why": "Both words are indefinite and match, so it is a noun with its adjective." },
-        { "q": "Which adjective completes [[جَنَّةٍ ...]] (“a lofty garden”)?", "options": ["[[عَالٍ]]", "[[الْعَالِيَةِ]]", "[[عَالِيَةٍ]]", "[[عَالِيَةٌ]]"], "a": 2, "why": "It must be feminine, singular, indefinite and jarr like [[جَنَّةٍ]]." },
-        { "q": "In how many properties does a ṣifah match its noun?", "options": ["One", "Two", "Three", "Four"], "a": 3, "why": "Status, number, gender and definiteness." }
+        {
+          "q": "Where does an Arabic adjective stand?",
+          "options": ["Before its noun", "After its noun", "Either side", "At the end of the sentence"],
+          "a": 1,
+          "why": "The ṣifah always follows its mawṣūf."
+        },
+        {
+          "q": "Which phrase correctly says “the straight path”?",
+          "options": ["[[الصِّرَاطُ مُسْتَقِيمٌ]]", "[[صِرَاطُ الْمُسْتَقِيمِ]]", "[[الْمُسْتَقِيمُ الصِّرَاطُ]]", "[[الصِّرَاطُ الْمُسْتَقِيمُ]]"],
+          "a": 3,
+          "why": "Both words are definite, both are rafʿ, and the adjective comes second."
+        },
+        {
+          "q": "What does [[عَذَابٌ عَظِيمٌ]] mean?",
+          "options": ["a great punishment", "the great punishment", "the punishment is great", "punishment of the great"],
+          "a": 0,
+          "why": "Both words are indefinite and match, so it is a noun with its adjective."
+        },
+        {
+          "q": "Which adjective completes [[جَنَّةٍ ...]] (“a lofty garden”)?",
+          "options": ["[[عَالٍ]]", "[[الْعَالِيَةِ]]", "[[عَالِيَةٍ]]", "[[عَالِيَةٌ]]"],
+          "a": 2,
+          "why": "It must be feminine, singular, indefinite and jarr like [[جَنَّةٍ]]."
+        },
+        {
+          "q": "In how many properties does a ṣifah match its noun?",
+          "options": ["One", "Two", "Three", "Four"],
+          "a": 3,
+          "why": "Status, number, gender and definiteness."
+        }
       ]
     },
     "p-pointing": {
       "blocks": [
         { "t": "p", "x": "Words like “this” and “that” are called **ism al-ishārah** [[اِسْمُ الْإِشَارَةِ]], the pointing ism. They are always definite." },
-        { "t": "table", "head": ["", "Near", "Far"], "rows": [
-          ["Masculine singular", "[[هَٰذَا]] this", "[[ذَٰلِكَ]] that"],
-          ["Feminine singular", "[[هَٰذِهِ]] this", "[[تِلْكَ]] that"],
-          ["Plural", "[[هَٰؤُلَاءِ]] these", "[[أُولَٰئِكَ]] those"]
-        ] },
+        {
+          "t": "table",
+          "head": ["", "Near", "Far"],
+          "rows": [
+            ["Masculine singular", "[[هَٰذَا]] this", "[[ذَٰلِكَ]] that"],
+            ["Feminine singular", "[[هَٰذِهِ]] this", "[[تِلْكَ]] that"],
+            ["Plural", "[[هَٰؤُلَاءِ]] these", "[[أُولَٰئِكَ]] those"]
+          ]
+        },
         { "t": "p", "x": "The small upright alif in these words is read as a long “ā”: hādhā, dhālika, ulāʾika." },
         { "t": "h", "x": "Phrase or sentence?" },
         { "t": "p", "x": "When the next word carries [[الـ]], the two form a phrase: “this book”, “that book”." },
-        { "t": "examples", "items": [
-          { "ar": "ذَٰلِكَ الْكِتَابُ", "tr": "dhālika l-kitābu", "en": "that Book (2:2)" },
-          { "ar": "هَٰذَا الْقُرْآنَ", "tr": "hādha l-qurʾāna", "en": "this Quran (17:9)" },
-          { "ar": "تِلْكَ الرُّسُلُ", "tr": "tilka r-rusulu", "en": "those messengers (2:253)" }
-        ] },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ذَٰلِكَ الْكِتَابُ", "tr": "dhālika l-kitābu", "en": "that Book (2:2)" },
+            { "ar": "هَٰذَا الْقُرْآنَ", "tr": "hādha l-qurʾāna", "en": "this Quran (17:9)" },
+            { "ar": "تِلْكَ الرُّسُلُ", "tr": "tilka r-rusulu", "en": "those messengers (2:253)" }
+          ]
+        },
         { "t": "p", "x": "When the next word has no [[الـ]], the pointing word is a subject and you have a sentence: “this **is**…”." },
-        { "t": "examples", "items": [
-          { "ar": "هَٰذَا صِرَاطٌ مُسْتَقِيمٌ", "tr": "hādhā ṣirāṭun mustaqīmun", "en": "This is a straight path (3:51)" },
-          { "ar": "أُولَٰئِكَ هُمُ الْمُفْلِحُونَ", "tr": "ulāʾika humu l-mufliḥūna", "en": "Those are the successful (2:5)" }
-        ] },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "هَٰذَا صِرَاطٌ مُسْتَقِيمٌ", "tr": "hādhā ṣirāṭun mustaqīmun", "en": "This is a straight path (3:51)" },
+            { "ar": "أُولَٰئِكَ هُمُ الْمُفْلِحُونَ", "tr": "ulāʾika humu l-mufliḥūna", "en": "Those are the successful (2:5)" }
+          ]
+        },
         { "t": "note", "x": "In [[تِلْكَ الرُّسُلُ]] a feminine singular pointer is used with a broken plural. Broken plurals often take feminine singular agreement, even when they refer to people." }
       ],
       "quiz": [
-        { "q": "What does [[هَٰذِهِ]] mean?", "options": ["this (masculine)", "this (feminine)", "that (feminine)", "these"], "a": 1, "why": "It is the near, feminine singular form." },
-        { "q": "What does [[أُولَٰئِكَ]] mean?", "options": ["these", "that", "this", "those"], "a": 3, "why": "It is the far plural form." },
-        { "q": "How should [[ذَٰلِكَ الْكِتَابُ]] be understood on its own?", "options": ["That is a book", "A book is that", "That book", "This book"], "a": 2, "why": "The second word carries [[الـ]], so the two form a phrase." },
-        { "q": "How should [[هَٰذَا صِرَاطٌ]] be understood?", "options": ["This is a path", "This path", "That path", "The path is this"], "a": 0, "why": "The second word has no [[الـ]], so it is a statement about “this”." },
-        { "q": "Which word means “that” for a feminine singular noun?", "options": ["[[ذَٰلِكَ]]", "[[هَٰذِهِ]]", "[[تِلْكَ]]", "[[هَٰؤُلَاءِ]]"], "a": 2, "why": "[[تِلْكَ]] is the far, feminine singular form." }
+        {
+          "q": "What does [[هَٰذِهِ]] mean?",
+          "options": ["this (masculine)", "this (feminine)", "that (feminine)", "these"],
+          "a": 1,
+          "why": "It is the near, feminine singular form."
+        },
+        {
+          "q": "What does [[أُولَٰئِكَ]] mean?",
+          "options": ["these", "that", "this", "those"],
+          "a": 3,
+          "why": "It is the far plural form."
+        },
+        {
+          "q": "How should [[ذَٰلِكَ الْكِتَابُ]] be understood on its own?",
+          "options": ["That is a book", "A book is that", "That book", "This book"],
+          "a": 2,
+          "why": "The second word carries [[الـ]], so the two form a phrase."
+        },
+        {
+          "q": "How should [[هَٰذَا صِرَاطٌ]] be understood?",
+          "options": ["This is a path", "This path", "That path", "The path is this"],
+          "a": 0,
+          "why": "The second word has no [[الـ]], so it is a statement about “this”."
+        },
+        {
+          "q": "Which word means “that” for a feminine singular noun?",
+          "options": ["[[ذَٰلِكَ]]", "[[هَٰذِهِ]]", "[[تِلْكَ]]", "[[هَٰؤُلَاءِ]]"],
+          "a": 2,
+          "why": "[[تِلْكَ]] is the far, feminine singular form."
+        }
       ]
     },
     "p-inna": {
       "blocks": [
         { "t": "p", "x": "You have met ḥarfs that cause jarr. A second family causes **naṣb**. The most common is [[إِنَّ]], and the group is known as [[إِنَّ]] and its sisters." },
-        { "t": "table", "head": ["Ḥarf", "Meaning", "What it adds"], "rows": [
-          ["[[إِنَّ]]", "indeed, certainly", "Emphasis at the start of a statement"],
-          ["[[أَنَّ]]", "that", "Joins a statement to what came before"],
-          ["[[كَأَنَّ]]", "as if", "Comparison"],
-          ["[[لَٰكِنَّ]]", "but, however", "Correction or contrast"],
-          ["[[لَيْتَ]]", "if only", "A wish"],
-          ["[[لَعَلَّ]]", "perhaps, so that", "Hope or expectation"]
-        ] },
+        {
+          "t": "table",
+          "head": ["Ḥarf", "Meaning", "What it adds"],
+          "rows": [
+            ["[[إِنَّ]]", "indeed, certainly", "Emphasis at the start of a statement"],
+            ["[[أَنَّ]]", "that", "Joins a statement to what came before"],
+            ["[[كَأَنَّ]]", "as if", "Comparison"],
+            ["[[لَٰكِنَّ]]", "but, however", "Correction or contrast"],
+            ["[[لَيْتَ]]", "if only", "A wish"],
+            ["[[لَعَلَّ]]", "perhaps, so that", "Hope or expectation"]
+          ]
+        },
         { "t": "p", "x": "The ism that comes after one of these is in naṣb." },
-        { "t": "examples", "items": [
-          { "ar": "إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ", "tr": "inna llāha ghafūrun raḥīmun", "en": "Indeed Allah is Forgiving, Merciful" },
-          { "ar": "وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ", "tr": "wa-lākinna akthara n-nāsi lā yaʿlamūna", "en": "but most people do not know" }
-        ] },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ", "tr": "inna llāha ghafūrun raḥīmun", "en": "Indeed Allah is Forgiving, Merciful" },
+            { "ar": "وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ", "tr": "wa-lākinna akthara n-nāsi lā yaʿlamūna", "en": "but most people do not know" }
+          ]
+        },
         { "t": "p", "x": "Notice [[اللَّهَ]] with fatḥah after [[إِنَّ]], while what is said about Him, [[غَفُورٌ]], stays in rafʿ." },
         { "t": "h", "x": "With attached pronouns" },
-        { "t": "examples", "items": [
-          { "ar": "إِنَّهُ", "en": "indeed he" },
-          { "ar": "إِنَّكَ", "en": "indeed you" },
-          { "ar": "إِنَّا", "en": "indeed we" },
-          { "ar": "لَعَلَّكُمْ", "en": "so that you may" },
-          { "ar": "كَأَنَّهُمْ", "en": "as if they" }
-        ] }
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّهُ", "en": "indeed he" },
+            { "ar": "إِنَّكَ", "en": "indeed you" },
+            { "ar": "إِنَّا", "en": "indeed we" },
+            { "ar": "لَعَلَّكُمْ", "en": "so that you may" },
+            { "ar": "كَأَنَّهُمْ", "en": "as if they" }
+          ]
+        }
       ],
       "quiz": [
-        { "q": "What status does the ism after [[إِنَّ]] take?", "options": ["Naṣb", "Rafʿ", "Jarr", "No particular status"], "a": 0, "why": "[[إِنَّ]] and its sisters are ḥarfs of naṣb." },
-        { "q": "Which of these is correct?", "options": ["[[إِنَّ اللَّهُ]]", "[[إِنَّ اللَّهِ]]", "[[إِنَّ اللَّهَ]]", "[[إِنَّ اللَّهٌ]]"], "a": 2, "why": "After [[إِنَّ]] the word takes fatḥah." },
-        { "q": "What does [[لَعَلَّكُمْ]] mean?", "options": ["as if you", "but you", "indeed you", "so that you may"], "a": 3, "why": "[[لَعَلَّ]] expresses hope, with [[ـكُمْ]] for “you”." },
-        { "q": "What does [[لَٰكِنَّ]] mean?", "options": ["if only", "but", "as if", "that"], "a": 1, "why": "It introduces a contrast or correction." },
-        { "q": "What does [[إِنَّهُ]] mean?", "options": ["indeed he", "indeed they", "indeed you", "indeed we"], "a": 0, "why": "[[إِنَّ]] joined to the pronoun [[ـهُ]]." }
+        {
+          "q": "What status does the ism after [[إِنَّ]] take?",
+          "options": ["Naṣb", "Rafʿ", "Jarr", "No particular status"],
+          "a": 0,
+          "why": "[[إِنَّ]] and its sisters are ḥarfs of naṣb."
+        },
+        {
+          "q": "Which of these is correct?",
+          "options": ["[[إِنَّ اللَّهُ]]", "[[إِنَّ اللَّهِ]]", "[[إِنَّ اللَّهَ]]", "[[إِنَّ اللَّهٌ]]"],
+          "a": 2,
+          "why": "After [[إِنَّ]] the word takes fatḥah."
+        },
+        {
+          "q": "What does [[لَعَلَّكُمْ]] mean?",
+          "options": ["as if you", "but you", "indeed you", "so that you may"],
+          "a": 3,
+          "why": "[[لَعَلَّ]] expresses hope, with [[ـكُمْ]] for “you”."
+        },
+        {
+          "q": "What does [[لَٰكِنَّ]] mean?",
+          "options": ["if only", "but", "as if", "that"],
+          "a": 1,
+          "why": "It introduces a contrast or correction."
+        },
+        {
+          "q": "What does [[إِنَّهُ]] mean?",
+          "options": ["indeed he", "indeed they", "indeed you", "indeed we"],
+          "a": 0,
+          "why": "[[إِنَّ]] joined to the pronoun [[ـهُ]]."
+        }
+      ]
+    },
+    "p-atf": {
+      "blocks": [
+        { "t": "p", "x": "A joining letter (**ḥarf ʿaṭf**) links two words or two sentences. The word after it is the **maʿṭūf**; the word it joins to is the **maʿṭūf ʿalayh**." },
+        { "t": "p", "x": "The rule that matters most: **the maʿṭūf copies the status of the word it is joined to.** If the first word is in naṣb, so is the second. This is how you find what a word is joined to in a long ayah." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "مِنَ الْجِنَّةِ وَالنَّاسِ", "tr": "mina l-jinnati wa-n-nās", "en": "From the jinn and mankind (114:6). [[النَّاسِ]] is jarr because [[الْجِنَّةِ]] is jarr." },
+            { "ar": "خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ", "en": "He created the heavens and the earth (6:1). Both are objects, so both are naṣb. [[السَّمَاوَاتِ]] shows naṣb with a kasrah because it is a feminine plural." }
+          ]
+        },
+        { "t": "h", "x": "The joining letters" },
+        {
+          "t": "table",
+          "head": ["Letter", "Meaning", "Use"],
+          "rows": [
+            ["[[وَ]]", "and", "Simply adds; says nothing about order"],
+            ["[[فَـ]]", "and then, and so", "The second follows the first straight away, or results from it"],
+            ["[[ثُمَّ]]", "then, later", "The second comes after a gap, or ranks higher"],
+            ["[[أَوْ]]", "or", "One of the two, or either"],
+            ["[[أَمْ]]", "or", "Inside a question: “is it this, or that?”"],
+            ["[[بَلْ]]", "rather, no", "Turns away from what came before to something truer"],
+            ["[[لَا]]", "not", "This, not that"],
+            ["[[لٰكِنْ]]", "but", "Corrects, after a negative"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَصَلِّ لِرَبِّكَ وَانْحَرْ", "en": "So pray to your Lord and sacrifice (108:2). [[فَـ]] links the command to the gift in the ayah before; [[وَ]] joins the two commands." },
+            { "ar": "اللَّهُ الَّذِي خَلَقَكُمْ ثُمَّ رَزَقَكُمْ ثُمَّ يُمِيتُكُمْ ثُمَّ يُحْيِيكُمْ", "en": "Allah is the One who created you, then provided for you, then will cause you to die, then will bring you to life (30:40). Each [[ثُمَّ]] marks a new stage." },
+            { "ar": "سَوَاءٌ عَلَيْهِمْ أَأَنْذَرْتَهُمْ أَمْ لَمْ تُنْذِرْهُمْ", "en": "It is the same to them whether you warn them or do not warn them (2:6). [[أَمْ]] pairs with the question hamzah." }
+          ]
+        },
+        { "t": "note", "x": "Verbs can be joined too. A present tense verb joined to a jussive verb is also jussive; one joined to a naṣb verb is also naṣb." },
+        { "t": "h", "x": "Finding the right partner" },
+        { "t": "p", "x": "In a long ayah, a maʿṭūf may be several words away from its partner. Look back for the nearest word of the **same type with the same status** that makes sense. In [[إِنَّ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ]] (33:35), every word is naṣb because the first is the ism of [[إِنَّ]]." }
+      ],
+      "practice": [
+        { "q": "Al-Fātiḥah 1:7 · What is [[وَلَا الضَّالِّينَ]] joined to?", "a": "To [[الْمَغْضُوبِ]]. [[الضَّالِّينَ]] is jarr like it, and [[لَا]] adds “nor”: not those who earned anger, nor those who went astray.", "surah": 1, "ayah": 7, "rich": true },
+        { "q": "Al-ʿAṣr 103:3 · How many things are joined by [[وَ]] after [[إِلَّا الَّذِينَ آمَنُوا]]?", "a": "Three more verbs: [[وَعَمِلُوا]], [[وَتَوَاصَوْا]] and [[وَتَوَاصَوْا]] again. All four describe the same people.", "surah": 103, "ayah": 3, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What status does a maʿṭūf take?",
+          "options": ["Always rafʿ", "Always jarr", "The same as the word it is joined to", "Naṣb, because it comes second"],
+          "a": 2,
+          "why": "The maʿṭūf copies the status of the maʿṭūf ʿalayh."
+        },
+        {
+          "q": "Which letter shows that the second action came after a gap?",
+          "options": ["[[ثُمَّ]]", "[[فَـ]]", "[[وَ]]", "[[أَوْ]]"],
+          "a": 0,
+          "why": "[[ثُمَّ]] means “then, later”; [[فَـ]] is immediate."
+        },
+        {
+          "q": "In [[خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ]], what status is [[الْأَرْضَ]]?",
+          "options": ["Rafʿ, as the subject", "Naṣb, joined to the object", "Jarr, after [[وَ]]", "It has no status"],
+          "a": 1,
+          "why": "It is joined to [[السَّمَاوَاتِ]], the object, so it is naṣb."
+        },
+        {
+          "q": "Which joining letter is used inside a question to offer two choices?",
+          "options": ["[[بَلْ]]", "[[لٰكِنْ]]", "[[ثُمَّ]]", "[[أَمْ]]"],
+          "a": 3,
+          "why": "[[أَمْ]] pairs with a question: “is it this, or that?”"
+        },
+        {
+          "q": "What does [[بَلْ]] do?",
+          "options": ["Adds a second item in order", "Turns away from what came before to something truer", "Asks a question", "Negates a verb"],
+          "a": 1,
+          "why": "[[بَلْ]] means “rather”."
+        }
+      ]
+    },
+    "p-chains": {
+      "blocks": [
+        { "t": "p", "x": "Real ayahs stack phrases inside each other. The pieces are the ones you know: iḍāfah, noun and adjective, pointing words and jarr. This lesson shows how they fit together." },
+        { "t": "h", "x": "Iḍāfah chains" },
+        { "t": "p", "x": "An iḍāfah can be three or more words long. Every word except the first is jarr, and every word except the last has no [[الـ]] and no tanwīn." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "مَالِكِ يَوْمِ الدِّينِ", "tr": "māliki yawmi d-dīn", "en": "Master of the Day of Judgement (1:4). [[يَوْمِ]] is muḍāf ilayh to [[مَالِكِ]] and muḍāf to [[الدِّينِ]] at the same time." },
+            { "ar": "فِي سَبِيلِ اللَّهِ", "en": "In the way of Allah. A jarr phrase whose majrūr begins an iḍāfah." }
+          ]
+        },
+        { "t": "h", "x": "An adjective after an iḍāfah" },
+        { "t": "p", "x": "An adjective cannot come between the two parts of an iḍāfah, so it waits until the end. **Its status tells you which word it describes.**" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ذُو الْعَرْشِ الْمَجِيدُ", "en": "Owner of the Throne, the Glorious (85:15). [[الْمَجِيدُ]] is rafʿ, so it describes [[ذُو]], not [[الْعَرْشِ]], which is jarr." },
+            { "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ", "en": "Both adjectives are jarr and definite, describing [[اللَّهِ]]." }
+          ]
+        },
+        { "t": "h", "x": "Pointing words with phrases" },
+        {
+          "t": "table",
+          "head": ["Pattern", "Example", "Result"],
+          "rows": [
+            ["Pointing word + noun with [[الـ]]", "[[ذَٰلِكَ الْكِتَابُ]]", "A phrase: “that book”"],
+            ["Pointing word + noun without [[الـ]]", "[[هَٰذَا كِتَابٌ]]", "A sentence: “this is a book”"],
+            ["Pointing word + iḍāfah", "[[هَٰذِهِ نَاقَةُ اللَّهِ]]", "A sentence: “this is the she-camel of Allah” (7:73)"],
+            ["Pointing word after an iḍāfah", "[[كِتَابُنَا هَٰذَا]]", "The pointing word follows: “this book of ours”"]
+          ]
+        },
+        { "t": "note", "x": "To take a long phrase apart, start from the first word and ask of each new word: is it jarr because of an iḍāfah or a ḥarf, or does it copy the status of a word before it?" }
+      ],
+      "practice": [
+        { "q": "Al-Fātiḥah 1:2 · In [[رَبِّ الْعَالَمِينَ]], why is [[رَبِّ]] jarr?", "a": "It describes [[اللَّهِ]], which is jarr after [[لِـ]]. [[رَبِّ]] is then muḍāf, and [[الْعَالَمِينَ]] is its muḍāf ilayh.", "surah": 1, "ayah": 2, "rich": true },
+        { "q": "Al-Baqarah 2:2 · Is [[ذَٰلِكَ الْكِتَابُ]] a sentence or a phrase?", "a": "A phrase, “that Book”, because the noun after the pointing word has [[الـ]]. The sentence continues with [[لَا رَيْبَ فِيهِ]].", "surah": 2, "ayah": 2, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "In [[مَالِكِ يَوْمِ الدِّينِ]], what is [[يَوْمِ]]?",
+          "options": ["Only muḍāf", "Only muḍāf ilayh", "Muḍāf ilayh and muḍāf at once", "An adjective"],
+          "a": 2,
+          "why": "The middle word of a chain belongs to both iḍāfahs."
+        },
+        {
+          "q": "Where does an adjective describing the first word of an iḍāfah go?",
+          "options": ["Between the two words", "After the whole iḍāfah", "Before the iḍāfah", "It cannot have one"],
+          "a": 1,
+          "why": "Nothing may split an iḍāfah, so the adjective comes at the end."
+        },
+        {
+          "q": "In [[ذُو الْعَرْشِ الْمَجِيدُ]], what does [[الْمَجِيدُ]] describe?",
+          "options": ["[[الْعَرْشِ]]", "Nothing", "A word in the next ayah", "[[ذُو]]"],
+          "a": 3,
+          "why": "It is rafʿ like [[ذُو]]; [[الْعَرْشِ]] is jarr."
+        },
+        {
+          "q": "Which of these is a full sentence?",
+          "options": ["[[ذَٰلِكَ الْكِتَابُ]]", "[[هَٰذَا كِتَابٌ]]", "[[الْكِتَابُ الْكَرِيمُ]]", "[[كِتَابُ اللَّهِ]]"],
+          "a": 1,
+          "why": "A pointing word followed by a noun without [[الـ]] makes a sentence."
+        },
+        {
+          "q": "Which words in an iḍāfah chain can carry [[الـ]]?",
+          "options": ["Only the last", "Only the first", "All of them", "None of them"],
+          "a": 0,
+          "why": "Every word but the last is muḍāf, and a muḍāf never takes [[الـ]]."
+        }
       ]
     }
   }

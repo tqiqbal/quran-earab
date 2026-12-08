@@ -44,13 +44,18 @@ export const loadDrills = () => getJSON('course/drills.json');
 const escapeHTML = text => String(text).replace(/[&<>"]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[char]);
 
 // Lesson text marks Arabic as [[...]] and emphasis as **...**.
+// Plain text with any Arabic runs isolated and set in the Arabic font (titles, summaries).
+const ARABIC_RUN = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+(?:\s+[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]+)*/g;
+export const label = text => escapeHTML(text).replace(ARABIC_RUN, run => `<bdi class="ar-inline" lang="ar" dir="rtl">${run}</bdi>`);
+
 export const rich = text => escapeHTML(text)
     .replace(/\[\[(.+?)\]\]/g, '<bdi class="ar" lang="ar" dir="rtl" translate="no">$1</bdi>')
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 
-// Compare Arabic answers by their letters, ignoring vowel marks and spacing.
+// Compare Arabic answers by their letters, ignoring vowel marks and spacing; alif maqṣūrah counts as yāʾ.
 export const spelling = text => text.normalize('NFKC').trim()
     .replace(/ٱ/g, 'ا')
+    .replace(/ى/g, 'ي')
     .replace(/[ـً-ْٰ]/gu, '')
     .replace(/\s+/g, ' ');
 
