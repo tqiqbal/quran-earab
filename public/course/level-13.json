@@ -1,0 +1,579 @@
+{
+  "lessons": {
+    "s5-mahmuz": {
+      "drills": ["hamza"],
+      "blocks": [
+        { "t": "h", "x": "5.1 Introduction" },
+        { "t": "p", "x": "A root hamzah behaves like any other letter, **except when it meets another hamzah or an alif**. Then the two merge into a long vowel." },
+        { "t": "h", "x": "5.2 Mazīd fīh" },
+        { "t": "p", "x": "Only a few families are affected, and only with **mahmūz al-fāʾ**:" },
+        {
+          "t": "table",
+          "head": ["Family", "What happens", "Example"],
+          "rows": [
+            ["III", "Hamzah + alif → [[آ]]", "[[آخَذَ يُؤَاخِذُ]]"],
+            ["IV", "Hamzah + hamzah → [[آ]] in the māḍī; [[ي]] in the maṣdar", "[[آمَنَ يُؤْمِنُ إِيمَانًا]]"],
+            ["VIII", "The hamzah and the [[ت]] merge into [[تّ]]", "[[اِتَّخَذَ يَتَّخِذُ]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لَا يُؤَاخِذُكُمُ اللَّهُ بِاللَّغْوِ فِي أَيْمَانِكُمْ", "tr": "yuʾākhidhukum", "en": "Allah does not take you to account for thoughtless words in your oaths. (2:225)" },
+            { "ar": "ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِن بَعْدِهِ", "tr": "ittakhadhtum", "en": "Then you took the calf after him. (2:51)" }
+          ]
+        },
+        { "t": "h", "x": "5.3 Mujarrad" },
+        {
+          "t": "table",
+          "head": ["Root hamzah", "Change", "Example"],
+          "rows": [
+            ["First letter", "Ism fāʿil: [[آ]]", "[[آكِل]]"],
+            ["First letter", "Ism tafḍīl: [[آ]]", "[[آخَر]] from [[أ خ ر]]"],
+            ["First letter", "Amr: the hamzah and the alif drop", "[[كُلْ]], [[خُذْ]]"],
+            ["Second letter", "Amr: the hamzah drops", "[[سَلْ]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كُلُوا وَاشْرَبُوا مِن رِّزْقِ اللَّهِ", "tr": "kulū", "en": "Eat and drink from the provision of Allah. (2:60)" },
+            { "ar": "سَلْ بَنِي إِسْرَائِيلَ", "tr": "sal", "en": "Ask the Children of Israel. (2:211)" }
+          ]
+        },
+        { "t": "h", "x": "5.4 Ṣarf kabīr" },
+        { "t": "p", "x": "In the full conjugation, the **[[أَنَا]] form of the muḍāriʿ** brings two hamzahs together: [[أَأْكُلُ]] becomes [[آكُلُ]] “I eat”." }
+      ],
+      "practice": [
+        { "q": "Which family is [[اتَّخَذْتُمُ]], and what happened to its root hamzah?", "a": "**Family VIII** from [[أ خ ذ]]; the hamzah merged with the [[ت]] into [[تّ]].", "surah": 2, "ayah": 51, "rich": true },
+        { "q": "Give the jidhr of [[سَلْ]] and say what dropped.", "a": "Jidhr [[س أ ل]]; the **second-letter hamzah** dropped in the amr.", "surah": 2, "ayah": 211, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "When does a root hamzah change?",
+          "options": ["When it meets another hamzah or an alif", "Always", "Only in the maṣdar", "Only in the majhūl"],
+          "a": 0,
+          "why": "Otherwise it acts normally."
+        },
+        {
+          "q": "What is the māḍī of Family IV from [[أ م ن]]?",
+          "options": ["آمَنَ", "أَأْمَنَ", "أَمَّنَ", "اِئْتَمَنَ"],
+          "a": 0,
+          "why": "Two hamzahs merge into آ."
+        },
+        {
+          "q": "What is the amr of [[أَكَلَ]]?",
+          "options": ["كُلْ", "اُؤْكُلْ", "أْكُلْ", "آكِلْ"],
+          "a": 0,
+          "why": "The hamzah and alif drop."
+        },
+        {
+          "q": "What happens in Family VIII from [[أ خ ذ]]?",
+          "options": ["The hamzah merges with ت into تّ", "The hamzah becomes و", "Nothing changes", "The ت drops"],
+          "a": 0,
+          "why": "[[اِتَّخَذَ]]."
+        },
+        {
+          "q": "What is the أَنَا form of the muḍāriʿ of [[أَكَلَ]]?",
+          "options": ["آكُلُ", "أَأْكُلُ", "أُكُلُ", "أَكُلُ"],
+          "a": 0,
+          "why": "Two hamzahs merge."
+        }
+      ]
+    },
+    "s6-mithal": {
+      "drills": ["initial"],
+      "blocks": [
+        { "t": "h", "x": "6.1 Wāwī and yāʾī" },
+        { "t": "p", "x": "A **mithāl** root has a weak **first** letter. **Wāwī** mithāl ([[و ع د]]) is common; **yāʾī** ([[ي س ر]]) is rare." },
+        { "t": "h", "x": "6.2 Mujarrad" },
+        {
+          "t": "table",
+          "head": ["Rule", "Example"],
+          "rows": [
+            ["Wāwī: the [[و]] **drops** in the muḍāriʿ and the amr", "[[وَعَدَ يَعِدُ]], amr [[عِدْ]]"],
+            ["Wāwī: a [[و]] with sukūn after a kasrah (the “ew” sound) becomes [[ي]]", "[[مِوْعَاد]] → [[مِيعَاد]]; also [[مِيزَان]], [[مِيثَاق]]"],
+            ["Wāwī: there are **always two maṣdars**", "[[وَعْد]] and [[عِدَة]]"],
+            ["Yāʾī behaves normally; only the muḍāriʿ majhūl changes", "[[يُوسَرُ]]: the [[ي]] becomes [[و]] after ḍammah"]
+          ]
+        },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[وَعَدَ يَعِدُ وَعْدًا وَعِدَةً فَهُوَ وَاعِدٌ]]"],
+            ["Majhūl", "[[وُعِدَ يُوعَدُ وَعْدًا وَعِدَةً فَهُوَ مَوْعُودٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ عِدْ وَالنَّهْيُ عَنْهُ لَا تَعِدْ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِيعَدٌ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَوْعِدٌ]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "الشَّيْطَانُ يَعِدُكُمُ الْفَقْرَ", "tr": "yaʿidukum", "en": "Satan threatens you with poverty. (2:268)" }
+          ]
+        },
+        { "t": "h", "x": "6.3 Mazīd fīh" },
+        { "t": "p", "x": "In the mazīd fīh families the weak letter stays, but bends to the vowel before it: a [[و]] or [[ي]] with sukūn becomes [[و]] after ḍammah and [[ي]] after kasrah." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَوْجَسَ يُوجِسُ إِيجَاسًا", "en": "IV, wāwī" },
+            { "ar": "أَيْقَنَ يُوقِنُ إِيقَانًا", "en": "IV, yāʾī" },
+            { "ar": "اِسْتَيْقَنَ يَسْتَيْقِنُ", "en": "X, yāʾī" }
+          ],
+          "compact": true
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَبِالْآخِرَةِ هُمْ يُوقِنُونَ", "tr": "yūqinūn", "en": "And of the Hereafter they are certain. (2:4)" }
+          ]
+        },
+        { "t": "h", "x": "6.4 Summary" },
+        { "t": "p", "x": "Wāwī mujarrad: the [[و]] drops in the muḍāriʿ and amr, turns to [[ي]] after a kasrah, and the fiʿl has two maṣdars. Yāʾī is regular. In mazīd fīh the weak letter follows the vowel before it." }
+      ],
+      "practice": [
+        { "q": "Give the jidhr of [[يَعِدُ]] and say what dropped.", "a": "Jidhr [[و ع د]]; the [[و]] **dropped** in the muḍāriʿ.", "surah": 2, "ayah": 268, "rich": true },
+        { "q": "Give the jidhr and family of [[يُوقِنُونَ]]. Why is there a [[و]]?", "a": "Jidhr [[ي ق ن]], **Family IV**; the [[ي]] became [[و]] after the ḍammah.", "surah": 2, "ayah": 4, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is a mithāl root?",
+          "options": ["One with a weak first letter", "One with a weak middle letter", "One with a weak last letter", "One with a hamzah"],
+          "a": 0,
+          "why": "Fāʾ al-kalimah is و or ي."
+        },
+        {
+          "q": "What is the muḍāriʿ of [[وَعَدَ]]?",
+          "options": ["يَعِدُ", "يَوْعِدُ", "يُوعِدُ", "يَعُودُ"],
+          "a": 0,
+          "why": "The و drops."
+        },
+        {
+          "q": "Why is it [[مِيزَان]] and not مِوْزَان?",
+          "options": ["و with sukūn after kasrah becomes ي", "It is yāʾī", "It is a muḍāʿaf", "Family IV"],
+          "a": 0,
+          "why": "The “ew” sound."
+        },
+        {
+          "q": "How many maṣdars does a wāwī mithāl mujarrad have?",
+          "options": ["Two", "One", "Three", "None"],
+          "a": 0,
+          "why": "As [[وَعْد]] and [[عِدَة]]."
+        },
+        {
+          "q": "What is the amr of [[وَعَدَ]]?",
+          "options": ["عِدْ", "اِوْعِدْ", "أَوْعِدْ", "وَعِّدْ"],
+          "a": 0,
+          "why": "One letter dropped."
+        }
+      ]
+    },
+    "s7-mudaaf": {
+      "drills": ["doubled"],
+      "blocks": [
+        { "t": "h", "x": "7.1 Fusion" },
+        { "t": "p", "x": "In a **muḍāʿaf** root the ʿayn and lām al-kalimah are the same letter. When nothing separates them, they **fuse** into one letter with a shaddah: [[مَدَدَ]] → [[مَدَّ]]." },
+        { "t": "p", "x": "Fusion happens in **all families except II and V**, where the shaddah already on the ʿayn keeps the two letters apart: [[ظَلَّلَ]]." },
+        { "t": "h", "x": "7.2 Mazīd fīh" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "حَاجَّ يُحَاجُّ", "en": "III" },
+            { "ar": "أَضَلَّ يُضِلُّ", "en": "IV" },
+            { "ar": "اِنْشَقَّ يَنْشَقُّ", "en": "VII" },
+            { "ar": "اِضْطَرَّ يَضْطَرُّ", "en": "VIII" },
+            { "ar": "اِسْتَحَقَّ يَسْتَحِقُّ", "en": "X" }
+          ],
+          "compact": true
+        },
+        { "t": "h", "x": "7.3 Mujarrad" },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[مَدَّ يَمُدُّ مَدًّا فَهُوَ مَادٌّ]]"],
+            ["Majhūl", "[[مُدَّ يُمَدُّ مَدًّا فَهُوَ مَمْدُودٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ مُدَّ وَالنَّهْيُ عَنْهُ لَا تَمُدَّ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِمَدٌّ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَمَدٌّ]]"]
+          ]
+        },
+        { "t": "p", "x": "When a pronoun ending that begins with a consonant is added, the fusion **splits**: [[مَدَدْنَا]] “We spread”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَالْأَرْضَ مَدَدْنَاهَا", "tr": "madadnāhā", "en": "And the earth, We spread it out. (15:19)" }
+          ]
+        },
+        { "t": "h", "x": "7.4 Naṣb and jazm" },
+        { "t": "p", "x": "The **light** (manṣūb) form follows the normal rules: [[لَنْ يَمُدَّ]]. The **lightest** (majzūm) form has **three versions**: fused with fatḥah, fused with kasrah, or split." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَمَن يَرْتَدِدْ مِنكُمْ عَن دِينِهِ", "tr": "yartadid: split", "en": "And whoever of you turns back from his religion. (2:217)" },
+            { "ar": "مَن يَرْتَدَّ مِنكُمْ عَن دِينِهِ", "tr": "yartadda: fused", "en": "Whoever of you turns back from his religion. (5:54)" }
+          ]
+        },
+        { "t": "h", "x": "7.5 Summary" },
+        { "t": "p", "x": "The shaddah stays unbroken in the **ism fāʿil**, **ẓarf** and **āla**: [[الضَّالِّينَ]]. In some families the ism fāʿil and the ism mafʿūl or ẓarf **look the same**, because the vowel that tells them apart sits under the shaddah: [[مُضْطَرّ]]." }
+      ],
+      "practice": [
+        { "q": "Which of the three lightest versions is [[يَرْتَدِدْ]]?", "a": "The **split** version: the two [[د]] are written apart with sukūn on the last.", "surah": 2, "ayah": 217, "rich": true },
+        { "q": "Give the jidhr and ṣīghah of [[الضَّالِّينَ]].", "a": "Jidhr [[ض ل ل]], **ism fāʿil** (plural), with the shaddah unbroken.", "surah": 1, "ayah": 7, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is a muḍāʿaf root?",
+          "options": ["Its ʿayn and lām are the same", "It has a hamzah", "It has a weak letter", "It has four letters"],
+          "a": 0,
+          "why": "As [[م د د]]."
+        },
+        {
+          "q": "In which families does fusion not happen?",
+          "options": ["II and V", "III and VI", "IV and X", "VII and VIII"],
+          "a": 0,
+          "why": "The shaddah on the ʿayn keeps them apart."
+        },
+        {
+          "q": "Why is it [[مَدَدْنَا]] and not مَدَّنَا?",
+          "options": ["A consonant pronoun ending splits the fusion", "It is majhūl", "It is Family II", "It is majzūm"],
+          "a": 0,
+          "why": "The last root letter takes sukūn."
+        },
+        {
+          "q": "How many versions does the lightest form have?",
+          "options": ["Three", "One", "Two", "Four"],
+          "a": 0,
+          "why": "Fused with fatḥah, fused with kasrah, or split."
+        },
+        {
+          "q": "Why can مُضْطَرّ be ism fāʿil or ism mafʿūl?",
+          "options": ["The distinguishing vowel is hidden under the shaddah", "It is Family IX", "It is mujarrad", "It has a hamzah"],
+          "a": 0,
+          "why": "مُضْطَرِر and مُضْطَرَر both fuse."
+        }
+      ]
+    },
+    "s8-ajwaf": {
+      "drills": ["hollow"],
+      "blocks": [
+        { "t": "h", "x": "8.1 Wāwī and yāʾī" },
+        { "t": "p", "x": "An **ajwaf** (“hollow”) root has a weak **middle** letter: wāwī ([[ق و ل]]) or yāʾī ([[ب ي ع]])." },
+        { "t": "h", "x": "8.2 Mazīd fīh" },
+        { "t": "p", "x": "Only families **IV, VII, VIII and X** change. In the others the [[و]] or [[ي]] acts as a normal consonant: [[قَوَّمَ]] (II), [[جَاوَزَ]] (III), [[تَعَاوَنَ]] (VI)." },
+        {
+          "t": "table",
+          "head": ["Family", "Māḍī", "Muḍāriʿ", "Maṣdar", "Ism fāʿil"],
+          "rows": [
+            ["IV", "[[أَقَامَ]]", "[[يُقِيمُ]]", "[[إِقَامَة]]", "[[مُقِيم]]"],
+            ["VII", "[[اِنْقَادَ]]", "[[يَنْقَادُ]]", "[[اِنْقِيَاد]]", "[[مُنْقَاد]]"],
+            ["VIII", "[[اِخْتَارَ]]", "[[يَخْتَارُ]]", "[[اِخْتِيَار]]", "[[مُخْتَار]]"],
+            ["X", "[[اِسْتَقَامَ]]", "[[يَسْتَقِيمُ]]", "[[اِسْتِقَامَة]]", "[[مُسْتَقِيم]]"]
+          ]
+        },
+        { "t": "note", "x": "In IV and X the weak letter becomes an alif in the māḍī and a long ī in the muḍāriʿ; the maṣdar loses it and takes [[ة]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ", "tr": "yuqīmūn", "en": "Who believe in the unseen and establish prayer. (2:3)" },
+            { "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ", "tr": "al-mustaqīm", "en": "Guide us to the straight path. (1:6)" }
+          ]
+        },
+        { "t": "h", "x": "8.3 Mujarrad" },
+        {
+          "t": "table",
+          "head": ["Fiʿl", "Weak letter", "Muḍāriʿ vowel", "Amr", "I did …"],
+          "rows": [
+            ["[[قَالَ يَقُولُ]]", "[[و]]", "ḍammah: ū", "[[قُلْ]]", "[[قُلْتُ]]"],
+            ["[[بَاعَ يَبِيعُ]]", "[[ي]]", "kasrah: ī", "[[بِعْ]]", "[[بِعْتُ]]"],
+            ["[[خَافَ يَخَافُ]]", "[[و]]", "fatḥah: ā", "[[خَفْ]]", "[[خِفْتُ]]"]
+          ]
+        },
+        { "t": "p", "x": "The long vowel **shortens** when the last letter has sukūn: in the amr and before consonant pronoun endings." },
+        { "t": "h", "x": "8.4 Other mujarrad words" },
+        { "t": "p", "x": "The ism fāʿil puts a **hamzah** in place of the weak letter: [[قَائِل]], [[بَائِع]], [[خَائِف]]. The ism mafʿūl is shortened: [[مَقُول]], [[مَبِيع]]." },
+        { "t": "h", "x": "8.5 Summary" },
+        { "t": "p", "x": "Watch for forms that look alike. The plural feminine **māḍī** and **amr** can be identical: [[قُلْنَ]] “they (f.) said” and “say! (f. pl.)”." }
+      ],
+      "practice": [
+        { "q": "Give the family, ṣīghah and jidhr of [[الْمُسْتَقِيمَ]].", "a": "**Family X**, **ism fāʿil**, jidhr [[ق و م]].", "surah": 1, "ayah": 6, "rich": true },
+        { "q": "Which family is [[يُقِيمُونَ]], and what happened to the weak letter?", "a": "**Family IV**; the [[و]] of [[ق و م]] became a long **ī**.", "surah": 2, "ayah": 3, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "Where is the weak letter in an ajwaf root?",
+          "options": ["The middle", "The start", "The end", "Two places"],
+          "a": 0,
+          "why": "ʿAyn al-kalimah."
+        },
+        {
+          "q": "Which mazīd fīh families change with an ajwaf root?",
+          "options": ["IV, VII, VIII and X", "II, III, V and VI", "All nine", "Only IV"],
+          "a": 0,
+          "why": "In the others it acts as a consonant."
+        },
+        {
+          "q": "What is the amr of [[قَالَ]]?",
+          "options": ["قُلْ", "قُولْ", "قَلْ", "قِلْ"],
+          "a": 0,
+          "why": "The long vowel shortens."
+        },
+        {
+          "q": "What is the ism fāʿil of [[بَاعَ]]?",
+          "options": ["بَائِع", "بَايِع", "مَبِيع", "بَيَّاع"],
+          "a": 0,
+          "why": "A hamzah replaces the weak letter."
+        },
+        {
+          "q": "What is the maṣdar of [[أَقَامَ]]?",
+          "options": ["إِقَامَة", "إِقْوَام", "قِيَام", "تَقْوِيم"],
+          "a": 0,
+          "why": "The weak letter drops and ة is added."
+        }
+      ]
+    },
+    "s9-naqis": {
+      "drills": ["final"],
+      "blocks": [
+        { "t": "h", "x": "9.1 Introduction" },
+        { "t": "p", "x": "A **nāqiṣ** root has a weak **last** letter. It affects **every** ṣīghah, but in **consistent** ways. In the mazīd fīh families, wāwī and yāʾī roots behave the same." },
+        {
+          "t": "table",
+          "head": ["General rule (mazīd fīh)", "Example"],
+          "rows": [
+            ["The māḍī ends in [[ى]]", "[[أَلْقَى]], [[اِشْتَرَى]]"],
+            ["The muḍāriʿ ends in [[ي]], except in the fatḥah families V and VI, where it ends in [[ى]]", "[[يُلْقِي]]; [[يَتَزَكَّى]]"],
+            ["The ism fāʿil ends in [[ـٍ]]", "[[مُلْقٍ]]"],
+            ["The ism mafʿūl ends in [[ـًى]]", "[[مُلْقًى]]"]
+          ]
+        },
+        { "t": "h", "x": "9.2 Mazīd fīh" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ", "tr": "ishtaraw", "en": "Those are the ones who bought error in exchange for guidance. (2:16)" },
+            { "ar": "قَدْ أَفْلَحَ مَن تَزَكَّىٰ", "tr": "tazakkā", "en": "He has succeeded who purifies himself. (87:14)" }
+          ]
+        },
+        { "t": "h", "x": "9.3 Mujarrad" },
+        {
+          "t": "table",
+          "head": ["Fiʿl", "Clan", "Amr", "Ism fāʿil", "Ism mafʿūl"],
+          "rows": [
+            ["[[دَعَا يَدْعُو]]", "نَصَرَ, wāwī", "[[اُدْعُ]]", "[[دَاعٍ]]", "[[مَدْعُوّ]]"],
+            ["[[رَمَى يَرْمِي]]", "ضَرَبَ, yāʾī", "[[اِرْمِ]]", "[[رَامٍ]]", "[[مَرْمِيّ]]"],
+            ["[[رَضِيَ يَرْضَى]]", "سَمِعَ", "[[اِرْضَ]]", "[[رَاضٍ]]", "[[مَرْضِيّ]]"]
+          ]
+        },
+        { "t": "p", "x": "In the amr and the lightest muḍāriʿ the last letter **drops**, leaving the vowel before it." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ", "tr": "udʿu", "en": "Call to the way of your Lord with wisdom. (16:125)" },
+            { "ar": "وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ اللَّهَ رَمَىٰ", "tr": "ramayta … ramā", "en": "And you did not throw when you threw, but it was Allah who threw. (8:17)" }
+          ]
+        },
+        { "t": "h", "x": "9.4 Summary" },
+        { "t": "p", "x": "The weak last letter appears as [[ى]], [[ي]], [[و]] or drops. The patterns stay consistent across ṣiyagh, so learn the endings by family." }
+      ],
+      "practice": [
+        { "q": "Give the jidhr of [[ادْعُ]] and say what dropped.", "a": "Jidhr [[د ع و]]; the last [[و]] **dropped** in the amr.", "surah": 16, "ayah": 125, "rich": true },
+        { "q": "Which family is [[اشْتَرَوُا]], and what is its jidhr?", "a": "**Family VIII**; jidhr [[ش ر ي]].", "surah": 2, "ayah": 16, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "Where is the weak letter in a nāqiṣ root?",
+          "options": ["The end", "The start", "The middle", "Two places"],
+          "a": 0,
+          "why": "Lām al-kalimah."
+        },
+        {
+          "q": "How does a mazīd fīh māḍī end with a nāqiṣ root?",
+          "options": ["In ى", "In و", "In ي with sukūn", "In ة"],
+          "a": 0,
+          "why": "As [[أَلْقَى]]."
+        },
+        {
+          "q": "How does the ism fāʿil end?",
+          "options": ["In ـٍ", "In ـًى", "In ـُو", "In ـِيّ"],
+          "a": 0,
+          "why": "As [[مُلْقٍ]], [[دَاعٍ]]."
+        },
+        {
+          "q": "What is the amr of [[رَمَى]]?",
+          "options": ["اِرْمِ", "اِرْمِي", "اُرْمُ", "رَمِّ"],
+          "a": 0,
+          "why": "The last letter drops."
+        },
+        {
+          "q": "In which families does the muḍāriʿ end in ى?",
+          "options": ["V and VI", "II and IV", "VII and VIII", "All of them"],
+          "a": 0,
+          "why": "The fatḥah families."
+        }
+      ]
+    },
+    "s10-lafif": {
+      "drills": ["double"],
+      "blocks": [
+        { "t": "h", "x": "10.1 Two weak letters" },
+        { "t": "p", "x": "A **lafīf** root has **two** weak letters. Combine the rules you already know." },
+        { "t": "h", "x": "10.2 Lafīf mafrūq" },
+        { "t": "p", "x": "**Mafrūq**, “separated”: the **first and last** letters are weak, as in [[و ق ي]]. Apply the **mithāl** and the **nāqiṣ** rules together. In the amr both weak letters drop, leaving **one letter**: [[قِ]], [[عِ]]." },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[وَقَى يَقِي وِقَايَةً فَهُوَ وَاقٍ]]"],
+            ["Majhūl", "[[وُقِيَ يُوقَى وِقَايَةً فَهُوَ مَوْقِيٌّ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ قِ وَالنَّهْيُ عَنْهُ لَا تَقِ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِيقًى]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَوْقًى]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ", "tr": "qinā", "en": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire. (2:201)" }
+          ]
+        },
+        { "t": "h", "x": "10.3 Lafīf maqrūn" },
+        { "t": "p", "x": "**Maqrūn**, “joined”: the **second and third** letters are weak, as in [[ط و ي]]. It behaves like **nāqiṣ**; the middle letter stays a consonant." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "يَوْمَ نَطْوِي السَّمَاءَ كَطَيِّ السِّجِلِّ لِلْكُتُبِ", "tr": "naṭwī", "en": "The Day We fold the heaven like the folding of a scroll for records. (21:104)" }
+          ]
+        },
+        { "t": "p", "x": "When both weak letters are [[ي]], the root can be treated as **nāqiṣ** or as **muḍāʿaf**: [[حَيِيَ]] or [[حَيَّ]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَيَحْيَىٰ مَنْ حَيَّ عَن بَيِّنَةٍ", "tr": "ḥayya", "en": "And those who lived would live by clear evidence. (8:42)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Give the jidhr of [[قِ]] in [[وَقِنَا]], and which kind of lafīf it is.", "a": "Jidhr [[و ق ي]], **lafīf mafrūq**: both weak letters dropped in the amr.", "surah": 2, "ayah": 201, "rich": true },
+        { "q": "How is the root [[ح ي ي]] treated in [[حَيَّ]]?", "a": "As **muḍāʿaf**: the two [[ي]] fuse with a shaddah.", "surah": 8, "ayah": 42, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is lafīf mafrūq?",
+          "options": ["First and last letters weak", "Second and third letters weak", "All three weak", "One weak letter and a hamzah"],
+          "a": 0,
+          "why": "As [[و ق ي]]."
+        },
+        {
+          "q": "What is the amr of [[وَقَى]]?",
+          "options": ["قِ", "اِوْقِ", "قِي", "وَقِّ"],
+          "a": 0,
+          "why": "One letter."
+        },
+        {
+          "q": "Lafīf maqrūn behaves like …",
+          "options": ["nāqiṣ", "mithāl", "ajwaf", "mahmūz"],
+          "a": 0,
+          "why": "The middle letter stays a consonant."
+        },
+        {
+          "q": "What is the muḍāriʿ of [[طَوَى]]?",
+          "options": ["يَطْوِي", "يَطُوِي", "يَطِي", "يُطَوِّي"],
+          "a": 0,
+          "why": "Like nāqiṣ."
+        },
+        {
+          "q": "A root with ي ي can be treated as …",
+          "options": ["nāqiṣ or muḍāʿaf", "mithāl or ajwaf", "mahmūz", "rubāʿī"],
+          "a": 0,
+          "why": "[[حَيِيَ]] or [[حَيَّ]]."
+        }
+      ]
+    },
+    "s11-rubai": {
+      "drills": ["four"],
+      "blocks": [
+        { "t": "h", "x": "11.1 Four root letters" },
+        { "t": "p", "x": "A **rubāʿī** root has four letters. The placeholder becomes [[فعلل]], with two lāms." },
+        { "t": "h", "x": "11.2 Rubāʿī mujarrad (R1)" },
+        { "t": "p", "x": "Like Family II, it is a **ḍammah family**. Many rubāʿī roots repeat two letters: [[ز ل ز ل]], [[و س و س]]." },
+        {
+          "t": "table",
+          "head": ["Ṣīghah", "Pattern", "Example"],
+          "rows": [
+            ["Māḍī", "[[فَعْلَلَ]]", "[[زَلْزَلَ]]"],
+            ["Muḍāriʿ", "[[يُفَعْلِلُ]]", "[[يُزَلْزِلُ]]"],
+            ["Maṣdar", "[[فِعْلَال]], [[فَعْلَلَة]]", "[[زِلْزَال]], [[زَلْزَلَة]]"],
+            ["Ism fāʿil", "[[مُفَعْلِل]]", "[[مُزَلْزِل]]"],
+            ["Ism mafʿūl", "[[مُفَعْلَل]]", "[[مُزَلْزَل]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا", "tr": "zulzilat … zilzālahā", "en": "When the earth is shaken with its final quake. (99:1)" },
+            { "ar": "فَوَسْوَسَ إِلَيْهِ الشَّيْطَانُ", "tr": "waswasa", "en": "Then Satan whispered to him. (20:120)" }
+          ]
+        },
+        { "t": "h", "x": "11.3 Rubāʿī mazīd fīh (R2)" },
+        { "t": "p", "x": "It begins with hamzat al-waṣl and ends with a **shaddah** on the last root letter: [[اِفْعَلَلَّ]]. Its **amr and nahy work like muḍāʿaf**." },
+        {
+          "t": "table",
+          "head": ["Ṣīghah", "Pattern", "Example"],
+          "rows": [
+            ["Māḍī", "[[اِفْعَلَلَّ]]", "[[اِطْمَأَنَّ]]"],
+            ["Muḍāriʿ", "[[يَفْعَلِلُّ]]", "[[يَطْمَئِنُّ]]"],
+            ["Maṣdar", "[[اِفْعِلَّال]]", "[[اِطْمِئْنَان]]"],
+            ["Ism fāʿil", "[[مُفْعَلِلّ]]", "[[مُطْمَئِنّ]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ", "tr": "taṭmaʾinnu", "en": "Truly, in the remembrance of Allah hearts find rest. (13:28)" },
+            { "ar": "تَقْشَعِرُّ مِنْهُ جُلُودُ الَّذِينَ يَخْشَوْنَ رَبَّهُمْ", "tr": "taqshaʿirru", "en": "The skins of those who fear their Lord shiver from it. (39:23)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Give the ṣīghah of [[زُلْزِلَتِ]] and of [[زِلْزَالَهَا]].", "a": "[[زُلْزِلَتِ]], **fiʿl māḍī majhūl** of R1; [[زِلْزَالَ]], its **maṣdar** on [[فِعْلَال]].", "surah": 99, "ayah": 1, "rich": true },
+        { "q": "Which ṣīghah and family is [[الْمُطْمَئِنَّةُ]]?", "a": "**Ism fāʿil** (feminine) of **rubāʿī mazīd fīh**, from [[ط م أ ن]].", "surah": 89, "ayah": 27, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "How many letters does a rubāʿī root have?",
+          "options": ["Four", "Three", "Five", "Two"],
+          "a": 0,
+          "why": "Placeholder فعلل."
+        },
+        {
+          "q": "Which prefix vowel does the R1 muḍāriʿ take?",
+          "options": ["Ḍammah", "Fatḥah", "Kasrah", "Sukūn"],
+          "a": 0,
+          "why": "[[يُزَلْزِلُ]]."
+        },
+        {
+          "q": "What is the maṣdar of [[زَلْزَلَ]] on فِعْلَال?",
+          "options": ["زِلْزَال", "تَزَلْزُل", "مُزَلْزَل", "زُلْزِلَ"],
+          "a": 0,
+          "why": "Also [[زَلْزَلَة]]."
+        },
+        {
+          "q": "What is the muḍāriʿ of [[اِطْمَأَنَّ]]?",
+          "options": ["يَطْمَئِنُّ", "يُطَمْئِنُ", "يَتَطَمْأَنُ", "يَطْمَأَنُّ"],
+          "a": 0,
+          "why": "Pattern [[يَفْعَلِلُّ]]."
+        },
+        {
+          "q": "The R2 amr and nahy work like …",
+          "options": ["muḍāʿaf", "nāqiṣ", "mithāl", "Family IV"],
+          "a": 0,
+          "why": "Because of the final shaddah."
+        }
+      ]
+    }
+  }
+}

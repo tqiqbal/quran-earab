@@ -1,168 +1,372 @@
 {
   "lessons": {
-    "w-three-kinds": {
+    "n1-words": {
       "blocks": [
-        { "t": "p", "x": "English grammar sorts words into eight or more parts of speech. Arabic grammar uses only three. Every word in the Quran is one of them." },
-        { "t": "table", "head": ["Kind", "Arabic", "What it is", "Examples"], "rows": [
-          ["Ism", "[[اِسْم]]", "Names a person, place, thing, idea or quality. Nouns, adjectives and pronouns are all isms.", "[[كِتَابٌ]] a book, [[كَبِيرٌ]] big, [[هُوَ]] he"],
-          ["Fiʿl", "[[فِعْل]]", "An action tied to a time: past, present or future.", "[[خَلَقَ]] he created, [[يَعْلَمُ]] he knows"],
-          ["Ḥarf", "[[حَرْف]]", "A small word that only has meaning alongside another word.", "[[فِي]] in, [[مِنْ]] from, [[وَ]] and"]
-        ] },
-        { "t": "h", "x": "How to tell them apart" },
-        { "t": "p", "x": "Only an ism can carry [[الـ]] or tanwīn, and only an ism can follow a ḥarf such as [[فِي]] or [[مِنْ]]. A fiʿl never takes [[الـ]] or tanwīn. Ḥarfs are few, short and never change, so you will soon know them by sight." },
-        { "t": "examples", "items": [
-          { "ar": "جَاءَ الْحَقُّ", "tr": "jāʾa l-ḥaqqu", "en": "“The truth has come” (17:81). A fiʿl, then an ism." },
-          { "ar": "فِي الْأَرْضِ", "tr": "fi l-arḍi", "en": "“In the earth”. A ḥarf, then an ism." }
-        ] },
-        { "t": "note", "x": "Most of grammar is about the ism, because its ending changes with its role. The next five lessons cover the four properties every ism has: status, number, gender and definiteness." }
+        { "t": "p", "x": "Every Arabic word belongs to one of three types: **ism** [[اِسْم]], **fiʿl** [[فِعْل]] or **ḥarf** [[حَرْف]]. Before any rule of Nahw, you must be able to sort a word into one of these three." },
+        {
+          "t": "table",
+          "head": ["Type", "What it is", "Examples"],
+          "rows": [
+            ["Ism [[اِسْم]]", "A person, place, thing or idea, and also adjectives, adverbs, pronouns and more", "[[كِتَاب]], [[رَحِيم]], [[هُوَ]]"],
+            ["Fiʿl [[فِعْل]]", "A word that carries a tense: past, present or future", "[[خَلَقَ]], [[يَعْلَمُ]], [[اِقْرَأْ]]"],
+            ["Ḥarf [[حَرْف]]", "A word that makes no sense unless an ism or a fiʿl comes after it", "[[فِي]], [[مِنْ]], [[لَمْ]]"]
+          ]
+        },
+        { "t": "h", "x": "The “I” test for a fiʿl" },
+        { "t": "p", "x": "Translate the word and put “I” in front of it. If “I ___” makes sense, as in “I created” or “I know”, the word is a fiʿl. If it does not, as in “I book” or “I merciful”, it is an ism. An ism is a much wider group than the English noun: “merciful”, “quickly” and “he” are all isms." },
+        { "t": "h", "x": "The ḥarf needs a partner" },
+        { "t": "p", "x": "Say “from” or “did not” on its own and the listener waits for more. That incompleteness is what makes a word a ḥarf. Once an ism or fiʿl follows, the meaning is complete: [[مِنَ السَّمَاءِ]] “from the sky”." },
+        { "t": "h", "x": "From letters to sentences" },
+        { "t": "p", "x": "Nahw builds upward in four steps: letters [[حُرُوف]] make **words** [[كَلِمَات]]; words join into **fragments**, which are more than a word but not a complete thought; fragments join into **sentences** [[جُمَل]], which give a complete thought. The chapters that follow climb these steps in order." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "بِسْمِ اللَّهِ", "en": "in the name of Allah (a fragment: not yet a complete thought)" },
+            { "ar": "الْحَمْدُ لِلَّهِ", "en": "all praise is for Allah (a sentence: a complete thought)" }
+          ]
+        }
       ],
       "quiz": [
-        { "q": "What kind of word is [[كِتَابٌ]] (a book)?", "options": ["Ism", "Fiʿl", "Ḥarf", "None of these"], "a": 0, "why": "It names a thing, and its tanwīn is a sign that only an ism can carry." },
-        { "q": "What kind of word is [[فِي]] (in)?", "options": ["Ism", "Fiʿl", "Ḥarf", "It depends"], "a": 2, "why": "“In” means nothing until another word follows it." },
-        { "q": "What kind of word is [[خَلَقَ]] (he created)?", "options": ["Ism", "Fiʿl", "Ḥarf", "Adjective"], "a": 1, "why": "It is an action set in the past." },
-        { "q": "Which of these shows that a word is an ism?", "options": ["It is short", "It comes first in the sentence", "It has three letters", "It carries tanwīn"], "a": 3, "why": "Tanwīn and [[الـ]] appear only on isms." },
-        { "q": "[[كَبِيرٌ]] means “big”. In Arabic grammar it is…", "options": ["a fiʿl", "an ism", "a ḥarf", "a fourth kind of word"], "a": 1, "why": "Adjectives name a quality, so they are isms and behave like nouns." }
+        {
+          "q": "Which type of word carries a tense?",
+          "options": ["Ism", "Fiʿl", "Ḥarf", "All three"],
+          "a": 1,
+          "why": "A fiʿl is the only word with a tense."
+        },
+        {
+          "q": "“Merciful” [[رَحِيم]] is which type?",
+          "options": ["Fiʿl", "Ḥarf", "Ism", "It depends on the sentence"],
+          "a": 2,
+          "why": "“I merciful” makes no sense, and adjectives are isms."
+        },
+        {
+          "q": "Why is [[فِي]] a ḥarf?",
+          "options": ["It has a tense", "It names a place", "It makes no sense until a word follows it", "It is short"],
+          "a": 2,
+          "why": "“In …” waits for an ism after it."
+        },
+        {
+          "q": "What is a fragment?",
+          "options": ["A single letter", "More than a word but less than a sentence", "A complete thought", "A verb with its doer"],
+          "a": 1,
+          "why": "A fragment joins words without completing a thought."
+        },
+        {
+          "q": "Which word passes the “I” test?",
+          "options": ["[[كِتَاب]]", "[[عَلَى]]", "[[نَعْبُدُ]]", "[[هُوَ]]"],
+          "a": 2,
+          "why": "“I worship” makes sense: [[نَعْبُدُ]] is a fiʿl."
+        }
+      ],
+      "practice": [
+        { "q": "Sort each word of [[اقْرَأْ بِاسْمِ رَبِّكَ]] into ism, fiʿl or ḥarf.", "a": "[[اقْرَأْ]] fiʿl (“read”); [[بِـ]] ḥarf; [[اسْمِ]] ism; [[رَبِّ]] ism; [[كَ]] ism (an attached pronoun).", "surah": 96, "ayah": 1, "rich": true }
       ]
     },
-    "w-status": {
+    "n2-1-status": {
       "blocks": [
-        { "t": "p", "x": "English shows who did what by word order: “the man saw the lion” and “the lion saw the man” differ only in order. Arabic shows it on the word itself. Every ism in a sentence takes one of three **statuses**, and its ending tells you which. Reading these endings is called **iʿrāb** [[إِعْرَاب]]." },
-        { "t": "table", "head": ["Status", "Arabic", "Typical role", "Ending on a singular word"], "rows": [
-          ["Rafʿ", "[[رَفْع]]", "The doer or the subject", "ḍammah: [[الْكِتَابُ]] or [[كِتَابٌ]]"],
-          ["Naṣb", "[[نَصْب]]", "A detail of the action, such as its object", "fatḥah: [[الْكِتَابَ]] or [[كِتَابًا]]"],
-          ["Jarr", "[[جَرّ]]", "After a ḥarf like “in”, or after “of”", "kasrah: [[الْكِتَابِ]] or [[كِتَابٍ]]"]
-        ] },
-        { "t": "h", "x": "Status in the Quran" },
-        { "t": "examples", "items": [
-          { "ar": "وَقَتَلَ دَاوُودُ جَالُوتَ", "tr": "wa-qatala Dāwūdu Jālūta", "en": "“Dāwūd killed Jālūt” (2:251). Dāwūd**u** is rafʿ, the doer. Jālūt**a** is naṣb, the object." },
-          { "ar": "بِسْمِ اللَّهِ", "tr": "bismi llāhi", "en": "“In the name of Allah”. Allāh**i** is jarr: the name **of** Allah." },
-          { "ar": "الْحَمْدُ لِلَّهِ", "tr": "al-ḥamdu lillāhi", "en": "“All praise is for Allah”. Al-ḥamd**u** is rafʿ, the subject." }
-        ] },
-        { "t": "note", "x": "Because the endings carry the roles, Arabic is free to move words around for emphasis. Never decide who did what from word order alone. Look at the endings." }
+        { "t": "p", "x": "Every ism has **four properties**: status [[إِعْرَاب]], gender [[جِنْس]], number [[عَدَد]] and type [[قِسْم]]. This chapter covers the first: **status**, the job a word is doing in its sentence." },
+        {
+          "t": "table",
+          "head": ["Status", "Word is called", "Job", "Question it answers"],
+          "rows": [
+            ["Rafʿ [[رَفْع]]", "marfūʿ [[مَرْفُوع]]", "the doer, and the default", "who did it?"],
+            ["Naṣb [[نَصْب]]", "manṣūb [[مَنْصُوب]]", "a detail", "what, when, why, how…?"],
+            ["Jarr [[جَرّ]]", "majrūr [[مَجْرُور]]", "the word after “of” or after a ḥarf of jarr", "of whom? in what?"]
+          ]
+        },
+        { "t": "h", "x": "Rafʿ is the default" },
+        { "t": "p", "x": "If nothing is pushing an ism into another status, it is rafʿ. You will learn the reasons for naṣb and jarr one at a time; anything without such a reason stays marfūʿ." },
+        { "t": "h", "x": "Why status matters" },
+        { "t": "p", "x": "English shows the job of a word by its position. Arabic shows it by the word’s ending, so words can move around the sentence and still keep their jobs. In [[خَلَقَ اللَّهُ السَّمَاوَاتِ]], [[اللَّهُ]] ends in ḍammah: rafʿ, the doer. [[السَّمَاوَاتِ]] is a detail of what was created: naṣb." },
+        { "t": "note", "x": "“Status” is the job, not the vowel. The next lesson shows that the same status can be shown by different endings." }
       ],
       "quiz": [
-        { "q": "What is the status of [[الْكِتَابَ]]?", "options": ["Rafʿ", "Naṣb", "Jarr", "It cannot be known"], "a": 1, "why": "A fatḥah ending on a singular word marks naṣb." },
-        { "q": "What is the status of [[كِتَابٍ]]?", "options": ["Rafʿ", "Naṣb", "Jarr", "It cannot be known"], "a": 2, "why": "Kasrah, here as tanwīn, marks jarr." },
-        { "q": "In [[وَقَتَلَ دَاوُودُ جَالُوتَ]], how do you know Dāwūd did the killing?", "options": ["His name comes first", "His name ends in ḍammah", "His name is longer", "The verb is past tense"], "a": 1, "why": "Ḍammah marks rafʿ, the status of the doer. Position does not decide it." },
-        { "q": "Which status does the doer of a verb take?", "options": ["Rafʿ", "Naṣb", "Jarr", "Any of them"], "a": 0, "why": "The doer is always rafʿ." },
-        { "q": "What is the status of [[الْحَمْدُ]]?", "options": ["Jarr", "Naṣb", "Rafʿ", "None"], "a": 2, "why": "It ends in ḍammah." }
+        {
+          "q": "Which of these is not one of the four properties of an ism?",
+          "options": ["Status", "Gender", "Tense", "Type"],
+          "a": 2,
+          "why": "Tense belongs to the fiʿl. The four are status, gender, number and type."
+        },
+        {
+          "q": "Which status is the default?",
+          "options": ["Naṣb", "Jarr", "Rafʿ", "None"],
+          "a": 2,
+          "why": "An ism is marfūʿ unless something makes it otherwise."
+        },
+        {
+          "q": "A word giving a detail about the action is usually…",
+          "options": ["marfūʿ", "manṣūb", "majrūr", "mabnī"],
+          "a": 1,
+          "why": "Details are naṣb."
+        },
+        {
+          "q": "The word after “of” is in which status?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "Any"],
+          "a": 2,
+          "why": "The word after “of” is jarr."
+        },
+        {
+          "q": "In [[خَلَقَ اللَّهُ السَّمَاوَاتِ]], the doer is…",
+          "options": ["[[خَلَقَ]]", "[[اللَّهُ]]", "[[السَّمَاوَاتِ]]", "not mentioned"],
+          "a": 1,
+          "why": "[[اللَّهُ]] is rafʿ: the doer."
+        }
       ]
     },
-    "w-number": {
+    "n2-2-telling": {
       "blocks": [
-        { "t": "p", "x": "An Arabic ism is singular [[مُفْرَد]], dual [[مُثَنَّى]] (exactly two) or plural [[جَمْع]] (three or more). Singular words show their status with a vowel, as in the last lesson. Duals and regular plurals show it with a longer ending instead." },
-        { "t": "table", "head": ["Form", "Rafʿ", "Naṣb", "Jarr"], "rows": [
-          ["Singular", "[[مُسْلِمٌ]]", "[[مُسْلِمًا]]", "[[مُسْلِمٍ]]"],
-          ["Dual", "[[مُسْلِمَانِ]]", "[[مُسْلِمَيْنِ]]", "[[مُسْلِمَيْنِ]]"],
-          ["Masculine plural", "[[مُسْلِمُونَ]]", "[[مُسْلِمِينَ]]", "[[مُسْلِمِينَ]]"],
-          ["Feminine plural", "[[مُسْلِمَاتٌ]]", "[[مُسْلِمَاتٍ]]", "[[مُسْلِمَاتٍ]]"]
-        ] },
-        { "t": "p", "x": "Notice three things. In the dual and both plurals, naṣb and jarr look the same, so the rest of the sentence must tell you which is meant. The dual has “ay” where the masculine plural has “ī”: [[مُسْلِمَيْنِ]] against [[مُسْلِمِينَ]]. And the feminine plural never takes fatḥah." },
-        { "t": "h", "x": "Broken plurals" },
-        { "t": "p", "x": "Many words do not add an ending to become plural. They change shape inside. These **broken plurals** take the ordinary singular vowels for status." },
-        { "t": "examples", "items": [
-          { "ar": "كِتَابٌ ← كُتُبٌ", "en": "book, books" },
-          { "ar": "رَجُلٌ ← رِجَالٌ", "en": "man, men" },
-          { "ar": "قَلْبٌ ← قُلُوبٌ", "en": "heart, hearts" },
-          { "ar": "رَسُولٌ ← رُسُلٌ", "en": "messenger, messengers" }
-        ] }
+        { "t": "p", "x": "There are two ways an ism shows its status: **ending sounds** and **ending combinations**." },
+        { "t": "h", "x": "Ending sounds" },
+        { "t": "p", "x": "Most singular isms show status by the last vowel: ḍammah for rafʿ, fatḥah for naṣb, kasrah for jarr. Broken plurals behave the same way." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "مُسْلِمٌ", "en": "rafʿ" },
+            { "ar": "مُسْلِمًا", "en": "naṣb" },
+            { "ar": "مُسْلِمٍ", "en": "jarr" }
+          ],
+          "compact": true
+        },
+        { "t": "h", "x": "Ending combinations" },
+        { "t": "p", "x": "Pairs and sound plurals show status by a combination of letters and vowels at the end. Learn them as one chart, built here on [[مُسْلِم]]." },
+        {
+          "t": "table",
+          "head": ["", "Singular", "Pair", "Masculine plural", "Feminine plural"],
+          "rows": [
+            ["Rafʿ", "[[مُسْلِمٌ]]", "[[مُسْلِمَانِ]]", "[[مُسْلِمُونَ]]", "[[مُسْلِمَاتٌ]]"],
+            ["Naṣb", "[[مُسْلِمًا]]", "[[مُسْلِمَيْنِ]]", "[[مُسْلِمِينَ]]", "[[مُسْلِمَاتٍ]]"],
+            ["Jarr", "[[مُسْلِمٍ]]", "[[مُسْلِمَيْنِ]]", "[[مُسْلِمِينَ]]", "[[مُسْلِمَاتٍ]]"]
+          ]
+        },
+        { "t": "h", "x": "Reading the chart" },
+        { "t": "p", "x": "**Look for an ending combination first**: [[ـَانِ]], [[ـَيْنِ]], [[ـُونَ]], [[ـِينَ]] or [[ـَات]]. Only if there is none, go by the ending sound." },
+        { "t": "p", "x": "Notice that in the pair, the masculine plural and the feminine plural, **naṣb and jarr look the same**. The ending alone cannot tell you which it is; the words around it decide. The fragments in the coming lessons tell you when to expect naṣb and when to expect jarr." },
+        { "t": "note", "x": "The feminine plural never takes a fatḥah at the end: its naṣb uses kasrah, just like its jarr." }
       ],
       "quiz": [
-        { "q": "What are the number and status of [[مُسْلِمُونَ]]?", "options": ["Plural, rafʿ", "Plural, naṣb or jarr", "Dual, rafʿ", "Singular, rafʿ"], "a": 0, "why": "The ending [[ـُونَ]] marks a masculine plural in rafʿ." },
-        { "q": "The dual [[مُسْلِمَيْنِ]] is in which status?", "options": ["Rafʿ", "Rafʿ or naṣb", "Naṣb or jarr", "Jarr only"], "a": 2, "why": "The dual ending [[ـَيْنِ]] serves both naṣb and jarr." },
-        { "q": "What is [[الْمُؤْمِنِينَ]]?", "options": ["Singular, jarr", "Plural, naṣb or jarr", "Dual, naṣb or jarr", "Plural, rafʿ"], "a": 1, "why": "The ending [[ـِينَ]] with “ī” is the masculine plural in naṣb or jarr." },
-        { "q": "What is the plural of [[كِتَابٌ]]?", "options": ["[[كِتَابُونَ]]", "[[كِتَابَانِ]]", "[[كِتَابَاتٌ]]", "[[كُتُبٌ]]"], "a": 3, "why": "It has a broken plural: the word changes shape inside." },
-        { "q": "Which statuses could [[مُسْلِمَاتٍ]] be in?", "options": ["Naṣb or jarr", "Jarr only", "Rafʿ or jarr", "Any of the three"], "a": 0, "why": "The feminine plural uses kasrah for both naṣb and jarr and never takes fatḥah." }
+        {
+          "q": "[[مُسْلِمُونَ]] is in which status?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "Naṣb or jarr"],
+          "a": 0,
+          "why": "[[ـُونَ]] is the rafʿ combination of the masculine plural."
+        },
+        {
+          "q": "[[مُسْلِمَيْنِ]] could be…",
+          "options": ["only rafʿ", "only naṣb", "naṣb or jarr", "any status"],
+          "a": 2,
+          "why": "In the pair, naṣb and jarr share [[ـَيْنِ]]."
+        },
+        {
+          "q": "What should you look for first?",
+          "options": ["The first letter", "An ending combination", "The ending sound", "The word’s meaning"],
+          "a": 1,
+          "why": "Combinations come before sounds."
+        },
+        {
+          "q": "Which ending is the feminine plural in naṣb?",
+          "options": ["[[ـَاتًا]]", "[[ـَاتَ]]", "[[ـَاتٍ]]", "[[ـَاتُ]]"],
+          "a": 2,
+          "why": "The feminine plural takes kasrah in naṣb."
+        },
+        {
+          "q": "[[رَسُولًا]] is in which status?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "Cannot tell"],
+          "a": 1,
+          "why": "No combination; the ending sound is fatḥah, so naṣb."
+        }
+      ],
+      "practice": [
+        { "q": "What status is [[الْعَالَمِينَ]] in, and how can you tell?", "a": "It ends in the combination [[ـِينَ]], which is naṣb or jarr. It is the word after “of” ([[رَبِّ الْعَالَمِينَ]], “Lord **of** the worlds”), so it is **jarr**.", "surah": 1, "ayah": 2, "rich": true }
       ]
     },
-    "w-gender": {
+    "n2-3-light-heavy": {
       "blocks": [
-        { "t": "p", "x": "Every ism is either masculine [[مُذَكَّر]] or feminine [[مُؤَنَّث]]. There is no “it”. Gender matters because adjectives, pronouns and verbs must all agree with the word they refer to." },
-        { "t": "p", "x": "Treat a word as masculine unless it has one of the signs below." },
-        { "t": "h", "x": "Feminine by its ending" },
-        { "t": "examples", "items": [
-          { "ar": "رَحْمَةٌ", "tr": "raḥmah", "en": "mercy: ends in [[ة]]" },
-          { "ar": "جَنَّةٌ", "tr": "jannah", "en": "garden: ends in [[ة]]" },
-          { "ar": "ذِكْرَى", "tr": "dhikrā", "en": "reminder: ends in [[ى]]" },
-          { "ar": "بَيْضَاءُ", "tr": "bayḍāʾ", "en": "white: ends in [[اء]]" }
-        ] },
-        { "t": "h", "x": "Feminine by meaning or usage" },
-        { "t": "p", "x": "Words for female people are feminine whatever their ending, such as [[أُمٌّ]] (mother) and [[مَرْيَمُ]]. A small set of common words is feminine simply by convention. It includes parts of the body that come in pairs." },
-        { "t": "examples", "items": [
-          { "ar": "شَمْسٌ", "en": "sun" },
-          { "ar": "أَرْضٌ", "en": "earth" },
-          { "ar": "نَارٌ", "en": "fire" },
-          { "ar": "نَفْسٌ", "en": "soul" },
-          { "ar": "يَدٌ", "en": "hand" },
-          { "ar": "عَيْنٌ", "en": "eye" }
-        ] },
-        { "t": "note", "x": "A broken plural of things that are not human is treated as feminine singular. [[قُلُوبٌ]] (hearts) is referred to as [[هِيَ]] (“she”), not “they”. You will meet this constantly in the Quran." }
+        { "t": "p", "x": "Besides its status, an ism can be **heavy** or **light**. Heavy is the **default**." },
+        { "t": "h", "x": "What makes a word heavy" },
+        { "t": "p", "x": "A heavy ism ends in an extra “n” sound. On a singular word that sound is the tanwīn ([[ـٌ ـً ـٍ]]). On a pair or a masculine plural it is the final [[ن]] ([[ـَانِ]], [[ـُونَ]])." },
+        { "t": "h", "x": "Making a word light" },
+        { "t": "p", "x": "To make a word light, remove that “n” sound: drop the tanwīn, or drop the final [[ن]] of the pair and masculine plural. The status stays the same." },
+        {
+          "t": "table",
+          "head": ["", "Heavy", "Light"],
+          "rows": [
+            ["Singular", "[[رَسُولٌ]]", "[[رَسُولُ]]"],
+            ["Pair", "[[رَسُولَانِ]]", "[[رَسُولَا]]"],
+            ["Masculine plural", "[[مُسْلِمُونَ]]", "[[مُسْلِمُو]]"],
+            ["Feminine plural", "[[مُسْلِمَاتٌ]]", "[[مُسْلِمَاتُ]]"]
+          ]
+        },
+        { "t": "h", "x": "When ال is on the word" },
+        { "t": "p", "x": "A word with [[ال]] never takes tanwīn, so heavy and light are **irrelevant** for it. Only words without [[ال]] are judged heavy or light." },
+        { "t": "h", "x": "A light word needs a reason" },
+        { "t": "p", "x": "An ism is only light when there is a reason. There are **four reasons** in all, and you will meet them in their own lessons: being a **muḍāf** (lesson 2.9), being **partly flexible** (lesson 2.4), and coming after **lā al-nāfiya lil-jins** (chapter 9) are three of them. If you see a light word with no [[ال]], expect one of these reasons." }
       ],
       "quiz": [
-        { "q": "What is the gender of [[رَحْمَةٌ]], and how can you tell?", "options": ["Masculine; it has tanwīn", "Feminine; it ends in [[ة]]", "Masculine; it has no [[الـ]]", "Feminine; it has tanwīn"], "a": 1, "why": "Tāʾ marbūṭah is the most common feminine sign." },
-        { "q": "What is the gender of [[شَمْسٌ]] (sun)?", "options": ["Masculine", "Either", "Neither", "Feminine by convention"], "a": 3, "why": "It has no feminine ending, but Arabic treats it as feminine." },
-        { "q": "What is the gender of [[كِتَابٌ]]?", "options": ["Masculine", "Feminine", "Neither", "Either"], "a": 0, "why": "It has no feminine sign, so it is masculine." },
-        { "q": "What is the gender of [[يَدٌ]] (hand)?", "options": ["Masculine", "Feminine", "Neither", "It changes with the owner"], "a": 1, "why": "Body parts that come in pairs are feminine." },
-        { "q": "Which pronoun refers back to [[قُلُوبٌ]] (hearts)?", "options": ["[[هُوَ]]", "[[هُمْ]]", "[[هِيَ]]", "[[هُمَا]]"], "a": 2, "why": "A non-human broken plural is treated as feminine singular." }
+        {
+          "q": "Which form is the default?",
+          "options": ["Light", "Heavy", "Neither", "It depends on gender"],
+          "a": 1,
+          "why": "Heavy is the default."
+        },
+        {
+          "q": "How do you make [[مُسْلِمُونَ]] light?",
+          "options": ["Add ال", "Remove the final ن", "Change ḍammah to fatḥah", "Add tanwīn"],
+          "a": 1,
+          "why": "Pairs and masculine plurals lose their final [[ن]]."
+        },
+        {
+          "q": "Is [[الْكِتَابُ]] heavy or light?",
+          "options": ["Heavy", "Light", "Irrelevant: it has ال", "Both"],
+          "a": 2,
+          "why": "With [[ال]], heavy and light do not apply."
+        },
+        {
+          "q": "Does making a word light change its status?",
+          "options": ["Yes, always", "No", "Only in the plural", "Only in jarr"],
+          "a": 1,
+          "why": "Light and heavy are separate from status."
+        },
+        {
+          "q": "Which of these is one of the reasons for a word to be light?",
+          "options": ["Being the doer", "Being a muḍāf", "Having ال", "Being feminine"],
+          "a": 1,
+          "why": "A muḍāf is light."
+        }
       ]
     },
-    "w-definite": {
+    "n2-4-flexibility": {
       "blocks": [
-        { "t": "p", "x": "An ism is either **indefinite** [[نَكِرَة]], like “a book”, or **definite** [[مَعْرِفَة]], like “the book”. Arabic has no separate word for “a”. An ism is indefinite unless something makes it definite." },
-        { "t": "examples", "items": [
-          { "ar": "كِتَابٌ", "tr": "kitābun", "en": "a book" },
-          { "ar": "الْكِتَابُ", "tr": "al-kitābu", "en": "the book" }
-        ] },
-        { "t": "h", "x": "What makes an ism definite" },
-        { "t": "table", "head": ["Kind", "Example", "Meaning"], "rows": [
-          ["It carries [[الـ]]", "[[الْكِتَابُ]]", "the book"],
-          ["It is a proper name", "[[مُوسَى]], [[مَكَّةُ]]", "Mūsā, Makkah"],
-          ["It is a pronoun", "[[هُوَ]], [[أَنْتَ]]", "he, you"],
-          ["It is a pointing word", "[[هَٰذَا]]", "this"],
-          ["It is a relative word", "[[الَّذِي]]", "the one who"],
-          ["It is possessed by something definite", "[[كِتَابُ اللَّهِ]]", "the book of Allah"]
-        ] },
-        { "t": "note", "x": "Tanwīn usually signals an indefinite word, but not always. Names such as [[مُحَمَّدٌ]] and [[نُوحٌ]] carry tanwīn and are still definite, because a name always refers to someone specific." }
+        { "t": "p", "x": "**Flexibility** is how many endings an ism can show. There are three categories." },
+        {
+          "t": "table",
+          "head": ["Category", "Endings", "Notes"],
+          "rows": [
+            ["Fully flexible [[مُنْصَرِف / مُعْرَب]]", "All three statuses; heavy or light", "The default: most isms"],
+            ["Non-flexible [[مَبْنِيّ]]", "One form in every status", "Status is understood, not seen"],
+            ["Partly flexible [[مَمْنُوع مِنَ الصَّرْف]]", "ḍammah for rafʿ, fatḥah for both naṣb and jarr; never heavy", "Cannot take tanwīn or a final kasrah"]
+          ]
+        },
+        { "t": "h", "x": "Non-flexible words" },
+        { "t": "p", "x": "Some isms never change: words ending in an alif or [[ى]] such as [[مُوسَى]] and [[الدُّنْيَا]]; the pointing words such as [[هَٰذَا]] and [[ذَٰلِكَ]]; and the relative isms such as [[الَّذِي]], [[الَّذِينَ]], [[مَنْ]] and [[مَا]]. Their status still exists; it is just not visible." },
+        { "t": "note", "x": "The pair forms of the pointers and the relative isms ([[هَٰذَانِ / هَٰذَيْنِ]], [[اللَّذَانِ / اللَّذَيْنِ]]) are the exception: they change like any pair." },
+        { "t": "h", "x": "Partly flexible: a closer look" },
+        { "t": "p", "x": "A partly flexible word has two forms: one for rafʿ and one shared by naṣb and jarr. These words are partly flexible:" },
+        {
+          "t": "table",
+          "head": ["Group", "Examples"],
+          "rows": [
+            ["Non-Arab names", "[[إِبْرَاهِيمُ]], [[إِسْمَاعِيلُ]], [[فِرْعَوْنُ]]"],
+            ["Feminine names, and masculine names with a feminine ending", "[[مَرْيَمُ]], [[طَلْحَةُ]]"],
+            ["Names of places", "[[مِصْرُ]], [[مَكَّةُ]]"],
+            ["Certain patterns", "[[أَفْعَلُ]] such as [[أَكْبَرُ]], and plurals such as [[مَسَاجِدُ]]"]
+          ]
+        },
+        { "t": "p", "x": "A non-Arab name of three letters with a sukūn in the middle is fully flexible, as in [[نُوحٌ]] and [[لُوطٌ]]. The Arab prophets [[مُحَمَّدٌ]], [[هُودٌ]], [[صَالِحٌ]] and [[شُعَيْبٌ]] are also fully flexible." },
+        { "t": "h", "x": "Becoming fully flexible again" },
+        { "t": "p", "x": "A partly flexible word becomes fully flexible when it takes [[ال]] or becomes a muḍāf: [[فِي الْمَسَاجِدِ]] takes a kasrah, while [[مِنْ مَسَاجِدَ]] does not." }
       ],
       "quiz": [
-        { "q": "Is [[الْكِتَابُ]] definite or indefinite?", "options": ["Definite", "Indefinite", "Neither", "It depends on its status"], "a": 0, "why": "[[الـ]] makes it “the book”." },
-        { "q": "What does [[رَجُلٌ]] mean?", "options": ["the man", "men", "a man", "this man"], "a": 2, "why": "With no [[الـ]] and with tanwīn, it is indefinite." },
-        { "q": "Why is [[مُوسَى]] definite?", "options": ["It has [[الـ]]", "It is a pronoun", "It has tanwīn", "It is a proper name"], "a": 3, "why": "Names refer to someone specific, so they are definite without [[الـ]]." },
-        { "q": "Is the pronoun [[هُوَ]] definite?", "options": ["No, it has no [[الـ]]", "Yes, all pronouns are definite", "Only at the start of a sentence", "Only when it refers to a person"], "a": 1, "why": "A pronoun always stands for something already known." },
-        { "q": "[[مُحَمَّدٌ]] carries tanwīn. Is it definite?", "options": ["Yes, because it is a name", "No, because of the tanwīn", "Only in rafʿ", "It cannot be known"], "a": 0, "why": "Proper names are definite even when they carry tanwīn." }
+        {
+          "q": "What is the default flexibility?",
+          "options": ["Non-flexible", "Partly flexible", "Fully flexible", "There is none"],
+          "a": 2,
+          "why": "Most isms are fully flexible."
+        },
+        {
+          "q": "[[الَّذِينَ]] looks the same in every status. It is…",
+          "options": ["fully flexible", "partly flexible", "non-flexible", "light"],
+          "a": 2,
+          "why": "Relative isms are non-flexible."
+        },
+        {
+          "q": "In jarr, a partly flexible word ends in…",
+          "options": ["kasrah", "fatḥah", "ḍammah", "tanwīn kasr"],
+          "a": 1,
+          "why": "Naṣb and jarr share the fatḥah."
+        },
+        {
+          "q": "Why is [[نُوحٌ]] fully flexible though it is non-Arab?",
+          "options": ["It has three letters with a sukūn in the middle", "It is a prophet", "It ends in ح", "It is feminine"],
+          "a": 0,
+          "why": "Three-letter non-Arab names with a still middle letter are fully flexible."
+        },
+        {
+          "q": "What makes a partly flexible word fully flexible?",
+          "options": ["Being doer", "Taking ال or becoming muḍāf", "Being plural", "Coming after إِنَّ"],
+          "a": 1,
+          "why": "With [[ال]] or as muḍāf it can take a kasrah."
+        }
+      ],
+      "practice": [
+        { "q": "Find two partly flexible names in this ayah and say why each is partly flexible.", "a": "[[إِبْرَاهِيمُ]] and [[إِسْمَاعِيلُ]]: both are non-Arab names longer than three letters, so they take no tanwīn.", "surah": 2, "ayah": 127, "rich": true }
       ]
     },
-    "w-pronouns": {
+    "n2-5-pronouns": {
       "blocks": [
-        { "t": "p", "x": "Pronouns are isms that stand in for a noun. Arabic has two sets. **Detached** pronouns stand as separate words. **Attached** pronouns are joined to the end of another word." },
-        { "t": "h", "x": "Detached pronouns" },
-        { "t": "p", "x": "These are used in rafʿ, most often as the subject of a sentence." },
-        { "t": "table", "head": ["Person", "Singular", "Dual", "Plural"], "rows": [
-          ["He, they", "[[هُوَ]]", "[[هُمَا]]", "[[هُمْ]]"],
-          ["She, they (feminine)", "[[هِيَ]]", "[[هُمَا]]", "[[هُنَّ]]"],
-          ["You (masculine)", "[[أَنْتَ]]", "[[أَنْتُمَا]]", "[[أَنْتُمْ]]"],
-          ["You (feminine)", "[[أَنْتِ]]", "[[أَنْتُمَا]]", "[[أَنْتُنَّ]]"],
-          ["I, we", "[[أَنَا]]", "", "[[نَحْنُ]]"]
-        ] },
-        { "t": "h", "x": "Attached pronouns" },
-        { "t": "p", "x": "Joined to an ism they mean “his”, “your”, “our”. Joined to a fiʿl or a ḥarf they mean “him”, “you”, “us”." },
-        { "t": "table", "head": ["Ending", "Meaning", "Example"], "rows": [
-          ["[[ـهُ]]", "his, him", "[[رَبُّهُ]] his Lord"],
-          ["[[ـهَا]]", "her", "[[رَبُّهَا]] her Lord"],
-          ["[[ـهُمْ]]", "their, them", "[[رَبُّهُمْ]] their Lord"],
-          ["[[ـكَ]]", "your, you (one male)", "[[رَبُّكَ]] your Lord"],
-          ["[[ـكُمْ]]", "your, you (plural)", "[[رَبُّكُمْ]] your Lord"],
-          ["[[ـي]]", "my", "[[رَبِّي]] my Lord"],
-          ["[[ـنَا]]", "our, us", "[[رَبُّنَا]] our Lord"]
-        ] },
-        { "t": "note", "x": "After a kasrah or a yāʾ, the “u” of [[ـهُ]] and [[ـهُمْ]] becomes “i” so that it is easier to say: [[عَلَيْهِمْ]] (upon them), [[بِهِ]] (with it)." }
+        { "t": "p", "x": "Pronouns [[ضَمَائِر]] are isms. They come in two kinds: **independent** [[مُنْفَصِل]], which stand alone, and **attached** [[مُتَّصِل]], which join the end of another word." },
+        {
+          "t": "table",
+          "head": ["", "Independent", "Attached"],
+          "rows": [
+            ["he", "[[هُوَ]]", "[[ـهُ]]"],
+            ["they (m)", "[[هُمْ]]", "[[ـهُمْ]]"],
+            ["she", "[[هِيَ]]", "[[ـهَا]]"],
+            ["you (m)", "[[أَنْتَ]]", "[[ـكَ]]"],
+            ["you all (m)", "[[أَنْتُمْ]]", "[[ـكُمْ]]"],
+            ["I", "[[أَنَا]]", "[[ـِي / ـنِي]]"],
+            ["we", "[[نَحْنُ]]", "[[ـنَا]]"]
+          ]
+        },
+        { "t": "h", "x": "Pronouns and status" },
+        { "t": "p", "x": "Pronouns are non-flexible, so their status is not seen on them. It is known from their position:" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "هُوَ", "en": "An independent pronoun is always **rafʿ**." },
+            { "ar": "خَلَقَكَ", "en": "An attached pronoun on a fiʿl is **naṣb**: “he created **you**”." },
+            { "ar": "إِنَّكَ", "en": "An attached pronoun on a ḥarf of naṣb is **naṣb**." },
+            { "ar": "رَبُّكَ", "en": "An attached pronoun on an ism is **jarr**: “the Lord **of you**”." },
+            { "ar": "عَلَيْكَ", "en": "An attached pronoun on a ḥarf of jarr is **jarr**." }
+          ]
+        },
+        { "t": "h", "x": "Pronouns and type" },
+        { "t": "p", "x": "Every pronoun is **proper** [[مَعْرِفَة]]: it always points to someone known." },
+        { "t": "note", "x": "“I” has two attached forms: [[ـِي]] on isms and ḥarfs of jarr ([[رَبِّي]]), and [[ـنِي]] on a fiʿl ([[خَلَقَنِي]])." }
       ],
       "quiz": [
-        { "q": "What does [[نَحْنُ]] mean?", "options": ["I", "we", "you", "they"], "a": 1, "why": "[[نَحْنُ]] is “we”. “I” is [[أَنَا]]." },
-        { "q": "What does [[هُمْ]] mean?", "options": ["he", "you all", "those two", "they"], "a": 3, "why": "It is the masculine plural of [[هُوَ]]." },
-        { "q": "What does [[رَبُّكَ]] mean?", "options": ["your Lord", "his Lord", "our Lord", "my Lord"], "a": 0, "why": "The ending [[ـكَ]] is “your”, speaking to one male." },
-        { "q": "What does [[رَبُّنَا]] mean?", "options": ["their Lord", "your Lord", "our Lord", "her Lord"], "a": 2, "why": "The ending [[ـنَا]] is “our”." },
-        { "q": "What does [[أَنْتُمْ]] mean?", "options": ["you (one male)", "you all", "they", "we"], "a": 1, "why": "It is the masculine plural “you”." }
+        {
+          "q": "An independent pronoun is always in which status?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "Any"],
+          "a": 0,
+          "why": "Independent pronouns are always rafʿ."
+        },
+        {
+          "q": "In [[رَبُّكُمْ]], [[ـكُمْ]] is…",
+          "options": ["rafʿ", "naṣb", "jarr", "not an ism"],
+          "a": 2,
+          "why": "An attached pronoun on an ism is jarr."
+        },
+        {
+          "q": "In [[نَصَرَهُمْ]], [[ـهُمْ]] is…",
+          "options": ["rafʿ", "naṣb", "jarr", "a fiʿl"],
+          "a": 1,
+          "why": "An attached pronoun on a fiʿl is naṣb."
+        },
+        {
+          "q": "What type is every pronoun?",
+          "options": ["Common", "Proper", "Either", "Neither"],
+          "a": 1,
+          "why": "Pronouns are always proper."
+        },
+        {
+          "q": "Which is the independent form of “we”?",
+          "options": ["[[ـنَا]]", "[[نَحْنُ]]", "[[أَنَا]]", "[[هُمْ]]"],
+          "a": 1,
+          "why": "[[نَحْنُ]] is “we”."
+        }
+      ],
+      "practice": [
+        { "q": "In [[إِيَّاكَ نَعْبُدُ]], which pronoun is attached to [[إِيَّا]]? Whom does it refer to?", "a": "[[ـكَ]], “you”, referring to Allah: “You alone we worship”.", "surah": 1, "ayah": 5, "rich": true }
       ]
     }
   }

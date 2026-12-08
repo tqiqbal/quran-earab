@@ -1,155 +1,404 @@
 {
- "lessons": {
-  "q-fatihah": {
-   "passage": [
-    1,
-    1,
-    7
-   ],
-   "blocks": [
-    {
-     "t": "p",
-     "x": "Al-Fātiḥah brings together most of what you have learned: jārr and majrūr, iḍāfah, noun and adjective, and both kinds of sentence."
+  "lessons": {
+    "n7-2-mudari": {
+      "blocks": [
+        { "t": "p", "x": "The **muḍāriʿ** [[الْفِعْل الْمُضَارِع]] is the present and future tense. Where the past tense changes only its ending, the muḍāriʿ adds a **prefix** too." },
+        { "t": "h", "x": "The prefixes" },
+        { "t": "p", "x": "Every muḍāriʿ begins with one of four letters, [[أ ي ت ن]]: [[أَ]] for “I”, [[يَـ]] for “he” and “they”, [[تَـ]] for “you” and “she”, [[نَـ]] for “we”. The prefix takes a **fatḥah** in most afʿāl, and a **ḍammah** in some families such as [[يُعَلِّمُ]] and [[يُسْلِمُ]]." },
+        {
+          "t": "table",
+          "head": ["Person", "Singular", "Pair", "Plural"],
+          "rows": [
+            ["he / they (m)", "[[يَنْصُرُ]]", "[[يَنْصُرَانِ]]", "[[يَنْصُرُونَ]]"],
+            ["she / they (f)", "[[تَنْصُرُ]]", "[[تَنْصُرَانِ]]", "[[يَنْصُرْنَ]]"],
+            ["you (m)", "[[تَنْصُرُ]]", "[[تَنْصُرَانِ]]", "[[تَنْصُرُونَ]]"],
+            ["you (f)", "[[تَنْصُرِينَ]]", "[[تَنْصُرَانِ]]", "[[تَنْصُرْنَ]]"],
+            ["I / we", "[[أَنْصُرُ]]", "—", "[[نَنْصُرُ]]"]
+          ]
+        },
+        { "t": "h", "x": "The inside-pronoun code" },
+        { "t": "p", "x": "Read the prefix and the ending together to find the inside fāʿil. [[تَـ]] alone is “you” or “she”; [[تَـ…ـونَ]] is “you all”; [[يَـ…ـونَ]] is “they”; [[تَـ…ـينَ]] is “you (f)”." },
+        { "t": "note", "x": "[[تَنْصُرُ]] can be “you help” or “she helps”. The context decides." },
+        { "t": "h", "x": "Translating" },
+        { "t": "p", "x": "A muḍāriʿ can be present (“he helps”, “he is helping”) or future (“he will help”). [[سَـ]] or [[سَوْفَ]] before it make it clearly future: [[سَيَعْلَمُونَ]] “they will know”." }
+      ],
+      "quiz": [
+        {
+          "q": "Which letters can begin a muḍāriʿ?",
+          "options": ["[[أ ي ت ن]]", "[[م ن ت ا]]", "[[س ل ي ن]]", "[[ب ت ث ج]]"],
+          "a": 0,
+          "why": "The four prefixes."
+        },
+        {
+          "q": "[[نَنْصُرُ]] means…",
+          "options": ["I help", "we help", "they help", "you help"],
+          "a": 1,
+          "why": "[[نَـ]] is “we”."
+        },
+        {
+          "q": "[[يَنْصُرُونَ]] means…",
+          "options": ["you all help", "they (m) help", "he helps", "they (f) help"],
+          "a": 1,
+          "why": "[[يَـ…ـونَ]]."
+        },
+        {
+          "q": "[[تَنْصُرُ]] can mean…",
+          "options": ["only “you help”", "“you help” or “she helps”", "only “she helps”", "“we help”"],
+          "a": 1,
+          "why": "The context decides."
+        },
+        {
+          "q": "What does [[سَـ]] add?",
+          "options": ["Negation", "A clear future meaning", "A question", "Emphasis on the past"],
+          "a": 1,
+          "why": "“Will”."
+        }
+      ],
+      "practice": [
+        { "q": "Find the inside fāʿil of [[نَعْبُدُ]] and [[نَسْتَعِينُ]].", "a": "Both begin with [[نَـ]], so the inside fāʿil is “we”: “we worship”, “we ask for help”.", "surah": 1, "ayah": 5, "rich": true }
+      ]
     },
-    {
-     "t": "h",
-     "x": "What to look for"
+    "n7-3-light-lightest": {
+      "blocks": [
+        { "t": "p", "x": "The past tense never changes its form. The muḍāriʿ does: like an ism, it has three “statuses”." },
+        {
+          "t": "table",
+          "head": ["Form", "Status", "When"],
+          "rows": [
+            ["Normal", "marfūʿ", "the default, when no ḥarf affects it"],
+            ["Light", "manṣūb", "after the **ḥurūf nāṣibah**"],
+            ["Lightest", "majzūm", "after the **ḥurūf jāzimah**"]
+          ]
+        },
+        { "t": "h", "x": "Light ḥarfs" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَنْ", "en": "to, that" },
+            { "ar": "لَنْ", "en": "will never" },
+            { "ar": "كَيْ / لِكَيْ", "en": "so that" },
+            { "ar": "لِـ", "en": "in order to" },
+            { "ar": "حَتَّى", "en": "until, so that" }
+          ],
+          "compact": true
+        },
+        { "t": "p", "x": "**To make a fiʿl light:** if it ends in a ḍammah, change it to a fatḥah; if it ends in a [[ن]], drop the [[ن]]. The [[هُنَّ]] and [[أَنْتُنَّ]] forms never change." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا", "en": "You will never attain righteousness until you spend: [[تَنَالُونَ → تَنَالُوا]], [[تُنْفِقُونَ → تُنْفِقُوا]]" }
+          ]
+        },
+        { "t": "h", "x": "Lightest ḥarfs" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لَمْ", "en": "did not" },
+            { "ar": "لَمَّا", "en": "not yet" },
+            { "ar": "لِـ", "en": "let (command)" },
+            { "ar": "لَا", "en": "do not (forbidding)" },
+            { "ar": "إِنْ", "en": "if" }
+          ],
+          "compact": true
+        },
+        { "t": "p", "x": "**To make a fiʿl lightest:** if it ends in a ḍammah, change it to a sukūn; if it ends in a [[ن]], drop the [[ن]]. The [[هُنَّ]] and [[أَنْتُنَّ]] forms never change." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لَمْ يَلِدْ وَلَمْ يُولَدْ", "en": "He did not beget, nor was He begotten: [[يَلِدُ → يَلِدْ]]" },
+            { "ar": "إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ", "en": "If you help Allah, He will help you: [[إِنْ]] makes **two** afʿāl lightest" }
+          ]
+        },
+        { "t": "note", "x": "[[لَمَّا]] before a **māḍī** is not a lightest ḥarf: it means “when”." }
+      ],
+      "quiz": [
+        {
+          "q": "After [[لَنْ]], the muḍāriʿ is…",
+          "options": ["normal", "light (manṣūb)", "lightest (majzūm)", "past"],
+          "a": 1,
+          "why": "[[لَنْ]] is a light ḥarf."
+        },
+        {
+          "q": "Light form of [[يَنْصُرُونَ]]?",
+          "options": ["[[يَنْصُرُونَ]]", "[[يَنْصُرُوا]]", "[[يَنْصُرْ]]", "[[يَنْصُرَ]]"],
+          "a": 1,
+          "why": "Drop the [[ن]]."
+        },
+        {
+          "q": "Lightest form of [[يَعْلَمُ]]?",
+          "options": ["[[يَعْلَمَ]]", "[[يَعْلَمْ]]", "[[يَعْلَمُوا]]", "[[يَعْلَمُ]]"],
+          "a": 1,
+          "why": "Ḍammah becomes sukūn."
+        },
+        {
+          "q": "Which forms never change?",
+          "options": ["هُوَ and هِيَ", "هُنَّ and أَنْتُنَّ", "أَنَا and نَحْنُ", "all plurals"],
+          "a": 1,
+          "why": "The feminine plural forms."
+        },
+        {
+          "q": "How many afʿāl can [[إِنْ]] make lightest?",
+          "options": ["One", "Two", "Three", "None"],
+          "a": 1,
+          "why": "The condition and its answer."
+        }
+      ],
+      "practice": [
+        { "q": "Why is it [[يَلِدْ]] and not [[يَلِدُ]]?", "a": "[[لَمْ]] is a lightest ḥarf, so the final ḍammah becomes a sukūn.", "surah": 112, "ayah": 3, "rich": true },
+        { "q": "Find the two lightest afʿāl in [[إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ]].", "a": "[[تَنْصُرُوا]] (from [[تَنْصُرُونَ]], [[ن]] dropped) and [[يَنْصُرْ]] (ḍammah to sukūn), both made lightest by [[إِنْ]].", "surah": 47, "ayah": 7, "rich": true }
+      ]
     },
-    {
-     "t": "p",
-     "x": "In 1:2, find the subject in rafʿ and the jārr and majrūr that serves as its predicate. Follow the chain of iḍāfah in [[رَبِّ الْعَالَمِينَ]] and [[مَالِكِ يَوْمِ الدِّينِ]]."
+    "n7-4-command": {
+      "blocks": [
+        { "t": "p", "x": "Commanding [[الْأَمْر]] and forbidding [[النَّهْي]] are built from the **lightest** muḍāriʿ." },
+        { "t": "h", "x": "Points to know" },
+        {
+          "t": "table",
+          "head": ["", "Point"],
+          "rows": [
+            ["1", "You cannot command or forbid in the past tense."],
+            ["2", "You cannot command yourself."],
+            ["3", "Direct commands are only to someone present: the second person."],
+            ["4", "Forbidding is easier to build than commanding."],
+            ["5", "A grammatical command is not always a real command: it can be a duʿāʾ or a challenge."]
+          ]
+        },
+        { "t": "h", "x": "Forbidding" },
+        { "t": "p", "x": "[[لَا]] + the lightest second-person form: [[لَا تَحْزَنْ]] “do not grieve”, [[لَا تُشْرِكُوا]] “do not associate partners”." },
+        { "t": "h", "x": "Commanding" },
+        {
+          "t": "table",
+          "head": ["Step", ""],
+          "rows": [
+            ["1", "Start with the lightest second-person form: [[تَنْصُرْ]]."],
+            ["2", "Remove the [[تَـ]]: [[نْصُرْ]]."],
+            ["3", "If the word can be read, leave it."],
+            ["4", "If it starts with a sukūn, add a helper alif: [[اُنْصُرْ]]."],
+            ["5", "The helper alif takes a ḍammah if the middle letter of the muḍāriʿ has a ḍammah; otherwise a kasrah."]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "اُنْصُرْ", "en": "help!" },
+            { "ar": "اِعْلَمْ", "en": "know!" },
+            { "ar": "اِضْرِبْ", "en": "strike!" },
+            { "ar": "اُدْخُلُوا", "en": "enter (all of you)!" },
+            { "ar": "قُلْ", "en": "say! (readable, no alif)" },
+            { "ar": "عَلِّمْ", "en": "teach! (readable)" }
+          ],
+          "compact": true
+        },
+        { "t": "note", "x": "The [[أَسْلَمَ]] family (Family IV) keeps an alif with a fatḥah: [[أَقِيمُوا الصَّلَاةَ]] “establish the prayer”." },
+        { "t": "h", "x": "Commanding someone absent" },
+        { "t": "p", "x": "For the third person use [[لِـ]] + lightest (“let him…”): [[فَلْيَعْبُدُوا]]. To forbid someone absent, use [[لَا]] + the lightest third-person form." }
+      ],
+      "quiz": [
+        {
+          "q": "Forbidding is made with…",
+          "options": ["لَنْ + light", "لَا + lightest", "لَمْ + lightest", "مَا + past"],
+          "a": 1,
+          "why": "[[لَا]] al-nāhiya + lightest."
+        },
+        {
+          "q": "The command of [[تَعْلَمُ]] is…",
+          "options": ["[[اُعْلَمْ]]", "[[اِعْلَمْ]]", "[[عْلَمْ]]", "[[أَعْلَمُ]]"],
+          "a": 1,
+          "why": "Middle letter has a fatḥah, so the helper alif takes a kasrah."
+        },
+        {
+          "q": "Why does [[قُلْ]] need no helper alif?",
+          "options": ["It is past", "After removing ت it can already be read", "It is Family IV", "It is a pair"],
+          "a": 1,
+          "why": "It starts with a vowelled letter."
+        },
+        {
+          "q": "[[أَقِيمُوا]] begins with أَ because…",
+          "options": ["it is a question", "it is from the أَسْلَمَ family", "it is a pair", "it is past"],
+          "a": 1,
+          "why": "Family IV."
+        },
+        {
+          "q": "“Let them worship” is…",
+          "options": ["[[اُعْبُدُوا]]", "[[فَلْيَعْبُدُوا]]", "[[لَا يَعْبُدُوا]]", "[[لَنْ يَعْبُدُوا]]"],
+          "a": 1,
+          "why": "[[لِـ]] + lightest for the third person."
+        }
+      ],
+      "practice": [
+        { "q": "How is [[اهْدِنَا]] built?", "a": "From [[تَهْدِي]] “you guide”: lightest [[تَهْدِ]], remove [[تَـ]], add a helper alif with kasrah: [[اِهْدِ]], plus [[نَا]] “us”. A command used as a duʿāʾ.", "surah": 1, "ayah": 6, "rich": true },
+        { "q": "Why does [[أَقِيمُوا]] start with [[أَ]]?", "a": "It is from [[أَقَامَ]], the [[أَسْلَمَ]] family (Family IV), whose command keeps an alif with fatḥah.", "surah": 2, "ayah": 43, "rich": true }
+      ]
     },
-    {
-     "t": "p",
-     "x": "In 1:5, notice that the object [[إِيَّاكَ]] comes before its verb for emphasis. In 1:7, find the relative ism [[الَّذِينَ]] and the pronoun that points back to it."
+    "n7-6-abnormal": {
+      "blocks": [
+        { "t": "p", "x": "In 6.6 you saw that the mafʿūl bihi can be brought forward for exclusivity. When the mafʿūl bihi is a **pronoun**, it cannot stand alone in front of the fiʿl as an attached pronoun. Arabic gives it a **placeholder**: [[إِيَّا]]." },
+        {
+          "t": "table",
+          "head": ["Normal", "Brought forward"],
+          "rows": [
+            ["[[نَعْبُدُكَ]] we worship You", "[[إِيَّاكَ نَعْبُدُ]] You alone we worship"],
+            ["[[فَارْهَبُونِي]] so fear Me", "[[وَإِيَّايَ فَارْهَبُونِ]] and Me alone you should fear"]
+          ]
+        },
+        { "t": "p", "x": "[[إِيَّا]] carries the attached pronoun; together they are the **mafʿūl bihi muqaddam**, in the place of naṣb." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِيَّايَ", "en": "me" },
+            { "ar": "إِيَّاكَ", "en": "you" },
+            { "ar": "إِيَّاهُ", "en": "him" },
+            { "ar": "إِيَّانَا", "en": "us" },
+            { "ar": "إِيَّاكُمْ", "en": "you all" },
+            { "ar": "إِيَّاهُمْ", "en": "them" }
+          ],
+          "compact": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is [[إِيَّا]] used for?",
+          "options": ["To make a question", "As a placeholder for a fronted pronoun object", "To negate", "As a ḥarf of jarr"],
+          "a": 1,
+          "why": "It holds the pronoun."
+        },
+        {
+          "q": "In [[إِيَّاكَ نَعْبُدُ]], [[إِيَّاكَ]] is…",
+          "options": ["fāʿil", "mafʿūl bihi muqaddam", "mubtadaʾ", "mutaʿalliq"],
+          "a": 1,
+          "why": "The fronted object."
+        },
+        {
+          "q": "What does fronting [[إِيَّاكَ]] add?",
+          "options": ["Exclusivity: You alone", "Past meaning", "Negation", "Nothing"],
+          "a": 0,
+          "why": "Exclusivity."
+        },
+        {
+          "q": "The normal order of “we worship You” is…",
+          "options": ["[[نَعْبُدُكَ]]", "[[إِيَّاكَ نَعْبُدُ]]", "[[نَعْبُدُ أَنْتَ]]", "[[أَنْتَ نَعْبُدُ]]"],
+          "a": 0,
+          "why": "The pronoun attaches to the fiʿl."
+        },
+        {
+          "q": "[[إِيَّاهُ]] means…",
+          "options": ["me", "him", "us", "them"],
+          "a": 1,
+          "why": "“Him”."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[وَإِيَّايَ فَارْهَبُونِ]].", "a": "[[إِيَّايَ]] mafʿūl bihi muqaddam (in the place of naṣb); [[فَارْهَبُونِ]] fiʿl amr with inside fāʿil “you all”, its [[ي]] of “me” dropped. Fronting gives: Me alone.", "surah": 2, "ayah": 40, "rich": true }
+      ]
+    },
+    "n7-7-nun": {
+      "blocks": [
+        { "t": "p", "x": "The **nūn al-tawkīd** [[نُون التَّوْكِيد]], the nūn of emphasis, attaches to a muḍāriʿ or a command to make it strong and certain. It always gives a **future** meaning." },
+        {
+          "t": "table",
+          "head": ["Kind", "Form", "Example"],
+          "rows": [
+            ["Heavy (thaqīlah) [[ثَقِيلَة]]", "[[ـَنَّ]]", "[[لَتُبْعَثُنَّ]] you will surely be raised"],
+            ["Light (khafīfah) [[خَفِيفَة]]", "[[ـَنْ]], written [[ـًا]]", "[[لَنَسْفَعًا]] We will surely seize"]
+          ]
+        },
+        { "t": "p", "x": "The light nūn occurs only **twice** in the Quran. The heavy nūn is common." },
+        { "t": "h", "x": "With lām al-tawkīd" },
+        { "t": "p", "x": "The nūn often comes with **lām al-tawkīd** at the start of the fiʿl, giving double emphasis: [[لَتَرَوُنَّ الْجَحِيمَ]] “you will surely see the Blaze”." },
+        { "t": "note", "x": "Before the heavy nūn, the endings shift: [[تَرَوْنَ]] becomes [[لَتَرَوُنَّ]], with the plural sign shortened to a ḍammah." }
+      ],
+      "quiz": [
+        {
+          "q": "What meaning does nūn al-tawkīd give?",
+          "options": ["Past", "Future", "Present only", "Negation"],
+          "a": 1,
+          "why": "Always future."
+        },
+        {
+          "q": "How many times does the light nūn occur in the Quran?",
+          "options": ["Once", "Twice", "Ten times", "Often"],
+          "a": 1,
+          "why": "Twice."
+        },
+        {
+          "q": "The heavy nūn is…",
+          "options": ["[[ـَنْ]]", "[[ـَنَّ]]", "[[ـُونَ]]", "[[ـِينَ]]"],
+          "a": 1,
+          "why": "With a shaddah."
+        },
+        {
+          "q": "What often comes at the start of a fiʿl with nūn al-tawkīd?",
+          "options": ["لَمْ", "lām al-tawkīd", "سَوْفَ", "لَا"],
+          "a": 1,
+          "why": "Double emphasis."
+        },
+        {
+          "q": "[[لَنَسْفَعًا]] has which nūn?",
+          "options": ["Heavy", "Light, written as tanwīn", "None", "The plural nūn"],
+          "a": 1,
+          "why": "The light nūn."
+        }
+      ],
+      "practice": [
+        { "q": "Find the two marks of emphasis in [[لَتَرَوُنَّ الْجَحِيمَ]].", "a": "Lām al-tawkīd [[لَـ]] at the start and the heavy nūn [[ـنَّ]] at the end.", "surah": 102, "ayah": 6, "rich": true }
+      ]
+    },
+    "n7-8-distinguishing": {
+      "blocks": [
+        { "t": "p", "x": "With the basics of isms and afʿāl done, you can usually tell which is which just from the word, even without knowing its meaning." },
+        {
+          "t": "table",
+          "head": ["Sign", "Ism", "Fiʿl"],
+          "rows": [
+            ["Tanwīn, [[ال]] or [[ة]]", "can take them", "never"],
+            ["Ends in a sukūn", "rarely", "some forms do"],
+            ["Ends in [[ـون / ـين]], first letter not [[ي]] or [[ت]]", "ism (a plural)", "—"],
+            ["Ends in [[ـون / ـين]], first letter [[ي]] or [[ت]]", "—", "fiʿl (muḍāriʿ)"],
+            ["After a ḥarf of jarr, a ḥarf of naṣb or a special muḍāf", "ism", "—"],
+            ["After a light or lightest ḥarf", "—", "fiʿl"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "الْمُؤْمِنُونَ", "en": "ism: ال and [[ـونَ]], first letter not ي/ت" },
+            { "ar": "يُؤْمِنُونَ", "en": "fiʿl: [[ـونَ]] with [[يُـ]] at the start" },
+            { "ar": "لَمْ يَلِدْ", "en": "fiʿl: after a lightest ḥarf" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which can take tanwīn?",
+          "options": ["Ism", "Fiʿl", "Ḥarf", "All"],
+          "a": 0,
+          "why": "Only an ism."
+        },
+        {
+          "q": "[[تَعْلَمُونَ]] is…",
+          "options": ["an ism", "a fiʿl", "a ḥarf", "a fragment"],
+          "a": 1,
+          "why": "[[ـونَ]] with [[تَـ]] at the start."
+        },
+        {
+          "q": "[[مُسْلِمُونَ]] is…",
+          "options": ["an ism", "a fiʿl", "a ḥarf", "a command"],
+          "a": 0,
+          "why": "[[ـونَ]] but the first letter is [[م]]."
+        },
+        {
+          "q": "A word after [[لَنْ]] is…",
+          "options": ["an ism", "a fiʿl", "a ḥarf", "a pronoun"],
+          "a": 1,
+          "why": "Light ḥarfs come before afʿāl."
+        },
+        {
+          "q": "A word after [[فِي]] is…",
+          "options": ["an ism", "a fiʿl", "a ḥarf", "either"],
+          "a": 0,
+          "why": "A ḥarf of jarr only comes before an ism."
+        }
+      ]
     }
-   ]
-  },
-  "q-ikhlas": {
-   "passage": [
-    112,
-    1,
-    4
-   ],
-   "blocks": [
-    {
-     "t": "p",
-     "x": "Four short ayahs that alternate between nominal and verbal sentences."
-    },
-    {
-     "t": "h",
-     "x": "What to look for"
-    },
-    {
-     "t": "p",
-     "x": "In 112:1, decide which words are the subject and predicate after the command [[قُلْ]]. In 112:3, see how [[لَمْ]] puts both verbs into jazm. In 112:4, look for the predicate of [[يَكُنْ]] in naṣb."
-    }
-   ]
-  },
-  "q-asr": {
-   "passage": [
-    103,
-    1,
-    3
-   ],
-   "blocks": [
-    {
-     "t": "p",
-     "x": "An oath, a sentence opened by [[إِنَّ]], and an exception with [[إِلَّا]]."
-    },
-    {
-     "t": "h",
-     "x": "What to look for"
-    },
-    {
-     "t": "p",
-     "x": "In 103:2, find the ism of [[إِنَّ]] in naṣb and the [[لَـ]] that adds emphasis to its predicate. In 103:3, identify what [[إِلَّا]] excepts and the relative clause that describes them."
-    }
-   ]
-  },
-  "q-kawthar": {
-   "passage": [
-    108,
-    1,
-    3
-   ],
-   "blocks": [
-    {
-     "t": "p",
-     "x": "The shortest surah, with [[إِنَّ]], a command, and a nominal sentence."
-    },
-    {
-     "t": "h",
-     "x": "What to look for"
-    },
-    {
-     "t": "p",
-     "x": "In 108:1, notice the attached pronoun on [[إِنَّا]] and the object of [[أَعْطَيْنَا]]. In 108:2, find the two commands joined by [[وَ]]."
-    }
-   ]
-  },
-  "q-nas": {
-   "passage": [
-    114,
-    1,
-    6
-   ],
-   "blocks": [
-    {
-     "t": "p",
-     "x": "A chain of iḍāfah phrases and a relative clause."
-    },
-    {
-     "t": "h",
-     "x": "What to look for"
-    },
-    {
-     "t": "p",
-     "x": "In 114:1–3, follow the three phrases built on [[النَّاسِ]] as the second word of an iḍāfah. In 114:5, find the relative ism and its clause."
-    }
-   ]
-  },
-  "q-baqarah-opening": {
-   "passage": [
-    2,
-    1,
-    5
-   ],
-   "blocks": [
-    {
-     "t": "p",
-     "x": "The opening of Al-Baqarah describes the Book and those who are guided by it."
-    },
-    {
-     "t": "h",
-     "x": "What to look for"
-    },
-    {
-     "t": "p",
-     "x": "In 2:2, find the pointing word with [[الْكِتَابُ]] and the [[لَا]] that denies a whole category. In 2:3–4, follow the relative clauses that describe the people of taqwā. In 2:5, see [[أُولَٰئِكَ]] used as a subject."
-    }
-   ]
-  },
-  "q-kursi": {
-   "passage": [
-    2,
-    255,
-    255
-   ],
-   "blocks": [
-    {
-     "t": "p",
-     "x": "One long ayah built from many short sentences. Take it one sentence at a time."
-    },
-    {
-     "t": "h",
-     "x": "What to look for"
-    },
-    {
-     "t": "p",
-     "x": "Find the [[لَا]] of denial with [[إِلَٰهَ]] followed by an exception. Look for predicates placed before their subjects, such as [[لَهُ مَا فِي السَّمَاوَاتِ]], and the question [[مَنْ ذَا الَّذِي]]."
-    }
-   ]
   }
- }
 }

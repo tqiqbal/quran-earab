@@ -1,1172 +1,379 @@
 {
   "lessons": {
-    "s-nominal": {
+    "n3-1-gender": {
       "blocks": [
-        {
-          "t": "p",
-          "x": "A sentence that begins with an ism is a **nominal sentence** [[الْجُمْلَةُ الِاسْمِيَّةُ]]. It has two parts."
-        },
+        { "t": "p", "x": "The second property of an ism is **gender** [[الْجِنْس]]: masculine [[مُذَكَّر]] or feminine [[مُؤَنَّث]]. **Masculine is the default**: an ism is masculine unless it belongs to one of six feminine categories." },
+        { "t": "h", "x": "The six feminine categories" },
         {
           "t": "table",
-          "head": [
-            "Part",
-            "Arabic",
-            "What it is",
-            "Usually"
-          ],
+          "head": ["", "Category", "Examples"],
           "rows": [
-            [
-              "Subject",
-              "[[مُبْتَدَأ]]",
-              "What the sentence is about",
-              "Rafʿ and definite"
-            ],
-            [
-              "Predicate",
-              "[[خَبَر]]",
-              "What is said about it",
-              "Rafʿ and indefinite"
-            ]
+            ["1", "Biologically female", "[[أُمّ]], [[مَرْيَم]]"],
+            ["2", "Ending in [[ة]], or in [[اء]] or [[ى]] after three letters", "[[رَحْمَة]], [[سَمَاء]], [[الدُّنْيَا]]"],
+            ["3", "Body parts that come in pairs", "[[يَد]], [[عَيْن]], [[رِجْل]]"],
+            ["4", "Names of places", "[[مِصْر]], [[مَكَّة]]"],
+            ["5", "Non-human plurals", "[[الْأَصْنَام]], [[آيَات]]"],
+            ["6", "Feminine because the Arabs used it so ([[مُؤَنَّث سَمَاعِيّ]])", "[[نَار]], [[أَرْض]], [[شَمْس]], [[نَفْس]], [[رِيح]]"]
           ]
         },
-        {
-          "t": "p",
-          "x": "Arabic has no word for “is” in the present tense. You supply it when you translate, at the point where the subject ends and the predicate begins."
-        },
-        {
-          "t": "examples",
-          "items": [
-            {
-              "ar": "اللَّهُ غَفُورٌ",
-              "tr": "Allāhu ghafūrun",
-              "en": "Allah **is** Forgiving"
-            },
-            {
-              "ar": "وَاللَّهُ عَلِيمٌ حَكِيمٌ",
-              "tr": "wa-llāhu ʿalīmun ḥakīmun",
-              "en": "And Allah **is** Knowing, Wise"
-            }
-          ]
-        },
-        {
-          "t": "h",
-          "x": "The predicate can be a phrase"
-        },
-        {
-          "t": "p",
-          "x": "The predicate is not always a single word. It can be any of the phrases from Level 3."
-        },
-        {
-          "t": "examples",
-          "items": [
-            {
-              "ar": "مُحَمَّدٌ رَسُولُ اللَّهِ",
-              "tr": "Muḥammadun rasūlu llāhi",
-              "en": "Muḥammad **is** the Messenger of Allah (48:29). The predicate is an iḍāfah."
-            },
-            {
-              "ar": "الْحَمْدُ لِلَّهِ",
-              "tr": "al-ḥamdu lillāhi",
-              "en": "All praise **is** for Allah (1:2). The predicate is a jārr and majrūr."
-            }
-          ]
-        },
-        {
-          "t": "h",
-          "x": "Predicate first"
-        },
-        {
-          "t": "p",
-          "x": "When the predicate is a jārr and majrūr it often comes first, especially if the subject is indefinite. English then needs “there is” or “belongs to”."
-        },
-        {
-          "t": "examples",
-          "items": [
-            {
-              "ar": "لَهُ الْمُلْكُ",
-              "tr": "lahu l-mulku",
-              "en": "To Him belongs the dominion (64:1)"
-            },
-            {
-              "ar": "فِي قُلُوبِهِمْ مَرَضٌ",
-              "tr": "fī qulūbihim maraḍun",
-              "en": "In their hearts **there is** a disease (2:10)"
-            }
-          ]
-        },
-        {
-          "t": "note",
-          "x": "Putting [[إِنَّ]] in front changes the subject to naṣb and leaves the predicate in rafʿ: [[إِنَّ اللَّهَ غَفُورٌ]]."
-        }
+        { "t": "note", "x": "A word with [[ة]] that refers to a man, such as [[خَلِيفَة]], is treated as masculine when it means a man." },
+        { "t": "h", "x": "Why it matters" },
+        { "t": "p", "x": "Gender decides the form of words that must agree: a ṣifah, a pronoun, or a fiʿl with its doer. [[الْأَرْضُ]] is feminine, so the Quran says [[وَالْأَرْضَ مَدَدْنَاهَا]] with [[هَا]]." }
       ],
       "quiz": [
         {
-          "q": "What status does the subject (mubtadaʾ) normally take?",
-          "options": [
-            "Naṣb",
-            "Jarr",
-            "Rafʿ",
-            "Any"
-          ],
-          "a": 2,
-          "why": "Both the subject and a single-word predicate are rafʿ."
-        },
-        {
-          "q": "What does [[اللَّهُ غَفُورٌ]] mean?",
-          "options": [
-            "the Forgiving Allah",
-            "Allah is Forgiving",
-            "Allah forgave",
-            "O Allah, forgive"
-          ],
-          "a": 1,
-          "why": "A definite subject followed by an indefinite predicate: supply “is”."
-        },
-        {
-          "q": "In [[مُحَمَّدٌ رَسُولُ اللَّهِ]], what is the predicate?",
-          "options": [
-            "[[مُحَمَّدٌ]]",
-            "[[رَسُولُ]] alone",
-            "[[اللَّهِ]] alone",
-            "[[رَسُولُ اللَّهِ]]"
-          ],
-          "a": 3,
-          "why": "The whole iḍāfah is what is said about Muḥammad."
-        },
-        {
-          "q": "Which of these is a complete sentence?",
-          "options": [
-            "[[الْكِتَابُ الْمُبِينُ]]",
-            "[[الْكِتَابُ مُبِينٌ]]",
-            "[[كِتَابٌ مُبِينٌ]]",
-            "[[كِتَابُ اللَّهِ]]"
-          ],
-          "a": 1,
-          "why": "A definite word followed by an indefinite one is subject and predicate: “The book is clear.” The others are phrases."
-        },
-        {
-          "q": "In [[فِي قُلُوبِهِمْ مَرَضٌ]], which word is the subject?",
-          "options": [
-            "[[مَرَضٌ]]",
-            "[[قُلُوبِهِمْ]]",
-            "[[فِي]]",
-            "[[هِمْ]]"
-          ],
+          "q": "Which gender is the default?",
+          "options": ["Masculine", "Feminine", "Neither", "It depends on number"],
           "a": 0,
-          "why": "It is the only word in rafʿ. The jārr and majrūr before it is the predicate, placed first."
+          "why": "Masculine is the default."
+        },
+        {
+          "q": "[[شَمْس]] is feminine because…",
+          "options": ["it ends in ة", "it is a body part", "the Arabs used it as feminine", "it is a place"],
+          "a": 2,
+          "why": "It belongs to the “Arabs said so” category."
+        },
+        {
+          "q": "Why is [[عَيْن]] feminine?",
+          "options": ["Paired body part", "Place name", "Ends in ن", "Non-human plural"],
+          "a": 0,
+          "why": "Body parts that come in pairs are feminine."
+        },
+        {
+          "q": "How is a non-human plural treated?",
+          "options": ["Masculine", "Feminine", "Pair", "Common"],
+          "a": 1,
+          "why": "Non-human plurals are feminine."
+        },
+        {
+          "q": "Which is masculine?",
+          "options": ["[[سَمَاء]]", "[[كِتَاب]]", "[[نَار]]", "[[يَد]]"],
+          "a": 1,
+          "why": "[[كِتَاب]] fits no feminine category."
         }
       ]
     },
-    "s-past": {
+    "n3-2-number": {
       "blocks": [
-        {
-          "t": "p",
-          "x": "The past tense verb [[الْفِعْلُ الْمَاضِي]] describes an action that is complete. Its simplest form means “he did”, and grammarians use the verb [[فَعَلَ]] (“he did”) as the model for every other verb."
-        },
-        {
-          "t": "p",
-          "x": "The ending changes to show who did the action. The start of the word stays the same."
-        },
+        { "t": "p", "x": "The third property is **number** [[الْعَدَد]]: singular [[مُفْرَد]], pair [[مُثَنَّى]] or plural [[جَمْع]]." },
+        { "t": "h", "x": "Kinds of plural" },
         {
           "t": "table",
-          "head": [
-            "Person",
-            "Singular",
-            "Dual",
-            "Plural"
-          ],
+          "head": ["Kind", "How it is made", "Example"],
           "rows": [
-            [
-              "He, they",
-              "[[فَعَلَ]]",
-              "[[فَعَلَا]]",
-              "[[فَعَلُوا]]"
-            ],
-            [
-              "She, they (feminine)",
-              "[[فَعَلَتْ]]",
-              "[[فَعَلَتَا]]",
-              "[[فَعَلْنَ]]"
-            ],
-            [
-              "You (masculine)",
-              "[[فَعَلْتَ]]",
-              "[[فَعَلْتُمَا]]",
-              "[[فَعَلْتُمْ]]"
-            ],
-            [
-              "You (feminine)",
-              "[[فَعَلْتِ]]",
-              "[[فَعَلْتُمَا]]",
-              "[[فَعَلْتُنَّ]]"
-            ],
-            [
-              "I, we",
-              "[[فَعَلْتُ]]",
-              "",
-              "[[فَعَلْنَا]]"
-            ]
+            ["Sound masculine plural", "Add [[ـُونَ / ـِينَ]] (Muslim chart)", "[[مُؤْمِنُونَ]]"],
+            ["Sound feminine plural", "Add [[ـَات]] (Muslim chart)", "[[مُؤْمِنَات]]"],
+            ["Broken plural", "The inside of the word changes", "[[كِتَاب → كُتُب]], [[رَسُول → رُسُل]]"],
+            ["Plural in meaning", "Singular in form, plural in meaning", "[[قَوْم]], [[نَاس]]"]
           ]
         },
-        {
-          "t": "p",
-          "x": "Three endings differ only in their final vowel: [[فَعَلْتَ]] (you, masculine), [[فَعَلْتِ]] (you, feminine) and [[فَعَلْتُ]] (I). The alif written after [[فَعَلُوا]] is silent."
-        },
-        {
-          "t": "h",
-          "x": "In the Quran"
-        },
+        { "t": "p", "x": "A broken plural can be human ([[رُسُل]], [[أَوْلَاد]]) or non-human ([[كُتُب]], [[أَصْنَام]])." },
+        { "t": "h", "x": "Grammatical number" },
+        { "t": "p", "x": "What a word looks like and how the grammar treats it are not always the same. The rule is simple: **non-human plurals are treated as feminine singular**. Everything else is treated as it is." },
         {
           "t": "examples",
           "items": [
-            {
-              "ar": "خَلَقَ",
-              "tr": "khalaqa",
-              "en": "he created"
-            },
-            {
-              "ar": "قَالَتْ",
-              "tr": "qālat",
-              "en": "she said"
-            },
-            {
-              "ar": "قَالُوا",
-              "tr": "qālū",
-              "en": "they said"
-            },
-            {
-              "ar": "آمَنُوا",
-              "tr": "āmanū",
-              "en": "they believed"
-            },
-            {
-              "ar": "أَنْعَمْتَ",
-              "tr": "anʿamta",
-              "en": "You favoured (1:7)"
-            },
-            {
-              "ar": "خَلَقْنَا",
-              "tr": "khalaqnā",
-              "en": "We created"
-            }
+            { "ar": "الْجِبَالُ عَالِيَةٌ", "en": "The mountains are high: a non-human plural takes a feminine singular after-word." },
+            { "ar": "تِلْكَ آيَاتُ اللَّهِ", "en": "Those are the signs of Allah: [[تِلْكَ]] (feminine singular) points to a non-human plural." }
           ]
         },
-        {
-          "t": "note",
-          "x": "To negate the past tense, place [[مَا]] before the verb: [[مَا قَتَلُوهُ]], “they did not kill him” (4:157)."
-        }
+        { "t": "note", "x": "When you label number, give two answers when they differ: what the word looks like, and how it is treated." }
       ],
       "quiz": [
         {
-          "q": "What does [[قَالُوا]] mean?",
-          "options": [
-            "he said",
-            "we said",
-            "they said",
-            "she said"
-          ],
-          "a": 2,
-          "why": "The ending [[ـُوا]] is “they” (masculine plural)."
-        },
-        {
-          "q": "What does [[خَلَقْنَا]] mean?",
-          "options": [
-            "we created",
-            "they created",
-            "he created us",
-            "I created"
-          ],
-          "a": 0,
-          "why": "The ending [[ـْنَا]] on a past verb is “we”."
-        },
-        {
-          "q": "Which form means “you (one male) did”?",
-          "options": [
-            "[[فَعَلْتُ]]",
-            "[[فَعَلْتِ]]",
-            "[[فَعَلَتْ]]",
-            "[[فَعَلْتَ]]"
-          ],
-          "a": 3,
-          "why": "The final fatḥah marks “you” masculine. Ḍammah is “I” and kasrah is “you” feminine."
-        },
-        {
-          "q": "What does [[قَالَتْ]] mean?",
-          "options": [
-            "I said",
-            "she said",
-            "you said",
-            "they said"
-          ],
+          "q": "[[رُسُل]] is…",
+          "options": ["a sound plural", "a broken plural", "a pair", "singular"],
           "a": 1,
-          "why": "A tāʾ with sukūn at the end is “she”."
+          "why": "The inside of [[رَسُول]] changed."
         },
         {
-          "q": "What does [[مَا]] do in front of a past tense verb?",
-          "options": [
-            "Makes it future",
-            "Makes it a question",
-            "Makes it a command",
-            "Negates it"
-          ],
-          "a": 3,
-          "why": "[[مَا]] + past verb means “did not”."
+          "q": "How is a non-human plural treated?",
+          "options": ["As masculine plural", "As feminine plural", "As feminine singular", "As a pair"],
+          "a": 2,
+          "why": "Non-human plurals are treated as feminine singular."
+        },
+        {
+          "q": "[[قَوْم]] is…",
+          "options": ["plural in meaning", "a pair", "a broken plural", "feminine plural"],
+          "a": 0,
+          "why": "Singular form, plural meaning."
+        },
+        {
+          "q": "Which word is a sound feminine plural?",
+          "options": ["[[مُؤْمِنُونَ]]", "[[مُؤْمِنَات]]", "[[مُؤْمِنَانِ]]", "[[أَوْلَاد]]"],
+          "a": 1,
+          "why": "[[ـَات]]."
+        },
+        {
+          "q": "“Those are the signs of Allah” uses [[تِلْكَ]] because…",
+          "options": ["signs are human", "a non-human plural is treated as feminine singular", "آيَات is a pair", "Allah is feminine"],
+          "a": 1,
+          "why": "Non-human plural → feminine singular."
         }
       ]
     },
-    "s-verbal": {
+    "n3-3-type": {
       "blocks": [
-        {
-          "t": "p",
-          "x": "A sentence that begins with a fiʿl is a **verbal sentence** [[الْجُمْلَةُ الْفِعْلِيَّةُ]]. It can have up to three core parts."
-        },
+        { "t": "p", "x": "The fourth property is **type** [[الْقِسْم]]: common [[نَكِرَة]] (“a …”) or proper [[مَعْرِفَة]] (“the …”, or a specific one). **Common is the default.**" },
+        { "t": "h", "x": "The seven kinds of proper" },
         {
           "t": "table",
-          "head": [
-            "Part",
-            "Arabic",
-            "What it is",
-            "Status"
-          ],
+          "head": ["", "Kind", "Example"],
           "rows": [
-            [
-              "Verb",
-              "[[فِعْل]]",
-              "The action",
-              ""
-            ],
-            [
-              "Doer",
-              "[[فَاعِل]]",
-              "Whoever performs the action",
-              "Rafʿ"
-            ],
-            [
-              "Object",
-              "[[مَفْعُولٌ بِهِ]]",
-              "Whatever the action falls on",
-              "Naṣb"
-            ]
+            ["1", "Words with [[ال]]", "[[الْكِتَاب]]"],
+            ["2", "Proper names", "[[مُوسَى]], [[مَكَّة]]"],
+            ["3", "The one being called (munādā)", "[[يَا قَوْمِ]]"],
+            ["4", "Pronouns", "[[هُوَ]], [[ـكُمْ]]"],
+            ["5", "Pointing words", "[[هَٰذَا]], [[تِلْكَ]]"],
+            ["6", "Relative isms", "[[الَّذِي]], [[مَنْ]], [[مَا]]"],
+            ["7", "A muḍāf whose muḍāf ilayh is proper", "[[رَسُولُ اللَّهِ]], [[كِتَابُنَا]]"]
           ]
         },
+        { "t": "p", "x": "So [[رَسُولُ اللَّهِ]] is “**the** Messenger of Allah”, but [[رَسُولُ قَوْمٍ]] is “**a** messenger of a people”." },
+        { "t": "h", "x": "The meanings of كُلّ" },
+        { "t": "p", "x": "[[كُلّ]] is always a muḍāf, and its meaning depends on its muḍāf ilayh:" },
         {
           "t": "examples",
           "items": [
-            {
-              "ar": "جَاءَ الْحَقُّ",
-              "tr": "jāʾa l-ḥaqqu",
-              "en": "The truth has come (17:81). Verb and doer; no object."
-            },
-            {
-              "ar": "وَوَرِثَ سُلَيْمَانُ دَاوُودَ",
-              "tr": "wa-waritha Sulaymānu Dāwūda",
-              "en": "Sulaymān inherited from Dāwūd (27:16). Verb, doer, object."
-            }
-          ]
-        },
-        {
-          "t": "h",
-          "x": "The doer inside the verb"
-        },
-        {
-          "t": "p",
-          "x": "If no rafʿ noun follows the verb, the doer is the pronoun already contained in the verb’s ending. In [[خَلَقَ الْإِنْسَانَ]] (“He created man”, 55:3) the only noun is naṣb, so it is the object, and the doer is the “he” inside [[خَلَقَ]]."
-        },
-        {
-          "t": "p",
-          "x": "The object can also be an attached pronoun: [[خَلَقَكُمْ]], “He created you”."
-        },
-        {
-          "t": "h",
-          "x": "Agreement"
-        },
-        {
-          "t": "p",
-          "x": "When the doer is a noun that follows the verb, the verb stays **singular** even if the doer is plural: [[قَالَ الْكَافِرُونَ]], “the disbelievers said” (10:2). It does match in gender: [[قَالَتِ امْرَأَتُ الْعَزِيزِ]], “the wife of al-ʿAzīz said” (12:51)."
-        },
-        {
-          "t": "h",
-          "x": "Order is flexible"
-        },
-        {
-          "t": "p",
-          "x": "The object can come before the doer, or even before the verb. The endings still tell you who did what."
-        },
-        {
-          "t": "examples",
-          "items": [
-            {
-              "ar": "وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ",
-              "tr": "wa-idhi btalā Ibrāhīma rabbuhu",
-              "en": "When his Lord tested Ibrāhīm (2:124). Ibrāhīm**a** is the object and rabb**u**hu is the doer."
-            },
-            {
-              "ar": "إِيَّاكَ نَعْبُدُ",
-              "tr": "iyyāka naʿbudu",
-              "en": "You alone we worship (1:5). The object comes first for emphasis."
-            }
+            { "ar": "كُلُّ نَفْسٍ", "en": "every soul (common singular)" },
+            { "ar": "كُلُّ النَّاسِ", "en": "all the people (proper plural)" },
+            { "ar": "كُلُّهُمْ", "en": "all of them (pronoun)" }
           ]
         }
       ],
       "quiz": [
         {
-          "q": "What status does the doer (fāʿil) take?",
-          "options": [
-            "Rafʿ",
-            "Naṣb",
-            "Jarr",
-            "It depends on word order"
-          ],
-          "a": 0,
-          "why": "The doer is always rafʿ."
-        },
-        {
-          "q": "What status does the object (mafʿūl bihi) take?",
-          "options": [
-            "Rafʿ",
-            "Jarr",
-            "Naṣb",
-            "It depends on word order"
-          ],
-          "a": 2,
-          "why": "The object is always naṣb."
-        },
-        {
-          "q": "In [[وَوَرِثَ سُلَيْمَانُ دَاوُودَ]], who inherited from whom?",
-          "options": [
-            "Dāwūd inherited from Sulaymān",
-            "Sulaymān inherited from Dāwūd",
-            "Both inherited",
-            "It cannot be known"
-          ],
+          "q": "Which type is the default?",
+          "options": ["Proper", "Common", "Both", "Neither"],
           "a": 1,
-          "why": "Sulaymān**u** is rafʿ, the doer. Dāwūd**a** is naṣb, the object."
+          "why": "Common is the default."
         },
         {
-          "q": "In [[ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ]], who did the testing?",
-          "options": [
-            "Ibrāhīm, because he is named first",
-            "Nobody is named",
-            "Ibrāhīm, because of the fatḥah",
-            "His Lord, because [[رَبُّهُ]] is rafʿ"
-          ],
-          "a": 3,
-          "why": "The ḍammah on [[رَبُّ]] marks the doer, although it comes last."
+          "q": "Why is [[كِتَابُ اللَّهِ]] proper?",
+          "options": ["It has ال", "It is a muḍāf to a proper word", "It is a pronoun", "It is a name"],
+          "a": 1,
+          "why": "A muḍāf takes the type of a proper muḍāf ilayh."
         },
         {
-          "q": "What does [[خَلَقَكُمْ]] mean?",
-          "options": [
-            "You created",
-            "They created you",
-            "He created you",
-            "He created them"
-          ],
+          "q": "How many kinds of proper are there?",
+          "options": ["Four", "Five", "Seven", "Ten"],
           "a": 2,
-          "why": "The doer is the “he” inside the verb and [[ـكُمْ]] is the object."
+          "why": "Seven kinds."
+        },
+        {
+          "q": "[[كُلُّ نَفْسٍ]] means…",
+          "options": ["all the souls", "every soul", "the whole soul", "a soul"],
+          "a": 1,
+          "why": "[[كُلّ]] + common singular = “every”."
+        },
+        {
+          "q": "Which of these is common?",
+          "options": ["[[هُمْ]]", "[[الَّذِينَ]]", "[[رَسُولٌ]]", "[[مُحَمَّد]]"],
+          "a": 2,
+          "why": "No [[ال]], not a name, pronoun, pointer or relative: common."
         }
+      ],
+      "practice": [
+        { "q": "What does [[كُلُّ]] mean in [[كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ]], and why?", "a": "“Every”: its muḍāf ilayh [[نَفْسٍ]] is a common singular.", "surah": 3, "ayah": 185, "rich": true }
       ]
     },
-    "s-present": {
+    "n4-1-sifah": {
       "blocks": [
-        {
-          "t": "p",
-          "x": "The present tense verb [[الْفِعْلُ الْمُضَارِعُ]] describes an action that is ongoing or yet to happen. Where the past tense changes its ending, the present tense is recognised by a **prefix**: one of the letters [[ي]], [[ت]], [[أ]] or [[ن]]."
-        },
-        {
-          "t": "table",
-          "head": [
-            "Person",
-            "Singular",
-            "Dual",
-            "Plural"
-          ],
-          "rows": [
-            [
-              "He, they",
-              "[[يَفْعَلُ]]",
-              "[[يَفْعَلَانِ]]",
-              "[[يَفْعَلُونَ]]"
-            ],
-            [
-              "She, they (feminine)",
-              "[[تَفْعَلُ]]",
-              "[[تَفْعَلَانِ]]",
-              "[[يَفْعَلْنَ]]"
-            ],
-            [
-              "You (masculine)",
-              "[[تَفْعَلُ]]",
-              "[[تَفْعَلَانِ]]",
-              "[[تَفْعَلُونَ]]"
-            ],
-            [
-              "You (feminine)",
-              "[[تَفْعَلِينَ]]",
-              "[[تَفْعَلَانِ]]",
-              "[[تَفْعَلْنَ]]"
-            ],
-            [
-              "I, we",
-              "[[أَفْعَلُ]]",
-              "",
-              "[[نَفْعَلُ]]"
-            ]
-          ]
-        },
-        {
-          "t": "p",
-          "x": "[[تَفْعَلُ]] means both “she does” and “you (one male) do”. The context decides."
-        },
+        { "t": "p", "x": "The fourth fragment is the **mawṣūf + ṣifah** [[الْمَوْصُوف وَالصِّفَة]]: a described ism followed by a describing ism." },
         {
           "t": "examples",
           "items": [
-            {
-              "ar": "يَعْلَمُ",
-              "tr": "yaʿlamu",
-              "en": "he knows"
-            },
-            {
-              "ar": "نَعْبُدُ",
-              "tr": "naʿbudu",
-              "en": "we worship (1:5)"
-            },
-            {
-              "ar": "يُؤْمِنُونَ",
-              "tr": "yuʾminūna",
-              "en": "they believe (2:3)"
-            },
-            {
-              "ar": "سَيَقُولُ",
-              "tr": "sa-yaqūlu",
-              "en": "he will say (2:142)"
-            }
+            { "ar": "الصِّرَاطَ الْمُسْتَقِيمَ", "en": "the straight path" },
+            { "ar": "رَسُولٌ أَمِينٌ", "en": "a trustworthy messenger" },
+            { "ar": "عَذَابٌ أَلِيمٌ", "en": "a painful punishment" }
           ]
         },
-        {
-          "t": "p",
-          "x": "Adding [[سَـ]] or [[سَوْفَ]] in front fixes the meaning in the future."
-        },
-        {
-          "t": "h",
-          "x": "Three moods"
-        },
-        {
-          "t": "p",
-          "x": "Just as an ism has three statuses, the present tense verb has three moods, and certain ḥarfs before it decide which."
-        },
+        { "t": "h", "x": "Primary rules" },
         {
           "t": "table",
-          "head": [
-            "Mood",
-            "When",
-            "Ending",
-            "The five forms ending in ن"
-          ],
+          "head": ["", "Rule"],
           "rows": [
-            [
-              "Rafʿ",
-              "By default",
-              "ḍammah: [[يَفْعَلُ]]",
-              "Keep the nūn: [[يَفْعَلُونَ]]"
-            ],
-            [
-              "Naṣb",
-              "After [[أَنْ]], [[لَنْ]], [[كَيْ]], [[حَتَّى]] and [[لِـ]] (“so that”)",
-              "fatḥah: [[لَنْ يَفْعَلَ]]",
-              "Drop the nūn: [[لَنْ يَفْعَلُوا]]"
-            ],
-            [
-              "Jazm",
-              "After [[لَمْ]], the [[لَا]] of prohibition and conditional [[إِنْ]]",
-              "sukūn: [[لَمْ يَفْعَلْ]]",
-              "Drop the nūn: [[لَمْ يَفْعَلُوا]]"
-            ]
+            ["Mawṣūf", "comes first, and there is only one"],
+            ["Ṣifah", "comes after the mawṣūf, and there may be more than one"],
+            ["Ṣifah", "matches the mawṣūf in all **four properties**: status, gender, number and type"],
+            ["Ṣifah", "can tolerate a long-distance relationship"]
           ]
         },
+        { "t": "note", "x": "The mawṣūf is never a pronoun, a pointer or a relative ism. The ṣifah is never a proper name, a pronoun or a pointer." },
+        { "t": "h", "x": "Matching how the word is treated" },
+        { "t": "p", "x": "The ṣifah matches how the mawṣūf is **treated**, not just how it looks. A non-human plural is treated as feminine singular, so its ṣifah is feminine singular:" },
         {
           "t": "examples",
           "items": [
-            {
-              "ar": "لَمْ يَلِدْ",
-              "tr": "lam yalid",
-              "en": "He did not beget (112:3). Jazm after [[لَمْ]]."
-            },
-            {
-              "ar": "لَنْ تَنَالُوا الْبِرَّ",
-              "tr": "lan tanālu l-birra",
-              "en": "You will never attain righteousness (3:92). Naṣb after [[لَنْ]], so the nūn is dropped."
-            }
+            { "ar": "أَيَّامًا مَعْدُودَاتٍ", "en": "a number of days (a feminine plural ṣifah is also allowed)" },
+            { "ar": "الْأَسْمَاءُ الْحُسْنَى", "en": "the most beautiful names: feminine singular ṣifah for a non-human plural" }
           ]
-        },
-        {
-          "t": "note",
-          "x": "The two feminine plural forms, [[يَفْعَلْنَ]] and [[تَفْعَلْنَ]], never change, whatever comes before them."
         }
       ],
       "quiz": [
         {
-          "q": "What does [[نَعْبُدُ]] mean?",
-          "options": [
-            "he worships",
-            "we worship",
-            "I worship",
-            "they worship"
-          ],
-          "a": 1,
-          "why": "The prefix [[نَـ]] is “we”."
-        },
-        {
-          "q": "What does [[يَفْعَلُونَ]] mean?",
-          "options": [
-            "they do",
-            "he does",
-            "you all do",
-            "we do"
-          ],
-          "a": 0,
-          "why": "The prefix [[يَـ]] with the ending [[ـُونَ]] is “they” (masculine)."
-        },
-        {
-          "q": "Which mood does the verb take after [[لَمْ]]?",
-          "options": [
-            "Rafʿ",
-            "Naṣb",
-            "Jazm",
-            "No change"
-          ],
-          "a": 2,
-          "why": "[[لَمْ]] causes jazm: the verb ends in sukūn."
-        },
-        {
-          "q": "Why is there no nūn at the end of [[لَنْ يَفْعَلُوا]]?",
-          "options": [
-            "It is a past tense verb",
-            "It is a command",
-            "It is feminine",
-            "Naṣb drops the nūn"
-          ],
+          "q": "In how many properties must the ṣifah match the mawṣūf?",
+          "options": ["One", "Two", "Three", "Four"],
           "a": 3,
-          "why": "After [[لَنْ]] the verb is in naṣb, and [[يَفْعَلُونَ]] shows that by losing its nūn."
+          "why": "Status, gender, number and type."
         },
         {
-          "q": "What does [[سَيَقُولُ]] mean?",
-          "options": [
-            "he said",
-            "he says",
-            "he will say",
-            "say!"
-          ],
-          "a": 2,
-          "why": "The prefix [[سَـ]] places the action in the future."
+          "q": "Which can never be a mawṣūf?",
+          "options": ["A common ism", "A pronoun", "A word with ال", "A plural"],
+          "a": 1,
+          "why": "The mawṣūf is never a pronoun, pointer or relative ism."
+        },
+        {
+          "q": "What is the ṣifah of [[كُتُبٌ]] (non-human plural) most often?",
+          "options": ["Masculine plural", "Feminine singular", "Masculine singular", "A pair"],
+          "a": 1,
+          "why": "Non-human plurals are treated as feminine singular."
+        },
+        {
+          "q": "Can a mawṣūf have more than one ṣifah?",
+          "options": ["No", "Yes", "Only if proper", "Only in jarr"],
+          "a": 1,
+          "why": "There may be more than one ṣifah."
+        },
+        {
+          "q": "[[عَذَابًا أَلِيمًا]]: what status is [[أَلِيمًا]]?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "None"],
+          "a": 1,
+          "why": "It copies the naṣb of [[عَذَابًا]]."
         }
+      ],
+      "practice": [
+        { "q": "Give the four properties shared by [[الصِّرَاطَ]] and [[الْمُسْتَقِيمَ]].", "a": "Status naṣb, gender masculine, number singular, type proper.", "surah": 1, "ayah": 6, "rich": true }
       ]
     },
-    "s-command": {
+    "n4-2-ishara": {
       "blocks": [
-        {
-          "t": "p",
-          "x": "A command [[الْأَمْر]] tells the person you are addressing to do something. It is built from the present tense “you” form in jazm."
-        },
-        {
-          "t": "p",
-          "x": "Take [[تَفْعَلْ]] and remove the prefix [[تَـ]]. If what remains begins with a letter carrying sukūn, add a helping alif so that it can be pronounced: [[اِفْعَلْ]], “do!”. The helping alif takes ḍammah when the vowel before the last letter is ḍammah, as in [[اُنْصُرْ]] (“help!”), and kasrah otherwise."
-        },
+        { "t": "p", "x": "The fifth fragment is the **ism al-ishārah + mushār ilayh** [[اسْم الْإِشَارَة وَالْمُشَار إِلَيْهِ]]: a pointing word and the thing pointed at." },
         {
           "t": "table",
-          "head": [
-            "Addressed to",
-            "Present (jazm)",
-            "Command"
-          ],
+          "head": ["", "Near: this", "Far: that"],
           "rows": [
-            [
-              "One male",
-              "[[تَفْعَلْ]]",
-              "[[اِفْعَلْ]]"
-            ],
-            [
-              "One female",
-              "[[تَفْعَلِي]]",
-              "[[اِفْعَلِي]]"
-            ],
-            [
-              "Two people",
-              "[[تَفْعَلَا]]",
-              "[[اِفْعَلَا]]"
-            ],
-            [
-              "A group of males",
-              "[[تَفْعَلُوا]]",
-              "[[اِفْعَلُوا]]"
-            ],
-            [
-              "A group of females",
-              "[[تَفْعَلْنَ]]",
-              "[[اِفْعَلْنَ]]"
-            ]
+            ["Masculine singular", "[[هَٰذَا]]", "[[ذَٰلِكَ]]"],
+            ["Feminine singular", "[[هَٰذِهِ]]", "[[تِلْكَ]]"],
+            ["Masculine pair", "[[هَٰذَانِ / هَٰذَيْنِ]]", "[[ذَانِكَ]]"],
+            ["Feminine pair", "[[هَاتَانِ / هَاتَيْنِ]]", "[[تَانِكَ]]"],
+            ["Plural", "[[هَٰؤُلَاءِ]]", "[[أُولَٰئِكَ]]"]
           ]
         },
+        { "t": "p", "x": "The singular and plural pointers are non-flexible. The pairs change with status like any pair." },
+        { "t": "h", "x": "Fragment or sentence?" },
         {
-          "t": "examples",
-          "items": [
-            {
-              "ar": "اِقْرَأْ",
-              "tr": "iqraʾ",
-              "en": "Read! (96:1)"
-            },
-            {
-              "ar": "قُلْ",
-              "tr": "qul",
-              "en": "Say! (112:1)"
-            },
-            {
-              "ar": "اُعْبُدُوا",
-              "tr": "uʿbudū",
-              "en": "Worship! To a group (2:21)"
-            },
-            {
-              "ar": "اِهْدِنَا",
-              "tr": "ihdinā",
-              "en": "Guide us (1:6)"
-            }
+          "t": "table",
+          "head": ["To make…", "Rule", "Example"],
+          "rows": [
+            ["a fragment", "the pointer is followed **immediately** by a word with [[ال]], and both match in all four properties", "[[هَٰذَا الْقُرْآنُ]] this Quran"],
+            ["a sentence", "the word after the pointer has **no** [[ال]]", "[[تِلْكَ حُدُودُ اللَّهِ]] Those are the limits of Allah"]
           ]
         },
-        {
-          "t": "p",
-          "x": "[[قُلْ]] needs no helping alif because after the prefix is removed it already begins with a vowel. When a command is addressed to Allah, as in [[اِهْدِنَا]], it is a request."
-        },
-        {
-          "t": "h",
-          "x": "Prohibition"
-        },
-        {
-          "t": "p",
-          "x": "To forbid [[النَّهْي]], place [[لَا]] before the “you” form in jazm: [[لَا تَفْعَلْ]], “do not do!”."
-        },
-        {
-          "t": "examples",
-          "items": [
-            {
-              "ar": "لَا تَحْزَنْ",
-              "tr": "lā taḥzan",
-              "en": "Do not grieve (9:40)"
-            },
-            {
-              "ar": "لَا تَقْرَبُوا",
-              "tr": "lā taqrabū",
-              "en": "Do not approach. To a group (17:32)"
-            }
-          ]
-        },
-        {
-          "t": "note",
-          "x": "[[لَا]] also means plain “not”, and then it leaves the verb in rafʿ. Compare [[لَا يَعْلَمُونَ]] (“they do not know”), where the nūn stays, with [[لَا تَقْرَبُوا]] (“do not approach”), where the nūn has dropped."
-        },
-        {
-          "t": "p",
-          "x": "A command about someone who is not present uses [[لِـ]] with the jazm form: [[لِيُنْفِقْ]], “let him spend” (65:7)."
-        }
+        { "t": "h", "x": "The pointer as a pipe" },
+        { "t": "p", "x": "The pointer is non-flexible, but its status passes through it like water through a pipe: the mushār ilayh shows the status the pointer would have. In [[بِهَٰذَا الْبَلَدِ]], [[الْبَلَدِ]] is jarr because [[هَٰذَا]] sits in the place of jarr." },
+        { "t": "h", "x": "Pointing at an iḍāfah" },
+        { "t": "p", "x": "An iḍāfah cannot be split, so to say “this ___ of ___” the pointer comes **after** the whole iḍāfah: [[قَمِيصِي هَٰذَا]] “this shirt of mine”." }
       ],
       "quiz": [
         {
-          "q": "Who is being addressed in [[اُعْبُدُوا]]?",
-          "options": [
-            "One male",
-            "One female",
-            "A group",
-            "Two people"
-          ],
-          "a": 2,
-          "why": "The ending [[ـُوا]] marks a command to a group."
-        },
-        {
-          "q": "What does [[لَا تَحْزَنْ]] mean?",
-          "options": [
-            "You do not grieve",
-            "Do not grieve",
-            "He did not grieve",
-            "You will never grieve"
-          ],
+          "q": "[[هَٰذَا الْكِتَابُ]] is…",
+          "options": ["a sentence", "a fragment", "an iḍāfah", "a jārr-majrūr"],
           "a": 1,
-          "why": "[[لَا]] followed by a “you” verb ending in sukūn is a prohibition."
+          "why": "The word after the pointer has [[ال]]: a fragment."
         },
         {
-          "q": "What is the command for one male from [[تَفْعَلُ]]?",
-          "options": [
-            "[[اِفْعَلْ]]",
-            "[[اِفْعَلُوا]]",
-            "[[يَفْعَلْ]]",
-            "[[فَعَلَ]]"
-          ],
+          "q": "[[هَٰذَا كِتَابٌ]] is…",
+          "options": ["a sentence: “This is a book”", "a fragment: “this book”", "an iḍāfah", "incorrect Arabic"],
           "a": 0,
-          "why": "Remove the prefix, end in sukūn, and add a helping alif."
+          "why": "No [[ال]] after the pointer: a sentence."
         },
         {
-          "q": "What does [[لَا يَعْلَمُونَ]] mean?",
-          "options": [
-            "Do not know!",
-            "Let them not know",
-            "They did not know",
-            "They do not know"
-          ],
-          "a": 3,
-          "why": "The nūn is still there, so the verb is in rafʿ and [[لَا]] is simply “not”."
+          "q": "Which pointer is far, feminine singular?",
+          "options": ["[[هَٰذِهِ]]", "[[تِلْكَ]]", "[[ذَٰلِكَ]]", "[[أُولَٰئِكَ]]"],
+          "a": 1,
+          "why": "[[تِلْكَ]] “that” (f)."
         },
         {
-          "q": "What does [[اِهْدِنَا]] mean?",
-          "options": [
-            "He guided us",
-            "We guide",
-            "Guide us",
-            "Guide them"
-          ],
+          "q": "Where does the pointer go with an iḍāfah?",
+          "options": ["Before the muḍāf", "Between muḍāf and muḍāf ilayh", "After the whole iḍāfah", "It cannot be used"],
           "a": 2,
-          "why": "A command with the attached pronoun [[ـنَا]], “us”."
+          "why": "Nothing can split an iḍāfah."
+        },
+        {
+          "q": "In [[بِهَٰذَا الْبَلَدِ]], why is [[الْبَلَدِ]] jarr?",
+          "options": ["It is muḍāf ilayh", "The pointer passes on the jarr from [[بِـ]]", "It is partly flexible", "Pointers make words jarr"],
+          "a": 1,
+          "why": "The pointer acts as a pipe."
         }
+      ],
+      "practice": [
+        { "q": "Is [[ذَٰلِكَ الْكِتَابُ]] a fragment or a sentence? Explain.", "a": "A fragment, “that Book”: the pointer is followed immediately by a word with [[ال]] and they match.", "surah": 2, "ayah": 2, "rich": true },
+        { "q": "Is [[تِلْكَ حُدُودُ اللَّهِ]] a fragment or a sentence?", "a": "A sentence, “Those are the limits of Allah”: [[حُدُودُ]] has no [[ال]] (it is a muḍāf), so “is/are” comes after [[تِلْكَ]].", "surah": 2, "ayah": 187, "rich": true }
       ]
     },
-    "s-passive": {
+    "n4-3-atf": {
       "blocks": [
+        { "t": "p", "x": "**Connector letters** [[حُرُوف الْعَطْف]] join a word or fragment to an earlier one. The word after the connector is the **maʿṭūf**, and it **carries over the status** of the word it is joined to, the maʿṭūf ʿalayh." },
         {
-          "t": "p",
-          "x": "In an active sentence the doer is named: “Allah created man.” In a **passive** sentence [[الْمَبْنِيُّ لِلْمَجْهُولِ]] the doer is left out: “Man was created.” Arabic shows this by changing the vowels inside the verb."
-        },
-        {
-          "t": "table",
-          "head": [
-            "Tense",
-            "Active",
-            "Passive",
-            "Pattern"
+          "t": "examples",
+          "items": [
+            { "ar": "وَ", "en": "and" },
+            { "ar": "فَـ", "en": "and then, so" },
+            { "ar": "ثُمَّ", "en": "then, later" },
+            { "ar": "أَوْ", "en": "or" },
+            { "ar": "أَمْ", "en": "or (in questions)" },
+            { "ar": "بَلْ", "en": "rather" },
+            { "ar": "لَا", "en": "not" },
+            { "ar": "لَٰكِنْ", "en": "but" }
           ],
-          "rows": [
-            [
-              "Past",
-              "[[فَعَلَ]] he did",
-              "[[فُعِلَ]] it was done",
-              "ḍammah on the first letter, kasrah before the last"
-            ],
-            [
-              "Present",
-              "[[يَفْعَلُ]] he does",
-              "[[يُفْعَلُ]] it is done",
-              "ḍammah on the prefix, fatḥah before the last"
-            ]
-          ]
+          "compact": true
         },
-        {
-          "t": "h",
-          "x": "The deputy doer"
-        },
-        {
-          "t": "p",
-          "x": "With the doer gone, the object moves into its place and takes **rafʿ**. It is called the **deputy doer** [[نَائِبُ الْفَاعِلِ]]."
-        },
+        { "t": "h", "x": "Labeling" },
+        { "t": "p", "x": "Label the connector **ḥarf ʿaṭf**, and the word after it **maʿṭūf ʿalā ___**, naming the word it is joined to. When that word is [[اللَّهُ]], its label is **lafẓ al-jalālah** (the word of majesty)." },
         {
           "t": "examples",
           "items": [
-            {
-              "ar": "خَلَقَ اللَّهُ الْإِنْسَانَ",
-              "en": "Active: Allah created man. [[الْإِنْسَانَ]] is the object, in naṣb."
-            },
-            {
-              "ar": "خُلِقَ الْإِنْسَانُ",
-              "en": "Passive: man was created (4:28). [[الْإِنْسَانُ]] is the deputy doer, in rafʿ."
-            }
+            { "ar": "نَصْرُ اللَّهِ وَالْفَتْحُ", "en": "[[وَ]] ḥarf ʿaṭf; [[الْفَتْحُ]] maʿṭūf ʿalā [[نَصْرُ]], so it is rafʿ" },
+            { "ar": "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ", "en": "a connector can also join one fiʿl or sentence to another" }
           ]
         },
-        {
-          "t": "h",
-          "x": "In the Quran"
-        },
-        {
-          "t": "examples",
-          "items": [
-            {
-              "ar": "كُتِبَ عَلَيْكُمُ الصِّيَامُ",
-              "tr": "kutiba ʿalaykumu ṣ-ṣiyāmu",
-              "en": "Fasting has been prescribed for you (2:183)"
-            },
-            {
-              "ar": "أُنْزِلَ",
-              "tr": "unzila",
-              "en": "it was sent down (2:4)"
-            },
-            {
-              "ar": "يُؤْمَرُونَ",
-              "tr": "yuʾmarūna",
-              "en": "they are commanded (16:50)"
-            },
-            {
-              "ar": "لَا يُظْلَمُونَ",
-              "tr": "lā yuẓlamūna",
-              "en": "they will not be wronged"
-            }
-          ]
-        },
-        {
-          "t": "note",
-          "x": "Verbs with a long vowel in the middle look different in the passive: [[قَالَ]] (“he said”) becomes [[قِيلَ]] (“it was said”)."
-        }
+        { "t": "note", "x": "Find what the maʿṭūf is joined to by matching status and meaning, not by taking the nearest word. In [[نَصْرُ اللَّهِ وَالْفَتْحُ]], [[الْفَتْحُ]] is rafʿ, so it joins [[نَصْرُ]], not [[اللَّهِ]]." }
       ],
       "quiz": [
         {
-          "q": "What is the passive of [[خَلَقَ]]?",
-          "options": [
-            "[[خَلِقَ]]",
-            "[[يَخْلُقُ]]",
-            "[[خُلِقَ]]",
-            "[[خَلْقٌ]]"
-          ],
-          "a": 2,
-          "why": "Ḍammah on the first letter and kasrah before the last."
-        },
-        {
-          "q": "What does [[يُؤْمَرُونَ]] mean?",
-          "options": [
-            "they are commanded",
-            "they command",
-            "they commanded",
-            "command them!"
-          ],
-          "a": 0,
-          "why": "Ḍammah on the prefix and fatḥah before the last root letter mark the present passive."
-        },
-        {
-          "q": "In [[كُتِبَ عَلَيْكُمُ الصِّيَامُ]], why is [[الصِّيَامُ]] in rafʿ?",
-          "options": [
-            "It is the doer",
-            "It follows a ḥarf of jarr",
-            "It is the subject of a nominal sentence",
-            "It is the deputy doer"
-          ],
-          "a": 3,
-          "why": "The verb is passive, so the thing prescribed stands in the doer’s place."
-        },
-        {
-          "q": "Which vowels mark the present passive?",
-          "options": [
-            "Fatḥah on the prefix, ḍammah before the last letter",
-            "Ḍammah on the prefix, fatḥah before the last letter",
-            "Kasrah on the prefix, fatḥah before the last letter",
-            "Ḍammah on the prefix, kasrah before the last letter"
-          ],
+          "q": "The maʿṭūf takes its status from…",
+          "options": ["the connector", "the word it is joined to", "the fiʿl", "nothing: it is always rafʿ"],
           "a": 1,
-          "why": "As in [[يُفْعَلُ]]."
+          "why": "It carries over the status of the maʿṭūf ʿalayh."
         },
         {
-          "q": "What does [[قِيلَ]] mean?",
-          "options": [
-            "he said",
-            "say!",
-            "it was said",
-            "he says"
-          ],
-          "a": 2,
-          "why": "It is the passive of [[قَالَ]]."
-        }
-      ]
-    },
-    "s-negation": {
-      "blocks": [
-        {
-          "t": "p",
-          "x": "Arabic has several words for “not”. Each belongs with a particular kind of sentence, so the negative word also tells you the time of the action."
+          "q": "Which is a connector letter?",
+          "options": ["[[فِي]]", "[[ثُمَّ]]", "[[إِنَّ]]", "[[لَمْ]]"],
+          "a": 1,
+          "why": "[[ثُمَّ]] “then”."
         },
         {
-          "t": "table",
-          "head": [
-            "Word",
-            "Used with",
-            "Meaning",
-            "Example"
-          ],
-          "rows": [
-            [
-              "[[مَا]]",
-              "Past verb",
-              "did not",
-              "[[وَمَا كَفَرَ سُلَيْمَانُ]] Sulaymān did not disbelieve (2:102)"
-            ],
-            [
-              "[[لَا]]",
-              "Present verb, rafʿ",
-              "does not",
-              "[[لَا يَعْلَمُونَ]] they do not know"
-            ],
-            [
-              "[[لَمْ]]",
-              "Present verb, jazm",
-              "did not",
-              "[[لَمْ يَلِدْ]] He did not beget (112:3)"
-            ],
-            [
-              "[[لَنْ]]",
-              "Present verb, naṣb",
-              "will never",
-              "[[لَنْ تَرَانِي]] you will never see Me (7:143)"
-            ],
-            [
-              "[[لَيْسَ]]",
-              "Nominal sentence",
-              "is not",
-              "[[لَيْسَ كَمِثْلِهِ شَيْءٌ]] there is nothing like Him (42:11)"
-            ]
-          ]
+          "q": "In [[نَصْرُ اللَّهِ وَالْفَتْحُ]], [[الْفَتْحُ]] is joined to…",
+          "options": ["[[اللَّهِ]]", "[[نَصْرُ]]", "nothing", "[[جَاءَ]]"],
+          "a": 1,
+          "why": "Both are rafʿ."
         },
         {
-          "t": "p",
-          "x": "[[لَمْ]] is followed by a present tense verb but gives a past meaning."
+          "q": "What is the label for the connector itself?",
+          "options": ["maʿṭūf", "ḥarf ʿaṭf", "ḥarf jarr", "mutaʿalliq"],
+          "a": 1,
+          "why": "Ḥarf ʿaṭf."
         },
         {
-          "t": "h",
-          "x": "“There is no…”"
-        },
-        {
-          "t": "p",
-          "x": "When [[لَا]] comes directly before an indefinite ism that ends in a single fatḥah, it denies the whole category."
-        },
-        {
-          "t": "examples",
-          "items": [
-            {
-              "ar": "لَا رَيْبَ فِيهِ",
-              "tr": "lā rayba fīhi",
-              "en": "There is no doubt in it (2:2)"
-            },
-            {
-              "ar": "لَا إِلَٰهَ إِلَّا اللَّهُ",
-              "tr": "lā ilāha illa llāhu",
-              "en": "There is no god except Allah"
-            }
-          ]
-        },
-        {
-          "t": "h",
-          "x": "Questions"
-        },
-        {
-          "t": "p",
-          "x": "A statement becomes a yes-or-no question when [[هَلْ]] or [[أَ]] is placed in front of it."
-        },
-        {
-          "t": "examples",
-          "items": [
-            {
-              "ar": "هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ",
-              "tr": "hal atāka ḥadīthu l-ghāshiyati",
-              "en": "Has the news of the Overwhelming reached you? (88:1)"
-            },
-            {
-              "ar": "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
-              "tr": "a-lam nashraḥ laka ṣadraka",
-              "en": "Did We not expand your chest for you? (94:1)"
-            }
-          ]
-        },
-        {
-          "t": "examples",
-          "compact": true,
-          "items": [
-            {
-              "ar": "مَنْ",
-              "en": "who"
-            },
-            {
-              "ar": "مَا",
-              "en": "what"
-            },
-            {
-              "ar": "مَاذَا",
-              "en": "what"
-            },
-            {
-              "ar": "أَيْنَ",
-              "en": "where"
-            },
-            {
-              "ar": "مَتَى",
-              "en": "when"
-            },
-            {
-              "ar": "كَيْفَ",
-              "en": "how"
-            },
-            {
-              "ar": "لِمَ",
-              "en": "why"
-            },
-            {
-              "ar": "كَمْ",
-              "en": "how many"
-            },
-            {
-              "ar": "أَيُّ",
-              "en": "which"
-            }
-          ]
-        },
-        {
-          "t": "note",
-          "x": "[[مَا]] can mean “not” or “what”, and in Level 6 you will see it mean “that which”. What follows it shows which one is meant."
+          "q": "“Lafẓ al-jalālah” refers to…",
+          "options": ["any proper name", "the word [[اللَّهُ]]", "the connector", "a pronoun"],
+          "a": 1,
+          "why": "The word of majesty, [[اللَّهُ]]."
         }
       ],
-      "quiz": [
-        {
-          "q": "What does [[لَمْ يَلِدْ]] mean?",
-          "options": [
-            "He does not beget",
-            "He will never beget",
-            "He did not beget",
-            "Do not beget"
-          ],
-          "a": 2,
-          "why": "[[لَمْ]] with a jazm verb gives a negative past meaning."
-        },
-        {
-          "q": "Which word means “will never”?",
-          "options": [
-            "[[لَنْ]]",
-            "[[لَمْ]]",
-            "[[مَا]]",
-            "[[لَيْسَ]]"
-          ],
-          "a": 0,
-          "why": "[[لَنْ]] negates the future and puts the verb in naṣb."
-        },
-        {
-          "q": "What does [[لَا رَيْبَ فِيهِ]] mean?",
-          "options": [
-            "Do not doubt it",
-            "He did not doubt it",
-            "It has a doubt",
-            "There is no doubt in it"
-          ],
-          "a": 3,
-          "why": "[[لَا]] before an ism with a single fatḥah denies the whole category."
-        },
-        {
-          "q": "What does [[كَيْفَ]] mean?",
-          "options": [
-            "where",
-            "how",
-            "when",
-            "why"
-          ],
-          "a": 1,
-          "why": "[[كَيْفَ]] asks about manner."
-        },
-        {
-          "q": "What kind of question does [[هَلْ]] introduce?",
-          "options": [
-            "A yes-or-no question",
-            "A question about place",
-            "A question about time",
-            "A question about reason"
-          ],
-          "a": 0,
-          "why": "[[هَلْ]] and [[أَ]] turn a statement into a yes-or-no question."
-        }
+      "practice": [
+        { "q": "In [[غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ]], what is [[الضَّالِّينَ]] joined to, and what status is it?", "a": "It is maʿṭūf on [[الْمَغْضُوبِ]] through [[وَلَا]], so it is **jarr** ([[ـِينَ]]).", "surah": 1, "ayah": 7, "rich": true }
       ]
     }
   }

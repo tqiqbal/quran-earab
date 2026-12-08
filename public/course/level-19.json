@@ -1,0 +1,799 @@
+{
+  "lessons": {
+    "x-prepositions": {
+      "blocks": [
+        { "t": "h", "x": "1.1 The idea" },
+        { "t": "p", "x": "A **fiʿl lāzim** has no mafʿūl bihi of its own. Many of them reach the thing they act on through a **ḥarf jarr**: [[جَاءَ بِـ]] “to bring”, [[أَحَاطَ بِـ]] “to surround”, [[غَضِبَ عَلَى]] “to be angry with”. Such a fiʿl is called **al-mutaʿaddī bi-ḥarf**: it passes to its object through a ḥarf." },
+        { "t": "p", "x": "A fiʿl lāzim on its own cannot be made majhūl, because there is no mafʿūl to promote. When it is mutaʿaddī bi-ḥarf, it can: the fiʿl is made majhūl and the **jārr-majrūr** takes the place of the fāʿil." },
+        { "t": "h", "x": "1.2 Rules" },
+        {
+          "t": "table",
+          "head": ["Rule", "What it means"],
+          "rows": [
+            ["The fiʿl is always in the [[هُوَ]] form", "Singular masculine, whatever the majrūr is: plural, feminine or anything else."],
+            ["The jārr-majrūr is the nāʾib al-fāʿil", "It is labelled fī maḥall rafʿ nāʾib al-fāʿil, and in English it becomes the subject."]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَجِيءَ يَوْمَئِذٍ بِجَهَنَّمَ", "tr": "jīʾa … bi-jahannam", "en": "And Hell, that Day, is brought. (89:23)" },
+            { "ar": "وَأُحِيطَ بِثَمَرِهِ", "tr": "uḥīṭa bi-thamarih", "en": "And his fruit was surrounded [by ruin]. (18:42)" },
+            { "ar": "وَيُطَافُ عَلَيْهِم بِآنِيَةٍ مِّن فِضَّةٍ", "tr": "yuṭāfu ʿalayhim bi-āniyah", "en": "And vessels of silver are passed around among them. (76:15)" }
+          ]
+        },
+        { "t": "note", "x": "In 76:15 the vessels are plural and feminine, yet the fiʿl stays [[يُطَافُ]], the [[هُوَ]] form. Translate [[بِآنِيَةٍ]] as the subject: “vessels are passed around”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَمَّا سُقِطَ فِي أَيْدِيهِمْ", "tr": "suqiṭa fī aydīhim", "en": "And when they were filled with regret. (7:149)" }
+          ]
+        },
+        { "t": "h", "x": "1.3 The ism mafʿūl from a lāzim fiʿl" },
+        { "t": "p", "x": "The same thing happens when an **ism mafʿūl** is made from a mutaʿaddī bi-ḥarf fiʿl. The ism mafʿūl stays **singular masculine**, and the one it was done to is the pronoun attached to the ḥarf." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ", "tr": "al-maghḍūbi ʿalayhim", "en": "Not of those who have earned anger. (1:7)" }
+          ]
+        },
+        { "t": "note", "x": "[[الْمَغْضُوبِ]] is singular, yet the meaning is plural: the people are shown by [[هِمْ]] on [[عَلَى]]." }
+      ],
+      "practice": [
+        { "q": "Find the fiʿl made majhūl through its ḥarf, and its nāʾib al-fāʿil.", "a": "[[يُطَافُ]] is majhūl in the [[هُوَ]] form; [[بِآنِيَةٍ]] is the jārr-majrūr standing as **nāʾib al-fāʿil**.", "surah": 76, "ayah": 15, "rich": true },
+        { "q": "Which ism mafʿūl here comes from a mutaʿaddī bi-ḥarf fiʿl, and where are the people it was done to?", "a": "[[الْمَغْضُوبِ]] from [[غَضِبَ عَلَى]]; the people are the pronoun [[هِمْ]] in [[عَلَيْهِمْ]].", "surah": 1, "ayah": 7, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is al-mutaʿaddī bi-ḥarf?",
+          "options": ["A fiʿl lāzim that reaches its object through a ḥarf jarr", "A fiʿl with two mafʿūls", "A fiʿl that has no majhūl", "A ḥarf that acts like a fiʿl"],
+          "a": 0,
+          "why": "It passes to the thing it acts on through a ḥarf, as in [[جَاءَ بِـ]]."
+        },
+        {
+          "q": "When such a fiʿl is made majhūl, what is the nāʾib al-fāʿil?",
+          "options": ["The jārr-majrūr", "A hidden هُوَ", "The ḥarf alone", "There is none"],
+          "a": 0,
+          "why": "The jārr-majrūr is fī maḥall rafʿ nāʾib al-fāʿil."
+        },
+        {
+          "q": "In [[يُطَافُ عَلَيْهِمْ بِآنِيَةٍ]], why is the fiʿl not feminine plural?",
+          "options": ["The fiʿl is always in the هُوَ form here", "Because آنِيَة is masculine", "Because the fiʿl comes first", "Because it is muḍāriʿ"],
+          "a": 0,
+          "why": "With a jārr-majrūr as nāʾib al-fāʿil the fiʿl is always singular masculine."
+        },
+        {
+          "q": "How is [[جِيءَ بِجَهَنَّمَ]] best translated?",
+          "options": ["Hell is brought", "He brought Hell", "He came with Hell", "Hell came"],
+          "a": 0,
+          "why": "The jārr-majrūr becomes the English subject."
+        },
+        {
+          "q": "In [[الْمَغْضُوبِ عَلَيْهِمْ]], what shows that the meaning is plural?",
+          "options": ["The pronoun هِمْ on the ḥarf", "The ال", "The kasrah on الْمَغْضُوبِ", "The pattern مَفْعُول"],
+          "a": 0,
+          "why": "The ism mafʿūl stays singular masculine; the plural is in the attached pronoun."
+        }
+      ]
+    },
+    "x-ma": {
+      "blocks": [
+        { "t": "h", "x": "2.1 The kinds already met" },
+        {
+          "t": "table",
+          "head": ["Kind", "Meaning", "Example"],
+          "rows": [
+            ["[[مَا]] al-istifhāmiyyah", "what?", "[[مَا لَوْنُهَا]] “What is its colour?” (2:69)"],
+            ["[[مَا]] al-mawṣūlah", "what, that which", "[[لَهُ مَا فِي السَّمَاوَاتِ]] (2:255)"],
+            ["[[مَا]] al-nāfiyah", "not, a refutation", "[[مَا أَنَا بِبَاسِطٍ يَدِيَ]] (5:28)"],
+            ["[[مَا]] al-sharṭiyyah", "whatever", "[[وَمَا تَفْعَلُوا مِنْ خَيْرٍ يَعْلَمْهُ اللَّهُ]] (2:197)"],
+            ["[[مَا]] al-taʿajjubiyyah", "how …!", "[[فَمَا أَصْبَرَهُمْ عَلَى النَّارِ]] (2:175)"]
+          ]
+        },
+        { "t": "h", "x": "2.2 Mā zāʾidah" },
+        { "t": "p", "x": "**Mā zāʾidah** adds emphasis and has no role of its own. Remove it and the sentence still stands." },
+        { "t": "p", "x": "**Inside a fragment** it is **ghayr kāffah**: it does not stop the word before it from working. It can come between a jārr and its majrūr, and the majrūr is still majrūr." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَبِمَا رَحْمَةٍ مِّنَ اللَّهِ لِنتَ لَهُمْ", "tr": "fa-bi-mā raḥmatin", "en": "So it is by a mercy from Allah that you were gentle with them. (3:159)" },
+            { "ar": "عَمَّا قَلِيلٍ لَّيُصْبِحُنَّ نَادِمِينَ", "tr": "ʿammā qalīlin", "en": "In a little while they will surely become regretful. (23:40)" }
+          ]
+        },
+        { "t": "p", "x": "**At sentence level** the most common shape is [[قَلِيلًا مَا]] before a fiʿl: “little is it that …”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "قَلِيلًا مَّا تَشْكُرُونَ", "tr": "qalīlan mā tashkurūn", "en": "Little is it that you give thanks. (7:10)" }
+          ]
+        },
+        { "t": "p", "x": "**With [[إِنْ]]** it is joined and written [[إِمَّا]], an emphatic “if”. The muḍāriʿ after it often carries the heavy nūn." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَإِمَّا يَأْتِيَنَّكُم مِّنِّي هُدًى", "tr": "fa-immā yaʾtiyannakum", "en": "And if guidance should come to you from Me. (2:38)" }
+          ]
+        },
+        { "t": "h", "x": "2.3 Mā maṣdariyyah" },
+        { "t": "p", "x": "**Mā maṣdariyyah** turns the fiʿl after it into an idea. Test it by replacing [[مَا]] and its fiʿl with a **maṣdar**. It has no ʿāʾid, which is how it differs from mā mawṣūlah." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَدُّوا مَا عَنِتُّمْ", "tr": "mā ʿanittum = ʿanatakum", "en": "They love your distress. (3:118)" },
+            { "ar": "بِمَا كَانُوا يَكْذِبُونَ", "tr": "bi-mā kānū yakdhibūn", "en": "Because of their lying. (2:10)" }
+          ]
+        },
+        { "t": "note", "x": "When a ṣilah has no ʿāʾid, [[مَا]] could be mawṣūlah with the ʿāʾid dropped, or maṣdariyyah. Context decides." },
+        { "t": "h", "x": "2.4 Mā maṣdariyyah ẓarfiyyah" },
+        { "t": "p", "x": "This [[مَا]] means **“as long as”** or **“as much as”**. A māḍī after it is translated as present." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "مَا دَامَتِ السَّمَاوَاتُ وَالْأَرْضُ", "tr": "mā dāmat", "en": "As long as the heavens and the earth remain. (11:107)" },
+            { "ar": "فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ", "tr": "mā istaṭaʿtum", "en": "So be mindful of Allah as much as you are able. (64:16)" }
+          ]
+        },
+        { "t": "h", "x": "2.5 Mā kāffah" },
+        { "t": "p", "x": "**Mā kāffah** (“the stopping mā”) attaches to [[إِنَّ]] and its sisters and stops them from working. The ism after [[إِنَّمَا]] is marfūʿ, and the meaning becomes “only”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّمَا اللَّهُ إِلَٰهٌ وَاحِدٌ", "tr": "innamā Allāhu", "en": "Allah is only one God. (4:171)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Which kind of [[مَا]] is in [[قَلِيلًا مَّا تَشْكُرُونَ]]?", "a": "**Mā zāʾidah** at sentence level, for emphasis: “little is it that you give thanks”.", "surah": 7, "ayah": 10, "rich": true },
+        { "q": "Which kind of [[مَا]] is in [[مَا اسْتَطَعْتُمْ]], and how is the māḍī translated?", "a": "**Mā maṣdariyyah ẓarfiyyah**, “as much as”; the māḍī is translated as present: “you are able”.", "surah": 64, "ayah": 16, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "In [[فَبِمَا رَحْمَةٍ]], why is رَحْمَةٍ still majrūr?",
+          "options": ["Mā zāʾidah is ghayr kāffah", "مَا is the majrūr", "رَحْمَةٍ is a ṣifah", "مَا is istifhāmiyyah"],
+          "a": 0,
+          "why": "This mā does not stop the jārr from working."
+        },
+        {
+          "q": "How do you test for mā maṣdariyyah?",
+          "options": ["Replace it and its fiʿl with a maṣdar", "Look for an ʿāʾid", "Check if the fiʿl is majzūm", "Remove the fiʿl"],
+          "a": 0,
+          "why": "[[مَا عَنِتُّمْ]] becomes [[عَنَتَكُمْ]], “your distress”."
+        },
+        {
+          "q": "What does [[مَا]] mean in [[مَا دَامَتِ السَّمَاوَاتُ]]?",
+          "options": ["as long as", "whatever", "not", "what?"],
+          "a": 0,
+          "why": "This is mā maṣdariyyah ẓarfiyyah."
+        },
+        {
+          "q": "What does mā kāffah do to [[إِنَّ]]?",
+          "options": ["Stops it working, giving “only”", "Makes it majzūm", "Turns it into a question", "Makes its ism manṣūb"],
+          "a": 0,
+          "why": "After [[إِنَّمَا]] the ism is marfūʿ."
+        },
+        {
+          "q": "Which feature separates mā maṣdariyyah from mā mawṣūlah?",
+          "options": ["It has no ʿāʾid", "It is always followed by a muḍāriʿ", "It is always majrūr", "It needs إِلَّا"],
+          "a": 0,
+          "why": "A mawṣūlah has a ṣilah with a pronoun referring back; the maṣdariyyah does not."
+        }
+      ]
+    },
+    "x-pronouns": {
+      "blocks": [
+        { "t": "h", "x": "3.1 Ḍamīr al-faṣl" },
+        { "t": "p", "x": "**Ḍamīr al-faṣl**, the separating pronoun, is a detached pronoun placed between a mubtadaʾ and a khabar that would otherwise look like one fragment. It matches the mubtadaʾ." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أُولَٰئِكَ هُمُ الْمُفْلِحُونَ", "tr": "humu l-mufliḥūn", "en": "It is they who are the successful. (2:5)" },
+            { "ar": "إِنَّكَ أَنتَ الْعَلِيمُ الْحَكِيمُ", "tr": "anta l-ʿalīm", "en": "Indeed, You alone are the All-Knowing, the All-Wise. (2:32)" }
+          ]
+        },
+        {
+          "t": "table",
+          "head": ["Benefit", "What it does"],
+          "rows": [
+            ["Confirms the khabar", "Shows the next word is a khabar, not a ṣifah or a badal of the mubtadaʾ."],
+            ["Ikhtiṣāṣ", "Restricts the khabar to the mubtadaʾ, either **ḥaqīqī** (truly only them) or **ʿalā wajh al-mubālaghah** (by way of exaggeration)."],
+            ["Emphasis", "Strengthens the statement."],
+            ["No role", "It has no grammatical role: it is not labelled mubtadaʾ or khabar."]
+          ]
+        },
+        { "t": "note", "x": "In 2:32 the restriction is ḥaqīqī: only Allah is all-knowing in this sense. In 2:5 it is by way of exaggeration: success belongs to them so fully that it is as if no one else succeeds." },
+        { "t": "h", "x": "3.2 Ḍamīr al-shaʾn" },
+        { "t": "p", "x": "**Ḍamīr al-shaʾn**, “the pronoun of the matter”, comes at the start of a sentence and refers back to nothing. It has no ʿāʾid and is not translated; it prepares the listener for the important statement that follows." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّهُ لَا يُفْلِحُ الظَّالِمُونَ", "tr": "innahu lā yufliḥ", "en": "Wrongdoers will not succeed. (6:21)" },
+            { "ar": "فَإِنَّهَا لَا تَعْمَى الْأَبْصَارُ", "tr": "fa-innahā", "en": "For it is not the eyes that are blind. (22:46)" }
+          ]
+        },
+        { "t": "note", "x": "The ḍamīr al-shaʾn is the ism of [[إِنَّ]], and the whole sentence after it is the khabar." },
+        { "t": "h", "x": "3.3 Pulling out the inside pronoun" },
+        { "t": "p", "x": "A fiʿl in the amr or with a hidden pronoun has its fāʿil inside it. To join a second doer to that pronoun by **ʿaṭf**, Arabic first **pulls the pronoun out** as a detached pronoun, then adds [[وَ]] and the second doer." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَاذْهَبْ أَنتَ وَرَبُّكَ فَقَاتِلَا", "tr": "idhhab anta wa-rabbuka", "en": "So go, you and your Lord, and fight. (5:24)" },
+            { "ar": "اذْهَبْ أَنتَ وَأَخُوكَ بِآيَاتِي", "tr": "anta wa-akhūka", "en": "Go, you and your brother, with My signs. (20:42)" }
+          ]
+        },
+        { "t": "note", "x": "[[أَنتَ]] here is a taʾkīd of the hidden fāʿil; [[رَبُّكَ]] is maʿṭūf on it and so is marfūʿ." }
+      ],
+      "practice": [
+        { "q": "Find the ḍamīr al-faṣl, and say what it shows about [[الْمُفْلِحُونَ]].", "a": "[[هُمُ]] is ḍamīr al-faṣl: [[الْمُفْلِحُونَ]] is the **khabar**, not a ṣifah, and success is restricted to them.", "surah": 2, "ayah": 5, "rich": true },
+        { "q": "Why does [[أَنتَ]] appear after [[اذْهَبْ]]?", "a": "The hidden fāʿil is **pulled out** as [[أَنتَ]] so that [[رَبُّكَ]] can be joined to it by ʿaṭf.", "surah": 5, "ayah": 24, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "Where does ḍamīr al-faṣl stand?",
+          "options": ["Between a mubtadaʾ and its khabar", "At the very start of a sentence", "After a ḥarf jarr", "Before a fiʿl amr"],
+          "a": 0,
+          "why": "It separates the two parts so the khabar is not read as a ṣifah."
+        },
+        {
+          "q": "What grammatical role does ḍamīr al-faṣl have?",
+          "options": ["None", "Mubtadaʾ", "Khabar", "Badal"],
+          "a": 0,
+          "why": "It brings meaning but has no role."
+        },
+        {
+          "q": "What is the ikhtiṣāṣ in [[أُولَٰئِكَ هُمُ الْمُفْلِحُونَ]]?",
+          "options": ["By way of exaggeration", "Ḥaqīqī", "There is none", "Of time"],
+          "a": 0,
+          "why": "Others may succeed too; the restriction stresses how fully they do."
+        },
+        {
+          "q": "Which statement about ḍamīr al-shaʾn is true?",
+          "options": ["It refers back to nothing and is not translated", "It always follows a khabar", "It is a ḍamīr al-faṣl", "It must be plural"],
+          "a": 0,
+          "why": "It opens the sentence and prepares for what follows."
+        },
+        {
+          "q": "Why is [[أَنتَ]] in [[اسْكُنْ أَنتَ وَزَوْجُكَ]]?",
+          "options": ["To join a second doer to the hidden pronoun", "It is the mafʿūl bihi", "It is ḍamīr al-shaʾn", "It is a ḍamīr al-faṣl"],
+          "a": 0,
+          "why": "The inside pronoun is pulled out before ʿaṭf."
+        }
+      ]
+    },
+    "x-fa": {
+      "blocks": [
+        { "t": "h", "x": "4.1 Review: amr and jawāb al-amr" },
+        { "t": "p", "x": "After an **amr**, a muḍāriʿ with no joining word is the **jawāb al-amr** and is majzūm: [[ادْعُونِي أَسْتَجِبْ لَكُمْ]] “Call on Me; I will answer you” (40:60)." },
+        { "t": "h", "x": "4.2 Nahy and fāʾ al-sababiyyah" },
+        { "t": "p", "x": "The negative counterpart works differently. After a **nahy** (“do not …”), the result is introduced by **fāʾ al-sababiyyah**, the fāʾ of cause, and the muḍāriʿ after it is **manṣūb**: its light form." },
+        {
+          "t": "table",
+          "head": ["Part", "Example"],
+          "rows": [
+            ["Nahy", "[[وَلَا تَقْرَبَا هَٰذِهِ الشَّجَرَةَ]] “Do not go near this tree”"],
+            ["فَـ", "fāʾ al-sababiyyah, “or else / so that then”"],
+            ["Manṣūb muḍāriʿ", "[[فَتَكُونَا مِنَ الظَّالِمِينَ]] “or you will be among the wrongdoers”"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَا تَقْرَبَا هَٰذِهِ الشَّجَرَةَ فَتَكُونَا مِنَ الظَّالِمِينَ", "tr": "fa-takūnā", "en": "Do not go near this tree, or you will be among the wrongdoers. (2:35)" },
+            { "ar": "لَا تَفْتَرُوا عَلَى اللَّهِ كَذِبًا فَيُسْحِتَكُم بِعَذَابٍ", "tr": "fa-yusḥitakum", "en": "Do not invent a lie about Allah, or He will destroy you with a punishment. (20:61)" }
+          ]
+        },
+        { "t": "note", "x": "In 2:35 the nūn of [[تَكُونَانِ]] has dropped: the light form of a muḍāriʿ with a dual or plural ending. In 20:61 the fatḥah on [[يُسْحِتَ]] shows naṣb." },
+        { "t": "h", "x": "4.3 After a wish or a hope" },
+        { "t": "p", "x": "The same fāʾ with a manṣūb muḍāriʿ follows a **wish** ([[يَا لَيْتَ]], [[لَوْلَا]] “if only”) or a **hope** ([[لَعَلَّ]]). It gives what the speaker hoped would follow." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "يَا لَيْتَنِي كُنتُ مَعَهُمْ فَأَفُوزَ فَوْزًا عَظِيمًا", "tr": "fa-afūza", "en": "If only I had been with them, so that I might have won a great success. (4:73)" },
+            { "ar": "لَوْلَا أَخَّرْتَنِي إِلَىٰ أَجَلٍ قَرِيبٍ فَأَصَّدَّقَ", "tr": "fa-aṣṣaddaqa", "en": "If only You would delay me a little while, so that I could give charity. (63:10)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Find the fāʾ al-sababiyyah and the manṣūb muḍāriʿ after it.", "a": "[[فَتَكُونَا]]: the fāʾ follows the nahy [[لَا تَقْرَبَا]], and [[تَكُونَا]] is manṣūb, shown by the dropped nūn.", "surah": 2, "ayah": 35, "rich": true },
+        { "q": "What comes before the fāʾ here, and what is the muḍāriʿ after it?", "a": "A wish with [[لَوْلَا]]; [[فَأَصَّدَّقَ]] is a manṣūb muḍāriʿ after fāʾ al-sababiyyah.", "surah": 63, "ayah": 10, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "After a nahy, what is the muḍāriʿ after fāʾ al-sababiyyah?",
+          "options": ["Manṣūb", "Majzūm", "Marfūʿ", "Majrūr"],
+          "a": 0,
+          "why": "It takes its light form."
+        },
+        {
+          "q": "After an amr with no joining word, what is the jawāb?",
+          "options": ["Majzūm", "Manṣūb", "Marfūʿ", "Mabnī on fatḥah"],
+          "a": 0,
+          "why": "That is jawāb al-amr."
+        },
+        {
+          "q": "In [[فَتَكُونَا]], what shows the naṣb?",
+          "options": ["The dropped nūn", "A fatḥah on the nūn", "A sukūn", "The tāʾ"],
+          "a": 0,
+          "why": "The dual ending [[ـَانِ]] loses its nūn in the light form."
+        },
+        {
+          "q": "Which of these can come before fāʾ al-sababiyyah with a manṣūb muḍāriʿ?",
+          "options": ["لَيْتَ, a wish", "إِنَّ, emphasis", "كَانَ", "قَدْ"],
+          "a": 0,
+          "why": "A wish or a hope also takes this fāʾ."
+        },
+        {
+          "q": "How is the fāʾ in [[فَيُسْحِتَكُم]] best translated?",
+          "options": ["or else", "and", "then later", "because"],
+          "a": 0,
+          "why": "It gives the result that would follow if the nahy were ignored."
+        }
+      ]
+    },
+    "x-in-an": {
+      "blocks": [
+        { "t": "h", "x": "5.1 Kinds of أَنْ" },
+        {
+          "t": "table",
+          "head": ["Kind", "Meaning or sign", "Example"],
+          "rows": [
+            ["maṣdariyyah", "Turns the fiʿl into a maṣdar; makes a muḍāriʿ manṣūb", "[[وَأَن تَصُومُوا خَيْرٌ لَّكُمْ]] “Your fasting is better for you” (2:184)"],
+            ["taʿlīl", "“because”", "[[أَن كَانَ ذَا مَالٍ وَبَنِينَ]] “because he has wealth and sons” (68:14)"],
+            ["“lest”", "Something to be avoided", "[[يُبَيِّنُ اللَّهُ لَكُمْ أَن تَضِلُّوا]] “Allah makes it clear to you lest you go astray” (4:176)"],
+            ["Opening a quote", "After [[نَادَى]], [[أَرْسَلَ]] and similar; no effect except on a muḍāriʿ", "[[وَنَادَيْنَاهُ أَن يَا إِبْرَاهِيمُ]] (37:104)"],
+            ["mukhaffafah", "A lightened [[أَنَّ]]: the muḍāriʿ after it is marfūʿ, or it stands where أَنَّ is expected", "[[أَفَلَا يَرَوْنَ أَلَّا يَرْجِعُ إِلَيْهِمْ قَوْلًا]] (20:89)"],
+            ["mufassirah", "“that is to say”", "[[وَانطَلَقَ الْمَلَأُ مِنْهُمْ أَنِ امْشُوا]] (38:6)"],
+            ["zāʾidah", "Only after [[لَمَّا]]; adds emphasis", "[[فَلَمَّا أَن جَاءَ الْبَشِيرُ]] (12:96)"]
+          ]
+        },
+        { "t": "note", "x": "In 20:89 [[يَرْجِعُ]] is marfūʿ after [[أَلَّا]] (أَنْ + لَا). A maṣdariyyah أَنْ would have made it manṣūb, so this must be the lightened أَنَّ: “that it does not return”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَآخِرُ دَعْوَاهُمْ أَنِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ", "tr": "ani l-ḥamdu", "en": "And the last of their call is that all praise belongs to Allah, Lord of the worlds. (10:10)" }
+          ]
+        },
+        { "t": "note", "x": "In 10:10 a jumla ismiyya follows: another sign of the lightened أَنَّ." },
+        { "t": "h", "x": "5.2 Kinds of إِنْ" },
+        {
+          "t": "table",
+          "head": ["Kind", "Meaning or sign", "Example"],
+          "rows": [
+            ["sharṭiyyah", "“if”; both afʿāl majzūm", "[[إِن تَنصُرُوا اللَّهَ يَنصُرْكُمْ]] (47:7)"],
+            ["nāfiyah", "“not”; negates either kind of sentence, often with [[إِلَّا]]", "[[إِنْ هَٰذَا إِلَّا قَوْلُ الْبَشَرِ]] (74:25)"],
+            ["mukhaffafah", "A lightened [[إِنَّ]] for emphasis, with lām on the khabar", "[[وَإِن كَانُوا مِن قَبْلُ لَفِي ضَلَالٍ مُّبِينٍ]] (62:2)"]
+          ]
+        },
+        { "t": "p", "x": "**Nāfiyah** can take [[مِنْ]] zāʾidah after it, and it does **not** make a muḍāriʿ majzūm, which separates it from the sharṭiyyah." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنْ عِندَكُم مِّن سُلْطَانٍ بِهَٰذَا", "tr": "in ʿindakum min sulṭān", "en": "You have no authority for this. (10:68)" },
+            { "ar": "إِن يَقُولُونَ إِلَّا كَذِبًا", "tr": "in yaqūlūna", "en": "They say nothing but a lie. (18:5)" }
+          ]
+        },
+        { "t": "note", "x": "In 18:5 [[يَقُولُونَ]] keeps its nūn: it is not majzūm, so this إِنْ is nāfiyah, not sharṭiyyah." }
+      ],
+      "practice": [
+        { "q": "Which kind of [[إِنْ]] opens the ayah?", "a": "**Nāfiyah**: “this is nothing but”, paired with [[إِلَّا]].", "surah": 74, "ayah": 25, "rich": true },
+        { "q": "Which kind of [[أَنْ]] follows [[لَمَّا]]?", "a": "**Zāʾidah**: it adds emphasis and comes only after [[لَمَّا]].", "surah": 12, "ayah": 96, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "After which word does أَنْ zāʾidah come?",
+          "options": ["لَمَّا", "إِلَّا", "قَدْ", "لَوْ"],
+          "a": 0,
+          "why": "As in [[فَلَمَّا أَن جَاءَ]]."
+        },
+        {
+          "q": "A muḍāriʿ after أَنْ is marfūʿ. Which kind of أَنْ is it?",
+          "options": ["mukhaffafah", "maṣdariyyah", "zāʾidah", "mufassirah"],
+          "a": 0,
+          "why": "A maṣdariyyah أَنْ would make it manṣūb."
+        },
+        {
+          "q": "In [[إِن يَقُولُونَ إِلَّا كَذِبًا]], which kind of إِنْ is it?",
+          "options": ["nāfiyah", "sharṭiyyah", "mukhaffafah", "zāʾidah"],
+          "a": 0,
+          "why": "The muḍāriʿ keeps its nūn, and إِلَّا follows."
+        },
+        {
+          "q": "What sign marks إِنْ mukhaffafah?",
+          "options": ["A lām on the khabar", "A majzūm muḍāriʿ", "مِنْ after it", "A following question"],
+          "a": 0,
+          "why": "[[لَفِي ضَلَالٍ]] in 62:2."
+        },
+        {
+          "q": "What does أَنْ mean in [[يُبَيِّنُ اللَّهُ لَكُمْ أَن تَضِلُّوا]]?",
+          "options": ["lest", "if", "not", "when"],
+          "a": 0,
+          "why": "Something to be avoided."
+        }
+      ]
+    },
+    "x-ishtighal": {
+      "blocks": [
+        { "t": "h", "x": "6.1 The three parts" },
+        { "t": "p", "x": "In **ishtighāl** a manṣūb ism is brought to the front, and the fiʿl after it is “kept busy” with a pronoun that refers back to that ism." },
+        {
+          "t": "table",
+          "head": ["Part", "Name", "In [[وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ]]"],
+          "rows": [
+            ["The manṣūb ism at the front", "al-mashghūl ʿanhu", "[[الْقَمَرَ]]"],
+            ["The pronoun on the fiʿl that matches it", "al-shāghil", "[[هُ]] in [[قَدَّرْنَاهُ]]"],
+            ["The fiʿl", "al-mashghūl", "[[قَدَّرْنَا]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ", "tr": "wa-l-qamara qaddarnāhu", "en": "And the moon, We have determined for it phases. (36:39)" },
+            { "ar": "وَالسَّمَاءَ بَنَيْنَاهَا بِأَيْدٍ", "tr": "wa-s-samāʾa banaynāhā", "en": "And the sky, We built it with strength. (51:47)" },
+            { "ar": "وَالْأَرْضَ مَدَدْنَاهَا", "tr": "wa-l-arḍa madadnāhā", "en": "And the earth, We spread it out. (15:19)" }
+          ]
+        },
+        { "t": "note", "x": "The mashghūl ʿanhu is manṣūb even though the fiʿl after it already has its own mafʿūl, the pronoun. It is read as the object of the same fiʿl understood before it." },
+        { "t": "h", "x": "6.2 Compare: a mafʿūl brought forward" },
+        { "t": "p", "x": "When a mafʿūl bihi comes before its fiʿl **without** a pronoun on the fiʿl, it is simply a mafʿūl brought forward, not ishtighāl." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَرِيقًا هَدَىٰ وَفَرِيقًا حَقَّ عَلَيْهِمُ الضَّلَالَةُ", "tr": "farīqan hadā", "en": "A group He guided, and a group deserved to be astray. (7:30)" }
+          ]
+        },
+        { "t": "h", "x": "6.3 Why it is used" },
+        { "t": "p", "x": "Ishtighāl brings **special attention** to the ism without making it the main topic of a jumla ismiyya. Had the ayah said [[وَالْقَمَرُ قَدَّرْنَاهُ]], the moon would be a mubtadaʾ, the subject of the statement. With naṣb, the sentence stays about what Allah did, while the moon is placed in front for attention." }
+      ],
+      "practice": [
+        { "q": "Name the three parts of the ishtighāl.", "a": "Mashghūl ʿanhu [[الْقَمَرَ]]; shāghil [[هُ]]; mashghūl [[قَدَّرْنَا]].", "surah": 36, "ayah": 39, "rich": true },
+        { "q": "Is [[السَّمَاءَ]] a mubtadaʾ here? How do you know?", "a": "No. It is manṣūb, the **mashghūl ʿanhu**; [[هَا]] on [[بَنَيْنَا]] is the shāghil.", "surah": 51, "ayah": 47, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is al-shāghil?",
+          "options": ["The pronoun on the fiʿl", "The manṣūb ism at the front", "The fiʿl", "The fāʿil"],
+          "a": 0,
+          "why": "It keeps the fiʿl busy."
+        },
+        {
+          "q": "What is al-mashghūl ʿanhu?",
+          "options": ["The manṣūb ism at the front", "The pronoun", "The fiʿl", "A ḥarf"],
+          "a": 0,
+          "why": "As [[الْأَرْضَ]] in 15:19."
+        },
+        {
+          "q": "Why is [[فَرِيقًا هَدَىٰ]] not ishtighāl?",
+          "options": ["There is no pronoun on the fiʿl", "فَرِيقًا is marfūʿ", "هَدَى is lāzim", "It is a jumla ismiyya"],
+          "a": 0,
+          "why": "Without a shāghil it is a mafʿūl brought forward."
+        },
+        {
+          "q": "What status does the mashghūl ʿanhu take?",
+          "options": ["Naṣb", "Rafʿ", "Jarr", "Jazm"],
+          "a": 0,
+          "why": "It is manṣūb."
+        },
+        {
+          "q": "What does ishtighāl achieve?",
+          "options": ["Attention on the ism without making it the main topic", "A question", "A negation", "A condition"],
+          "a": 0,
+          "why": "With rafʿ it would become the mubtadaʾ."
+        }
+      ]
+    },
+    "x-sababi": {
+      "blocks": [
+        { "t": "h", "x": "7.1 The idea" },
+        { "t": "p", "x": "A normal ṣifah describes its mawṣūf directly. In **al-naʿt al-sababī** the ṣifah describes something **connected to** the mawṣūf: its people, its colours, its garden." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "رَأَيْتُ بَيْتًا وَاسِعَةً حَدِيقَتُهُ", "tr": "baytan wāsiʿatan ḥadīqatuh", "en": "I saw a house whose garden is wide." }
+          ]
+        },
+        { "t": "p", "x": "Here [[وَاسِعَةً]] describes the garden, not the house. It works as a **pseudo-fiʿl**: it is followed by its own fāʿil, [[حَدِيقَتُهُ]], and that fāʿil carries a pronoun back to the mawṣūf." },
+        { "t": "h", "x": "7.2 Rules" },
+        {
+          "t": "table",
+          "head": ["It follows …", "In"],
+          "rows": [
+            ["the **pseudo-mawṣūf** (the real mawṣūf before it)", "status and type: [[بَيْتًا]] is manṣūb and common, so [[وَاسِعَةً]] is manṣūb and common"],
+            ["its **fāʿil**, as a fiʿl would", "gender: [[حَدِيقَة]] is feminine, so [[وَاسِعَة]] is feminine"],
+            ["the fiʿl–fāʿil rule for number", "it stays **singular**, even when its fāʿil is plural"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "رَبَّنَا أَخْرِجْنَا مِنْ هَٰذِهِ الْقَرْيَةِ الظَّالِمِ أَهْلُهَا", "tr": "al-qaryati ẓ-ẓālimi ahluhā", "en": "Our Lord, take us out of this town whose people are oppressive. (4:75)" },
+            { "ar": "يَخْرُجُ مِن بُطُونِهَا شَرَابٌ مُّخْتَلِفٌ أَلْوَانُهُ", "tr": "mukhtalifun alwānuh", "en": "From their bellies comes a drink of varying colours. (16:69)" }
+          ]
+        },
+        { "t": "note", "x": "In 4:75 [[الْقَرْيَةِ]] is feminine, yet [[الظَّالِمِ]] is masculine: it matches its fāʿil [[أَهْلُ]]. It is majrūr and proper like [[الْقَرْيَةِ]], and singular even though the people are many." },
+        { "t": "h", "x": "7.3 Rhetorical implications" },
+        { "t": "p", "x": "The naʿt sababī lets the description fall on the mawṣūf through what belongs to it. In 4:75 the town is named, but the oppression is placed on its people: the land itself is not blamed." }
+      ],
+      "practice": [
+        { "q": "Find the naʿt sababī and its fāʿil. Why is it masculine?", "a": "[[الظَّالِمِ]] with fāʿil [[أَهْلُهَا]]; it is masculine to match [[أَهْلُ]], not the feminine [[الْقَرْيَةِ]].", "surah": 4, "ayah": 75, "rich": true },
+        { "q": "What does [[مُّخْتَلِفٌ]] describe, and why is it singular?", "a": "The colours, [[أَلْوَانُهُ]], its fāʿil. As a pseudo-fiʿl it stays **singular** before a plural fāʿil.", "surah": 16, "ayah": 69, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What does a naʿt sababī describe?",
+          "options": ["Something connected to the mawṣūf", "The mawṣūf itself", "The fiʿl", "A ḥarf"],
+          "a": 0,
+          "why": "It is followed by its own fāʿil."
+        },
+        {
+          "q": "Where does a naʿt sababī take its status and type from?",
+          "options": ["The pseudo-mawṣūf", "Its fāʿil", "The fiʿl of the sentence", "Always rafʿ"],
+          "a": 0,
+          "why": "Like any ṣifah, it follows the mawṣūf for these."
+        },
+        {
+          "q": "Where does it take its gender from?",
+          "options": ["Its fāʿil", "The pseudo-mawṣūf", "It is always masculine", "It is always feminine"],
+          "a": 0,
+          "why": "As a fiʿl matches its fāʿil."
+        },
+        {
+          "q": "What number is a naʿt sababī?",
+          "options": ["Always singular", "Matches the mawṣūf", "Matches its fāʿil", "Always plural"],
+          "a": 0,
+          "why": "Fiʿl–fāʿil rules: singular before its fāʿil."
+        },
+        {
+          "q": "In [[الْقَرْيَةِ الظَّالِمِ أَهْلُهَا]], what is أَهْلُهَا?",
+          "options": ["The fāʿil of الظَّالِمِ", "A mubtadaʾ", "A badal", "A mafʿūl"],
+          "a": 0,
+          "why": "الظَّالِمِ acts as a pseudo-fiʿl."
+        }
+      ]
+    },
+    "x-tenses": {
+      "blocks": [
+        { "t": "h", "x": "8.1 Al-māḍī: standard use" },
+        { "t": "p", "x": "The **māḍī** normally tells of the past, recent or distant. For a **habit** in the past, Arabic uses [[كَانَ]] with a muḍāriʿ: [[بِمَا كَانُوا يَكْذِبُونَ]] “because they used to lie” (2:10)." },
+        { "t": "h", "x": "8.2 Al-māḍī: non-standard use" },
+        {
+          "t": "table",
+          "head": ["Use", "Example"],
+          "rows": [
+            ["**Duʿāʾ**, a prayer for or against", "[[قُتِلَ الْإِنسَانُ مَا أَكْفَرَهُ]] “Perish man! How ungrateful he is!” (80:17)"],
+            ["**A future event told as certain**", "[[أَتَىٰ أَمْرُ اللَّهِ فَلَا تَسْتَعْجِلُوهُ]] “The command of Allah is coming, so do not hasten it” (16:1)"],
+            ["**In a ṣilah**, translated as present", "[[الَّذِينَ آمَنُوا]] “those who believe”"],
+            ["**After [[حَيْثُ]]**", "[[وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ]] “Wherever you go out from, turn your face” (2:149)"],
+            ["**After hamzat al-taswiyah**", "[[سَوَاءٌ عَلَيْنَا أَجَزِعْنَا أَمْ صَبَرْنَا]] “It is the same for us whether we panic or are patient” (14:21)"],
+            ["**[[لَوْلَا]] + māḍī**, “why not / if only”", "[[لَوْلَا أُنزِلَ عَلَيْهِ مَلَكٌ]] “Why has an angel not been sent down to him?” (6:8)"],
+            ["**In sharṭ**, translated as present", "[[إِذَا جَاءَ نَصْرُ اللَّهِ]] “When the help of Allah comes” (110:1)"]
+          ]
+        },
+        { "t": "note", "x": "In sharṭ a māḍī can point to a single event, while a muḍāriʿ can suggest something that recurs." },
+        { "t": "h", "x": "8.3 Al-muḍāriʿ: non-standard use" },
+        { "t": "p", "x": "The **muḍāriʿ** normally tells of the present or future. Two uses break this:" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَلِمَ تَقْتُلُونَ أَنبِيَاءَ اللَّهِ مِن قَبْلُ", "tr": "taqtulūna … min qabl", "en": "Then why did you kill the prophets of Allah before? (2:91)" },
+            { "ar": "وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ", "tr": "wa-idh yarfaʿu", "en": "And when Ibrāhīm was raising the foundations of the House. (2:127)" }
+          ]
+        },
+        { "t": "p", "x": "**Telling a past story vividly**: the muḍāriʿ makes the listener see it as if it were happening now (2:91, with [[مِن قَبْلُ]] fixing the time in the past). **After [[إِذْ]]** a muḍāriʿ is translated as past or future depending on the context; in 2:127 it is past." }
+      ],
+      "practice": [
+        { "q": "The fiʿl [[أَتَىٰ]] is māḍī. Why is it translated as future?", "a": "It is a **future event told as certain**: what follows, “so do not hasten it”, shows it has not yet come.", "surah": 16, "ayah": 1, "rich": true },
+        { "q": "What time does [[تَقْتُلُونَ]] refer to, and what tells you?", "a": "The past; [[مِن قَبْلُ]] fixes the time. The muḍāriʿ tells the past story **vividly**.", "surah": 2, "ayah": 91, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "How does Arabic show a past habit?",
+          "options": ["كَانَ + muḍāriʿ", "قَدْ + māḍī", "لَمْ + muḍāriʿ", "سَـ + muḍāriʿ"],
+          "a": 0,
+          "why": "[[كَانُوا يَكْذِبُونَ]] “they used to lie”."
+        },
+        {
+          "q": "How is a māḍī in a ṣilah usually translated?",
+          "options": ["As present", "As future", "As a command", "As past perfect"],
+          "a": 0,
+          "why": "[[الَّذِينَ آمَنُوا]] “those who believe”."
+        },
+        {
+          "q": "In [[أَتَىٰ أَمْرُ اللَّهِ]], why is a māḍī used for the future?",
+          "options": ["To show the event is certain", "Because it is duʿāʾ", "Because it is in a ṣilah", "Because of لَوْلَا"],
+          "a": 0,
+          "why": "Told as if already done."
+        },
+        {
+          "q": "What does [[لَوْلَا]] + māḍī mean?",
+          "options": ["why not / if only", "if not for", "when", "as long as"],
+          "a": 0,
+          "why": "As in 6:8."
+        },
+        {
+          "q": "Why might a muḍāriʿ describe a past event?",
+          "options": ["To tell the story vividly", "Because it is majzūm", "To make a duʿāʾ", "Because of ḍamīr al-shaʾn"],
+          "a": 0,
+          "why": "The listener sees it as if it were happening."
+        }
+      ]
+    },
+    "x-al": {
+      "blocks": [
+        { "t": "h", "x": "9.1 Five functions" },
+        {
+          "t": "table",
+          "head": ["Function", "What it points to", "Translation"],
+          "rows": [
+            ["**al-ʿahdiyyah**", "Something familiar: already mentioned or known", "“the”"],
+            ["**al-jinsiyyah**", "The category as a whole", "No “the”; often a plural"],
+            ["**al-istighrāq**", "Every individual of the category", "“every …”, or a plural"],
+            ["**ال on a maṣdar or idea**", "An abstract idea", "Not translated"],
+            ["**ال on a khabar**", "Restriction of the khabar", "“the one”, “none but”"]
+          ]
+        },
+        { "t": "h", "x": "Al-ʿahdiyyah" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَعَصَىٰ فِرْعَوْنُ الرَّسُولَ", "tr": "ar-rasūl", "en": "But Pharaoh disobeyed the messenger. (73:16)" }
+          ]
+        },
+        { "t": "note", "x": "[[رَسُولًا]] was mentioned in the ayah before, so [[الرَّسُولَ]] is the familiar one: that same messenger." },
+        { "t": "h", "x": "Al-jinsiyyah" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ", "tr": "mina l-māʾ", "en": "And We made from water every living thing. (21:30)" }
+          ]
+        },
+        { "t": "note", "x": "The ayah speaks of water as a substance, not one particular water: translate without “the”." },
+        { "t": "h", "x": "Al-istighrāq" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّ الْإِنسَانَ خُلِقَ هَلُوعًا", "tr": "al-insān", "en": "Indeed, man was created anxious. (70:19)" }
+          ]
+        },
+        { "t": "p", "x": "Here every human being is meant. **Test:** if the statement could allow exceptions among the individuals, the ال is jinsiyyah; if it covers each one, it is istighrāq." },
+        { "t": "h", "x": "ال on a maṣdar or idea" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ", "tr": "bi-l-ʿadli wa-l-iḥsān", "en": "Indeed, Allah commands justice and excellence. (16:90)" }
+          ]
+        },
+        { "t": "h", "x": "ال on a khabar" },
+        { "t": "p", "x": "A khabar is usually common. When it carries ال, the khabar is restricted to the mubtadaʾ." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ذَٰلِكَ هُوَ الْخُسْرَانُ الْمُبِينُ", "tr": "al-khusrānu l-mubīn", "en": "That is the clear loss. (22:11)" }
+          ]
+        },
+        { "t": "note", "x": "“The clear loss”: that and nothing else is the loss worth the name. Rarely, ال can also point to one individual and is then translated with a common word." }
+      ],
+      "practice": [
+        { "q": "Which function of ال is in [[الرَّسُولَ]]?", "a": "**Al-ʿahdiyyah**: the messenger already mentioned in 73:15.", "surah": 73, "ayah": 16, "rich": true },
+        { "q": "What does the ال on [[الْخُسْرَانُ]] add?", "a": "It is **ال on a khabar**, restricting the khabar to the mubtadaʾ: this is the loss.", "surah": 22, "ayah": 11, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "Which ال points to something already mentioned?",
+          "options": ["al-ʿahdiyyah", "al-jinsiyyah", "al-istighrāq", "ال on a maṣdar"],
+          "a": 0,
+          "why": "The familiar one."
+        },
+        {
+          "q": "How is al-jinsiyyah usually translated?",
+          "options": ["Without “the”, often as a plural", "With “the”", "As “every single”", "With “a”"],
+          "a": 0,
+          "why": "It names the category."
+        },
+        {
+          "q": "What is the test between jinsiyyah and istighrāq?",
+          "options": ["Whether exceptions among the individuals are possible", "Whether the word is plural", "Whether it is majrūr", "Whether a fiʿl follows"],
+          "a": 0,
+          "why": "Possible exceptions point to jins."
+        },
+        {
+          "q": "What does ال on a khabar give?",
+          "options": ["Restriction", "A question", "Negation", "Doubt"],
+          "a": 0,
+          "why": "The khabar belongs to the mubtadaʾ alone."
+        },
+        {
+          "q": "In [[يَأْمُرُ بِالْعَدْلِ]], how is the ال translated?",
+          "options": ["It is not translated", "“the”", "“every”", "“that”"],
+          "a": 0,
+          "why": "ال on a maṣdar or idea."
+        }
+      ]
+    },
+    "x-plurals": {
+      "blocks": [
+        { "t": "h", "x": "10.1 Two kinds of plural" },
+        { "t": "p", "x": "A **sound plural** (al-jamʿ al-sālim) keeps the singular and adds an ending: [[ـُونَ/ـِينَ]] or [[ـَات]]. A **broken plural** (jamʿ al-taksīr) changes the inside of the word." },
+        { "t": "h", "x": "10.2 Sound or broken" },
+        { "t": "p", "x": "The choice only matters when a word has **both** plurals. Some patterns, like [[مَسَاجِد]] and [[مَصَابِيح]], have no alternative." },
+        {
+          "t": "table",
+          "head": ["Distinction", "Sound", "Broken"],
+          "rows": [
+            ["Number", "**qillah**: a small number, three to ten", "**kathrah**: more than ten"],
+            ["Ism fāʿil", "**irādat al-ḥadath**: the action is meant; translated like a fiʿl", "**irādat al-ismiyyah**: the people are meant; translated as a noun"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَيَّامًا مَّعْدُودَاتٍ", "tr": "maʿdūdāt", "en": "A limited number of days. (2:184)" },
+            { "ar": "وَأُلْقِيَ السَّحَرَةُ سَاجِدِينَ", "tr": "as-saḥaratu sājidīn", "en": "And the magicians fell down prostrating. (7:120)" }
+          ]
+        },
+        { "t": "note", "x": "In 7:120 both appear: [[السَّحَرَةُ]] is a broken plural for the group by occupation, while [[سَاجِدِينَ]] is a sound plural for what they were doing." },
+        { "t": "h", "x": "10.3 Broken patterns and their meanings" },
+        {
+          "t": "table",
+          "head": ["Pattern", "Meaning", "Example"],
+          "rows": [
+            ["[[فُعَّال]]", "Doing the action a lot", "[[الْكُفَّار]]"],
+            ["[[فَعَلَة]]", "A classification or occupation", "[[السَّحَرَة]]; nāqiṣ [[فُعَاة]]: [[قُضَاة]]"],
+            ["[[فُعَّل]]", "An action visible over time", "[[رُكَّعًا سُجَّدًا]]"],
+            ["[[فَوَاعِل]]", "From the feminine ism fāʿil; inanimate things", "[[رَوَاسِي]]"],
+            ["[[فُعْلَان]] / [[فِعْلَان]]", "A specific, smaller group", "[[عُمْيَانًا]]"],
+            ["[[فَعْلَى]] / [[فُعَالَى]]", "Deficiency, calamity or illness", "[[مَوْتَى]], [[سُكَارَى]]"],
+            ["[[فُعَلَاء]]", "Metaphorical sense", "[[الضُّعَفَاء]]"],
+            ["[[فِعَال]]", "Literal sense", "[[خِفَافًا وَثِقَالًا]]"],
+            ["[[أَفْعِلَاء]]", "[[فُعَلَاء]] for a muḍāʿaf or nāqiṣ root", "[[أَشِدَّاء]]"],
+            ["Maṣdar patterns", "Used as a plural, literal sense", "[[السُّجُود]], [[قِيَامًا وَقُعُودًا]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَشِدَّاءُ عَلَى الْكُفَّارِ رُحَمَاءُ بَيْنَهُمْ تَرَاهُمْ رُكَّعًا سُجَّدًا", "tr": "ashiddāʾ … kuffār … rukkaʿan sujjadā", "en": "Firm against the disbelievers, merciful among themselves; you see them bowing and prostrating. (48:29)" },
+            { "ar": "انفِرُوا خِفَافًا وَثِقَالًا", "tr": "khifāfan wa-thiqālā", "en": "Go forth, light or heavy. (9:41)" },
+            { "ar": "لَا تَقْرَبُوا الصَّلَاةَ وَأَنتُمْ سُكَارَىٰ", "tr": "sukārā", "en": "Do not approach prayer while you are intoxicated. (4:43)" }
+          ]
+        },
+        { "t": "h", "x": "10.4 Summary" },
+        { "t": "p", "x": "Ask two questions of a plural: does the word also have the other kind, and if it is broken, what does its pattern add? A sound ism fāʿil points to the action; a broken one to the people. [[فُعَلَاء]] leans metaphorical, [[فِعَال]] literal." }
+      ],
+      "practice": [
+        { "q": "Name the pattern of [[الْكُفَّارِ]] and of [[رُكَّعًا]], with their meanings.", "a": "[[فُعَّال]], doing the action a lot; [[فُعَّل]], an action visible over time.", "surah": 48, "ayah": 29, "rich": true },
+        { "q": "Which pattern is [[خِفَافًا]], and is its sense literal or metaphorical?", "a": "[[فِعَال]], the **literal** sense: light and heavy in equipment or circumstance.", "surah": 9, "ayah": 41, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "When does the choice between sound and broken plural matter?",
+          "options": ["When a word has both", "Always", "Only for feminine words", "Only after numbers"],
+          "a": 0,
+          "why": "Patterns like مَسَاجِد have no alternative."
+        },
+        {
+          "q": "Which plural is used for qillah, three to ten?",
+          "options": ["Sound", "Broken", "Dual", "Maṣdar"],
+          "a": 0,
+          "why": "Kathrah takes the broken plural."
+        },
+        {
+          "q": "A sound plural ism fāʿil points to …",
+          "options": ["the action (irādat al-ḥadath)", "the people (irādat al-ismiyyah)", "an inanimate thing", "an illness"],
+          "a": 0,
+          "why": "[[سَاجِدِينَ]], “prostrating”."
+        },
+        {
+          "q": "What does the pattern [[فَعْلَى]], as in [[مَوْتَى]], suggest?",
+          "options": ["Deficiency, calamity or illness", "An occupation", "Doing the action a lot", "A literal sense"],
+          "a": 0,
+          "why": "Also [[سُكَارَى]]."
+        },
+        {
+          "q": "Which pattern carries the metaphorical sense?",
+          "options": ["فُعَلَاء", "فِعَال", "فَوَاعِل", "فُعَّل"],
+          "a": 0,
+          "why": "As in [[الضُّعَفَاء]]; فِعَال is literal."
+        }
+      ]
+    }
+  }
+}

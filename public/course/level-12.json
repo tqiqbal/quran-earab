@@ -1,0 +1,437 @@
+{
+  "lessons": {
+    "s3-1-intro": {
+      "drills": ["form1", "places"],
+      "blocks": [
+        { "t": "h", "x": "One family, six clans" },
+        { "t": "p", "x": "The thulāthī mujarrad is **Family I**. Unlike the mazīd fīh families, its māḍī and muḍāriʿ do not have one fixed pattern. The ḥarakah on the ʿayn al-kalimah changes, and this splits the family into **six clans**, each named after a well-known fiʿl." },
+        { "t": "h", "x": "Forms that never change" },
+        { "t": "p", "x": "Whatever the clan, these ṣiyagh always have the same pattern:" },
+        {
+          "t": "table",
+          "head": ["Ṣīghah", "Pattern"],
+          "rows": [
+            ["Ism fāʿil", "[[فَاعِل]]"],
+            ["Ism mafʿūl", "[[مَفْعُول]]"],
+            ["Ism ẓarf", "[[مَفْعَل]], [[مَفْعِل]], [[مَفْعَلَة]]"],
+            ["Ism āla", "[[مِفْعَل]], [[مِفْعَلَة]], [[مِفْعَال]]"],
+            ["Fiʿl māḍī majhūl", "[[فُعِلَ]]"],
+            ["Fiʿl muḍāriʿ majhūl", "[[يُفْعَلُ]]"]
+          ]
+        },
+        { "t": "p", "x": "The **amr** and **nahy** are made from the muḍāriʿ, so they follow its vowel." },
+        { "t": "h", "x": "The maṣdar" },
+        { "t": "p", "x": "The mujarrad maṣdar has **many** patterns: [[ذِكْر]], [[دُخُول]], [[رَحْمَة]], [[عِلْم]], [[شُكْر]]. It does not follow from the clan, so it **must be memorised** with each fiʿl." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ ۚ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ", "tr": "miṣbāḥ", "en": "Allah is the light of the heavens and the earth. His light is like a niche in which is a lamp. (24:35)" }
+          ]
+        },
+        { "t": "note", "x": "[[مِصْبَاحٌ]] is an ism āla on [[مِفْعَال]]: the thing used to give morning light." }
+      ],
+      "practice": [
+        { "q": "Which ṣīghah is [[مِصْبَاحٌ]], and which pattern does it use?", "a": "**Ism āla**, on the pattern [[مِفْعَال]].", "surah": 24, "ayah": 35, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What splits Family I into clans?",
+          "options": ["The ḥarakah on the ʿayn al-kalimah", "The number of root letters", "The maṣdar", "The extra letters"],
+          "a": 0,
+          "why": "In the māḍī and the muḍāriʿ."
+        },
+        {
+          "q": "How many clans does Family I have?",
+          "options": ["Six", "Nine", "Ten", "Three"],
+          "a": 0,
+          "why": "Each named after a well-known fiʿl."
+        },
+        {
+          "q": "What is the ism mafʿūl pattern in every clan?",
+          "options": ["مَفْعُول", "مُفْعَل", "فَعِيل", "مَفْعَل"],
+          "a": 0,
+          "why": "It never changes."
+        },
+        {
+          "q": "Which mujarrad ṣīghah must be memorised?",
+          "options": ["The maṣdar", "The ism fāʿil", "The māḍī majhūl", "The ism mafʿūl"],
+          "a": 0,
+          "why": "It has many patterns."
+        },
+        {
+          "q": "Which is an ism āla pattern?",
+          "options": ["مِفْعَال", "مَفْعَل", "فَاعِل", "أَفْعَل"],
+          "a": 0,
+          "why": "Also [[مِفْعَل]] and [[مِفْعَلَة]]."
+        }
+      ]
+    },
+    "s3-2-fatha": {
+      "drills": ["form1"],
+      "blocks": [
+        { "t": "p", "x": "In these three clans the **māḍī** has a **fatḥah** on the ʿayn al-kalimah. They differ in the **muḍāriʿ**." },
+        {
+          "t": "table",
+          "head": ["Clan", "Māḍī", "Muḍāriʿ", "Example from another root"],
+          "rows": [
+            ["3.2 [[نَصَرَ يَنْصُرُ]]", "a", "u", "[[كَتَبَ يَكْتُبُ]]"],
+            ["3.3 [[ضَرَبَ يَضْرِبُ]]", "a", "i", "[[غَفَرَ يَغْفِرُ]]"],
+            ["3.4 [[فَتَحَ يَفْتَحُ]]", "a", "a", "[[جَعَلَ يَجْعَلُ]]"]
+          ]
+        },
+        { "t": "h", "x": "3.2 The clan نَصَرَ" },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[كَتَبَ يَكْتُبُ كِتَابَةً فَهُوَ كَاتِبٌ]]"],
+            ["Majhūl", "[[كُتِبَ يُكْتَبُ كِتَابَةً فَهُوَ مَكْتُوبٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اُكْتُبْ وَالنَّهْيُ عَنْهُ لَا تَكْتُبْ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِكْتَبٌ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَكْتَبٌ]]"]
+          ]
+        },
+        { "t": "note", "x": "The amr starts with a hamzat al-waṣl carrying a ḍammah, to match the ḍammah of the muḍāriʿ: [[اُكْتُبْ]]." },
+        { "t": "h", "x": "3.3 The clan ضَرَبَ" },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[غَفَرَ يَغْفِرُ مَغْفِرَةً فَهُوَ غَافِرٌ]]"],
+            ["Majhūl", "[[غُفِرَ يُغْفَرُ مَغْفِرَةً فَهُوَ مَغْفُورٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِغْفِرْ وَالنَّهْيُ عَنْهُ لَا تَغْفِرْ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِغْفَرٌ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَغْفِرٌ]]"]
+          ]
+        },
+        { "t": "h", "x": "3.4 The clan فَتَحَ" },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[جَعَلَ يَجْعَلُ جَعْلًا فَهُوَ جَاعِلٌ]]"],
+            ["Majhūl", "[[جُعِلَ يُجْعَلُ جَعْلًا فَهُوَ مَجْعُولٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِجْعَلْ وَالنَّهْيُ عَنْهُ لَا تَجْعَلْ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِجْعَلٌ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَجْعَلٌ]]"]
+          ]
+        },
+        { "t": "note", "x": "Most fiʿls in the فَتَحَ clan have a throat letter (ء ه ع ح غ خ) as their ʿayn or lām al-kalimah." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كُتِبَ عَلَيْكُمُ الصِّيَامُ", "tr": "kutiba", "en": "Fasting has been prescribed for you. (2:183)" },
+            { "ar": "إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا", "tr": "yaghfiru", "en": "Indeed, Allah forgives all sins. (39:53)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Which ṣīghah is [[كُتِبَ]]? Would it look the same in another clan?", "a": "**Fiʿl māḍī majhūl**, [[فُعِلَ]]; yes, it is the **same in every clan**.", "surah": 2, "ayah": 183, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "Which clan is [[كَتَبَ يَكْتُبُ]]?",
+          "options": ["نَصَرَ", "ضَرَبَ", "فَتَحَ", "سَمِعَ"],
+          "a": 0,
+          "why": "a in the māḍī, u in the muḍāriʿ."
+        },
+        {
+          "q": "Which clan is [[غَفَرَ يَغْفِرُ]]?",
+          "options": ["ضَرَبَ", "نَصَرَ", "فَتَحَ", "حَسِبَ"],
+          "a": 0,
+          "why": "a then i."
+        },
+        {
+          "q": "What is the amr of [[كَتَبَ]]?",
+          "options": ["اُكْتُبْ", "اِكْتِبْ", "اِكْتَبْ", "كَتِّبْ"],
+          "a": 0,
+          "why": "The hamzah takes ḍammah to match the muḍāriʿ."
+        },
+        {
+          "q": "Which clan has fatḥah in both māḍī and muḍāriʿ?",
+          "options": ["فَتَحَ", "نَصَرَ", "ضَرَبَ", "كَرُمَ"],
+          "a": 0,
+          "why": "As [[جَعَلَ يَجْعَلُ]]."
+        },
+        {
+          "q": "What do most فَتَحَ-clan fiʿls have?",
+          "options": ["A throat letter as ʿayn or lām", "A shaddah", "A weak letter", "Four root letters"],
+          "a": 0,
+          "why": "Such as ع in [[جَعَلَ]]."
+        }
+      ]
+    },
+    "s3-5-kasra": {
+      "drills": ["form1"],
+      "blocks": [
+        {
+          "t": "table",
+          "head": ["Clan", "Māḍī", "Muḍāriʿ", "Example from another root"],
+          "rows": [
+            ["3.5 [[سَمِعَ يَسْمَعُ]]", "i", "a", "[[عَلِمَ يَعْلَمُ]]"],
+            ["3.6 [[حَسِبَ يَحْسِبُ]]", "i", "i", "[[وَرِثَ يَرِثُ]]"],
+            ["3.7 [[كَرُمَ يَكْرُمُ]]", "u", "u", "[[كَبُرَ يَكْبُرُ]]"]
+          ]
+        },
+        { "t": "h", "x": "3.5 The clan سَمِعَ" },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[عَلِمَ يَعْلَمُ عِلْمًا فَهُوَ عَالِمٌ]]"],
+            ["Majhūl", "[[عُلِمَ يُعْلَمُ عِلْمًا فَهُوَ مَعْلُومٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِعْلَمْ وَالنَّهْيُ عَنْهُ لَا تَعْلَمْ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِعْلَمٌ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَعْلَمٌ]]"]
+          ]
+        },
+        { "t": "h", "x": "3.6 The clan حَسِبَ" },
+        { "t": "p", "x": "This clan is **rare**. Many of its fiʿls have [[و]] as the first root letter, which drops in the muḍāriʿ: [[وَرِثَ يَرِثُ]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَوَرِثَ سُلَيْمَانُ دَاوُودَ", "tr": "wa-waritha", "en": "And Sulaymān inherited from Dāwūd. (27:16)" },
+            { "ar": "يَرِثُنِي وَيَرِثُ مِنْ آلِ يَعْقُوبَ", "tr": "yarithunī", "en": "Who will inherit from me and inherit from the family of Yaʿqūb. (19:6)" }
+          ]
+        },
+        { "t": "h", "x": "3.7 The clan كَرُمَ" },
+        { "t": "p", "x": "This clan has a ḍammah in both. It is **always lāzim**, so it has **no majhūl**. Its fiʿls describe **permanent qualities**, and in place of an ism fāʿil they use the **ism ṣifah**: [[كَرِيم]], [[كَبِير]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كَبُرَ مَقْتًا عِندَ اللَّهِ أَن تَقُولُوا مَا لَا تَفْعَلُونَ", "tr": "kabura", "en": "It is greatly hateful to Allah that you say what you do not do. (61:3)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Which clan is [[كَبُرَ]], and why does it have no majhūl?", "a": "The **كَرُمَ** clan; it is **always lāzim**.", "surah": 61, "ayah": 3, "rich": true },
+        { "q": "Which clan is [[وَرِثَ]]? Give its muḍāriʿ.", "a": "The **حَسِبَ** clan; muḍāriʿ [[يَرِثُ]], with the [[و]] dropped.", "surah": 27, "ayah": 16, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "Which clan is [[عَلِمَ يَعْلَمُ]]?",
+          "options": ["سَمِعَ", "حَسِبَ", "فَتَحَ", "كَرُمَ"],
+          "a": 0,
+          "why": "i then a."
+        },
+        {
+          "q": "Which clan is rare?",
+          "options": ["حَسِبَ", "نَصَرَ", "ضَرَبَ", "سَمِعَ"],
+          "a": 0,
+          "why": "i in both."
+        },
+        {
+          "q": "Why does the كَرُمَ clan have no majhūl?",
+          "options": ["It is always lāzim", "It has a weak letter", "Its maṣdar is irregular", "It is mazīd fīh"],
+          "a": 0,
+          "why": "Nothing to promote."
+        },
+        {
+          "q": "What does the كَرُمَ clan use instead of an ism fāʿil?",
+          "options": ["The ism ṣifah", "The ism mafʿūl", "The ism āla", "The maṣdar"],
+          "a": 0,
+          "why": "As [[كَرِيم]]."
+        },
+        {
+          "q": "What is the muḍāriʿ of [[كَبُرَ]]?",
+          "options": ["يَكْبُرُ", "يَكْبَرُ", "يَكْبِرُ", "يُكَبِّرُ"],
+          "a": 0,
+          "why": "ḍammah in both."
+        }
+      ]
+    },
+    "s3-8-clans": {
+      "drills": ["form1"],
+      "blocks": [
+        { "t": "h", "x": "Finding the clan" },
+        { "t": "p", "x": "The surest way to know a fiʿl’s clan is a **dictionary**, which gives the māḍī and the muḍāriʿ together. Without one, make an **educated guess** from how common the clans are." },
+        {
+          "t": "table",
+          "head": ["If it could be …", "Guess …", "Because"],
+          "rows": [
+            ["[[سَمِعَ]] or [[حَسِبَ]]", "[[سَمِعَ]]", "حَسِبَ is rare"],
+            ["[[ضَرَبَ]] or [[حَسِبَ]]", "[[ضَرَبَ]]", "حَسِبَ is rare"],
+            ["[[نَصَرَ]] or [[كَرُمَ]]", "[[نَصَرَ]]", "كَرُمَ is only for permanent qualities"]
+          ]
+        },
+        { "t": "h", "x": "Why it matters" },
+        { "t": "p", "x": "**Telling isms from afʿāl.** Many mujarrad words share letters. Knowing the clan tells you whether a shape can be a fiʿl at all." },
+        { "t": "p", "x": "**Constructing words.** To build the muḍāriʿ, amr or nahy you need the vowel of the clan: [[اُكْتُبْ]] but [[اِعْلَمْ]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ", "tr": "iqraʾ", "en": "Read in the name of your Lord who created. (96:1)" }
+          ]
+        },
+        { "t": "note", "x": "[[قَرَأَ يَقْرَأُ]] is the فَتَحَ clan, with a throat letter as lām al-kalimah, so its amr is [[اِقْرَأْ]]." }
+      ],
+      "practice": [
+        { "q": "From the amr [[اقْرَأْ]], what is the vowel on the ʿayn in the muḍāriʿ, and which clan does that suggest?", "a": "A **fatḥah**: [[يَقْرَأُ]]. With a fatḥah in the māḍī too, it is the **فَتَحَ** clan.", "surah": 96, "ayah": 1, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the surest way to know a fiʿl’s clan?",
+          "options": ["A dictionary", "Its maṣdar", "Its ism fāʿil", "Its number of letters"],
+          "a": 0,
+          "why": "It gives the māḍī and muḍāriʿ together."
+        },
+        {
+          "q": "If a fiʿl could be سَمِعَ or حَسِبَ, which is the better guess?",
+          "options": ["سَمِعَ", "حَسِبَ", "Both are equal", "Neither"],
+          "a": 0,
+          "why": "حَسِبَ is rare."
+        },
+        {
+          "q": "If a fiʿl could be نَصَرَ or كَرُمَ, which is the better guess?",
+          "options": ["نَصَرَ", "كَرُمَ", "Both are equal", "Neither"],
+          "a": 0,
+          "why": "كَرُمَ is only for permanent qualities."
+        },
+        {
+          "q": "Why does knowing the clan help with the amr?",
+          "options": ["It gives the vowel of the muḍāriʿ", "It gives the maṣdar", "It gives the ism fāʿil", "It gives the root"],
+          "a": 0,
+          "why": "The amr is built from the muḍāriʿ."
+        },
+        {
+          "q": "What is the amr of [[عَلِمَ يَعْلَمُ]]?",
+          "options": ["اِعْلَمْ", "اُعْلُمْ", "اِعْلِمْ", "عَلِّمْ"],
+          "a": 0,
+          "why": "Fatḥah on the ʿayn."
+        }
+      ]
+    },
+    "s3-9-other": {
+      "drills": ["tafdil", "adjectives"],
+      "blocks": [
+        { "t": "p", "x": "The six fixed ṣiyagh are the ones recited in the ṣarf ṣaghīr. Mujarrad clans also produce other ṣiyagh that are **not** recited, and these too look the same in every clan." },
+        {
+          "t": "table",
+          "head": ["Ṣīghah", "Pattern", "Implication", "Example"],
+          "rows": [
+            ["**Ism tafḍīl**", "[[أَفْعَلُ]]", "Comparison", "[[أَعْلَمُ]] more knowing"],
+            ["**Ism ṣifah**", "[[فَعِيل]]", "A permanent trait", "[[عَلِيم]] all-knowing"],
+            ["**Ism ṣifah**", "[[فَعِل]]", "A permanent trait", "[[حَذِر]] wary"],
+            ["**Ism mubālaghah**", "[[فَعَّال]]", "Repetition, a trade", "[[غَفَّار]] forgiving again and again"],
+            ["**Ism mubālaghah**", "[[فَعْلَان]]", "Hyperbole, at the moment", "[[غَضْبَان]] full of anger"],
+            ["**Ism mubālaghah**", "[[فَعُول]]", "Excess", "[[شَكُور]] most thankful"],
+            ["**Ism mubālaghah**", "[[فِعِّيل]]", "Constancy, permanence", "[[صِدِّيق]] always truthful"],
+            ["**Ism mubālaghah**", "[[فُعُّول]]", "Hyperbole", "[[قُدُّوس]] utterly holy"]
+          ]
+        },
+        { "t": "note", "x": "There are **five** patterns of ism mubālaghah. All express hyperbole, each with its own shade." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَرَجَعَ مُوسَىٰ إِلَىٰ قَوْمِهِ غَضْبَانَ أَسِفًا", "tr": "ghaḍbāna asifā", "en": "And Mūsā returned to his people, angry and grieved. (7:150)" },
+            { "ar": "اللَّهُ أَعْلَمُ حَيْثُ يَجْعَلُ رِسَالَتَهُ", "tr": "aʿlamu", "en": "Allah knows best where to place His message. (6:124)" }
+          ]
+        },
+        { "t": "note", "x": "In 7:150 [[غَضْبَانَ]] is the momentary pattern: anger that filled him then. [[أَسِفًا]] is on [[فَعِل]]." }
+      ],
+      "practice": [
+        { "q": "Which ṣīghah and pattern is [[غَضْبَانَ]], and what does the pattern imply?", "a": "**Ism mubālaghah** on [[فَعْلَان]]: hyperbole **at that moment**.", "surah": 7, "ayah": 150, "rich": true },
+        { "q": "Which ṣīghah is [[أَعْلَمُ]]?", "a": "**Ism tafḍīl** on [[أَفْعَلُ]]: “knows best”.", "surah": 6, "ayah": 124, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the pattern of the ism tafḍīl?",
+          "options": ["أَفْعَلُ", "فَعِيل", "فَعَّال", "مَفْعَل"],
+          "a": 0,
+          "why": "For comparison."
+        },
+        {
+          "q": "How many patterns of ism mubālaghah are there?",
+          "options": ["Five", "Three", "Two", "Six"],
+          "a": 0,
+          "why": "All for hyperbole."
+        },
+        {
+          "q": "Which pattern suggests repetition or a trade?",
+          "options": ["فَعَّال", "فَعْلَان", "فُعُّول", "فَعِل"],
+          "a": 0,
+          "why": "As [[غَفَّار]]."
+        },
+        {
+          "q": "Which ṣīghah is [[عَلِيم]]?",
+          "options": ["Ism ṣifah", "Ism mubālaghah", "Ism tafḍīl", "Ism fāʿil"],
+          "a": 0,
+          "why": "On [[فَعِيل]]: a permanent trait."
+        },
+        {
+          "q": "Which pattern implies constancy and permanence?",
+          "options": ["فِعِّيل", "فَعْلَان", "أَفْعَلُ", "فَاعِل"],
+          "a": 0,
+          "why": "As [[صِدِّيق]]."
+        }
+      ]
+    },
+    "s4-irregular": {
+      "blocks": [
+        { "t": "p", "x": "The families so far used **regular** roots. Some roots contain letters that change the normal patterns. The book groups them in three kinds." },
+        {
+          "t": "table",
+          "head": ["Kind", "Root", "Subtypes", "Example"],
+          "rows": [
+            ["**Mahmūz**", "A **hamzah** among the root letters", "mahmūz al-fāʾ, al-ʿayn, al-lām", "[[أ ك ل]], [[س أ ل]], [[ق ر أ]]"],
+            ["**Muḍāʿaf**", "The **ʿayn and lām are the same**", "—", "[[م د د]]"],
+            ["**Muʿtall**", "A **[[و]] or [[ي]]** among the root letters", "mithāl, ajwaf, nāqiṣ, lafīf", "[[و ع د]], [[ق و ل]], [[د ع و]], [[و ق ي]]"]
+          ]
+        },
+        {
+          "t": "table",
+          "head": ["Muʿtall", "Weak letter at", "Chapter"],
+          "rows": [
+            ["**Mithāl**", "fāʾ al-kalimah", "6"],
+            ["**Ajwaf**", "ʿayn al-kalimah", "8"],
+            ["**Nāqiṣ**", "lām al-kalimah", "9"],
+            ["**Lafīf**", "Two of the three", "10"]
+          ]
+        },
+        { "t": "p", "x": "A root is **wāwī** if its weak letter is [[و]] and **yāʾī** if it is [[ي]]." },
+        { "t": "note", "x": "The irregular families follow the same families and clans you already know. Only the letters around the irregular root letter change, and they change in consistent ways." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي", "tr": "qāla … wahana", "en": "He said: My Lord, my bones have weakened. (19:4)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Name the kind of irregular root in [[قَالَ]] and in [[وَهَنَ]].", "a": "[[قَالَ]] is **ajwaf** wāwī ([[ق و ل]]); [[وَهَنَ]] is **mithāl** wāwī ([[و ه ن]]).", "surah": 19, "ayah": 4, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is a mahmūz root?",
+          "options": ["One with a hamzah among its letters", "One with the same ʿayn and lām", "One with a و or ي", "One with four letters"],
+          "a": 0,
+          "why": "At the fāʾ, ʿayn or lām."
+        },
+        {
+          "q": "What is a muḍāʿaf root?",
+          "options": ["Its ʿayn and lām are the same", "It has a hamzah", "It has a weak letter", "It has four letters"],
+          "a": 0,
+          "why": "As [[م د د]]."
+        },
+        {
+          "q": "Where is the weak letter in an ajwaf root?",
+          "options": ["ʿayn al-kalimah", "fāʾ al-kalimah", "lām al-kalimah", "Two places"],
+          "a": 0,
+          "why": "The middle."
+        },
+        {
+          "q": "Which kind is [[د ع و]]?",
+          "options": ["Nāqiṣ", "Mithāl", "Ajwaf", "Lafīf"],
+          "a": 0,
+          "why": "Weak last letter."
+        },
+        {
+          "q": "What makes a root yāʾī?",
+          "options": ["Its weak letter is ي", "It begins with ي", "It has two ي", "It ends in ى"],
+          "a": 0,
+          "why": "Wāwī if the weak letter is و."
+        }
+      ]
+    }
+  }
+}

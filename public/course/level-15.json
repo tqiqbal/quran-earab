@@ -1,0 +1,425 @@
+{
+  "lessons": {
+    "n12-1-intro": {
+      "blocks": [
+        { "t": "p", "x": "The most common compound ism in the Quran is made of two parts: **al-ism al-mawṣūl** [[الِاسْم الْمَوْصُول]] and its **ṣilah** [[الصِّلَة]]." },
+        {
+          "t": "table",
+          "head": ["Part", "What it is"],
+          "rows": [
+            ["Ism mawṣūl", "an ism that is incomplete in meaning, so it never appears alone"],
+            ["Ṣilah", "the full sentence that comes directly after it; it ends where that sentence ends"]
+          ]
+        },
+        { "t": "p", "x": "The two cannot be separated in grammar or in meaning, so together they are treated as **one ism**." },
+        { "t": "h", "x": "The relative isms" },
+        {
+          "t": "table",
+          "head": ["", "Masculine", "Feminine"],
+          "rows": [
+            ["Singular: the one who", "[[الَّذِي]]", "[[الَّتِي]]"],
+            ["Pair: the two who", "[[اللَّذَانِ / اللَّذَيْنِ]]", "[[اللَّتَانِ / اللَّتَيْنِ]]"],
+            ["Plural: those who", "[[الَّذِينَ]]", "[[اللَّاتِي / اللَّائِي]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "مَنْ", "en": "whoever, the one who (people)" },
+            { "ar": "مَا", "en": "whatever, that which (things)" }
+          ],
+          "compact": true
+        },
+        { "t": "note", "x": "The relative isms are non-flexible, except the pair forms, which are fully flexible like any pair." }
+      ],
+      "quiz": [
+        {
+          "q": "What are the two parts of this compound ism?",
+          "options": ["Muḍāf and muḍāf ilayh", "Ism mawṣūl and ṣilah", "Mubtadaʾ and khabar", "Fiʿl and fāʿil"],
+          "a": 1,
+          "why": "The relative ism and its ṣilah."
+        },
+        {
+          "q": "Can an ism mawṣūl appear without its ṣilah?",
+          "options": ["Yes, often", "No, it is incomplete in meaning", "Only مَنْ", "Only in poetry"],
+          "a": 1,
+          "why": "It always has a ṣilah."
+        },
+        {
+          "q": "Where does the ṣilah end?",
+          "options": ["After one word", "Where its sentence ends", "At the next ḥarf", "At the end of the ayah"],
+          "a": 1,
+          "why": "The ṣilah is one full sentence."
+        },
+        {
+          "q": "Which relative ism is fully flexible?",
+          "options": ["[[الَّذِينَ]]", "[[اللَّذَانِ]]", "[[الَّتِي]]", "[[مَا]]"],
+          "a": 1,
+          "why": "The pair forms change like any pair."
+        },
+        {
+          "q": "[[مَنْ]] as a relative ism is used for…",
+          "options": ["things", "people", "places", "times"],
+          "a": 1,
+          "why": "“Whoever, the one who”."
+        }
+      ]
+    },
+    "n12-2-usage": {
+      "blocks": [
+        { "t": "p", "x": "Once it is built, the compound ism (ism mawṣūl + ṣilah) can play most of the roles a normal ism plays." },
+        {
+          "t": "table",
+          "head": ["Role", "Example"],
+          "rows": [
+            ["Mubtadaʾ", "[[وَمِنَ النَّاسِ مَنْ يَقُولُ آمَنَّا]] (mubtadaʾ muʾakhkhar)"],
+            ["Khabar", "[[هُوَ الَّذِي خَلَقَ لَكُمْ مَا فِي الْأَرْضِ]]"],
+            ["Fāʿil", "[[قَالَ الَّذِينَ اسْتَكْبَرُوا]]"],
+            ["Mafʿūl bihi", "[[يَعْلَمُ مَا تُسِرُّونَ]]"],
+            ["Muḍāf ilayh", "[[صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ]]"],
+            ["Majrūr", "[[بِالَّذِي آمَنْتُمْ بِهِ]]"],
+            ["Ṣifah", "[[رَبِّكَ الَّذِي خَلَقَ]]"]
+          ]
+        },
+        { "t": "p", "x": "On the sentence level it can be a mubtadaʾ, khabar, fāʿil or mafʿūl. On the fragment level it can be a muḍāf ilayh, a majrūr, a ṣifah, or the ism of a ḥarf of naṣb." }
+      ],
+      "quiz": [
+        {
+          "q": "In [[قَالَ الَّذِينَ اسْتَكْبَرُوا]], [[الَّذِينَ]] + ṣilah is…",
+          "options": ["mafʿūl bihi", "fāʿil", "mubtadaʾ", "ṣifah"],
+          "a": 1,
+          "why": "It follows [[قَالَ]] as the doer."
+        },
+        {
+          "q": "In [[صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ]], [[الَّذِينَ]] is…",
+          "options": ["muḍāf ilayh", "fāʿil", "khabar", "ḥāl"],
+          "a": 0,
+          "why": "After a light muḍāf with no ال."
+        },
+        {
+          "q": "In [[هُوَ الَّذِي خَلَقَ]], [[الَّذِي]] + ṣilah is…",
+          "options": ["mubtadaʾ", "khabar", "fāʿil", "majrūr"],
+          "a": 1,
+          "why": "It comes after the mubtadaʾ [[هُوَ]]."
+        },
+        {
+          "q": "In [[يَعْلَمُ مَا تُسِرُّونَ]], [[مَا]] is…",
+          "options": ["fāʿil", "mafʿūl bihi", "a negation", "a question"],
+          "a": 1,
+          "why": "What He knows."
+        },
+        {
+          "q": "In [[رَبِّكَ الَّذِي خَلَقَ]], [[الَّذِي]] is…",
+          "options": ["ṣifah", "badal", "khabar", "mafʿūl"],
+          "a": 0,
+          "why": "It describes a proper word and matches it."
+        }
+      ],
+      "practice": [
+        { "q": "What role does [[مَنْ يَقُولُ آمَنَّا]] play?", "a": "Mubtadaʾ muʾakhkhar; [[مِنَ النَّاسِ]] is the mutaʿalliq bil-khabar muqaddam: “among the people is whoever says, ‘We believe’”.", "surah": 2, "ayah": 8, "rich": true }
+      ]
+    },
+    "n12-3-role": {
+      "blocks": [
+        { "t": "p", "x": "The relative isms are non-flexible, so their ending does not show their role. These tips are hints, not fixed rules." },
+        { "t": "h", "x": "On the fragment level" },
+        {
+          "t": "table",
+          "head": ["If the ism mawṣūl comes…", "it is…"],
+          "rows": [
+            ["after a light ism with no [[ال]]", "muḍāf ilayh"],
+            ["after a proper ism that matches it in number and gender", "ṣifah (never [[مَا]] or [[مَنْ]])"],
+            ["after a ḥarf of naṣb", "part of the mubtadaʾ, with the ḥarf"],
+            ["after a ḥarf of jarr", "majrūr"]
+          ]
+        },
+        { "t": "h", "x": "On the sentence level" },
+        {
+          "t": "table",
+          "head": ["If the ism mawṣūl…", "it is…"],
+          "rows": [
+            ["is the first word of the sentence", "mubtadaʾ"],
+            ["comes after a jārr-majrūr that opens the sentence", "mubtadaʾ (muʾakhkhar)"],
+            ["follows a mubtadaʾ (often a pronoun or pointer)", "khabar"],
+            ["follows a fiʿl not in the [[هُوَ/هِيَ]] form, or a command", "mafʿūl bihi"],
+            ["follows a fiʿl in the [[هُوَ/هِيَ]] form, or [[قَالَ]], or a lāzim fiʿl", "fāʿil"]
+          ]
+        },
+        { "t": "note", "x": "An ism mawṣūl can never be a mushār ilayh." },
+        { "t": "h", "x": "Status and labeling" },
+        { "t": "p", "x": "Its status depends on its role, as for any ism. Because it is non-flexible, it is labeled **in the place of** that status: [[فِي مَحَلّ رَفْع]], [[فِي مَحَلّ نَصْب]] or [[فِي مَحَلّ جَرّ]]. The ṣilah as a whole has **no place** in the labeling ([[لَا مَحَلَّ لَهَا مِنَ الْإِعْرَاب]]), but inside it is a full sentence that you label normally." }
+      ],
+      "quiz": [
+        {
+          "q": "An ism mawṣūl after a light ism with no ال is…",
+          "options": ["ṣifah", "muḍāf ilayh", "fāʿil", "khabar"],
+          "a": 1,
+          "why": "The light word is a muḍāf."
+        },
+        {
+          "q": "Which can never be a ṣifah?",
+          "options": ["[[الَّذِي]]", "[[الَّتِي]]", "[[مَا]]", "[[الَّذِينَ]]"],
+          "a": 2,
+          "why": "[[مَا]] and [[مَنْ]] never appear as ṣifah."
+        },
+        {
+          "q": "How is [[الَّذِينَ]] labeled when it is the fāʿil?",
+          "options": ["marfūʿ by ḍammah", "in the place of rafʿ", "majrūr", "it has no label"],
+          "a": 1,
+          "why": "Non-flexible words are labeled fī maḥall."
+        },
+        {
+          "q": "What is the label of the ṣilah as a whole?",
+          "options": ["Khabar", "It has no place in the labeling", "Mafʿūl bihi", "Ṣifah"],
+          "a": 1,
+          "why": "Lā maḥalla lahā min al-iʿrāb."
+        },
+        {
+          "q": "After a command, an ism mawṣūl is usually…",
+          "options": ["fāʿil", "mafʿūl bihi", "mubtadaʾ", "muḍāf ilayh"],
+          "a": 1,
+          "why": "The command already has its doer."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[الَّذِينَ]] in [[صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ]] and its ṣilah.", "a": "[[الَّذِينَ]]: muḍāf ilayh, in the place of jarr. The ṣilah [[أَنْعَمْتَ عَلَيْهِمْ]] has no place in the labeling; inside it, [[أَنْعَمْتَ]] is fiʿl with the fāʿil [[تَ]], and [[عَلَيْهِمْ]] is mutaʿalliq bil-fiʿl.", "surah": 1, "ayah": 7, "rich": true }
+      ]
+    },
+    "n12-5-aid": {
+      "blocks": [
+        { "t": "h", "x": "12.5 Recognising the ʿāʾid" },
+        { "t": "p", "x": "The **ʿāʾid** [[الْعَائِد]] is a pronoun inside the ṣilah that refers back to the ism mawṣūl. It can be attached, independent, inside a fiʿl, or implied. It always **matches the ism mawṣūl in number and gender**. English has nothing like it, so it is **not translated**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ", "en": "ʿāʾid: [[ـهِمْ]] in [[عَلَيْهِمْ]], plural masculine like [[الَّذِينَ]]: “those You have favoured”" },
+            { "ar": "الَّذِينَ آمَنُوا", "en": "ʿāʾid: the [[ـُوا]] inside [[آمَنُوا]]" }
+          ]
+        },
+        { "t": "h", "x": "12.6 Constructing the ʿāʾid" },
+        {
+          "t": "table",
+          "head": ["Kind", "When it is used"],
+          "rows": [
+            ["Inside", "the ṣilah is a jumla fiʿliyya whose doer **is** the ism mawṣūl: [[الَّذِي خَلَقَ]]"],
+            ["Attached", "the ism mawṣūl and the doer of the ṣilah are **different**: on the fiʿl if it takes a mafʿūl bihi, on the ḥarf if the fiʿl works through one: [[بِالَّذِي آمَنْتُمْ بِهِ]]"],
+            ["Independent", "only as the mubtadaʾ, when the ṣilah is a jumla ismiyya"]
+          ]
+        },
+        { "t": "h", "x": "When the ʿāʾid may be left out" },
+        { "t": "p", "x": "It is **implied** in two cases: when it would be an attached mafʿūl bihi ([[يَعْلَمُ مَا تُسِرُّونَ]] for [[تُسِرُّونَهُ]]), and when the ṣilah is a pronoun mubtadaʾ + mutaʿalliq bil-khabar ([[مَا فِي السَّمَاوَاتِ]], with an implied [[هُوَ]] before [[فِي]])." }
+      ],
+      "quiz": [
+        {
+          "q": "The ʿāʾid refers back to…",
+          "options": ["the fiʿl", "the ism mawṣūl", "the khabar", "the first word of the ayah"],
+          "a": 1,
+          "why": "It ties the ṣilah to the ism mawṣūl."
+        },
+        {
+          "q": "Is the ʿāʾid translated?",
+          "options": ["Yes, always", "No", "Only if attached", "Only if plural"],
+          "a": 1,
+          "why": "It is disregarded in translation."
+        },
+        {
+          "q": "In [[بِالَّذِي آمَنْتُمْ بِهِ]], the ʿāʾid is…",
+          "options": ["[[ـتُمْ]]", "[[ـهِ]]", "[[الَّذِي]]", "implied"],
+          "a": 1,
+          "why": "Attached to the ḥarf [[بِـ]]."
+        },
+        {
+          "q": "Why is the ʿāʾid attached in [[بِالَّذِي آمَنْتُمْ بِهِ]]?",
+          "options": ["The doer of the ṣilah differs from the ism mawṣūl", "It is a jumla ismiyya", "It is optional", "It is plural"],
+          "a": 0,
+          "why": "“You” believed; the thing believed in is different."
+        },
+        {
+          "q": "In [[مَا فِي السَّمَاوَاتِ]], the ʿāʾid is…",
+          "options": ["[[مَا]]", "an implied [[هُوَ]]", "[[فِي]]", "none is needed"],
+          "a": 1,
+          "why": "An implied pronoun mubtadaʾ."
+        }
+      ],
+      "practice": [
+        { "q": "Find two ism mawṣūls in this ayah and the ʿāʾid of each.", "a": "[[الَّذِينَ اسْتَكْبَرُوا]]: ʿāʾid is the [[ـُوا]] inside the fiʿl. [[بِالَّذِي آمَنْتُمْ بِهِ]]: ʿāʾid is the [[ـهِ]] on [[بِـ]].", "surah": 7, "ayah": 76, "rich": true }
+      ]
+    },
+    "n13-1-types": {
+      "blocks": [
+        { "t": "p", "x": "In 4.1 the ṣifah was a single ism ([[الِاسْم الْمُفْرَد]]). When one word is not enough, a sentence or a fragment can describe an ism instead. This is a **compound ṣifah**." },
+        {
+          "t": "table",
+          "head": ["Type of ṣifah", "Mawṣūf"],
+          "rows": [
+            ["A single ism", "proper or common"],
+            ["An ism mawṣūl (chapter 12)", "proper only"],
+            ["A jumla ismiyya", "common only"],
+            ["A jumla fiʿliyya", "common only"],
+            ["A jārr-majrūr", "common only"],
+            ["An iḍāfah (special muḍāf)", "proper or common"]
+          ]
+        },
+        { "t": "note", "x": "So after a **proper** word, a sentence is not a ṣifah (it may be a ḥāl, chapter 15). After a **common** word, it often is." },
+        { "t": "h", "x": "Translating" },
+        { "t": "p", "x": "A sentence used as a ṣifah usually takes “that” or “who” in English: [[رَسُولًا يَتْلُو عَلَيْهِمْ]] “a messenger **who** recites to them”." }
+      ],
+      "quiz": [
+        {
+          "q": "A jumla used as a ṣifah describes…",
+          "options": ["a proper mawṣūf", "a common mawṣūf", "either", "a fiʿl"],
+          "a": 1,
+          "why": "Sentences describe common words."
+        },
+        {
+          "q": "An ism mawṣūl as a ṣifah describes…",
+          "options": ["a proper mawṣūf only", "a common mawṣūf only", "either", "a pronoun"],
+          "a": 0,
+          "why": "It must match a proper word."
+        },
+        {
+          "q": "Which ṣifah can describe both proper and common words?",
+          "options": ["Jumla fiʿliyya", "Iḍāfah", "Jārr-majrūr", "Jumla ismiyya"],
+          "a": 1,
+          "why": "An iḍāfah with a special muḍāf."
+        },
+        {
+          "q": "How is a sentence-ṣifah usually translated?",
+          "options": ["With “that” or “who”", "With “of”", "With “is”", "Not at all"],
+          "a": 0,
+          "why": "“A messenger who…”."
+        },
+        {
+          "q": "The single-ism ṣifah is called…",
+          "options": ["al-ism al-mufrad", "al-ism al-mawṣūl", "jumla", "muḍāf"],
+          "a": 0,
+          "why": "One word."
+        }
+      ]
+    },
+    "n13-2-jumla": {
+      "blocks": [
+        { "t": "p", "x": "A **jumla ismiyya** or **jumla fiʿliyya** can be a ṣifah. Look for three things:" },
+        {
+          "t": "table",
+          "head": ["", "Sign"],
+          "rows": [
+            ["1", "a **common** ism"],
+            ["2", "a sentence that **directly follows** it"],
+            ["3", "an **ʿāʾid** inside that sentence that matches the common ism in number and gender"]
+          ]
+        },
+        { "t": "h", "x": "13.2 Jumla ismiyya as ṣifah" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ", "en": "in a day whose measure is fifty thousand years: ʿāʾid [[ـهُ]] refers to [[يَوْمٍ]]" }
+          ]
+        },
+        { "t": "h", "x": "13.3 Jumla fiʿliyya as ṣifah" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ", "en": "and fear a day in which you will be returned to Allah: ʿāʾid [[ـهِ]] in [[فِيهِ]]" },
+            { "ar": "رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ", "en": "a messenger from among them who recites Your verses to them: ʿāʾid inside [[يَتْلُو]]" }
+          ]
+        },
+        { "t": "note", "x": "Like the ʿāʾid of a ṣilah, this pronoun is not translated: “a day in which”, not “a day in it”." }
+      ],
+      "quiz": [
+        {
+          "q": "Which is not one of the three signs of a sentence-ṣifah?",
+          "options": ["A common ism", "A sentence directly after it", "An ʿāʾid that matches", "ال on the ism"],
+          "a": 3,
+          "why": "The mawṣūf must be common."
+        },
+        {
+          "q": "In [[يَوْمًا تُرْجَعُونَ فِيهِ]], the ʿāʾid is…",
+          "options": ["[[ـونَ]]", "[[ـهِ]]", "[[يَوْمًا]]", "implied"],
+          "a": 1,
+          "why": "It refers back to [[يَوْمًا]]."
+        },
+        {
+          "q": "[[كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ]] is a ṣifah that is…",
+          "options": ["a jumla fiʿliyya", "a jumla ismiyya", "an iḍāfah", "a jārr-majrūr"],
+          "a": 1,
+          "why": "A kāna sentence is labeled as ismiyya."
+        },
+        {
+          "q": "In [[رَسُولًا … يَتْلُو]], the ʿāʾid is…",
+          "options": ["inside [[يَتْلُو]]", "[[ـهِمْ]]", "[[ـكَ]]", "none"],
+          "a": 0,
+          "why": "The “he” of [[يَتْلُو]] is the messenger."
+        },
+        {
+          "q": "Must the ʿāʾid match the mawṣūf?",
+          "options": ["Only in status", "In number and gender", "No", "In type only"],
+          "a": 1,
+          "why": "Number and gender."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ]].", "a": "[[يَوْمًا]]: mafʿūl bihi of [[اتَّقُوا]], the mawṣūf. [[تُرْجَعُونَ فِيهِ إِلَى اللَّهِ]]: a jumla fiʿliyya as its ṣifah; [[ـهِ]] is the ʿāʾid.", "surah": 2, "ayah": 281, "rich": true }
+      ]
+    },
+    "n13-4-idafah-jarr": {
+      "blocks": [
+        { "t": "h", "x": "13.4 Iḍāfah as ṣifah" },
+        { "t": "p", "x": "Some special muḍāfs serve as a ṣifah: [[غَيْر]] “other than”, [[ذُو]] “having” and [[مِثْل]] “like”. The iḍāfah matches the mawṣūf in **status, number and gender**, but not always in type." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "بَشَرٌ مِثْلُنَا", "en": "a human like us: [[مِثْلُ]] is rafʿ like [[بَشَرٌ]]" },
+            { "ar": "إِلَى ظِلٍّ ذِي ثَلَاثِ شُعَبٍ", "en": "to a shade having three branches: [[ذِي]] is jarr like [[ظِلٍّ]]" }
+          ]
+        },
+        { "t": "note", "x": "[[ذُو]] matches its mawṣūf in all four properties, including type." },
+        { "t": "h", "x": "13.5 Jārr-majrūr as ṣifah" },
+        { "t": "p", "x": "A jārr-majrūr is always a **mutaʿalliq**: it is attached to something. In a jumla ismiyya it was mutaʿalliq bil-khabar; with a fiʿl, mutaʿalliq bil-fiʿl. After a **common** ism it can be attached to that ism as a **ṣifah**, usually with [[مِنْ]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ", "en": "[[رَسُولًا]] has two ṣifahs: first [[مِنْهُمْ]], then [[يَتْلُو …]]" }
+          ]
+        },
+        { "t": "p", "x": "When a jārr-majrūr seems to interrupt a mawṣūf and its ṣifah, it is in fact the **first ṣifah**, and what follows is the second." },
+        { "t": "note", "x": "A mutaʿalliq can come before the word it is attached to without changing the translation." }
+      ],
+      "quiz": [
+        {
+          "q": "[[مِثْلُنَا]] in [[بَشَرٌ مِثْلُنَا]] is…",
+          "options": ["khabar", "ṣifah (an iḍāfah)", "badal", "ḥāl"],
+          "a": 1,
+          "why": "A special muḍāf as ṣifah."
+        },
+        {
+          "q": "An iḍāfah-ṣifah must match the mawṣūf in…",
+          "options": ["all four properties always", "status, number and gender", "only status", "nothing"],
+          "a": 1,
+          "why": "Type may differ."
+        },
+        {
+          "q": "Which ḥarf most often makes a jārr-majrūr ṣifah?",
+          "options": ["[[فِي]]", "[[مِنْ]]", "[[إِلَى]]", "[[عَلَى]]"],
+          "a": 1,
+          "why": "Usually [[مِنْ]]."
+        },
+        {
+          "q": "In [[رَسُولًا مِنْهُمْ يَتْلُو]], [[مِنْهُمْ]] is…",
+          "options": ["mutaʿalliq bil-fiʿl", "the first ṣifah", "the mubtadaʾ", "mafʿūl bihi"],
+          "a": 1,
+          "why": "Then [[يَتْلُو]] is the second ṣifah."
+        },
+        {
+          "q": "What status is [[ذِي]] in [[إِلَى ظِلٍّ ذِي ثَلَاثِ شُعَبٍ]]?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "None"],
+          "a": 2,
+          "why": "It matches [[ظِلٍّ]]."
+        }
+      ],
+      "practice": [
+        { "q": "Find the mawṣūf and its two ṣifahs in [[وَابْعَثْ فِيهِمْ رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ]].", "a": "Mawṣūf [[رَسُولًا]]; first ṣifah the jārr-majrūr [[مِنْهُمْ]]; second ṣifah the jumla fiʿliyya [[يَتْلُو عَلَيْهِمْ آيَاتِكَ]].", "surah": 2, "ayah": 129, "rich": true }
+      ]
+    }
+  }
+}

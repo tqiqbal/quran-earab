@@ -139,6 +139,7 @@ a { color: var(--brand); }
 /* ---------- Arabic ---------- */
 .ar { font-family: var(--font-ar); font-size: 1.3em; line-height: 1.4; color: var(--ink); }
 .ar-big { font: 2rem/1.7 var(--font-ar); }
+.ar-inline { font-family: var(--font-ar); font-size: 1.15em; line-height: 1.2; }
 .quran { font: 2rem/2.2 var(--font-quran); direction: rtl; text-align: right; color: var(--ink); }
 [lang="ar"] { font-family: var(--font-ar); }
 
@@ -159,7 +160,7 @@ a { color: var(--brand); }
 }
 .table-scroll { overflow-x: auto; }
 .lesson-content table { width: 100%; border-collapse: collapse; font-size: .95rem; }
-.lesson-content th, .lesson-content td { padding: .55rem .6rem; border-bottom: 1px solid var(--line); text-align: start; vertical-align: middle; }
+.lesson-content th, .lesson-content td { padding: .55rem .6rem; border-bottom: 1px solid var(--line); text-align: start; vertical-align: middle; word-break: normal; overflow-wrap: normal; hyphens: auto; }
 .lesson-content thead th { color: var(--ink-3); font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
 .lesson-content td[lang="ar"] { font-size: 1.45rem; }
 .lesson-content details { border: 1px solid var(--line); border-radius: 10px; padding: .6rem 1rem; }

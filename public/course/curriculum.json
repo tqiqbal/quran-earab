@@ -4,289 +4,344 @@
       "id": 1,
       "title": "Reading the script",
       "arabic": "الْقِرَاءَة",
+      "track": "Reading",
       "summary": "Learn the 28 letters, how they join, and the marks that tell you how each one sounds. By the end you can sound out the opening ayahs of the Quran.",
       "file": "course/level-1.json",
       "lessons": [
-        {
-          "id": "r-alphabet",
-          "title": "The 28 letters",
-          "summary": "Names and sounds of the Arabic alphabet."
-        },
-        {
-          "id": "r-joining",
-          "title": "Joining letters",
-          "summary": "How a letter changes shape inside a word."
-        },
-        {
-          "id": "r-short-vowels",
-          "title": "Short vowels",
-          "summary": "Fatḥah, kasrah and ḍammah."
-        },
-        {
-          "id": "r-long-vowels",
-          "title": "Long vowels and sukūn",
-          "summary": "Stretching a vowel and stopping on a letter."
-        },
-        {
-          "id": "r-shaddah-tanwin",
-          "title": "Shaddah, tanwīn and الـ",
-          "summary": "Doubled letters, the n-ending and the word for “the”."
-        },
-        {
-          "id": "r-first-words",
-          "title": "Reading your first ayahs",
-          "summary": "Sound out the opening of Al-Fātiḥah word by word."
-        }
+        { "id": "r-alphabet", "title": "The 28 letters", "summary": "Names and sounds of the Arabic alphabet." },
+        { "id": "r-joining", "title": "Joining letters", "summary": "How a letter changes shape inside a word." },
+        { "id": "r-short-vowels", "title": "Short vowels", "summary": "Fatḥah, kasrah and ḍammah." },
+        { "id": "r-long-vowels", "title": "Long vowels and sukūn", "summary": "Stretching a vowel and stopping on a letter." },
+        { "id": "r-shaddah-tanwin", "title": "Shaddah, tanwīn and الـ", "summary": "Doubled letters, the n-ending and the word for “the”." },
+        { "id": "r-first-words", "title": "Reading your first ayahs", "summary": "Sound out the opening of Al-Fātiḥah word by word." }
       ]
     },
     {
       "id": 2,
-      "title": "Words",
-      "arabic": "الْكَلِمَة",
-      "summary": "Every Arabic word is one of three kinds. Learn to recognise them and the four properties every ism carries: status, number, gender and definiteness.",
+      "title": "Chapters 1–2: words and status",
+      "arabic": "الْكَلِمَة وَالْإِعْرَاب",
+      "track": "Nahw",
+      "summary": "The three types of words, then status, the first property of an ism: how to tell it, light and heavy, flexibility and pronouns.",
       "file": "course/level-2.json",
       "lessons": [
-        {
-          "id": "w-three-kinds",
-          "title": "Three kinds of words",
-          "summary": "Ism, fiʿl and ḥarf."
-        },
-        {
-          "id": "w-status",
-          "title": "Status: rafʿ, naṣb and jarr",
-          "summary": "How a word’s ending shows its role."
-        },
-        {
-          "id": "w-number",
-          "title": "Number",
-          "summary": "Singular, dual and plural endings."
-        },
-        {
-          "id": "w-gender",
-          "title": "Gender",
-          "summary": "Recognising masculine and feminine words."
-        },
-        {
-          "id": "w-definite",
-          "title": "Definite and indefinite",
-          "summary": "“The book” and “a book”."
-        },
-        {
-          "id": "w-pronouns",
-          "title": "Pronouns",
-          "summary": "Detached and attached pronouns."
-        }
+        { "id": "n1-words", "title": "1 Types of words", "summary": "Ism, fiʿl and ḥarf, the “I” test, and the steps from letters to sentences." },
+        { "id": "n2-1-status", "title": "2.1 Status (al-iʿrāb)", "summary": "The four properties of an ism, and the three statuses: rafʿ, naṣb and jarr." },
+        { "id": "n2-2-telling", "title": "2.2 How to tell status", "summary": "Ending sounds and ending combinations, learned on the Muslim chart." },
+        { "id": "n2-3-light-heavy", "title": "2.3 Light vs heavy", "summary": "Heavy is the default; a light word drops its “n” sound for a reason." },
+        { "id": "n2-4-flexibility", "title": "2.4 Flexibility", "summary": "Fully flexible, non-flexible and partly flexible isms." },
+        { "id": "n2-5-pronouns", "title": "2.5 Pronouns", "summary": "Independent and attached pronouns, and the status of each." }
       ]
     },
     {
       "id": 3,
-      "title": "Phrases",
+      "title": "Chapter 2: status in action",
       "arabic": "الْمُرَكَّبَات",
-      "summary": "Words combine into small units before they form sentences. These five phrase types appear in almost every ayah.",
+      "track": "Nahw",
+      "summary": "Fragments put status into action: al-jārr wal-majrūr, a ḥarf of naṣb and its ism, and the iḍāfah.",
       "file": "course/level-3.json",
       "lessons": [
-        {
-          "id": "p-jarr",
-          "title": "The ḥarf of jarr",
-          "summary": "“In”, “from”, “to” and the word after them."
-        },
-        {
-          "id": "p-idafah",
-          "title": "Iḍāfah: the “of” phrase",
-          "summary": "Possession and belonging."
-        },
-        {
-          "id": "p-sifah",
-          "title": "Noun and adjective",
-          "summary": "How a description matches its noun."
-        },
-        {
-          "id": "p-pointing",
-          "title": "Pointing words",
-          "summary": "“This”, “that”, “these” and “those”."
-        },
-        {
-          "id": "p-inna",
-          "title": "إِنَّ and its sisters",
-          "summary": "The ḥarfs that cause naṣb."
-        }
+        { "id": "n2-6-fragments", "title": "2.6 Status in action: fragments", "summary": "What a fragment is, and the five basic fragments." },
+        { "id": "n2-7-jarr", "title": "2.7 al-Jārr wal-majrūr", "summary": "The ḥurūf of jarr and the rules of the first fragment." },
+        { "id": "n2-8-nasb", "title": "2.8 Ḥarf al-naṣb wa-ismuhā", "summary": "إِنَّ and its sisters, and their long-distance relationship." },
+        { "id": "n2-9-idafah", "title": "2.9 al-Iḍāfah", "summary": "Muḍāf and muḍāf ilayh, special muḍāfs and the five special isms." }
       ]
     },
     {
       "id": 4,
-      "title": "Sentences",
-      "arabic": "الْجُمْلَة",
-      "summary": "Build and take apart the two kinds of Arabic sentence, then meet the verb in each of its tenses.",
+      "title": "Chapters 3–4: gender, number, type and more fragments",
+      "arabic": "الْجِنْس وَالْعَدَد وَالْقِسْم",
+      "track": "Nahw",
+      "summary": "The other three properties of an ism, then the ism in action: mawṣūf and ṣifah, pointers, and connector letters.",
       "file": "course/level-4.json",
       "lessons": [
-        {
-          "id": "s-nominal",
-          "title": "The nominal sentence",
-          "summary": "Subject and predicate without a word for “is”."
-        },
-        {
-          "id": "s-past",
-          "title": "The past tense verb",
-          "summary": "Conjugating “he did” for every person."
-        },
-        {
-          "id": "s-verbal",
-          "title": "The verbal sentence",
-          "summary": "Verb, doer and object."
-        },
-        {
-          "id": "s-present",
-          "title": "The present tense verb",
-          "summary": "“He does” and its three moods."
-        },
-        {
-          "id": "s-command",
-          "title": "Commands and prohibitions",
-          "summary": "“Do!” and “do not!”"
-        },
-        {
-          "id": "s-passive",
-          "title": "The passive voice",
-          "summary": "When the doer is left unnamed."
-        },
-        {
-          "id": "s-negation",
-          "title": "Negation and questions",
-          "summary": "Saying “not” and asking."
-        }
+        { "id": "n3-1-gender", "title": "3.1 Gender (al-jins)", "summary": "Masculine by default, and the six feminine categories." },
+        { "id": "n3-2-number", "title": "3.2 Number (al-ʿadad)", "summary": "Kinds of plural, and how non-human plurals are treated." },
+        { "id": "n3-3-type", "title": "3.3 Type (al-qism)", "summary": "Common by default, the seven kinds of proper, and the meanings of كُلّ." },
+        { "id": "n4-1-sifah", "title": "4.1 al-Mawṣūf wal-ṣifah", "summary": "A described ism and its ṣifah, matching in all four properties." },
+        { "id": "n4-2-ishara", "title": "4.2 Ism al-ishārah wal-mushār ilayh", "summary": "Pointers: fragment or sentence, the pipe, and pointing at an iḍāfah." },
+        { "id": "n4-3-atf", "title": "4.3 Ḥurūf al-ʿaṭf", "summary": "Connector letters and the maʿṭūf that carries over status." }
       ]
     },
     {
       "id": 5,
-      "title": "Word patterns (Sarf)",
-      "arabic": "الصَّرْف",
-      "summary": "See how one root grows into a family of related words. Each lesson has worked Quranic examples, conjugation drills and a quiz.",
+      "title": "Chapter 5: al-jumlah al-ismiyyah",
+      "arabic": "الْجُمْلَة الِاسْمِيَّة",
+      "track": "Nahw",
+      "summary": "Finding the invisible “is”, labeling mubtadaʾ, khabar and mutaʿalliq bil-khabar, and the abnormal and complex patterns.",
+      "file": "course/level-5.json",
       "lessons": [
-        {
-          "id": "sarf-roots",
-          "title": "Roots and patterns",
-          "summary": "Three letters that carry a meaning."
-        },
-        {
-          "id": "sarf-families",
-          "title": "Verb families",
-          "summary": "The ten common forms."
-        },
-        {
-          "id": "sarf-members",
-          "title": "Conjugating a family",
-          "summary": "Every word a family produces."
-        },
-        {
-          "id": "sarf-weak-verbs",
-          "title": "Weak verbs",
-          "summary": "Roots containing و or ي."
-        },
-        {
-          "id": "sarf-hamza-doubling",
-          "title": "Hamza and doubling",
-          "summary": "Roots with ء or a repeated letter."
-        },
-        {
-          "id": "sarf-quadriliterals",
-          "title": "Four-letter verbs",
-          "summary": "Roots of four letters."
-        },
-        {
-          "id": "sarf-derived-nouns",
-          "title": "Derived nouns in use",
-          "summary": "Doer, done-to, time and place."
-        },
-        {
-          "id": "sarf-plurals",
-          "title": "Plural patterns",
-          "summary": "Recognising broken plurals."
-        }
-      ],
-      "file": "course/level-5.json"
+        { "id": "n5-1-intro", "title": "5.1 Introduction", "summary": "Jumla ismiyya and jumla fiʿliyya." },
+        { "id": "n5-2-is", "title": "5.2 Finding the invisible “is”", "summary": "The break in the chain, and the four common breaks." },
+        { "id": "n5-3-labels", "title": "5.3 Grammatical labeling", "summary": "Mubtadaʾ, khabar and mutaʿalliq bil-khabar, on two levels." },
+        { "id": "n5-4-abnormal", "title": "5.4 Abnormal sentence structure", "summary": "Muqaddam and muʾakhkhar: exclusivity, emphasis and interest." },
+        { "id": "n5-5-has", "title": "5.5 “He has” and “there is” sentences", "summary": "Mutaʿalliq bil-khabar muqaddam with mubtadaʾ muʾakhkhar." },
+        { "id": "n5-6-complex", "title": "5.6 Complex sentences", "summary": "A sentence as khabar, labeled in two tiers; the referee pronoun." }
+      ]
     },
     {
       "id": 6,
-      "title": "Advanced grammar",
-      "arabic": "النَّحْوُ الْمُتَقَدِّم",
-      "summary": "The longer structures of Quranic Arabic: clauses inside clauses, conditions, and the fine detail of naṣb.",
+      "title": "Chapter 6: al-jumlah al-fiʿliyyah",
+      "arabic": "الْجُمْلَة الْفِعْلِيَّة",
+      "track": "Nahw",
+      "summary": "Fiʿl, fāʿil and the six kinds of mafʿūl, then abnormal order, complex sentences and question words.",
       "file": "course/level-6.json",
       "lessons": [
-        {
-          "id": "a-relative",
-          "title": "Relative clauses",
-          "summary": "الَّذِي, مَنْ and مَا."
-        },
-        {
-          "id": "a-kana",
-          "title": "كَانَ and its sisters",
-          "summary": "Verbs that reshape the nominal sentence."
-        },
-        {
-          "id": "a-conditional",
-          "title": "Conditional sentences",
-          "summary": "“If… then…”"
-        },
-        {
-          "id": "a-hal-tamyiz",
-          "title": "Ḥāl and tamyīz",
-          "summary": "Describing how and specifying what."
-        },
-        {
-          "id": "a-exception",
-          "title": "Exception with إِلَّا",
-          "summary": "“None… except…”"
-        },
-        {
-          "id": "a-special-isms",
-          "title": "Partly flexible words",
-          "summary": "Isms that resist the usual endings."
-        }
+        { "id": "n6-1-intro", "title": "6.1 Introduction", "summary": "Three kinds of fiʿl and the three parts of a jumla fiʿliyya." },
+        { "id": "n6-2-madi", "title": "6.2 al-Fiʿl al-māḍī", "summary": "The past-tense chart and attached pronoun objects." },
+        { "id": "n6-3-fail", "title": "6.3 al-Fāʿil", "summary": "Inside fāʿil and outside fāʿil, and the rules of each." },
+        { "id": "n6-4-maful-1", "title": "6.4 al-Mafʿūl (1)", "summary": "Mafʿūl bihi, mafʿūl fīh and mafʿūl lahu." },
+        { "id": "n6-4-maful-2", "title": "6.4 al-Mafʿūl (2)", "summary": "Mafʿūl muṭlaq, ḥāl and mutaʿalliq bil-fiʿl." },
+        { "id": "n6-6-abnormal", "title": "6.6 Abnormal sentence structure", "summary": "Fronting the mafʿūl bihi or mutaʿalliq bil-fiʿl for exclusivity." },
+        { "id": "n6-7-complex", "title": "6.7 Complex sentences", "summary": "A jumla fiʿliyya as khabar, and quotes after قَالَ." },
+        { "id": "n6-8-questions", "title": "6.8 Question words", "summary": "Question words, and ḥurūf of jarr joined to them." }
       ]
     },
     {
       "id": 7,
+      "title": "Chapter 7: al-fiʿl al-muḍāriʿ",
+      "arabic": "الْفِعْل الْمُضَارِع",
+      "track": "Nahw",
+      "summary": "The present-tense chart, its normal, light and lightest forms, commanding and forbidding, and nūn al-tawkīd.",
+      "file": "course/level-7.json",
+      "lessons": [
+        { "id": "n7-2-mudari", "title": "7.1–7.2 al-Fiʿl al-muḍāriʿ", "summary": "Prefixes, the chart and the inside-pronoun code." },
+        { "id": "n7-3-light-lightest", "title": "7.3 Light and lightest", "summary": "The ḥurūf nāṣibah and jāzimah, and how to form each." },
+        { "id": "n7-4-command", "title": "7.4 Commanding and forbidding", "summary": "Amr from the lightest form with a helper alif; nahy with لَا." },
+        { "id": "n7-6-abnormal", "title": "7.6 Abnormal sentence structure", "summary": "إِيَّا as a placeholder for a fronted pronoun object." },
+        { "id": "n7-7-nun", "title": "7.7 Nūn al-tawkīd", "summary": "The heavy and light nūn of emphasis." },
+        { "id": "n7-8-distinguishing", "title": "7.8 Telling afʿāl from asmāʾ", "summary": "Signs that show a word is an ism or a fiʿl." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Chapters 8–9: passive and negation",
+      "arabic": "الْمَجْهُول وَالنَّفْي",
+      "track": "Nahw",
+      "summary": "The passive fiʿl and nāʾib al-fāʿil, then the tools of negation for both kinds of sentence.",
+      "file": "course/level-8.json",
+      "lessons": [
+        { "id": "n8-2-passive", "title": "8.1–8.2 The passive and its structure", "summary": "Passive fiʿl and nāʾib al-fāʿil; recognising u–i and u–a." },
+        { "id": "n8-3-benefits", "title": "8.3 Rhetorical benefits of the passive", "summary": "Why the Quran leaves the doer unnamed." },
+        { "id": "n8-4-transitivity", "title": "8.4 Transitivity", "summary": "How the mafʿūl bihi becomes nāʾib al-fāʿil." },
+        { "id": "n9-2-filiyyah", "title": "9.1–9.2 Negating the jumla fiʿliyya", "summary": "لَمْ, لَمَّا, لَنْ, لَا and مَا." },
+        { "id": "n9-3-ismiyyah", "title": "9.3 Negating the jumla ismiyya", "summary": "لَيْسَ, مَا and lā al-nāfiya lil-jins." },
+        { "id": "n9-4-shared", "title": "9.4 Shared tools of negation", "summary": "إِنْ … إِلَّا and مَا … إِلَّا, and a summary of negation." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Chapters 10–11: kāna and the compound ism",
+      "arabic": "كَانَ وَأَخَوَاتُهَا",
+      "track": "Nahw",
+      "summary": "Al-afʿāl al-nāqiṣah and how to label, translate and negate them; then compound isms made with أَنْ, أَنَّ and the ẓurūf.",
+      "file": "course/level-9.json",
+      "lessons": [
+        { "id": "n10-1-intro", "title": "10.1 Introduction", "summary": "Kāna and her sisters, and why their sentences are ismiyya." },
+        { "id": "n10-2-structure", "title": "10.2 Sentence structure", "summary": "Fiʿl nāqiṣ + ism kāna as mubtadaʾ; khabar kāna manṣūb." },
+        { "id": "n10-3-abnormal", "title": "10.3 Abnormal sentence structure", "summary": "Taqdīm and taʾkhīr in kāna sentences." },
+        { "id": "n10-4-complex", "title": "10.4 Complex sentences", "summary": "A jumla fiʿliyya as khabar kāna." },
+        { "id": "n10-5-translating", "title": "10.5 Translating kāna sentences", "summary": "Ism, then fiʿl nāqiṣ, then khabar." },
+        { "id": "n10-6-negating", "title": "10.6 Negating kāna sentences", "summary": "Negation by tense, and two negation templates." },
+        { "id": "n11-1-intro", "title": "11.1 Introduction: the compound ism", "summary": "A sentence that works as one ism." },
+        { "id": "n11-2-an-anna", "title": "11.2 أَنْ and أَنَّ", "summary": "Compound isms as mubtadaʾ, fāʿil and mafʿūl bihi." },
+        { "id": "n11-3-mudaf-ilayh", "title": "11.3 Tools that create a compound muḍāf ilayh", "summary": "إِذْ, إِذَا and يَوْمَ followed by a sentence." },
+        { "id": "n11-4-harf-sheet", "title": "11.4 The ḥarf reference sheet", "summary": "Every ḥarf met so far, with its label and effect." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Sarf chapters 1–2: the root and families II–IV",
+      "arabic": "الْجِذْر وَالْبَاب",
+      "track": "Sarf",
+      "summary": "What ṣarf studies; the jidhr, the bāb and its ten ṣiyagh; mujarrad and mazīd fīh; the ṣarf ṣaghīr; then the first three mazīd fīh families.",
+      "file": "course/level-10.json",
+      "lessons": [
+        { "id": "s1-1-intro", "title": "1.1–1.2 Ṣarf; jāmid and mushtaqq", "summary": "What ṣarf studies, and words that are derived or not." },
+        { "id": "s1-3-root", "title": "1.3 Contents and container", "summary": "The jidhr, the pattern, the bāb and its ṣiyagh: the ten family members." },
+        { "id": "s1-4-mujarrad", "title": "1.4–1.5 Mujarrad and mazīd fīh", "summary": "Families with and without extra letters, and the members only mujarrad has." },
+        { "id": "s2-1-intro", "title": "2.1 al-Ṣarf al-ṣaghīr", "summary": "The recitation template for every family, using فعل as a placeholder." },
+        { "id": "s2-2-tafil", "title": "2.2 Family II: bāb tafʿīl", "summary": "A shaddah family and a ḍammah family: فَعَّلَ يُفَعِّلُ تَفْعِيلًا." },
+        { "id": "s2-3-mufaala", "title": "2.3 Family III: bāb mufāʿalah", "summary": "An alif family and a ḍammah family, with two maṣdars." },
+        { "id": "s2-4-ifal", "title": "2.4 Family IV: bāb ifʿāl", "summary": "A hamzah family and a ḍammah family: أَفْعَلَ يُفْعِلُ إِفْعَالًا." }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Sarf chapter 2: families V–X",
+      "arabic": "الثُّلَاثِيّ الْمَزِيد فِيه",
+      "track": "Sarf",
+      "summary": "The remaining mazīd fīh families, their features and meanings, and a summary of all nine.",
+      "file": "course/level-11.json",
+      "lessons": [
+        { "id": "s2-5-tafaul", "title": "2.5 Family V: bāb tafaʿʿul", "summary": "A tāʾ, shaddah and fatḥah family: تَفَعَّلَ يَتَفَعَّلُ." },
+        { "id": "s2-6-tafaaul", "title": "2.6 Family VI: bāb tafāʿul", "summary": "A tāʾ, alif and fatḥah family: تَفَاعَلَ يَتَفَاعَلُ." },
+        { "id": "s2-7-infial", "title": "2.7 Family VII: bāb infiʿāl", "summary": "The اِنْـ family with hamzat al-waṣl; always lāzim." },
+        { "id": "s2-8-iftial", "title": "2.8 Family VIII: bāb iftiʿāl", "summary": "The اِ…تَـ family: اِفْتَعَلَ يَفْتَعِلُ." },
+        { "id": "s2-9-ifilal", "title": "2.9 Family IX: bāb ifʿilāl", "summary": "The colour family: اِفْعَلَّ يَفْعَلُّ." },
+        { "id": "s2-10-istifal", "title": "2.10 Family X: bāb istifʿāl", "summary": "The اِسْتَـ family: wanting, seeking, trying." },
+        { "id": "s2-11-summary", "title": "2.11 Summary", "summary": "All nine families side by side, and how to recognise a mazīd fīh word." }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Sarf chapters 3–4: family I and irregularities",
+      "arabic": "الثُّلَاثِيّ الْمُجَرَّد",
+      "track": "Sarf",
+      "summary": "The six clans of the thulāthī mujarrad, the ṣiyagh that never change, and the three kinds of irregular root.",
+      "file": "course/level-12.json",
+      "lessons": [
+        { "id": "s3-1-intro", "title": "3.1 al-Thulāthī al-mujarrad", "summary": "Family I: the forms that never change, and the maṣdar that must be memorised." },
+        { "id": "s3-2-fatha", "title": "3.2–3.4 The clans نَصَرَ, ضَرَبَ, فَتَحَ", "summary": "A fatḥah on the ʿayn in the māḍī, with ḍammah, kasrah or fatḥah in the muḍāriʿ." },
+        { "id": "s3-5-kasra", "title": "3.5–3.7 The clans سَمِعَ, حَسِبَ, كَرُمَ", "summary": "A kasrah or ḍammah on the ʿayn in the māḍī." },
+        { "id": "s3-8-clans", "title": "3.8 Differentiating the clans", "summary": "Finding a word’s clan, and why it matters." },
+        { "id": "s3-9-other", "title": "3.9 Other ṣiyagh", "summary": "Ism tafḍīl, ism ṣifah and the five patterns of ism mubālaghah." },
+        { "id": "s4-irregular", "title": "4 Irregularities", "summary": "Mahmūz, muḍāʿaf and muʿtall roots." }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Sarf chapters 5–11: irregular roots and rubāʿī",
+      "arabic": "الْمَهْمُوز وَالْمُعْتَلّ وَالرُّبَاعِيّ",
+      "track": "Sarf",
+      "summary": "Mahmūz, mithāl, muḍāʿaf, ajwaf, nāqiṣ and lafīf roots through the families, then four-letter roots.",
+      "file": "course/level-13.json",
+      "lessons": [
+        { "id": "s5-mahmuz", "title": "5 al-Mahmūz", "summary": "A hamzah among the root letters: mazīd fīh, mujarrad and the ṣarf kabīr." },
+        { "id": "s6-mithal", "title": "6 al-Mithāl", "summary": "A weak first root letter: wāwī and yāʾī." },
+        { "id": "s7-mudaaf", "title": "7 al-Muḍāʿaf", "summary": "Same ʿayn and lām: fusion, and the three lightest forms." },
+        { "id": "s8-ajwaf", "title": "8 al-Ajwaf", "summary": "A weak middle root letter: wāwī and yāʾī." },
+        { "id": "s9-naqis", "title": "9 al-Nāqiṣ", "summary": "A weak last root letter." },
+        { "id": "s10-lafif", "title": "10 al-Lafīf", "summary": "Two weak root letters: mafrūq and maqrūn." },
+        { "id": "s11-rubai", "title": "11 al-Rubāʿī", "summary": "Four-letter roots: rubāʿī mujarrad and rubāʿī mazīd fīh." }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Sarf chapters 12–13: uses of ṣarf words and plurals",
+      "arabic": "اسْتِعْمَال الصِّيَغ وَالْجُمُوع",
+      "track": "Sarf",
+      "summary": "Ṣarf words as ṣifah, isms that act like a fiʿl, the maṣdar as mafʿūl lahu and mafʿūl muṭlaq, compound isms, and broken plural patterns.",
+      "file": "course/level-14.json",
+      "lessons": [
+        { "id": "s12-1-sifah", "title": "12.1–12.2 Words used as ṣifah", "summary": "Ism mafʿūl, ism ṣifah and ism fāʿil as descriptions." },
+        { "id": "s12-3-fil", "title": "12.3 Isms that behave like a fiʿl", "summary": "Ism fāʿil, ism mafʿūl and maṣdar with their own fāʿil or mafʿūl." },
+        { "id": "s12-4-masdar", "title": "12.4 Uses of the maṣdar", "summary": "Mafʿūl lahu and mafʿūl muṭlaq." },
+        { "id": "s12-5-compound", "title": "12.5 The compound ism", "summary": "أَنْ + jumla fiʿliyya and أَنَّ + jumla ismiyya standing as a maṣdar." },
+        { "id": "s13-1-mushtaqq", "title": "13.1–13.4 Plural patterns that are mushtaqq", "summary": "Broken plurals you can trace back to a singular pattern." },
+        { "id": "s13-5-other", "title": "13.5 Other patterns", "summary": "Broken plurals of jāmid words, to be memorised." }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Chapters 12–13: relative ism and compound ṣifah",
+      "arabic": "الْمَوْصُول وَالصِّفَة",
+      "track": "Nahw",
+      "summary": "The ism mawṣūl and its ṣilah, the ʿāʾid, and sentences and fragments used as a ṣifah.",
+      "file": "course/level-15.json",
+      "lessons": [
+        { "id": "n12-1-intro", "title": "12.1 al-Ism al-mawṣūl wa-ṣilatuhu", "summary": "The two parts of the compound ism, and the relative isms." },
+        { "id": "n12-2-usage", "title": "12.2 Usage", "summary": "The roles an ism mawṣūl and its ṣilah can play." },
+        { "id": "n12-3-role", "title": "12.3–12.4 Role and status", "summary": "Hints for finding its role, and labeling it fī maḥall." },
+        { "id": "n12-5-aid", "title": "12.5–12.6 The ʿāʾid", "summary": "Recognising and constructing the pronoun that refers back." },
+        { "id": "n13-1-types", "title": "13.1 Types of ṣifah", "summary": "Single ism, ism mawṣūl, sentences and fragments as ṣifah." },
+        { "id": "n13-2-jumla", "title": "13.2–13.3 Ṣifah as a sentence", "summary": "Jumla ismiyya and jumla fiʿliyya describing a common ism." },
+        { "id": "n13-4-idafah-jarr", "title": "13.4–13.5 Ṣifah as iḍāfah or jārr-majrūr", "summary": "غَيْر, ذُو, مِثْل, and a jārr-majrūr as ṣifah." }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Chapters 14–16: sharṭ, ḥāl and tamyīz",
+      "arabic": "الشَّرْط وَالْحَال وَالتَّمْيِيز",
+      "track": "Nahw",
+      "summary": "Conditional sentences and amr with its jawāb; the ḥāl in its three forms; and the tamyīz after isms and afʿāl.",
+      "file": "course/level-16.json",
+      "lessons": [
+        { "id": "n14-1-intro", "title": "14.1 al-Jumlah al-sharṭiyyah", "summary": "Sharṭ, jawāb al-sharṭ and the two groups of tools." },
+        { "id": "n14-2-jazimah", "title": "14.2 Adawāt jāzimah", "summary": "إِنْ, مَنْ, مَا, أَيْنَمَا: rules, the فَـ on the jawāb, and min al-bayāniyyah." },
+        { "id": "n14-3-ghayr", "title": "14.3 Adawāt ghayr jāzimah", "summary": "لَوْ and إِذَا." },
+        { "id": "n14-6-amr", "title": "14.6 al-Amr wa-jawāb al-amr", "summary": "A command and its majzūm result." },
+        { "id": "n15-1-intro", "title": "15.1 al-Ḥāl", "summary": "Ḥāl and ṣāḥib al-ḥāl, rules, and the three forms." },
+        { "id": "n15-2-ism", "title": "15.2 Ḥāl as an ism", "summary": "Ism fāʿil, ism mafʿūl and maṣdar as ḥāl." },
+        { "id": "n15-3-jumla", "title": "15.3–15.4 Ḥāl as a sentence", "summary": "Muḍāriʿ, وَقَدْ + māḍī, and the wāw al-ḥāliyyah." },
+        { "id": "n15-5-construct", "title": "15.5–15.6 Constructing a ḥāl", "summary": "Four ways to build a ḥāl, and ḥāl in a jumla ismiyya." },
+        { "id": "n16-1-tamyiz", "title": "16.1–16.2 al-Tamyīz with isms", "summary": "Tamyīz after the ism tafḍīl and after numbers from eleven." },
+        { "id": "n16-3-afal", "title": "16.3 al-Tamyīz with afʿāl", "summary": "Afʿāl that need a tamyīz: زَادَ, كَفَى and others." }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Chapters 17–20: numbers, shurūʿ, taʿajjub and badal",
+      "arabic": "الْعَدَد وَالتَّعَجُّب وَالْبَدَل",
+      "track": "Nahw",
+      "summary": "Numbers in the Quran from one to a hundred thousand, ordinals and fractions; afʿāl al-shurūʿ; expressions of amazement; and the badal.",
+      "file": "course/level-17.json",
+      "lessons": [
+        { "id": "n17-1-small", "title": "17.1–17.3 Numbers 1–10", "summary": "ʿAdad and maʿdūd; 1–2 as ṣifah; 3–10 with opposite gender." },
+        { "id": "n17-4-middle", "title": "17.4–17.7 Numbers 11–99", "summary": "Compound numbers, the tens, and the maʿdūd as tamyīz." },
+        { "id": "n17-8-large", "title": "17.8–17.13 Hundreds and thousands", "summary": "مِائَة and أَلْف in the Quran." },
+        { "id": "n17-14-ordinal", "title": "17.14–17.15 Ordinals and fractions", "summary": "فَاعِل ordinals and فُعُل fractions." },
+        { "id": "n18-shuru", "title": "18 Afʿāl al-shurūʿ", "summary": "طَفِقَ in the Quran, and afʿāl of beginning elsewhere." },
+        { "id": "n19-1-nima", "title": "19.1–19.3 Niʿma, biʾsa, ḥasuna, sāʾa", "summary": "Set expressions of praise and blame." },
+        { "id": "n19-4-ma-afala", "title": "19.4–19.5 Mā afʿalahu and afʿil bihi", "summary": "The two forms of “How … he is!”." },
+        { "id": "n20-badal", "title": "20 al-Badal", "summary": "A second ism that clarifies the first and matches its status." }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Beyond the books: exception, munādā, special isms, oaths, nisbah",
+      "arabic": "زِيَادَات",
+      "track": "Nahw",
+      "summary": "Topics the Nahw and Sarf books do not give chapters of their own: exception with إِلَّا, the one being called, special isms, oaths, and nisbah with the diminutive. Kept from the earlier course.",
+      "file": "course/level-18.json",
+      "lessons": [
+        { "id": "a-exception", "title": "Exception with إِلَّا", "summary": "“None… except…”" },
+        { "id": "a-munada", "title": "Calling: the vocative", "summary": "يَا, أَيُّهَا, رَبَّنَا and اللَّهُمَّ." },
+        { "id": "a-special-isms", "title": "Partly flexible words", "summary": "Isms that resist the usual endings." },
+        { "id": "x-qasam", "title": "Oaths", "summary": "وَ, بِـ, تَـ and the answer to an oath." },
+        { "id": "sarf-nisbah", "title": "Nisbah and diminutive", "summary": "عَرَبِيّ and بُنَيّ." }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Quranic style: extra chapters 1–10",
+      "arabic": "أَسَالِيبُ الْقُرْآن",
+      "track": "Nahw",
+      "summary": "The Nahw book’s extra chapters: al-mutaʿaddī bi-ḥarf, kinds of مَا, special pronouns, fāʾ al-sababiyyah, إِنْ and أَنْ, ishtighāl, naʿt sababī, the two tenses, functions of ال, and plurals.",
+      "file": "course/level-19.json",
+      "lessons": [
+        { "id": "x-prepositions", "title": "1 al-Mutaʿaddī bi-ḥarf", "summary": "Making a lāzim fiʿl passive through its ḥarf, and the ism mafʿūl from it." },
+        { "id": "x-ma", "title": "2 Kinds of mā", "summary": "The five kinds of مَا already met, then zāʾidah, maṣdariyyah, ẓarfiyyah and kāffah." },
+        { "id": "x-pronouns", "title": "3 al-Ḍamīr", "summary": "Ḍamīr al-faṣl, ḍamīr al-shaʾn, and pulling out the inside pronoun." },
+        { "id": "x-fa", "title": "4 Fāʾ al-sababiyyah", "summary": "A nahy, wish or hope followed by فَـ and a manṣūb muḍāriʿ." },
+        { "id": "x-in-an", "title": "5 إِنْ and أَنْ", "summary": "The kinds of أَنْ and the kinds of إِنْ." },
+        { "id": "x-ishtighal", "title": "6 al-Ishtighāl", "summary": "Al-mashghūl ʿanhu, al-shāghil and al-mashghūl." },
+        { "id": "x-sababi", "title": "7 al-Naʿt al-sababī", "summary": "A ṣifah that describes something connected to the mawṣūf." },
+        { "id": "x-tenses", "title": "8 al-Māḍī and al-muḍāriʿ", "summary": "Standard and non-standard uses of the two afʿāl." },
+        { "id": "x-al", "title": "9 Functions of ال", "summary": "Al-ʿahdiyyah, al-jinsiyyah, al-istighrāq, ال on a maṣdar, and ال on a khabar." },
+        { "id": "x-plurals", "title": "10 Plurals", "summary": "Sound or broken, qillah or kathrah, and what broken patterns tell you." }
+      ]
+    },
+    {
+      "id": 20,
       "title": "Quran Iʿrab",
       "arabic": "إِعْرَابُ الْقُرْآن",
+      "track": "Iʿrab",
       "summary": "Put everything together on real ayahs. Study every ayah of a passage in Ayah Study, with word meanings, roots, roles and the full Iʿrab, to complete it.",
+      "file": "course/level-20.json",
       "lessons": [
-        {
-          "id": "q-fatihah",
-          "title": "Al-Fātiḥah",
-          "summary": "1:1–7. Every phrase type in seven ayahs."
-        },
-        {
-          "id": "q-ikhlas",
-          "title": "Al-Ikhlāṣ",
-          "summary": "112:1–4. Nominal and verbal sentences."
-        },
-        {
-          "id": "q-asr",
-          "title": "Al-ʿAṣr",
-          "summary": "103:1–3. An oath, إِنَّ and an exception."
-        },
-        {
-          "id": "q-kawthar",
-          "title": "Al-Kawthar",
-          "summary": "108:1–3. إِنَّ, commands and a nominal sentence."
-        },
-        {
-          "id": "q-nas",
-          "title": "An-Nās",
-          "summary": "114:1–6. Chains of iḍāfah."
-        },
-        {
-          "id": "q-baqarah-opening",
-          "title": "Opening of Al-Baqarah",
-          "summary": "2:1–5. Pointing words and relative clauses."
-        },
-        {
-          "id": "q-kursi",
-          "title": "Āyat al-Kursī",
-          "summary": "2:255. One long ayah, sentence by sentence."
-        }
-      ],
-      "file": "course/level-7.json"
+        { "id": "q-fatihah", "title": "Al-Fātiḥah", "summary": "1:1–7. Every phrase type in seven ayahs." },
+        { "id": "q-ikhlas", "title": "Al-Ikhlāṣ", "summary": "112:1–4. Nominal and verbal sentences." },
+        { "id": "q-asr", "title": "Al-ʿAṣr", "summary": "103:1–3. An oath, إِنَّ and an exception." },
+        { "id": "q-kawthar", "title": "Al-Kawthar", "summary": "108:1–3. إِنَّ, commands and a nominal sentence." },
+        { "id": "q-nas", "title": "An-Nās", "summary": "114:1–6. Chains of iḍāfah." },
+        { "id": "q-falaq", "title": "Al-Falaq", "summary": "113:1–5. A chain of jarr phrases and إِذَا clauses." },
+        { "id": "q-nasr", "title": "An-Naṣr", "summary": "110:1–3. A condition with إِذَا answered by commands." },
+        { "id": "q-kafirun", "title": "Al-Kāfirūn", "summary": "109:1–6. Negation and relative مَا." },
+        { "id": "q-quraysh", "title": "Quraysh", "summary": "106:1–4. A maṣdar, a badal and a command with لِـ." },
+        { "id": "q-maun", "title": "Al-Māʿūn", "summary": "107:1–7. A question, a warning and relative clauses." },
+        { "id": "q-baqarah-opening", "title": "Opening of Al-Baqarah", "summary": "2:1–5. Pointing words and relative clauses." },
+        { "id": "q-kursi", "title": "Āyat al-Kursī", "summary": "2:255. One long ayah, sentence by sentence." }
+      ]
     }
   ]
 }

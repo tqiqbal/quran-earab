@@ -1,757 +1,377 @@
 {
- "lessons": {
-  "sarf-roots": {
-   "blocks": [
-    {
-     "t": "html",
-     "x": "<p>A <strong>root</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">جَذْر</bdi> is a set of consonants shared by related words. A <strong>pattern</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">وَزْن</bdi> shows where those consonants go and which vowels, extra letters, or doubled consonants help shape the word.</p>\n<p>In a three-letter pattern, <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ف، ع، ل</bdi> stand for the first, second, and third root consonants. Match each position to the root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ع ل م</bdi> in these examples:</p>\n<dl class=\"lesson-examples\">\n<div>\n<dt lang=\"ar\" dir=\"rtl\">عَلِمَ</dt>\n<dd>He knew</dd>\n<dd><bdi lang=\"ar\" dir=\"rtl\">فَعِلَ</bdi></dd>\n</div>\n<div>\n<dt lang=\"ar\" dir=\"rtl\">عَلَّمَ</dt>\n<dd>He taught</dd>\n<dd><bdi lang=\"ar\" dir=\"rtl\">فَعَّلَ</bdi></dd>\n</div>\n<div>\n<dt lang=\"ar\" dir=\"rtl\">تَعَلَّمَ</dt>\n<dd>He learned</dd>\n<dd><bdi lang=\"ar\" dir=\"rtl\">تَفَعَّلَ</bdi></dd>\n</div>\n</dl>\n<p>In <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">تَعَلَّمَ</bdi>, the first <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ت</bdi> belongs to the pattern. The shadda doubles <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ل</bdi>, the second root consonant.</p>"
+  "lessons": {
+    "n5-1-intro": {
+      "blocks": [
+        { "t": "p", "x": "Chapters 2 to 4 built fragments. Chapter 5 builds **sentences** [[جُمَل]], which give a complete thought." },
+        { "t": "p", "x": "Arabic sentences come in two kinds, named after their first word:" },
+        {
+          "t": "table",
+          "head": ["Sentence", "Begins with", "Example"],
+          "rows": [
+            ["al-jumlah al-ismiyyah [[الْجُمْلَة الِاسْمِيَّة]]", "an ism", "[[اللَّهُ الصَّمَدُ]] Allah is the Self-Sufficient"],
+            ["al-jumlah al-fiʿliyyah [[الْجُمْلَة الْفِعْلِيَّة]]", "a fiʿl", "[[خَلَقَ الْإِنْسَانَ]] He created man"]
+          ]
+        },
+        { "t": "p", "x": "This chapter is about the jumla ismiyya. Chapter 6 covers the jumla fiʿliyya." },
+        { "t": "note", "x": "A ḥarf at the start, such as [[إِنَّ]], does not decide the kind. Look at the first ism or fiʿl: [[إِنَّ اللَّهَ غَفُورٌ]] is a jumla ismiyya." }
+      ],
+      "quiz": [
+        {
+          "q": "A sentence that begins with an ism is…",
+          "options": ["a jumla fiʿliyya", "a jumla ismiyya", "a fragment", "an iḍāfah"],
+          "a": 1,
+          "why": "Named after its first word."
+        },
+        {
+          "q": "[[قُلْ هُوَ اللَّهُ أَحَدٌ]]: [[قُلْ]] begins…",
+          "options": ["a jumla ismiyya", "a jumla fiʿliyya", "a fragment", "nothing"],
+          "a": 1,
+          "why": "[[قُلْ]] is a fiʿl."
+        },
+        {
+          "q": "[[إِنَّ اللَّهَ غَفُورٌ]] is…",
+          "options": ["a jumla fiʿliyya", "a jumla ismiyya", "a fragment", "neither"],
+          "a": 1,
+          "why": "The ḥarf does not decide; the first ism does."
+        },
+        {
+          "q": "What does a sentence give that a fragment does not?",
+          "options": ["A complete thought", "More words", "A fiʿl", "Ḥarakāt"],
+          "a": 0,
+          "why": "A sentence is a complete thought."
+        },
+        {
+          "q": "[[اللَّهُ الصَّمَدُ]] is…",
+          "options": ["a jumla ismiyya", "a jumla fiʿliyya", "a mawṣūf + ṣifah", "an iḍāfah"],
+          "a": 0,
+          "why": "It begins with an ism and is complete."
+        }
+      ]
+    },
+    "n5-2-is": {
+      "blocks": [
+        { "t": "p", "x": "A jumla ismiyya has no word for “is”. The “is” is **invisible**, and the key skill of this chapter is finding where it goes." },
+        { "t": "h", "x": "The break in the chain" },
+        { "t": "p", "x": "The fragments you have learned form a **chain**: jārr-majrūr, ḥarf of naṣb and its ism, iḍāfah, mawṣūf + ṣifah, pointer + pointed-at, and connector letters. As long as each word links to the next by one of these, you are still inside one fragment. **Where the chain breaks, the “is” goes.**" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "الْحَمْدُ | لِلَّهِ", "en": "The praise **is** for Allah: [[الْحَمْدُ]] does not link to [[لِلَّهِ]] by any fragment." }
+          ]
+        },
+        { "t": "p", "x": "If there is more than one break, the “is” goes at the **first** break." },
+        { "t": "h", "x": "Four common breaks" },
+        {
+          "t": "table",
+          "head": ["", "Break", "Example"],
+          "rows": [
+            ["1", "After an independent pronoun", "[[هُوَ | اللَّهُ أَحَدٌ]] He **is** Allah, One"],
+            ["2", "After a pointer when the next word has no [[ال]]", "[[هَٰذَا | صِرَاطٌ مُسْتَقِيمٌ]] This **is** a straight path"],
+            ["3", "After a ḥarf of naṣb and its ism", "[[إِنَّ اللَّهَ | غَفُورٌ رَحِيمٌ]] Indeed Allah **is** forgiving, merciful"],
+            ["4", "Between a proper word and a common word", "[[وَاللَّهُ | غَفُورٌ رَحِيمٌ]] And Allah **is** forgiving, merciful"]
+          ]
+        },
+        { "t": "p", "x": "The fourth break exists because a mawṣūf and ṣifah must match in type: a proper word followed by a common one cannot be a fragment." },
+        { "t": "h", "x": "Before-is and after-is" },
+        { "t": "p", "x": "The part before “is” and the part after “is” match in **number and gender**, as long as the after-is is an ism. In [[الْجِبَالُ عَالِيَةٌ]] both are treated as feminine singular." }
+      ],
+      "quiz": [
+        {
+          "q": "Where does the invisible “is” go?",
+          "options": ["After the first word", "At the break in the chain", "Before the last word", "After every ism"],
+          "a": 1,
+          "why": "Where the fragment chain breaks."
+        },
+        {
+          "q": "With two breaks, where does “is” go?",
+          "options": ["The first break", "The last break", "Both", "Neither"],
+          "a": 0,
+          "why": "The first break."
+        },
+        {
+          "q": "In [[هَٰذَا صِرَاطٌ مُسْتَقِيمٌ]], why is there a break after [[هَٰذَا]]?",
+          "options": ["The next word has no ال", "It is a pronoun", "It is jarr", "A ḥarf follows"],
+          "a": 0,
+          "why": "Pointer followed by a word without [[ال]]."
+        },
+        {
+          "q": "Why is there a break in [[اللَّهُ غَفُورٌ]]?",
+          "options": ["A pronoun", "Proper followed by common", "A ḥarf of jarr", "No break"],
+          "a": 1,
+          "why": "A proper word followed by a common one."
+        },
+        {
+          "q": "Before-is and after-is match in…",
+          "options": ["status and type", "number and gender", "all four properties", "nothing"],
+          "a": 1,
+          "why": "Number and gender."
+        }
+      ],
+      "practice": [
+        { "q": "Where is the invisible “is” in [[هُوَ اللَّهُ أَحَدٌ]]?", "a": "After [[هُوَ]]: “He **is** Allah, One”. An independent pronoun is a common break in the chain.", "surah": 112, "ayah": 1, "rich": true },
+        { "q": "Where is the “is” in [[مُحَمَّدٌ رَسُولُ اللَّهِ]]?", "a": "After [[مُحَمَّدٌ]]: “Muhammad **is** the Messenger of Allah”. [[رَسُولُ اللَّهِ]] is an iḍāfah that does not link to [[مُحَمَّدٌ]].", "surah": 48, "ayah": 29, "rich": true }
+      ]
+    },
+    "n5-3-labels": {
+      "blocks": [
+        { "t": "p", "x": "Grammatical labeling ([[إِعْرَاب]]) happens on **two levels**. The **sentence level** sorts the sentence into big buckets. The **fragment level** labels the words inside each bucket (jārr, majrūr, muḍāf, ṣifah and so on)." },
+        { "t": "h", "x": "The sentence-level buckets" },
+        {
+          "t": "table",
+          "head": ["Bucket", "What goes in it", "Status"],
+          "rows": [
+            ["Mubtadaʾ [[مُبْتَدَأ]]", "the part **before “is”**: one ism, an ism + ism fragment, or a ḥarf of naṣb and its ism", "marfūʿ (or manṣūb after a ḥarf of naṣb)"],
+            ["Khabar [[خَبَر]]", "the part **after “is”** when it is an ism or an ism + ism fragment", "marfūʿ"],
+            ["Mutaʿalliq bil-khabar [[مُتَعَلِّق بِالْخَبَر]]", "the part **after “is”** when it is a jārr-majrūr, or a special muḍāf of time or place", "(by its own fragment)"]
+          ]
+        },
+        { "t": "p", "x": "Every jumla ismiyya has a **mubtadaʾ**, plus a **khabar**, or a **mutaʿalliq bil-khabar**, or **both**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "اللَّهُ الصَّمَدُ", "en": "mubtadaʾ [[اللَّهُ]] + khabar [[الصَّمَدُ]]" },
+            { "ar": "الْحَمْدُ لِلَّهِ", "en": "mubtadaʾ [[الْحَمْدُ]] + mutaʿalliq bil-khabar [[لِلَّهِ]]" },
+            { "ar": "إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ", "en": "mubtadaʾ [[إِنَّ اللَّهَ]] + mutaʿalliq bil-khabar [[عَلَى كُلِّ شَيْءٍ]] + khabar [[قَدِيرٌ]]" }
+          ]
+        },
+        { "t": "h", "x": "Labeling both levels" },
+        { "t": "p", "x": "Take [[إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ]]:" },
+        {
+          "t": "table",
+          "head": ["Words", "Sentence level", "Fragment level"],
+          "rows": [
+            ["[[إِنَّ الْإِنْسَانَ]]", "mubtadaʾ", "[[إِنَّ]] ḥarf naṣb; [[الْإِنْسَانَ]] its ism (manṣūb)"],
+            ["[[لَـ]]", "—", "lām al-tawkīd (lām of emphasis)"],
+            ["[[فِي خُسْرٍ]]", "mutaʿalliq bil-khabar", "[[فِي]] jārr; [[خُسْرٍ]] majrūr"]
+          ]
+        },
+        { "t": "note", "x": "The lām that comes on the after-is part is **lām al-tawkīd**. It adds emphasis and changes no status." }
+      ],
+      "quiz": [
+        {
+          "q": "What is the mubtadaʾ?",
+          "options": ["The part after “is”", "The part before “is”", "Any jārr-majrūr", "The first fiʿl"],
+          "a": 1,
+          "why": "Mubtadaʾ = before “is”."
+        },
+        {
+          "q": "After “is”, a jārr-majrūr is labeled…",
+          "options": ["khabar", "mubtadaʾ", "mutaʿalliq bil-khabar", "mafʿūl"],
+          "a": 2,
+          "why": "A jārr-majrūr after “is” is mutaʿalliq bil-khabar."
+        },
+        {
+          "q": "After “is”, a single ism is labeled…",
+          "options": ["khabar", "mutaʿalliq bil-khabar", "mubtadaʾ", "ṣifah"],
+          "a": 0,
+          "why": "An ism after “is” is the khabar."
+        },
+        {
+          "q": "In [[الْحَمْدُ لِلَّهِ]], what is [[لِلَّهِ]]?",
+          "options": ["Khabar", "Mutaʿalliq bil-khabar", "Mubtadaʾ", "Muḍāf ilayh"],
+          "a": 1,
+          "why": "A jārr-majrūr after “is”."
+        },
+        {
+          "q": "Which combination is a complete jumla ismiyya?",
+          "options": ["Khabar only", "Mubtadaʾ only", "Mubtadaʾ + mutaʿalliq bil-khabar", "Two khabars only"],
+          "a": 2,
+          "why": "A mubtadaʾ with a khabar, a mutaʿalliq, or both."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ]] on the sentence level.", "a": "Mubtadaʾ: [[الْحَمْدُ]]. Mutaʿalliq bil-khabar: [[لِلَّهِ رَبِّ الْعَالَمِينَ]] (a jārr-majrūr, whose majrūr is followed by [[رَبِّ الْعَالَمِينَ]] describing Allah).", "surah": 1, "ayah": 2, "rich": true },
+        { "q": "Label [[إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ]] on both levels.", "a": "Mubtadaʾ: [[إِنَّ الْإِنْسَانَ]] (ḥarf naṣb + its ism, manṣūb). [[لَـ]]: lām al-tawkīd. Mutaʿalliq bil-khabar: [[فِي خُسْرٍ]] (jārr + majrūr).", "surah": 103, "ayah": 2, "rich": true }
+      ]
+    },
+    "n5-4-abnormal": {
+      "blocks": [
+        { "t": "p", "x": "The normal order is mubtadaʾ, then the after-is parts. When a part is moved, the moved-forward part is **muqaddam** [[مُقَدَّم]] (“brought forward”) and the part pushed back is **muʾakhkhar** [[مُؤَخَّر]] (“delayed”). “Abnormal” does not mean rare: these patterns are everywhere in the Quran." },
+        { "t": "h", "x": "Pattern 1: mutaʿalliq bil-khabar before the mubtadaʾ" },
+        { "t": "p", "x": "When the jārr-majrūr comes first, it gives **exclusivity** [[اخْتِصَاص]]: “for you, and only you”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لَكُمْ دِينُكُمْ", "en": "For you is your religion (and not mine)." }
+          ]
+        },
+        { "t": "p", "x": "Labels: [[لَكُمْ]] mutaʿalliq bil-khabar muqaddam; [[دِينُكُمْ]] mubtadaʾ muʾakhkhar." },
+        { "t": "note", "x": "If the mubtadaʾ is **common**, it must be delayed, and then the order carries no special point: [[فِي قُلُوبِهِمْ مَرَضٌ]] “In their hearts is a disease”." },
+        { "t": "h", "x": "Pattern 2: khabar and mutaʿalliq switch" },
+        { "t": "p", "x": "After “is”, the khabar normally comes before the mutaʿalliq bil-khabar. When the mutaʿalliq comes first, the switch adds **emphasis** [[تَوْكِيد]] or shows **interest** [[اهْتِمَام]] in the moved part." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّ اللَّهَ بِكُلِّ شَيْءٍ عَلِيمٌ", "en": "Indeed Allah, of everything, is knowing: [[بِكُلِّ شَيْءٍ]] is brought forward before [[عَلِيمٌ]]." }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What does muqaddam mean?",
+          "options": ["Delayed", "Brought forward", "Removed", "Repeated"],
+          "a": 1,
+          "why": "Muqaddam: brought forward."
+        },
+        {
+          "q": "In [[لَكُمْ دِينُكُمْ]], [[دِينُكُمْ]] is…",
+          "options": ["mubtadaʾ muʾakhkhar", "khabar muqaddam", "mutaʿalliq bil-khabar", "muḍāf ilayh only"],
+          "a": 0,
+          "why": "The mubtadaʾ has been delayed."
+        },
+        {
+          "q": "Bringing the mutaʿalliq bil-khabar before the mubtadaʾ usually gives…",
+          "options": ["a question", "exclusivity", "negation", "the past tense"],
+          "a": 1,
+          "why": "Ikhtiṣāṣ: exclusivity."
+        },
+        {
+          "q": "Why is [[مَرَضٌ]] delayed in [[فِي قُلُوبِهِمْ مَرَضٌ]]?",
+          "options": ["For exclusivity", "A common mubtadaʾ must be delayed", "It is a fiʿl", "It is a khabar"],
+          "a": 1,
+          "why": "A common mubtadaʾ must come after."
+        },
+        {
+          "q": "Switching the khabar and the mutaʿalliq adds…",
+          "options": ["emphasis or interest", "negation", "a command", "nothing"],
+          "a": 0,
+          "why": "Tawkīd or ihtimām."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[لَكُمْ دِينُكُمْ وَلِيَ دِينِ]] and say what the order adds.", "a": "[[لَكُمْ]] mutaʿalliq bil-khabar muqaddam, [[دِينُكُمْ]] mubtadaʾ muʾakhkhar; likewise [[لِيَ]] and [[دِينِ]]. The fronting gives exclusivity: your religion is yours alone, mine is mine alone.", "surah": 109, "ayah": 6, "rich": true },
+        { "q": "Label [[فِي قُلُوبِهِمْ مَرَضٌ]].", "a": "[[فِي قُلُوبِهِمْ]] mutaʿalliq bil-khabar muqaddam; [[مَرَضٌ]] mubtadaʾ muʾakhkhar (common, so it must be delayed).", "surah": 2, "ayah": 10, "rich": true }
+      ]
+    },
+    "n5-5-has": {
+      "blocks": [
+        { "t": "p", "x": "Arabic has no verb for “to have” and no word for “there”. It uses the abnormal pattern from 5.4: **mutaʿalliq bil-khabar muqaddam + mubtadaʾ muʾakhkhar**." },
+        { "t": "h", "x": "“He has” sentences" },
+        { "t": "p", "x": "The default template is **[[لِـ]] + the owner**, followed by the thing owned:" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لَهُ مَا فِي السَّمَاوَاتِ", "en": "To Him belongs whatever is in the heavens." },
+            { "ar": "وَلَهُمْ عَذَابٌ عَظِيمٌ", "en": "And they will have a great punishment." }
+          ]
+        },
+        { "t": "p", "x": "A second template uses a special muḍāf of place such as [[عِنْدَ]] or [[لَدَى]], “with”, often for what someone has with them or near them:" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَعِنْدَهُ مَفَاتِحُ الْغَيْبِ", "en": "And with Him are the keys of the unseen." },
+            { "ar": "وَلَدَيْنَا مَزِيدٌ", "en": "And with Us is more." }
+          ]
+        },
+        { "t": "h", "x": "“There is” sentences" },
+        { "t": "p", "x": "“There is” sentences put a jārr-majrūr of place, usually with [[فِي]], first:" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فِي قُلُوبِهِمْ مَرَضٌ", "en": "In their hearts there is a disease." },
+            { "ar": "إِنَّ فِي ذَٰلِكَ لَآيَةً", "en": "Indeed in that there is a sign." }
+          ]
+        },
+        { "t": "note", "x": "Modern Arabic uses [[هُنَاكَ]] for “there is”. This use does not occur in the Quran." },
+        { "t": "p", "x": "Labels in all of these: the fronted jārr-majrūr or special muḍāf is **mutaʿalliq bil-khabar muqaddam**; the thing owned or found is **mubtadaʾ muʾakhkhar**." }
+      ],
+      "quiz": [
+        {
+          "q": "“He has a book” in Quranic style is…",
+          "options": ["[[هُوَ كِتَابٌ]]", "[[لَهُ كِتَابٌ]]", "[[هُنَاكَ كِتَابٌ]]", "[[كِتَابُهُ]]"],
+          "a": 1,
+          "why": "[[لِـ]] + owner + the thing owned."
+        },
+        {
+          "q": "In [[لَهُ مَا فِي السَّمَاوَاتِ]], [[لَهُ]] is…",
+          "options": ["mubtadaʾ", "khabar", "mutaʿalliq bil-khabar muqaddam", "fāʿil"],
+          "a": 2,
+          "why": "The fronted jārr-majrūr."
+        },
+        {
+          "q": "Which word is used for “there is” in modern Arabic but not in this sense in the Quran?",
+          "options": ["[[فِي]]", "[[هُنَاكَ]]", "[[عِنْدَ]]", "[[لَدَى]]"],
+          "a": 1,
+          "why": "[[هُنَاكَ]]."
+        },
+        {
+          "q": "[[عِنْدَ]] in “he has” sentences is…",
+          "options": ["a ḥarf of jarr", "a special muḍāf of place", "a fiʿl", "a pronoun"],
+          "a": 1,
+          "why": "A special muḍāf."
+        },
+        {
+          "q": "In [[وَلَدَيْنَا مَزِيدٌ]], the mubtadaʾ muʾakhkhar is…",
+          "options": ["[[لَدَيْ]]", "[[نَا]]", "[[مَزِيدٌ]]", "none"],
+          "a": 2,
+          "why": "The thing possessed."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[وَعِنْدَهُ مَفَاتِحُ الْغَيْبِ]] on the sentence level.", "a": "[[عِنْدَهُ]] mutaʿalliq bil-khabar muqaddam (special muḍāf + muḍāf ilayh); [[مَفَاتِحُ الْغَيْبِ]] mubtadaʾ muʾakhkhar (an iḍāfah).", "surah": 6, "ayah": 59, "rich": true }
+      ]
+    },
+    "n5-6-complex": {
+      "blocks": [
+        { "t": "p", "x": "So far the khabar has been a word or a fragment. In a **complex sentence** the khabar is itself a **full sentence**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "اللَّهُ يَسْتَهْزِئُ بِهِمْ", "en": "Allah mocks them: mubtadaʾ [[اللَّهُ]], khabar the jumla fiʿliyya [[يَسْتَهْزِئُ بِهِمْ]]" },
+            { "ar": "وَأَنْتُمْ لَا تَعْلَمُونَ", "en": "and you do not know: mubtadaʾ [[أَنْتُمْ]], khabar [[لَا تَعْلَمُونَ]]" }
+          ]
+        },
+        { "t": "h", "x": "Labeling in two tiers" },
+        { "t": "p", "x": "Label the outer sentence first, then the sentence inside the khabar." },
+        {
+          "t": "table",
+          "head": ["Tier", "Words", "Label"],
+          "rows": [
+            ["Outer", "[[اللَّهُ]]", "mubtadaʾ"],
+            ["Outer", "[[يَسْتَهْزِئُ بِهِمْ]]", "khabar (a jumla fiʿliyya)"],
+            ["Inner", "[[يَسْتَهْزِئُ]]", "fiʿl, with an inside fāʿil"],
+            ["Inner", "[[بِهِمْ]]", "mutaʿalliq bil-fiʿl"]
+          ]
+        },
+        { "t": "h", "x": "Appendix: the referee pronoun" },
+        { "t": "p", "x": "When both sides of “is” are proper, the reader might take them as one fragment. A pronoun between them acts as a **referee** that separates them and adds emphasis: [[أُولَٰئِكَ هُمُ الْمُفْلِحُونَ]] “Those, they are the successful ones”." }
+      ],
+      "quiz": [
+        {
+          "q": "In a complex jumla ismiyya, the khabar is…",
+          "options": ["a single ism", "a full sentence", "a ḥarf", "always a jārr-majrūr"],
+          "a": 1,
+          "why": "The khabar is a sentence."
+        },
+        {
+          "q": "In [[اللَّهُ يَسْتَهْزِئُ بِهِمْ]], the khabar is…",
+          "options": ["[[اللَّهُ]]", "[[بِهِمْ]]", "[[يَسْتَهْزِئُ بِهِمْ]]", "none"],
+          "a": 2,
+          "why": "The whole jumla fiʿliyya."
+        },
+        {
+          "q": "Which tier do you label first?",
+          "options": ["The inner sentence", "The outer sentence", "Either", "Only one tier"],
+          "a": 1,
+          "why": "Outer first."
+        },
+        {
+          "q": "What does the referee pronoun do?",
+          "options": ["Makes a word jarr", "Separates two proper words and adds emphasis", "Negates", "Asks a question"],
+          "a": 1,
+          "why": "It keeps the two sides apart."
+        },
+        {
+          "q": "In [[أُولَٰئِكَ هُمُ الْمُفْلِحُونَ]], the referee pronoun is…",
+          "options": ["[[أُولَٰئِكَ]]", "[[هُمُ]]", "[[الْمُفْلِحُونَ]]", "none"],
+          "a": 1,
+          "why": "[[هُمُ]]."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[وَاللَّهُ يَعْلَمُ]] in two tiers.", "a": "Outer: [[اللَّهُ]] mubtadaʾ, [[يَعْلَمُ]] khabar (a jumla fiʿliyya). Inner: [[يَعْلَمُ]] fiʿl with an inside fāʿil “he”.", "surah": 2, "ayah": 216, "rich": true },
+        { "q": "Find the referee pronoun in [[وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ]].", "a": "[[هُمُ]] separates the proper pointer [[أُولَٰئِكَ]] from the proper [[الْمُفْلِحُونَ]], so the whole is a sentence: “those are the successful ones”.", "surah": 2, "ayah": 5, "rich": true }
+      ]
     }
-   ],
-   "practice": [
-    {
-     "q": "Al-ʿAlaq 96:4 · What marks <bdi lang=\"ar\" dir=\"rtl\">عَلَّمَ</bdi> as Form II?",
-     "a": "<p>The shadda doubles <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ل</bdi>, the middle consonant of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ع ل م</bdi>. It matches the past pattern <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">فَعَّلَ</bdi> and means “he taught” here.</p>",
-     "surah": 96,
-     "ayah": 4,
-     "word": 2
-    },
-    {
-     "q": "An-Naṣr 110:3 · Find the command inside <bdi lang=\"ar\" dir=\"rtl\">وَاسْتَغْفِرْهُ</bdi>",
-     "a": "<p>The command is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">اِسْتَغْفِرْ</bdi>, “seek forgiveness.” It is Form X from <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">غ ف ر</bdi>. The initial <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">وَ</bdi> means “and,” and the attached <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ـهُ</bdi> refers to Him.</p>",
-     "surah": 110,
-     "ayah": 3,
-     "word": 4
-    },
-    {
-     "q": "An-Nisāʾ 4:95 · What is the weak letter in <bdi lang=\"ar\" dir=\"rtl\">وَعَدَ</bdi>?",
-     "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و ع د</bdi>. Initial <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و</bdi> is visible in this past form (“promised”), but it drops from the familiar imperfect <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَعِدُ</bdi>.</p>",
-     "surah": 4,
-     "ayah": 95,
-     "word": 24
-    },
-    {
-     "q": "Al-Baqarah 2:30 · What root lies behind <bdi lang=\"ar\" dir=\"rtl\">قَالَ</bdi>?",
-     "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ق و ل</bdi>. Compare the past <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">قَالَ</bdi> (“said”) with <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَقُولُ</bdi>. The imperfect shows the middle <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و</bdi> that appears as <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ا</bdi> in the past.</p>",
-     "surah": 2,
-     "ayah": 30,
-     "word": 2
-    }
-   ],
-   "drills": [
-    "roots"
-   ],
-   "quiz": [
-    {
-     "q": "What is a root (جَذْر)?",
-     "options": [
-      "The set of consonants shared by related words",
-      "The first letter of a word",
-      "A word with no vowels",
-      "The ending that shows status"
-     ],
-     "a": 0,
-     "why": "Related words share their root consonants; patterns arrange them."
-    },
-    {
-     "q": "In a three-letter pattern, what does [[ع]] stand for?",
-     "options": [
-      "The first root letter",
-      "The second root letter",
-      "The third root letter",
-      "An added letter"
-     ],
-     "a": 1,
-     "why": "[[ف]], [[ع]] and [[ل]] stand for the first, second and third root letters."
-    },
-    {
-     "q": "What is the root of [[تَعَلَّمَ]]?",
-     "options": [
-      "[[ت ع ل]]",
-      "[[ع ل م]]",
-      "[[ت ل م]]",
-      "[[ع ل ل]]"
-     ],
-     "a": 1,
-     "why": "The opening [[ت]] and the doubling belong to the pattern [[تَفَعَّلَ]]."
-    },
-    {
-     "q": "Which pattern does [[عَلَّمَ]] follow?",
-     "options": [
-      "[[فَعِلَ]]",
-      "[[فَاعَلَ]]",
-      "[[فَعَّلَ]]",
-      "[[تَفَعَّلَ]]"
-     ],
-     "a": 2,
-     "why": "The shadda doubles the middle root letter, as in [[فَعَّلَ]]."
-    },
-    {
-     "q": "What is the root of [[اِسْتَغْفَرَ]]?",
-     "options": [
-      "[[س ت غ]]",
-      "[[غ ف ر]]",
-      "[[س غ ف]]",
-      "[[ت غ ر]]"
-     ],
-     "a": 1,
-     "why": "The alif, sīn and tāʾ at the start come from the Form X pattern [[اِسْتَفْعَلَ]]."
-    }
-   ]
-  },
-  "sarf-families": {
-   "blocks": [
-    {
-     "t": "html",
-     "x": "<p>A verb family <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">بَاب</bdi> groups related patterns. For a three-letter root, the basic family is Form I <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">ثُلَاثِيٌّ مُجَرَّدٌ</bdi>. Forms II–X are augmented <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَزِيدٌ فِيهِ</bdi>. Compare their third-person masculine singular past forms to spot the additions.</p>\n<details class=\"lesson-details\" open>\n<summary>Form I · Six vowel patterns</summary>\n<p>Form I verbs can share a past pattern and differ in the imperfect. Compare the vowel on the middle root consonant in the first three rows, then learn each past and imperfect as a pair.</p>\n<table class=\"lesson-table\">\n<thead><tr><th scope=\"col\">Past</th><th scope=\"col\">Imperfect</th><th scope=\"col\">Meaning</th></tr></thead>\n<tbody>\n<tr><td lang=\"ar\" dir=\"rtl\">نَصَرَ</td><td lang=\"ar\" dir=\"rtl\">يَنْصُرُ</td><td>Help</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">فَتَحَ</td><td lang=\"ar\" dir=\"rtl\">يَفْتَحُ</td><td>Open</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">ضَرَبَ</td><td lang=\"ar\" dir=\"rtl\">يَضْرِبُ</td><td>Strike</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">سَمِعَ</td><td lang=\"ar\" dir=\"rtl\">يَسْمَعُ</td><td>Hear</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">حَسِبَ</td><td lang=\"ar\" dir=\"rtl\">يَحْسِبُ</td><td>Reckon</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">كَرُمَ</td><td lang=\"ar\" dir=\"rtl\">يَكْرُمُ</td><td>Be noble</td></tr>\n</tbody>\n</table>\n</details>\n<details class=\"lesson-details\">\n<summary>Forms II–X · Augmented patterns</summary>\n<p>Use the pattern as a clue, then check the meaning of the individual verb in context. Some roots occur in only a few forms.</p>\n<table class=\"lesson-table\">\n<thead><tr><th scope=\"col\">Form</th><th scope=\"col\">Past pattern</th><th scope=\"col\">Example</th></tr></thead>\n<tbody>\n<tr><th scope=\"row\">II</th><td lang=\"ar\" dir=\"rtl\">فَعَّلَ</td><td><bdi lang=\"ar\" dir=\"rtl\">عَلَّمَ</bdi> taught</td></tr>\n<tr><th scope=\"row\">III</th><td lang=\"ar\" dir=\"rtl\">فَاعَلَ</td><td><bdi lang=\"ar\" dir=\"rtl\">قَاتَلَ</bdi> fought</td></tr>\n<tr><th scope=\"row\">IV</th><td lang=\"ar\" dir=\"rtl\">أَفْعَلَ</td><td><bdi lang=\"ar\" dir=\"rtl\">أَسْلَمَ</bdi> submitted</td></tr>\n<tr><th scope=\"row\">V</th><td lang=\"ar\" dir=\"rtl\">تَفَعَّلَ</td><td><bdi lang=\"ar\" dir=\"rtl\">تَعَلَّمَ</bdi> learned</td></tr>\n<tr><th scope=\"row\">VI</th><td lang=\"ar\" dir=\"rtl\">تَفَاعَلَ</td><td><bdi lang=\"ar\" dir=\"rtl\">تَعَاوَنَ</bdi> cooperated</td></tr>\n<tr><th scope=\"row\">VII</th><td lang=\"ar\" dir=\"rtl\">اِنْفَعَلَ</td><td><bdi lang=\"ar\" dir=\"rtl\">اِنْقَلَبَ</bdi> turned back</td></tr>\n<tr><th scope=\"row\">VIII</th><td lang=\"ar\" dir=\"rtl\">اِفْتَعَلَ</td><td><bdi lang=\"ar\" dir=\"rtl\">اِقْتَرَبَ</bdi> drew near</td></tr>\n<tr><th scope=\"row\">IX</th><td lang=\"ar\" dir=\"rtl\">اِفْعَلَّ</td><td><bdi lang=\"ar\" dir=\"rtl\">اِبْيَضَّ</bdi> became white</td></tr>\n<tr><th scope=\"row\">X</th><td lang=\"ar\" dir=\"rtl\">اِسْتَفْعَلَ</td><td><bdi lang=\"ar\" dir=\"rtl\">اِسْتَغْفَرَ</bdi> sought forgiveness</td></tr>\n</tbody>\n</table>\n</details>"
-    }
-   ],
-   "practice": [
-    {
-     "q": "Al-ʿAlaq 96:4 · What marks <bdi lang=\"ar\" dir=\"rtl\">عَلَّمَ</bdi> as Form II?",
-     "a": "<p>The shadda doubles <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ل</bdi>, the middle consonant of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ع ل م</bdi>. It matches the past pattern <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">فَعَّلَ</bdi> and means “he taught” here.</p>",
-     "surah": 96,
-     "ayah": 4,
-     "word": 2
-    },
-    {
-     "q": "Al-Fātiḥah 1:5 · Who is asking for help in <bdi lang=\"ar\" dir=\"rtl\">نَسْتَعِينُ</bdi>?",
-     "a": "<p>“We” are asking. The initial <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">نَـ</bdi> marks the first-person plural imperfect. The verb is Form X, from the hollow root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ع و ن</bdi>. The long <em>ī</em> in the surface form reflects a change involving the weak middle root letter.</p>",
-     "surah": 1,
-     "ayah": 5,
-     "word": 4
-    },
-    {
-     "q": "An-Naṣr 110:3 · Find the command inside <bdi lang=\"ar\" dir=\"rtl\">وَاسْتَغْفِرْهُ</bdi>",
-     "a": "<p>The command is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">اِسْتَغْفِرْ</bdi>, “seek forgiveness.” It is Form X from <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">غ ف ر</bdi>. The initial <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">وَ</bdi> means “and,” and the attached <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ـهُ</bdi> refers to Him.</p>",
-     "surah": 110,
-     "ayah": 3,
-     "word": 4
-    }
-   ],
-   "drills": [
-    "families"
-   ],
-   "quiz": [
-    {
-     "q": "What does a verb family (Form) tell you?",
-     "options": [
-      "Which set of patterns the root’s words will follow",
-      "The gender of the doer",
-      "Whether the verb is past or present",
-      "The status of the object"
-     ],
-     "a": 0,
-     "why": "Each family has its own past, present, verbal noun and participle patterns."
-    },
-    {
-     "q": "Which Form is [[عَلَّمَ]]?",
-     "options": [
-      "Form I",
-      "Form II",
-      "Form IV",
-      "Form X"
-     ],
-     "a": 1,
-     "why": "Form II doubles the middle root letter: [[فَعَّلَ]]."
-    },
-    {
-     "q": "Which pattern is Form X?",
-     "options": [
-      "[[أَفْعَلَ]]",
-      "[[تَفَاعَلَ]]",
-      "[[اِسْتَفْعَلَ]]",
-      "[[اِنْفَعَلَ]]"
-     ],
-     "a": 2,
-     "why": "Form X adds [[اِسْتَـ]] before the root."
-    },
-    {
-     "q": "What is the Form I present of [[فَتَحَ]] (he opened)?",
-     "options": [
-      "[[يَفْتُحُ]]",
-      "[[يَفْتِحُ]]",
-      "[[يَفْتَحُ]]",
-      "[[يُفْتِحُ]]"
-     ],
-     "a": 2,
-     "why": "This verb takes fatḥah on the middle root letter in the present: [[يَفْعَلُ]]."
-    },
-    {
-     "q": "In Form I, what must you learn with each verb?",
-     "options": [
-      "Its root letters only",
-      "The vowel on the middle letter in the past and present",
-      "Its plural",
-      "Nothing; Form I is fully regular"
-     ],
-     "a": 1,
-     "why": "Form I verbs vary in their middle vowel, as in [[نَصَرَ يَنْصُرُ]] and [[فَتَحَ يَفْتَحُ]]."
-    }
-   ]
-  },
-  "sarf-members": {
-   "blocks": [
-    {
-     "t": "html",
-     "x": "<p>The family tells you which set of patterns to expect. The word form <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">صِيغَة</bdi> tells you what this particular word is doing. Compare a Form I verb with a Form II verb.</p>\n<table class=\"lesson-table\">\n<thead>\n<tr>\n<th scope=\"col\">Word form</th>\n<th scope=\"col\">Form I <bdi lang=\"ar\" dir=\"rtl\">نَصَرَ</bdi></th>\n<th scope=\"col\">Form II <bdi lang=\"ar\" dir=\"rtl\">عَلَّمَ</bdi></th>\n</tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">Past</th><td lang=\"ar\" dir=\"rtl\">نَصَرَ</td><td lang=\"ar\" dir=\"rtl\">عَلَّمَ</td></tr>\n<tr><th scope=\"row\">Imperfect</th><td lang=\"ar\" dir=\"rtl\">يَنْصُرُ</td><td lang=\"ar\" dir=\"rtl\">يُعَلِّمُ</td></tr>\n<tr><th scope=\"row\">Passive past</th><td lang=\"ar\" dir=\"rtl\">نُصِرَ</td><td lang=\"ar\" dir=\"rtl\">عُلِّمَ</td></tr>\n<tr><th scope=\"row\">Passive imperfect</th><td lang=\"ar\" dir=\"rtl\">يُنْصَرُ</td><td lang=\"ar\" dir=\"rtl\">يُعَلَّمُ</td></tr>\n<tr><th scope=\"row\">Command</th><td lang=\"ar\" dir=\"rtl\">اُنْصُرْ</td><td lang=\"ar\" dir=\"rtl\">عَلِّمْ</td></tr>\n<tr><th scope=\"row\">Prohibition</th><td lang=\"ar\" dir=\"rtl\">لَا تَنْصُرْ</td><td lang=\"ar\" dir=\"rtl\">لَا تُعَلِّمْ</td></tr>\n<tr><th scope=\"row\">Verbal noun <bdi lang=\"ar\" dir=\"rtl\">مَصْدَر</bdi></th><td lang=\"ar\" dir=\"rtl\">نَصْرٌ</td><td lang=\"ar\" dir=\"rtl\">تَعْلِيمٌ</td></tr>\n<tr><th scope=\"row\">Active participle <bdi lang=\"ar\" dir=\"rtl\">اِسْمُ فَاعِلٍ</bdi></th><td lang=\"ar\" dir=\"rtl\">نَاصِرٌ</td><td lang=\"ar\" dir=\"rtl\">مُعَلِّمٌ</td></tr>\n<tr><th scope=\"row\">Passive participle <bdi lang=\"ar\" dir=\"rtl\">اِسْمُ مَفْعُولٍ</bdi></th><td lang=\"ar\" dir=\"rtl\">مَنْصُورٌ</td><td lang=\"ar\" dir=\"rtl\">مُعَلَّمٌ</td></tr>\n</tbody>\n</table>\n<p>Say <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">مُعَلِّمٌ</bdi> (one who teaches) and <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">مُعَلَّمٌ</bdi> (one who is taught). A single vowel on the doubled <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ل</bdi> distinguishes the active and passive participles.</p>\n<p>A family can also yield a noun of time or place. For example, <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">مَدْخَلٌ</bdi> is a place of entering, an entrance, from <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">دَخَلَ</bdi> (“he entered”).</p>"
-    }
-   ],
-   "practice": [
-    {
-     "q": "Al-Fātiḥah 1:5 · Who is asking for help in <bdi lang=\"ar\" dir=\"rtl\">نَسْتَعِينُ</bdi>?",
-     "a": "<p>“We” are asking. The initial <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">نَـ</bdi> marks the first-person plural imperfect. The verb is Form X, from the hollow root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ع و ن</bdi>. The long <em>ī</em> in the surface form reflects a change involving the weak middle root letter.</p>",
-     "surah": 1,
-     "ayah": 5,
-     "word": 4
-    },
-    {
-     "q": "An-Naṣr 110:3 · Find the command inside <bdi lang=\"ar\" dir=\"rtl\">وَاسْتَغْفِرْهُ</bdi>",
-     "a": "<p>The command is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">اِسْتَغْفِرْ</bdi>, “seek forgiveness.” It is Form X from <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">غ ف ر</bdi>. The initial <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">وَ</bdi> means “and,” and the attached <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ـهُ</bdi> refers to Him.</p>",
-     "surah": 110,
-     "ayah": 3,
-     "word": 4
-    },
-    {
-     "q": "Luqmān 31:19 · Why does <bdi lang=\"ar\" dir=\"rtl\">وَاغْضُضْ</bdi> show two letters ض?",
-     "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">غ ض ض</bdi>. The verse uses the separated singular command <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">اُغْضُضْ</bdi>, so both occurrences of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ض</bdi> are written. Compare the contracted past <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">غَضَّ</bdi>.</p>",
-     "surah": 31,
-     "ayah": 19,
-     "word": 4
-    },
-    {
-     "q": "Ash-Shuʿarāʾ 26:3 · Which word is governed by <bdi lang=\"ar\" dir=\"rtl\">بَاخِعٌ</bdi>?",
-     "a": "<p>The active participle <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">بَاخِعٌ</bdi> governs the following object <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">نَفْسَكَ</bdi> (“yourself”). The participle functions like a verb while retaining its noun form.</p>",
-     "surah": 26,
-     "ayah": 3,
-     "word": 2
-    },
-    {
-     "q": "Al-Muzzammil 73:8 · What is the function of <bdi lang=\"ar\" dir=\"rtl\">تَبْتِيلًا</bdi>?",
-     "a": "<p>It is a verbal noun from the same root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ب ت ل</bdi> as the command <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">تَبَتَّلْ</bdi>. It reinforces the action as a cognate accusative, though it takes a different derived pattern.</p>",
-     "surah": 73,
-     "ayah": 8,
-     "word": 6
-    }
-   ],
-   "drills": [
-    "members"
-   ],
-   "quiz": [
-    {
-     "q": "What is the active participle of [[نَصَرَ]]?",
-     "options": [
-      "[[مَنْصُورٌ]]",
-      "[[نَاصِرٌ]]",
-      "[[نَصْرٌ]]",
-      "[[اُنْصُرْ]]"
-     ],
-     "a": 1,
-     "why": "Form I active participles follow [[فَاعِل]]: one who helps."
-    },
-    {
-     "q": "What does [[مُعَلَّمٌ]] mean?",
-     "options": [
-      "one who teaches",
-      "teaching",
-      "one who is taught",
-      "teach!"
-     ],
-     "a": 2,
-     "why": "The fatḥah on the doubled lām marks the passive participle."
-    },
-    {
-     "q": "What is the verbal noun (مَصْدَر) of [[عَلَّمَ]]?",
-     "options": [
-      "[[عِلْمٌ]]",
-      "[[مُعَلِّمٌ]]",
-      "[[تَعْلِيمٌ]]",
-      "[[تَعَلُّمٌ]]"
-     ],
-     "a": 2,
-     "why": "Form II verbal nouns follow [[تَفْعِيل]]."
-    },
-    {
-     "q": "What is the command “Help!” to one male?",
-     "options": [
-      "[[اُنْصُرْ]]",
-      "[[يَنْصُرُ]]",
-      "[[نَاصِرٌ]]",
-      "[[لَا تَنْصُرْ]]"
-     ],
-     "a": 0,
-     "why": "The command follows [[اُفْعُلْ]] because the present has ḍammah on the middle letter."
-    },
-    {
-     "q": "What does [[مَدْخَلٌ]] mean?",
-     "options": [
-      "one who enters",
-      "he entered",
-      "a place of entering",
-      "entered!"
-     ],
-     "a": 2,
-     "why": "The pattern [[مَفْعَل]] gives a noun of time or place."
-    }
-   ]
-  },
-  "sarf-weak-verbs": {
-   "blocks": [
-    {
-     "t": "html",
-     "x": "<p>When <bdi lang=\"ar\" dir=\"rtl\">و</bdi> or <bdi lang=\"ar\" dir=\"rtl\">ي</bdi> is a root consonant, its spelling can change across forms or disappear altogether. Compare a past form, an imperfect, and a command before deciding which letters belong to the root.</p>\n<details class=\"lesson-details\" open>\n<summary>Initial weak <bdi lang=\"ar\" dir=\"rtl\">مِثَال</bdi></summary>\n<p>The first root consonant is weak. In the Form I pair <bdi lang=\"ar\" dir=\"rtl\">وَعَدَ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">يَعِدُ</bdi>, “to promise,” the initial <bdi lang=\"ar\" dir=\"rtl\">و</bdi> drops from the imperfect and the command <bdi lang=\"ar\" dir=\"rtl\">عِدْ</bdi>. Some verbs retain it, as in <bdi lang=\"ar\" dir=\"rtl\">وَجِلَ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">يَوْجَلُ</bdi>. Initial <bdi lang=\"ar\" dir=\"rtl\">ي</bdi> is typically retained in the Form I active imperfect.</p>\n<p>In some augmented patterns, the weak letter changes instead. In Form VIII <bdi lang=\"ar\" dir=\"rtl\">اِتَّصَلَ</bdi>, the initial <bdi lang=\"ar\" dir=\"rtl\">و</bdi> of <bdi lang=\"ar\" dir=\"rtl\">و ص ل</bdi> merges with the pattern’s <bdi lang=\"ar\" dir=\"rtl\">ت</bdi>.</p>\n</details>\n<details class=\"lesson-details\" open>\n<summary>Hollow <bdi lang=\"ar\" dir=\"rtl\">أَجْوَف</bdi></summary>\n<p>The middle root consonant is weak. In Form I the singular past often has <bdi lang=\"ar\" dir=\"rtl\">ا</bdi>, as in <bdi lang=\"ar\" dir=\"rtl\">قَالَ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">بَاعَ</bdi>. The imperfect and short forms help you recover the root and its vowel pattern.</p>\n<table class=\"lesson-table weak-table\">\n<thead><tr><th scope=\"col\">Root</th><th scope=\"col\">Past</th><th scope=\"col\">Imperfect</th><th scope=\"col\">Command</th></tr></thead>\n<tbody>\n<tr><td lang=\"ar\" dir=\"rtl\">ق و ل</td><td lang=\"ar\" dir=\"rtl\">قَالَ</td><td lang=\"ar\" dir=\"rtl\">يَقُولُ</td><td lang=\"ar\" dir=\"rtl\">قُلْ</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">ب ي ع</td><td lang=\"ar\" dir=\"rtl\">بَاعَ</td><td lang=\"ar\" dir=\"rtl\">يَبِيعُ</td><td lang=\"ar\" dir=\"rtl\">بِعْ</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">خ و ف</td><td lang=\"ar\" dir=\"rtl\">خَافَ</td><td lang=\"ar\" dir=\"rtl\">يَخَافُ</td><td lang=\"ar\" dir=\"rtl\">خَفْ</td></tr>\n</tbody>\n</table>\n<p>Compare <bdi lang=\"ar\" dir=\"rtl\">قَالَ</bdi> with <bdi lang=\"ar\" dir=\"rtl\">قُلْتُ</bdi> (“I said”) and <bdi lang=\"ar\" dir=\"rtl\">لَمْ يَقُلْ</bdi> (“he did not say”). The long vowel shortens before the closed syllable. In Form X, compare <bdi lang=\"ar\" dir=\"rtl\">اِسْتَعَانَ</bdi> with <bdi lang=\"ar\" dir=\"rtl\">يَسْتَعِينُ</bdi>, both from <bdi lang=\"ar\" dir=\"rtl\">ع و ن</bdi>.</p>\n</details>\n<details class=\"lesson-details\" open>\n<summary>Final weak <bdi lang=\"ar\" dir=\"rtl\">نَاقِص</bdi></summary>\n<p>The weak root consonant is at the end. Compare the singular forms for “call” and “throw.”</p>\n<table class=\"lesson-table weak-table\">\n<thead><tr><th scope=\"col\">Root</th><th scope=\"col\">Past</th><th scope=\"col\">Imperfect</th><th scope=\"col\">Command</th></tr></thead>\n<tbody>\n<tr><td lang=\"ar\" dir=\"rtl\">د ع و</td><td lang=\"ar\" dir=\"rtl\">دَعَا</td><td lang=\"ar\" dir=\"rtl\">يَدْعُو</td><td lang=\"ar\" dir=\"rtl\">اُدْعُ</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">ر م ي</td><td lang=\"ar\" dir=\"rtl\">رَمَى</td><td lang=\"ar\" dir=\"rtl\">يَرْمِي</td><td lang=\"ar\" dir=\"rtl\">اِرْمِ</td></tr>\n</tbody>\n</table>\n<p>The final weak letter returns before <bdi lang=\"ar\" dir=\"rtl\">ـتُ</bdi> in <bdi lang=\"ar\" dir=\"rtl\">دَعَوْتُ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">رَمَيْتُ</bdi>. In the singular jussive after <bdi lang=\"ar\" dir=\"rtl\">لَمْ</bdi>, it drops: <bdi lang=\"ar\" dir=\"rtl\">لَمْ يَدْعُ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">لَمْ يَرْمِ</bdi>. In Form IV, compare <bdi lang=\"ar\" dir=\"rtl\">أَعْطَى</bdi>, <bdi lang=\"ar\" dir=\"rtl\">يُعْطِي</bdi>, and <bdi lang=\"ar\" dir=\"rtl\">أَعْطِ</bdi>.</p>\n</details>\n<details class=\"lesson-details\">\n<summary>Double weak <bdi lang=\"ar\" dir=\"rtl\">لَفِيف</bdi></summary>\n<p><strong>Separated</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَفْرُوق</bdi> has weak letters in positions one and three. In <bdi lang=\"ar\" dir=\"rtl\">وَقَى</bdi>, <bdi lang=\"ar\" dir=\"rtl\">يَقِي</bdi>, and <bdi lang=\"ar\" dir=\"rtl\">قِ</bdi>, the first <bdi lang=\"ar\" dir=\"rtl\">و</bdi> drops in the imperfect. The final <bdi lang=\"ar\" dir=\"rtl\">ي</bdi> also drops in the singular command, leaving just <bdi lang=\"ar\" dir=\"rtl\">ق</bdi>.</p>\n<p><strong>Adjacent</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَقْرُون</bdi> has weak letters in positions two and three. <bdi lang=\"ar\" dir=\"rtl\">لَوَى</bdi>, <bdi lang=\"ar\" dir=\"rtl\">يَلْوِي</bdi>, and <bdi lang=\"ar\" dir=\"rtl\">اِلْوِ</bdi> follow the final-weak pattern here, with the middle <bdi lang=\"ar\" dir=\"rtl\">و</bdi> still visible.</p>\n</details>"
-    }
-   ],
-   "practice": [
-    {
-     "q": "Al-Fātiḥah 1:5 · Who is asking for help in <bdi lang=\"ar\" dir=\"rtl\">نَسْتَعِينُ</bdi>?",
-     "a": "<p>“We” are asking. The initial <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">نَـ</bdi> marks the first-person plural imperfect. The verb is Form X, from the hollow root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ع و ن</bdi>. The long <em>ī</em> in the surface form reflects a change involving the weak middle root letter.</p>",
-     "surah": 1,
-     "ayah": 5,
-     "word": 4
-    },
-    {
-     "q": "An-Nisāʾ 4:95 · What is the weak letter in <bdi lang=\"ar\" dir=\"rtl\">وَعَدَ</bdi>?",
-     "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و ع د</bdi>. Initial <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و</bdi> is visible in this past form (“promised”), but it drops from the familiar imperfect <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَعِدُ</bdi>.</p>",
-     "surah": 4,
-     "ayah": 95,
-     "word": 24
-    },
-    {
-     "q": "Al-Baqarah 2:30 · What root lies behind <bdi lang=\"ar\" dir=\"rtl\">قَالَ</bdi>?",
-     "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ق و ل</bdi>. Compare the past <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">قَالَ</bdi> (“said”) with <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَقُولُ</bdi>. The imperfect shows the middle <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و</bdi> that appears as <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ا</bdi> in the past.</p>",
-     "surah": 2,
-     "ayah": 30,
-     "word": 2
-    },
-    {
-     "q": "Fuṣṣilat 41:33 · Which weak letter does <bdi lang=\"ar\" dir=\"rtl\">دَعَا</bdi> hide?",
-     "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">د ع و</bdi>. The verse uses the perfect “invited.” The final <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ا</bdi> of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">دَعَا</bdi> corresponds to the weak <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و</bdi> seen in the imperfect <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَدْعُو</bdi>.</p>",
-     "surah": 41,
-     "ayah": 33,
-     "word": 5
-    },
-    {
-     "q": "Al-Baqarah 2:24 · Which parts of the root are weak in <bdi lang=\"ar\" dir=\"rtl\">فَاتَّقُوا</bdi>?",
-     "a": "<p>Root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و ق ي</bdi> is weak at both ends. The verse has a Form VIII plural command, with prefixed <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">فَ</bdi> (“then”) and the masculine plural ending <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ـُوا</bdi>. Its Form I relatives include <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">وَقَى</bdi> and <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَقِي</bdi>.</p>",
-     "surah": 2,
-     "ayah": 24,
-     "word": 6
-    },
-    {
-     "q": "Āl ʿImrān 3:78 · What does the long ū in <bdi lang=\"ar\" dir=\"rtl\">يَلْوُونَ</bdi> mark?",
-     "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ل و ي</bdi>, with adjacent weak letters. The verb is masculine plural (“they twist”). The long <em>ū</em> is the plural ending. Compare the singular <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَلْوِي</bdi>, where the final root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ي</bdi> is visible.</p>",
-     "surah": 3,
-     "ayah": 78,
-     "word": 4
-    }
-   ],
-   "drills": [
-    "initial",
-    "hollow",
-    "final",
-    "double"
-   ],
-   "quiz": [
-    {
-     "q": "What makes a verb “weak” (مُعْتَلّ)?",
-     "options": [
-      "It has fewer than three letters",
-      "A root letter is [[و]] or [[ي]]",
-      "It is in the passive",
-      "It has a hamza"
-     ],
-     "a": 1,
-     "why": "Weak letters change or disappear across forms."
-    },
-    {
-     "q": "What is the root of [[قَالَ]]?",
-     "options": [
-      "[[ق ا ل]]",
-      "[[ق ي ل]]",
-      "[[ق و ل]]",
-      "[[ق ل ل]]"
-     ],
-     "a": 2,
-     "why": "The present [[يَقُولُ]] shows the hidden middle wāw."
-    },
-    {
-     "q": "What is the present tense of [[وَعَدَ]] (he promised)?",
-     "options": [
-      "[[يَوْعِدُ]]",
-      "[[يَعِدُ]]",
-      "[[يَعُودُ]]",
-      "[[يُوعِدُ]]"
-     ],
-     "a": 1,
-     "why": "The initial wāw drops in the Form I present."
-    },
-    {
-     "q": "What does [[لَمْ يَدْعُ]] mean?",
-     "options": [
-      "he did not call",
-      "he calls",
-      "call!",
-      "he will not call"
-     ],
-     "a": 0,
-     "why": "The jussive after [[لَمْ]] drops the final wāw of [[يَدْعُو]]."
-    },
-    {
-     "q": "What is the command “Say!” to one male?",
-     "options": [
-      "[[قَالْ]]",
-      "[[قُولْ]]",
-      "[[قُلْ]]",
-      "[[قِلْ]]"
-     ],
-     "a": 2,
-     "why": "The long ū shortens before the final sukūn."
-    }
-   ]
-  },
-  "sarf-hamza-doubling": {
-   "blocks": [
-    {
-     "t": "html",
-     "x": "<p><strong>Hamzated</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَهْمُوز</bdi> verbs have hamza in the root. In <bdi lang=\"ar\" dir=\"rtl\">سَأَلَ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">يَسْأَلُ</bdi>, the middle consonant is hamza, even when it sits on an alif. A few common commands lose a root hamza, as in <bdi lang=\"ar\" dir=\"rtl\">أَكَلَ</bdi> → <bdi lang=\"ar\" dir=\"rtl\">كُلْ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">أَخَذَ</bdi> → <bdi lang=\"ar\" dir=\"rtl\">خُذْ</bdi>.</p>\n<p><strong>Doubled</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مُضَاعَف</bdi> triliteral verbs have identical second and third root consonants. In <bdi lang=\"ar\" dir=\"rtl\">مَدَّ</bdi>, the shadda represents the two dāls of <bdi lang=\"ar\" dir=\"rtl\">م د د</bdi>. They separate before <bdi lang=\"ar\" dir=\"rtl\">ـتُ</bdi> in <bdi lang=\"ar\" dir=\"rtl\">مَدَدْتُ</bdi>. Some commands allow both contracted and separated forms, such as <bdi lang=\"ar\" dir=\"rtl\">رُدَّ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">اُرْدُدْ</bdi>.</p>\n<p>A shadda may also come from the pattern. Form II <bdi lang=\"ar\" dir=\"rtl\">عَلَّمَ</bdi> doubles the middle root consonant, while the root itself has three different letters <bdi lang=\"ar\" dir=\"rtl\">ع ل م</bdi>.</p>"
-    }
-   ],
-   "practice": [
-    {
-     "q": "Al-ʿAlaq 96:4 · What marks <bdi lang=\"ar\" dir=\"rtl\">عَلَّمَ</bdi> as Form II?",
-     "a": "<p>The shadda doubles <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ل</bdi>, the middle consonant of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ع ل م</bdi>. It matches the past pattern <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">فَعَّلَ</bdi> and means “he taught” here.</p>",
-     "surah": 96,
-     "ayah": 4,
-     "word": 2
-    },
-    {
-     "q": "Al-Baqarah 2:186 · What is left when you remove the object suffix from <bdi lang=\"ar\" dir=\"rtl\">سَأَلَكَ</bdi>?",
-     "a": "<p><bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">سَأَلَ</bdi> remains. The root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">س أ ل</bdi> has a middle hamza, and <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ـكَ</bdi> is the object pronoun “you.”</p>",
-     "surah": 2,
-     "ayah": 186,
-     "word": 2
-    },
-    {
-     "q": "Luqmān 31:19 · Why does <bdi lang=\"ar\" dir=\"rtl\">وَاغْضُضْ</bdi> show two letters ض?",
-     "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">غ ض ض</bdi>. The verse uses the separated singular command <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">اُغْضُضْ</bdi>, so both occurrences of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ض</bdi> are written. Compare the contracted past <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">غَضَّ</bdi>.</p>",
-     "surah": 31,
-     "ayah": 19,
-     "word": 4
-    }
-   ],
-   "drills": [
-    "hamza",
-    "doubled"
-   ],
-   "quiz": [
-    {
-     "q": "What kind of root does [[سَأَلَ]] have?",
-     "options": [
-      "Doubled",
-      "Hollow",
-      "Hamzated",
-      "Four-letter"
-     ],
-     "a": 2,
-     "why": "Its middle root letter is a hamza: [[س ء ل]]."
-    },
-    {
-     "q": "What is the command of [[أَكَلَ]] (he ate)?",
-     "options": [
-      "[[أُكُلْ]]",
-      "[[كُلْ]]",
-      "[[اِكْلْ]]",
-      "[[أَكِّلْ]]"
-     ],
-     "a": 1,
-     "why": "A few common commands lose the root hamza."
-    },
-    {
-     "q": "What does the shadda in [[مَدَّ]] represent?",
-     "options": [
-      "Two identical root letters",
-      "The Form II pattern",
-      "A feminine ending",
-      "A lost hamza"
-     ],
-     "a": 0,
-     "why": "The root is [[م د د]]; the two dāls merge."
-    },
-    {
-     "q": "How is “I extended” written?",
-     "options": [
-      "[[مَدَّتُ]]",
-      "[[مَدْتُ]]",
-      "[[مَدَدْتُ]]",
-      "[[مُدِدْتُ]]"
-     ],
-     "a": 2,
-     "why": "The two dāls separate before [[ـتُ]]."
-    },
-    {
-     "q": "In [[عَلَّمَ]], where does the shadda come from?",
-     "options": [
-      "A doubled root",
-      "The Form II pattern",
-      "A hamza",
-      "Tanwīn"
-     ],
-     "a": 1,
-     "why": "The root [[ع ل م]] has three different letters; Form II doubles the middle one."
-    }
-   ]
-  },
-  "sarf-quadriliterals": {
-   "blocks": [
-    {
-     "t": "html",
-     "x": "<p>The basic quadriliteral past pattern <bdi lang=\"ar\" dir=\"rtl\">فَعْلَلَ</bdi> has four root positions. In <bdi lang=\"ar\" dir=\"rtl\">وَسْوَسَ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">يُوَسْوِسُ</bdi>, all four consonants belong to the root <bdi lang=\"ar\" dir=\"rtl\">و س و س</bdi>. <bdi lang=\"ar\" dir=\"rtl\">زَلْزَلَ</bdi> (“he shook”) follows the same basic pattern.</p>\n<p>Augmented quadriliterals add material to the four-letter base. Compare <bdi lang=\"ar\" dir=\"rtl\">دَحْرَجَ</bdi> (“he rolled something”) and <bdi lang=\"ar\" dir=\"rtl\">تَدَحْرَجَ</bdi> (“it rolled”). The added <bdi lang=\"ar\" dir=\"rtl\">تَـ</bdi> gives the pattern <bdi lang=\"ar\" dir=\"rtl\">تَفَعْلَلَ</bdi>. The textbook also shows the augmented pattern <bdi lang=\"ar\" dir=\"rtl\">اِفْعَلَلَّ</bdi>, as in <bdi lang=\"ar\" dir=\"rtl\">اِقْشَعَرَّ</bdi> (“it shivered”).</p>"
-    }
-   ],
-   "practice": [
-    {
-     "q": "Qāf 50:16 · Which four consonants make up the root of <bdi lang=\"ar\" dir=\"rtl\">تُوَسْوِسُ</bdi>?",
-     "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و س و س</bdi>. The preceding <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">تُـ</bdi> is the third-person feminine singular imperfect prefix here, matching <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">نَفْسُهُ</bdi> (“his soul”).</p>",
-     "surah": 50,
-     "ayah": 16,
-     "word": 6
-    }
-   ],
-   "drills": [
-    "four"
-   ],
-   "quiz": [
-    {
-     "q": "How many root letters does [[وَسْوَسَ]] have?",
-     "options": [
-      "Two",
-      "Three",
-      "Four",
-      "Five"
-     ],
-     "a": 2,
-     "why": "Its root is [[و س و س]]."
-    },
-    {
-     "q": "What is the basic four-letter past pattern?",
-     "options": [
-      "[[فَعَّلَ]]",
-      "[[فَعْلَلَ]]",
-      "[[فَاعَلَ]]",
-      "[[تَفَعَّلَ]]"
-     ],
-     "a": 1,
-     "why": "[[فَعْلَلَ]] has four root positions."
-    },
-    {
-     "q": "What is added in [[تَدَحْرَجَ]] compared with [[دَحْرَجَ]]?",
-     "options": [
-      "A final [[ت]]",
-      "An initial [[تَـ]]",
-      "A shadda",
-      "A long vowel"
-     ],
-     "a": 1,
-     "why": "The augmented pattern is [[تَفَعْلَلَ]]."
-    },
-    {
-     "q": "What does [[تُوَسْوِسُ]] mean?",
-     "options": [
-      "he whispers",
-      "she whispers",
-      "whisper!",
-      "she whispered"
-     ],
-     "a": 1,
-     "why": "The present prefix [[تُـ]] here marks “she”."
-    },
-    {
-     "q": "Which verb follows the same pattern as [[وَسْوَسَ]]?",
-     "options": [
-      "[[زَلْزَلَ]]",
-      "[[عَلَّمَ]]",
-      "[[قَاتَلَ]]",
-      "[[اِسْتَغْفَرَ]]"
-     ],
-     "a": 0,
-     "why": "[[زَلْزَلَ]] is [[فَعْلَلَ]] from [[ز ل ز ل]]."
-    }
-   ]
-  },
-  "sarf-derived-nouns": {
-   "blocks": [
-    {
-     "t": "html",
-     "x": "<p>Morphology identifies the word form. Nahw explains how that form works in the sentence.</p>\n<ul>\n<li><strong>Description.</strong> An active participle can describe someone doing an action. A passive participle describes someone or something affected by it. A descriptive adjective <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">صِفَة مُشَبَّهَة</bdi> often expresses a quality, as in <bdi lang=\"ar\" dir=\"rtl\">كَرِيمٌ</bdi> (“generous”).</li>\n<li><strong>Verb-like use.</strong> A participle or verbal noun can govern another word. In 26:3, the active participle <bdi lang=\"ar\" dir=\"rtl\">بَاخِعٌ</bdi> takes the object <bdi lang=\"ar\" dir=\"rtl\">نَفْسَكَ</bdi>. In 4:161, the verbal noun <bdi lang=\"ar\" dir=\"rtl\">أَكْل</bdi> has an attached pronoun for the doer and <bdi lang=\"ar\" dir=\"rtl\">أَمْوَالَ</bdi> as its object.</li>\n<li><strong>Cognate accusative</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَفْعُول مُطْلَق</bdi>. A related verbal noun can emphasize the action or specify its kind or number. In 73:8, <bdi lang=\"ar\" dir=\"rtl\">تَبْتِيلًا</bdi> reinforces the command <bdi lang=\"ar\" dir=\"rtl\">تَبَتَّلْ</bdi>.</li>\n<li><strong>Reason or purpose</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَفْعُول لِأَجْلِهِ</bdi>. A verbal noun can explain why an action happens. In 43:58, <bdi lang=\"ar\" dir=\"rtl\">جَدَلًا</bdi> expresses the purpose of raising the comparison: to argue.</li>\n<li><strong>Noun-like clause</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَصْدَر مُؤَوَّل</bdi>. <bdi lang=\"ar\" dir=\"rtl\">أَنْ</bdi> with a verb or <bdi lang=\"ar\" dir=\"rtl\">أَنَّ</bdi> with a subject and predicate can function as a noun phrase. In 2:184, <bdi lang=\"ar\" dir=\"rtl\">أَنْ تَصُومُوا</bdi> (“that you fast”) is what the sentence calls better.</li>\n</ul>"
-    }
-   ],
-   "practice": [
-    {
-     "q": "Ash-Shuʿarāʾ 26:3 · Which word is governed by <bdi lang=\"ar\" dir=\"rtl\">بَاخِعٌ</bdi>?",
-     "a": "<p>The active participle <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">بَاخِعٌ</bdi> governs the following object <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">نَفْسَكَ</bdi> (“yourself”). The participle functions like a verb while retaining its noun form.</p>",
-     "surah": 26,
-     "ayah": 3,
-     "word": 2
-    },
-    {
-     "q": "Al-Muzzammil 73:8 · What is the function of <bdi lang=\"ar\" dir=\"rtl\">تَبْتِيلًا</bdi>?",
-     "a": "<p>It is a verbal noun from the same root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ب ت ل</bdi> as the command <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">تَبَتَّلْ</bdi>. It reinforces the action as a cognate accusative, though it takes a different derived pattern.</p>",
-     "surah": 73,
-     "ayah": 8,
-     "word": 6
-    },
-    {
-     "q": "Al-Baqarah 2:184 · How does <bdi lang=\"ar\" dir=\"rtl\">أَنْ تَصُومُوا</bdi> function as a noun clause?",
-     "a": "<p>The clause “that you fast” serves as the subject of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">خَيْرٌ</bdi> (“better”). After <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">أَنْ</bdi>, the imperfect is subjunctive, so the final <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ن</bdi> of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">تَصُومُونَ</bdi> drops.</p>",
-     "surah": 2,
-     "ayah": 184,
-     "word": 27
-    }
-   ],
-   "drills": [
-    "derived-nouns"
-   ],
-   "quiz": [
-    {
-     "q": "What does an active participle describe?",
-     "options": [
-      "Someone doing the action",
-      "Someone affected by the action",
-      "The time of the action",
-      "The reason for the action"
-     ],
-     "a": 0,
-     "why": "For example, [[نَاصِرٌ]], one who helps."
-    },
-    {
-     "q": "What is a cognate accusative (مَفْعُول مُطْلَق)?",
-     "options": [
-      "Any object of a verb",
-      "A verbal noun from the same root that emphasises or specifies the action",
-      "A noun of place",
-      "A plural object"
-     ],
-     "a": 1,
-     "why": "In 73:8, [[تَبْتِيلًا]] reinforces [[تَبَتَّلْ]]."
-    },
-    {
-     "q": "What does the مَفْعُول لِأَجْلِهِ express?",
-     "options": [
-      "Place",
-      "Manner",
-      "Reason or purpose",
-      "Number"
-     ],
-     "a": 2,
-     "why": "It explains why the action happens, as with [[جَدَلًا]] in 43:58."
-    },
-    {
-     "q": "In 2:184, what does [[أَنْ تَصُومُوا]] function as?",
-     "options": [
-      "A command",
-      "A noun phrase: “your fasting”",
-      "A conditional clause",
-      "An adjective"
-     ],
-     "a": 1,
-     "why": "[[أَنْ]] with a verb can stand in for a verbal noun."
-    },
-    {
-     "q": "What is [[كَرِيمٌ]]?",
-     "options": [
-      "An active participle",
-      "A passive participle",
-      "A descriptive adjective (صِفَة مُشَبَّهَة)",
-      "A verbal noun"
-     ],
-     "a": 2,
-     "why": "It expresses a lasting quality: generous."
-    }
-   ]
-  },
-  "sarf-plurals": {
-   "blocks": [
-    {
-     "t": "html",
-     "x": "<p>Sound plurals retain the stem and add endings. Compare <bdi lang=\"ar\" dir=\"rtl\">مُؤْمِنٌ</bdi> with nominative <bdi lang=\"ar\" dir=\"rtl\">مُؤْمِنُونَ</bdi> and accusative or genitive <bdi lang=\"ar\" dir=\"rtl\">مُؤْمِنِينَ</bdi>. The sound feminine plural uses <bdi lang=\"ar\" dir=\"rtl\">ـَات</bdi>, as in <bdi lang=\"ar\" dir=\"rtl\">مُؤْمِنَاتٌ</bdi>.</p>\n<p>Broken plurals change the stem internally. Learn the singular and plural together: the plural pattern alone does not identify a unique singular.</p>\n<table class=\"lesson-table\">\n<thead><tr><th scope=\"col\">Singular</th><th scope=\"col\">Plural</th><th scope=\"col\">Plural pattern</th></tr></thead>\n<tbody>\n<tr><td lang=\"ar\" dir=\"rtl\">شَهْرٌ</td><td lang=\"ar\" dir=\"rtl\">أَشْهُرٌ</td><td lang=\"ar\" dir=\"rtl\">أَفْعُل</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">عَمَلٌ</td><td lang=\"ar\" dir=\"rtl\">أَعْمَالٌ</td><td lang=\"ar\" dir=\"rtl\">أَفْعَال</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">رَسُولٌ</td><td lang=\"ar\" dir=\"rtl\">رُسُلٌ</td><td lang=\"ar\" dir=\"rtl\">فُعُل</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">شَدِيدٌ</td><td lang=\"ar\" dir=\"rtl\">شِدَادٌ</td><td lang=\"ar\" dir=\"rtl\">فِعَال</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">صَاعِقَةٌ</td><td lang=\"ar\" dir=\"rtl\">صَوَاعِقُ</td><td lang=\"ar\" dir=\"rtl\">فَوَاعِل</td></tr>\n</tbody>\n</table>"
-    }
-   ],
-   "practice": [
-    {
-     "q": "Āl ʿImrān 3:184 · How is the plural <bdi lang=\"ar\" dir=\"rtl\">رُسُلٌ</bdi> formed?",
-     "a": "<p>It is the broken plural of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">رَسُولٌ</bdi>, on the pattern <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">فُعُل</bdi>. The internal vowels change and the singular’s long <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و</bdi> is absent.</p>",
-     "surah": 3,
-     "ayah": 184,
-     "word": 5
-    },
-    {
-     "q": "Al-Muʾminūn 23:1 · What ending makes <bdi lang=\"ar\" dir=\"rtl\">الْمُؤْمِنُونَ</bdi> a sound plural?",
-     "a": "<p><bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ـُونَ</bdi> marks the nominative sound masculine plural. The singular stem <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">مُؤْمِن</bdi> stays intact.</p>",
-     "surah": 23,
-     "ayah": 1,
-     "word": 3
-    }
-   ],
-   "drills": [
-    "plurals"
-   ],
-   "quiz": [
-    {
-     "q": "How does a sound plural form?",
-     "options": [
-      "By changing the vowels inside",
-      "By keeping the stem and adding an ending",
-      "By adding [[الـ]]",
-      "By doubling a letter"
-     ],
-     "a": 1,
-     "why": "As in [[مُؤْمِنٌ]] → [[مُؤْمِنُونَ]]."
-    },
-    {
-     "q": "What is the plural of [[رَسُولٌ]]?",
-     "options": [
-      "[[رَسُولُونَ]]",
-      "[[رُسُلٌ]]",
-      "[[رَسَائِلُ]]",
-      "[[أَرْسَالٌ]]"
-     ],
-     "a": 1,
-     "why": "It follows the broken pattern [[فُعُل]]."
-    },
-    {
-     "q": "Which pattern does [[أَعْمَالٌ]] follow?",
-     "options": [
-      "[[أَفْعُل]]",
-      "[[فِعَال]]",
-      "[[أَفْعَال]]",
-      "[[فَوَاعِل]]"
-     ],
-     "a": 2,
-     "why": "From the singular [[عَمَلٌ]]."
-    },
-    {
-     "q": "Why learn singular and plural together?",
-     "options": [
-      "Plurals are always regular",
-      "The plural pattern does not identify a unique singular",
-      "Singulars have no pattern",
-      "Only for feminine words"
-     ],
-     "a": 1,
-     "why": "Several singular shapes can share one plural pattern, and vice versa."
-    },
-    {
-     "q": "What is the feminine sound plural of [[مُؤْمِنَةٌ]]?",
-     "options": [
-      "[[مُؤْمِنُونَ]]",
-      "[[مُؤْمِنِينَ]]",
-      "[[مُؤْمِنَاتٌ]]",
-      "[[مَآمِنُ]]"
-     ],
-     "a": 2,
-     "why": "The feminine sound plural ends in [[ـَات]]."
-    }
-   ]
   }
- }
 }

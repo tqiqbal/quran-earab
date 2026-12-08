@@ -1,0 +1,588 @@
+{
+  "lessons": {
+    "n10-1-intro": {
+      "blocks": [
+        { "t": "p", "x": "**Al-afʿāl al-nāqiṣah** [[الْأَفْعَال النَّاقِصَة]], the “incomplete afʿāl”, are also called **kāna and her sisters** [[كَانَ وَأَخَوَاتُهَا]]. [[كَانَ]] is the most common." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كَانَ", "en": "was" },
+            { "ar": "صَارَ", "en": "became" },
+            { "ar": "أَصْبَحَ", "en": "became (by morning)" },
+            { "ar": "أَمْسَى", "en": "became (by evening)" },
+            { "ar": "ظَلَّ", "en": "remained, kept on" },
+            { "ar": "بَاتَ", "en": "spent the night" },
+            { "ar": "لَيْسَ", "en": "is not" },
+            { "ar": "مَا زَالَ", "en": "still" },
+            { "ar": "مَا دَامَ", "en": "as long as" }
+          ],
+          "compact": true
+        },
+        { "t": "h", "x": "Incomplete in meaning" },
+        { "t": "p", "x": "[[كَانَ]] on its own, “he was…”, leaves the listener asking “was what?”. Compare [[أَكَلَ]] “he ate”, which is complete. That is why these afʿāl are called incomplete." },
+        { "t": "h", "x": "A jumla ismiyya" },
+        { "t": "p", "x": "A sentence with a fiʿl nāqiṣ is **not** a jumla fiʿliyya. It is a **jumla ismiyya**. The part before “was” is the **mubtadaʾ**, and the part after it is the **khabar** or **mutaʿalliq bil-khabar**, just as in chapter 5." },
+        { "t": "note", "x": "The difference: in a normal jumla ismiyya the “is” is invisible. Here the “was” is a real word, and it is **part of the mubtadaʾ**." }
+      ],
+      "quiz": [
+        {
+          "q": "A sentence with a fiʿl nāqiṣ is…",
+          "options": ["a jumla fiʿliyya", "a jumla ismiyya", "a fragment", "a passive"],
+          "a": 1,
+          "why": "It is labeled as ismiyya."
+        },
+        {
+          "q": "Why are these afʿāl “incomplete”?",
+          "options": ["They have no past", "They do not give a complete meaning alone", "They are ḥarfs", "They have no doer"],
+          "a": 1,
+          "why": "“He was…” needs more."
+        },
+        {
+          "q": "In a kāna sentence, the “was” belongs to…",
+          "options": ["the khabar", "the mubtadaʾ", "neither", "the mutaʿalliq"],
+          "a": 1,
+          "why": "It is part of the mubtadaʾ."
+        },
+        {
+          "q": "Which is a sister of kāna?",
+          "options": ["[[قَالَ]]", "[[أَصْبَحَ]]", "[[خَلَقَ]]", "[[جَاءَ]]"],
+          "a": 1,
+          "why": "[[أَصْبَحَ]] “became”."
+        },
+        {
+          "q": "[[لَيْسَ]] means…",
+          "options": ["was", "became", "is not", "still"],
+          "a": 2,
+          "why": "“Is not”."
+        }
+      ]
+    },
+    "n10-2-structure": {
+      "blocks": [
+        { "t": "p", "x": "On the sentence level, a kāna sentence has a **mubtadaʾ** and a **khabar** or **mutaʿalliq bil-khabar**." },
+        {
+          "t": "table",
+          "head": ["Bucket", "Made of", "Status"],
+          "rows": [
+            ["Mubtadaʾ", "**fiʿl nāqiṣ + ism kāna** [[اسْم كَانَ]]", "ism kāna: marfūʿ"],
+            ["Khabar", "khabar kāna [[خَبَر كَانَ]]", "**manṣūb**"],
+            ["Mutaʿalliq bil-khabar", "a jārr-majrūr or special muḍāf", "—"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَكَانَ اللَّهُ عَلِيمًا حَكِيمًا", "en": "And Allah is ever knowing and wise." }
+          ]
+        },
+        {
+          "t": "table",
+          "head": ["Words", "Sentence level", "Fragment level"],
+          "rows": [
+            ["[[كَانَ اللَّهُ]]", "mubtadaʾ", "[[كَانَ]] fiʿl nāqiṣ; [[اللَّهُ]] ism kāna (marfūʿ)"],
+            ["[[عَلِيمًا حَكِيمًا]]", "khabar", "khabar kāna (manṣūb), then a second khabar"]
+          ]
+        },
+        { "t": "p", "x": "The ism of kāna can also be inside the fiʿl: [[كَانُوا]] “they were”, [[كُنْتُمْ]] “you were”." },
+        { "t": "note", "x": "When [[كَانَ]] is used of Allah, it often means “has always been and is”, not only “was”." }
+      ],
+      "quiz": [
+        {
+          "q": "The mubtadaʾ of a kāna sentence is…",
+          "options": ["the ism kāna only", "the fiʿl nāqiṣ + ism kāna", "the khabar", "the fiʿl only"],
+          "a": 1,
+          "why": "The fiʿl nāqiṣ is part of it."
+        },
+        {
+          "q": "Khabar kāna is…",
+          "options": ["marfūʿ", "manṣūb", "majrūr", "light"],
+          "a": 1,
+          "why": "Manṣūb."
+        },
+        {
+          "q": "Ism kāna is…",
+          "options": ["marfūʿ", "manṣūb", "majrūr", "always a pronoun"],
+          "a": 0,
+          "why": "Marfūʿ."
+        },
+        {
+          "q": "In [[كُنْتُمْ]], the ism kāna is…",
+          "options": ["inside the fiʿl: “you all”", "missing", "manṣūb", "a ḥarf"],
+          "a": 0,
+          "why": "An inside pronoun."
+        },
+        {
+          "q": "In [[وَكَانَ اللَّهُ عَلِيمًا]], [[عَلِيمًا]] is…",
+          "options": ["ism kāna", "khabar kāna", "ḥāl", "mafʿūl bihi"],
+          "a": 1,
+          "why": "Manṣūb khabar."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[وَكَانَ اللَّهُ عَلِيمًا حَكِيمًا]] on both levels.", "a": "Mubtadaʾ: [[كَانَ اللَّهُ]] (fiʿl nāqiṣ + ism kāna, marfūʿ). Khabar: [[عَلِيمًا]] and [[حَكِيمًا]] (khabar kāna, manṣūb).", "surah": 4, "ayah": 17, "rich": true }
+      ]
+    },
+    "n10-3-abnormal": {
+      "blocks": [
+        { "t": "p", "x": "Kāna sentences can be abnormal in the same way as chapter 5: a part after “was” comes before the ism kāna, with **taqdīm** (bringing forward) and **taʾkhīr** (delaying)." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَكَانَ لَهُ ثَمَرٌ", "en": "And he had fruit." }
+          ]
+        },
+        {
+          "t": "table",
+          "head": ["Words", "Label"],
+          "rows": [
+            ["[[كَانَ … ثَمَرٌ]]", "mubtadaʾ muʾakhkhar: fiʿl nāqiṣ + ism kāna, delayed"],
+            ["[[لَهُ]]", "mutaʿalliq bil-khabar muqaddam"]
+          ]
+        },
+        { "t": "p", "x": "This is the kāna form of the “he has” sentence from 5.5: “there was” and “he had” put the jārr-majrūr first." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ", "en": "And there is none comparable to Him: [[لَهُ]] and the khabar [[كُفُوًا]] come before the ism kāna [[أَحَدٌ]]." }
+          ]
+        },
+        { "t": "note", "x": "The khabar or mutaʿalliq can move before the ism kāna, but the ism kāna never moves before the fiʿl nāqiṣ." }
+      ],
+      "quiz": [
+        {
+          "q": "In [[وَكَانَ لَهُ ثَمَرٌ]], [[ثَمَرٌ]] is…",
+          "options": ["khabar kāna", "ism kāna, delayed", "mafʿūl bihi", "ḥāl"],
+          "a": 1,
+          "why": "The marfūʿ ism kāna comes last."
+        },
+        {
+          "q": "In [[وَكَانَ لَهُ ثَمَرٌ]], [[لَهُ]] is…",
+          "options": ["mubtadaʾ", "mutaʿalliq bil-khabar muqaddam", "khabar", "fāʿil"],
+          "a": 1,
+          "why": "The fronted jārr-majrūr."
+        },
+        {
+          "q": "In [[وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ]], the ism kāna is…",
+          "options": ["[[لَهُ]]", "[[كُفُوًا]]", "[[أَحَدٌ]]", "inside the fiʿl"],
+          "a": 2,
+          "why": "Marfūʿ and delayed."
+        },
+        {
+          "q": "Which is manṣūb in 112:4?",
+          "options": ["[[أَحَدٌ]]", "[[كُفُوًا]]", "[[لَهُ]]", "none"],
+          "a": 1,
+          "why": "The khabar kāna."
+        },
+        {
+          "q": "Taqdīm means…",
+          "options": ["delaying", "bringing forward", "negating", "repeating"],
+          "a": 1,
+          "why": "Bringing forward."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ]].", "a": "[[لَمْ]] negation; [[يَكُنْ … أَحَدٌ]] mubtadaʾ muʾakhkhar (fiʿl nāqiṣ + ism kāna); [[لَهُ]] mutaʿalliq bil-khabar muqaddam; [[كُفُوًا]] khabar kāna muqaddam (manṣūb).", "surah": 112, "ayah": 4, "rich": true }
+      ]
+    },
+    "n10-4-complex": {
+      "blocks": [
+        { "t": "p", "x": "In a complex kāna sentence the khabar is a full sentence, and it can **only be a jumla fiʿliyya**. The ism kāna comes first; the khabar never comes before the fiʿl nāqiṣ." },
+        {
+          "t": "table",
+          "head": ["Pattern", "Meaning", "Example"],
+          "rows": [
+            ["kāna + muḍāriʿ", "was doing, used to do", "[[بِمَا كُنْتُمْ تَعْمَلُونَ]] of what you used to do"],
+            ["kāna + māḍī", "had done, long ago", "[[كَانُوا قَدْ ظَلَمُوا]] they had done wrong"]
+          ]
+        },
+        {
+          "t": "table",
+          "head": ["Words", "Label"],
+          "rows": [
+            ["[[كُنْتُمْ]]", "mubtadaʾ: fiʿl nāqiṣ + ism kāna (inside, “you all”)"],
+            ["[[تَعْمَلُونَ]]", "khabar: a jumla fiʿliyya, in the place of naṣb"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The khabar of a complex kāna sentence can only be…",
+          "options": ["a jumla ismiyya", "a jumla fiʿliyya", "a jārr-majrūr", "a pointer"],
+          "a": 1,
+          "why": "Only a jumla fiʿliyya."
+        },
+        {
+          "q": "[[كَانُوا يَعْمَلُونَ]] means…",
+          "options": ["they will do", "they used to do", "they did not do", "do!"],
+          "a": 1,
+          "why": "Kāna + muḍāriʿ."
+        },
+        {
+          "q": "In [[كُنْتُمْ تَعْمَلُونَ]], the khabar is…",
+          "options": ["[[كُنْتُمْ]]", "[[تَعْمَلُونَ]]", "both", "none"],
+          "a": 1,
+          "why": "The jumla fiʿliyya."
+        },
+        {
+          "q": "Kāna + māḍī gives…",
+          "options": ["an action long ago, “had done”", "a habit", "the future", "a command"],
+          "a": 0,
+          "why": "“Had done”."
+        },
+        {
+          "q": "Can the khabar come before the fiʿl nāqiṣ in this pattern?",
+          "options": ["Yes", "No", "Only with إِنَّ", "Only in questions"],
+          "a": 1,
+          "why": "Never before the fiʿl nāqiṣ."
+        }
+      ]
+    },
+    "n10-5-translating": {
+      "blocks": [
+        { "t": "p", "x": "To translate a kāna sentence smoothly, follow a set order: **ism kāna, then the fiʿl nāqiṣ, then the khabar**." },
+        {
+          "t": "table",
+          "head": ["Arabic order", "Translate as"],
+          "rows": [
+            ["[[كَانَ]] + [[اللَّهُ]] + [[غَفُورًا]]", "Allah + was (is ever) + forgiving"],
+            ["[[أَصْبَحَ]] + [[فُؤَادُ أُمِّ مُوسَى]] + [[فَارِغًا]]", "The heart of Musa’s mother + became + empty"],
+            ["[[فَأَصْبَحْتُمْ]] + [[بِنِعْمَتِهِ]] + [[إِخْوَانًا]]", "you + became + by His favour, brothers"]
+          ]
+        },
+        { "t": "note", "x": "Bring the mutaʿalliq bil-khabar in wherever English reads naturally." }
+      ],
+      "quiz": [
+        {
+          "q": "Which do you translate first?",
+          "options": ["The fiʿl nāqiṣ", "The ism kāna", "The khabar", "The mutaʿalliq"],
+          "a": 1,
+          "why": "Ism, then fiʿl nāqiṣ, then khabar."
+        },
+        {
+          "q": "[[وَكَانَ اللَّهُ غَفُورًا]] translates as…",
+          "options": ["Allah forgave", "Allah is ever forgiving", "Forgive, Allah", "Allah will forgive"],
+          "a": 1,
+          "why": "Ism + was + khabar."
+        },
+        {
+          "q": "[[أَصْبَحَ]] translates as…",
+          "options": ["remained", "became", "is not", "still"],
+          "a": 1,
+          "why": "“Became”."
+        },
+        {
+          "q": "In [[فَأَصْبَحْتُمْ إِخْوَانًا]], who became brothers?",
+          "options": ["They", "You all", "We", "He"],
+          "a": 1,
+          "why": "[[ـتُمْ]] “you all”."
+        },
+        {
+          "q": "What is [[إِخْوَانًا]]?",
+          "options": ["ism kāna", "khabar of أَصْبَحَ", "ḥāl", "mafʿūl bihi"],
+          "a": 1,
+          "why": "Manṣūb khabar of a sister of kāna."
+        }
+      ],
+      "practice": [
+        { "q": "Translate [[فَأَصْبَحْتُمْ بِنِعْمَتِهِ إِخْوَانًا]] in the order ism, fiʿl, khabar.", "a": "“And you became, by His favour, brothers”: [[ـتُمْ]] ism, [[أَصْبَحَ]] fiʿl nāqiṣ, [[إِخْوَانًا]] khabar, [[بِنِعْمَتِهِ]] mutaʿalliq bil-khabar.", "surah": 3, "ayah": 103, "rich": true }
+      ]
+    },
+    "n10-6-negating": {
+      "blocks": [
+        { "t": "p", "x": "Kāna sentences are labeled like a jumla ismiyya but **negated like a jumla fiʿliyya**, because they begin with a fiʿl." },
+        {
+          "t": "table",
+          "head": ["Tense", "Negation"],
+          "rows": [
+            ["Past", "[[مَا كَانَ]] or [[لَمْ يَكُنْ]]"],
+            ["Present", "[[لَا يَكُونُ]] or [[مَا يَكُونُ]]"],
+            ["Future", "[[لَنْ يَكُونَ]]"]
+          ]
+        },
+        { "t": "note", "x": "[[لَمْ يَكُنْ]] is the lightest form of [[يَكُونُ]], with its long vowel shortened. [[مَا كَانَ]] is easier to recognise at first." },
+        { "t": "h", "x": "Two negation templates" },
+        {
+          "t": "table",
+          "head": ["Template", "Meaning", "Example"],
+          "rows": [
+            ["[[مَا كَانَ لِـ]] X [[أَنْ]] + muḍāriʿ", "It is not for X to do Y", "[[وَمَا كَانَ لِنَفْسٍ أَنْ تَمُوتَ إِلَّا بِإِذْنِ اللَّهِ]] It is not for a soul to die except by Allah’s permission"],
+            ["[[مَا كَانَ]] X [[لِـ]] + muḍāriʿ", "X would never do Y", "[[وَمَا كَانَ اللَّهُ لِيُضِلَّ قَوْمًا]] Allah would never lead a people astray"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "مَا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِنْ رِجَالِكُمْ", "en": "Muhammad is not the father of any of your men: [[أَبَا]] khabar kāna (one of the five special isms, manṣūb with alif)." }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Kāna sentences are negated like…",
+          "options": ["a jumla ismiyya", "a jumla fiʿliyya", "a fragment", "a passive"],
+          "a": 1,
+          "why": "They begin with a fiʿl."
+        },
+        {
+          "q": "Future negation of kāna?",
+          "options": ["[[لَمْ يَكُنْ]]", "[[لَنْ يَكُونَ]]", "[[مَا كَانَ]]", "[[لَيْسَ]]"],
+          "a": 1,
+          "why": "[[لَنْ]] + light."
+        },
+        {
+          "q": "[[مَا كَانَ لِنَفْسٍ أَنْ تَمُوتَ]] means…",
+          "options": ["a soul will die", "it is not for a soul to die", "a soul was dead", "every soul dies"],
+          "a": 1,
+          "why": "Template 1."
+        },
+        {
+          "q": "[[مَا كَانَ اللَّهُ لِيُضِلَّ]] means…",
+          "options": ["Allah misguided", "Allah would never misguide", "Allah will misguide", "Do not misguide"],
+          "a": 1,
+          "why": "Template 2."
+        },
+        {
+          "q": "In 33:40, why is it [[أَبَا]] and not [[أَبُو]]?",
+          "options": ["It is khabar kāna, manṣūb", "It is jarr", "It is ism kāna", "It is a pair"],
+          "a": 0,
+          "why": "A special ism, manṣūb with alif."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[مَا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ]].", "a": "[[مَا]] negation; mubtadaʾ [[كَانَ مُحَمَّدٌ]] (fiʿl nāqiṣ + ism kāna); khabar [[أَبَا أَحَدٍ]] (iḍāfah; [[أَبَا]] khabar kāna, manṣūb).", "surah": 33, "ayah": 40, "rich": true },
+        { "q": "Which template is [[وَمَا كَانَ اللَّهُ لِيُضِلَّ قَوْمًا]]?", "a": "Template 2: [[مَا كَانَ]] X [[لِـ]] + muḍāriʿ, “Allah would never…”.", "surah": 9, "ayah": 115, "rich": true }
+      ]
+    },
+    "n11-1-intro": {
+      "blocks": [
+        { "t": "p", "x": "A **compound ism** is a whole sentence that works as **one ism**. Once it is built, it can fill any slot an ism can fill: mubtadaʾ, khabar, fāʿil, mafʿūl bihi or muḍāf ilayh." },
+        { "t": "p", "x": "Certain ḥarfs and ẓurūf act as **tools** that turn the sentence after them into a compound ism:" },
+        {
+          "t": "table",
+          "head": ["Tool", "Followed by", "Lesson"],
+          "rows": [
+            ["[[أَنْ]] al-maṣdariyyah", "a jumla fiʿliyya", "11.2"],
+            ["[[أَنَّ]]", "a jumla ismiyya", "11.2"],
+            ["[[إِذْ]], [[إِذَا]], [[يَوْمَ]] …", "a sentence, as muḍāf ilayh", "11.3"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ", "en": "“That you fast” is better for you: [[أَنْ تَصُومُوا]] is a compound ism, the mubtadaʾ." }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A compound ism is…",
+          "options": ["a two-word ism", "a sentence that works as one ism", "a plural", "an iḍāfah"],
+          "a": 1,
+          "why": "A whole sentence in an ism slot."
+        },
+        {
+          "q": "[[أَنْ]] is followed by…",
+          "options": ["a jumla ismiyya", "a jumla fiʿliyya", "a ḥarf", "nothing"],
+          "a": 1,
+          "why": "[[أَنْ]] + fiʿliyya."
+        },
+        {
+          "q": "[[أَنَّ]] is followed by…",
+          "options": ["a jumla ismiyya", "a jumla fiʿliyya", "a command", "a fragment"],
+          "a": 0,
+          "why": "[[أَنَّ]] + ismiyya."
+        },
+        {
+          "q": "In [[وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ]], the mubtadaʾ is…",
+          "options": ["[[خَيْرٌ]]", "[[أَنْ تَصُومُوا]]", "[[لَكُمْ]]", "[[تَصُومُوا]] alone"],
+          "a": 1,
+          "why": "The compound ism."
+        },
+        {
+          "q": "Which slots can a compound ism fill?",
+          "options": ["Only mubtadaʾ", "Any slot an ism can fill", "Only mafʿūl", "None"],
+          "a": 1,
+          "why": "Any ism slot."
+        }
+      ]
+    },
+    "n11-2-an-anna": {
+      "blocks": [
+        { "t": "h", "x": "أَنْ + jumla fiʿliyya" },
+        { "t": "p", "x": "**[[أَنْ]] al-maṣdariyyah** comes before a fiʿl (making a muḍāriʿ light) and turns the sentence into a compound ism: “to do”, “that he does”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ", "en": "compound ism as **mubtadaʾ**" },
+            { "ar": "أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَنْ تَخْشَعَ قُلُوبُهُمْ", "en": "compound ism as **fāʿil** of [[يَأْنِ]]: “has the time not come … that their hearts be humbled?”" }
+          ]
+        },
+        { "t": "h", "x": "أَنَّ + jumla ismiyya" },
+        { "t": "p", "x": "**[[أَنَّ]]** is a ḥarf of naṣb (2.8). With its ism and khabar it becomes a compound ism meaning “that …”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ", "en": "compound ism as **mafʿūl bihi** of [[اعْلَمْ]]: “know that there is no god but Allah”" }
+          ]
+        },
+        { "t": "note", "x": "[[إِنَّ]] with kasrah opens a sentence or a quote. [[أَنَّ]] with fatḥah sits inside a sentence as “that”." }
+      ],
+      "quiz": [
+        {
+          "q": "What does [[أَنْ]] do to a muḍāriʿ?",
+          "options": ["Nothing", "Makes it light", "Makes it lightest", "Makes it past"],
+          "a": 1,
+          "why": "It is a light ḥarf."
+        },
+        {
+          "q": "In 47:19, the compound ism [[أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ]] is…",
+          "options": ["fāʿil", "mafʿūl bihi", "mubtadaʾ", "ḥāl"],
+          "a": 1,
+          "why": "What is to be known."
+        },
+        {
+          "q": "In 57:16, [[أَنْ تَخْشَعَ قُلُوبُهُمْ]] is…",
+          "options": ["mafʿūl bihi", "fāʿil of [[يَأْنِ]]", "mubtadaʾ", "khabar"],
+          "a": 1,
+          "why": "It is what “has come”."
+        },
+        {
+          "q": "Which one means “that” inside a sentence?",
+          "options": ["[[إِنَّ]]", "[[أَنَّ]]", "[[إِنْ]]", "[[لَنْ]]"],
+          "a": 1,
+          "why": "[[أَنَّ]] with fatḥah."
+        },
+        {
+          "q": "[[أَنَّ]] is followed by…",
+          "options": ["a jumla ismiyya", "a jumla fiʿliyya", "a fiʿl only", "a ḥarf"],
+          "a": 0,
+          "why": "Its ism and khabar."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ]] on the sentence level.", "a": "Mubtadaʾ: [[أَنْ تَصُومُوا]] (compound ism). Khabar: [[خَيْرٌ]]. Mutaʿalliq bil-khabar: [[لَكُمْ]].", "surah": 2, "ayah": 184, "rich": true },
+        { "q": "What job does [[أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ]] do in the sentence?", "a": "It is a compound ism and the mafʿūl bihi of [[اعْلَمْ]]: “know **that** there is no god but Allah”.", "surah": 47, "ayah": 19, "rich": true }
+      ]
+    },
+    "n11-3-mudaf-ilayh": {
+      "blocks": [
+        { "t": "p", "x": "Some ẓurūf, words of time and place, are special muḍāfs that are followed not by one ism but by a **whole sentence**. That sentence becomes a **compound muḍāf ilayh**." },
+        { "t": "h", "x": "إِذْ" },
+        { "t": "p", "x": "[[إِذْ]] means “when” and refers to the **past**, whether a jumla ismiyya, a māḍī or a muḍāriʿ follows it." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ", "en": "And when your Lord said to the angels…" }
+          ]
+        },
+        { "t": "h", "x": "إِذَا" },
+        { "t": "p", "x": "With a **jumla fiʿliyya**, [[إِذَا]] means “when” for the **future**, and it always has a second part: when X happens, Y. With a **jumla ismiyya**, it is [[إِذَا]] of **surprise** (al-fujāʾiyyah): “and suddenly…”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِذَا جَاءَ نَصْرُ اللَّهِ", "en": "When the help of Allah comes… (future meaning, though جَاءَ is māḍī)" },
+            { "ar": "فَإِذَا هِيَ حَيَّةٌ تَسْعَى", "en": "and suddenly it was a snake, moving" }
+          ]
+        },
+        { "t": "h", "x": "يَوْمَ" },
+        { "t": "p", "x": "[[يَوْمَ]] + a sentence means “the day on which…”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "يَوْمَ يَقُومُ النَّاسُ لِرَبِّ الْعَالَمِينَ", "en": "the Day when mankind will stand before the Lord of the worlds" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What follows these special ẓurūf?",
+          "options": ["A single ism", "A whole sentence", "A ḥarf", "Nothing"],
+          "a": 1,
+          "why": "A sentence, as compound muḍāf ilayh."
+        },
+        {
+          "q": "[[إِذْ]] refers to…",
+          "options": ["the future", "the past", "a surprise", "a command"],
+          "a": 1,
+          "why": "Past."
+        },
+        {
+          "q": "[[إِذَا]] + jumla fiʿliyya means…",
+          "options": ["suddenly", "when (future), with a second part", "when (past)", "if only"],
+          "a": 1,
+          "why": "Future “when”."
+        },
+        {
+          "q": "[[فَإِذَا هِيَ حَيَّةٌ]] uses which إِذَا?",
+          "options": ["Of time", "Of surprise", "Of condition", "Of negation"],
+          "a": 1,
+          "why": "With a jumla ismiyya: surprise."
+        },
+        {
+          "q": "[[يَوْمَ يَقُومُ النَّاسُ]]: the sentence after [[يَوْمَ]] is…",
+          "options": ["mafʿūl bihi", "compound muḍāf ilayh", "fāʿil", "khabar"],
+          "a": 1,
+          "why": "The day of that event."
+        }
+      ],
+      "practice": [
+        { "q": "Why does [[إِذَا جَاءَ]] mean “when … comes” and not “when … came”?", "a": "[[إِذَا]] with a jumla fiʿliyya refers to the future, even when the fiʿl is māḍī. The sentence after it is its compound muḍāf ilayh.", "surah": 110, "ayah": 1, "rich": true },
+        { "q": "Which [[إِذَا]] is this, and why?", "a": "[[إِذَا]] of surprise (al-fujāʾiyyah): it is followed by a jumla ismiyya, [[هِيَ حَيَّةٌ]].", "surah": 20, "ayah": 20, "rich": true }
+      ]
+    },
+    "n11-4-harf-sheet": {
+      "blocks": [
+        { "t": "p", "x": "The beginner Nahw chapters end with a reference sheet: each ḥarf you have met, what it does and how to label it." },
+        {
+          "t": "table",
+          "head": ["Ḥarf", "Label", "What it does"],
+          "rows": [
+            ["[[فِي]], [[مِنْ]], [[بِـ]] …", "ḥarf jarr", "makes the next ism majrūr (2.7)"],
+            ["[[إِنَّ]], [[أَنَّ]], [[لَعَلَّ]] …", "ḥarf naṣb", "makes its ism manṣūb (2.8)"],
+            ["[[وَ]], [[فَـ]], [[ثُمَّ]], [[أَوْ]]", "ḥarf ʿaṭf", "the maʿṭūf copies the status (4.3)"],
+            ["[[لَـ]]", "lām al-tawkīd", "emphasis, no effect (5.3)"],
+            ["[[أَنْ]], [[لَنْ]], [[كَيْ]], [[حَتَّى]]", "ḥarf nāṣib", "makes a muḍāriʿ light (7.3)"],
+            ["[[لَمْ]], [[لَمَّا]], [[لَا]] al-nāhiya, [[إِنْ]]", "ḥarf jāzim", "makes a muḍāriʿ lightest (7.3)"],
+            ["[[لَا]] al-nāfiya, [[مَا]]", "ḥarf nafy", "negates, no effect on a fiʿl (9.2)"],
+            ["[[قَدْ]]", "ḥarf taḥqīq", "with a māḍī: “already, certainly”; not usually translated"],
+            ["[[سَـ]], [[سَوْفَ]]", "ḥarf istiqbāl", "makes a muḍāriʿ future (7.2)"],
+            ["[[هَلْ]], [[أَ]]", "ḥarf istifhām", "yes-or-no question (6.8)"]
+          ]
+        },
+        { "t": "note", "x": "When labeling a ḥarf, give its kind and, if it has one, its effect: “[[لَمْ]]: ḥarf jāzim; [[يَلِدْ]] majzūm by it”." }
+      ],
+      "quiz": [
+        {
+          "q": "[[لَمْ]] is labeled…",
+          "options": ["ḥarf jarr", "ḥarf jāzim", "ḥarf ʿaṭf", "ḥarf naṣb"],
+          "a": 1,
+          "why": "It makes the muḍāriʿ lightest."
+        },
+        {
+          "q": "Which ḥarf has no grammatical effect?",
+          "options": ["[[لَنْ]]", "[[فِي]]", "[[قَدْ]]", "[[إِنَّ]]"],
+          "a": 2,
+          "why": "[[قَدْ]] adds meaning only."
+        },
+        {
+          "q": "[[قَدْ]] with a māḍī means…",
+          "options": ["might", "already, certainly", "not", "when"],
+          "a": 1,
+          "why": "Certainty."
+        },
+        {
+          "q": "[[حَتَّى]] before a muḍāriʿ makes it…",
+          "options": ["light", "lightest", "past", "normal"],
+          "a": 0,
+          "why": "A ḥarf nāṣib."
+        },
+        {
+          "q": "[[ثُمَّ]] is…",
+          "options": ["ḥarf jarr", "ḥarf ʿaṭf", "ḥarf istifhām", "ḥarf jāzim"],
+          "a": 1,
+          "why": "A connector."
+        }
+      ]
+    }
+  }
+}

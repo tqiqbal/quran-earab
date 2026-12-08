@@ -6,7 +6,7 @@ import {
     NIcon, NTabs, NTabPane, NAlert, NProgress, useMessage
 } from 'naive-ui';
 import { ArrowBack, ArrowForward, CheckmarkCircle, EllipseOutline, OpenOutline } from '@vicons/ionicons5';
-import { loadCurriculum, findLesson, loadLessonContent, loadDrills } from '../lib/course.js';
+import { loadCurriculum, findLesson, loadLessonContent, loadDrills, rich, label } from '../lib/course.js';
 import { progress, recordQuiz, setLessonDone, PASS_MARK } from '../store/progress.js';
 import LessonBlocks from '../components/LessonBlocks.vue';
 import QuizRunner from '../components/QuizRunner.vue';
@@ -108,13 +108,13 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
 
             <header class="page-head">
                 <p class="kicker">Lesson {{ position + 1 }} of {{ siblings.length }}</p>
-                <h1>{{ lesson.title }}</h1>
+                <h1 v-html="label(lesson.title)" />
                 <n-space style="margin-top: .6rem" align="center">
                     <n-tag v-if="record.done" type="success" round :bordered="false">
                         <template #icon><n-icon><checkmark-circle /></n-icon></template>Completed
                     </n-tag>
                     <n-tag v-if="record.best !== undefined" round :bordered="false">Best score {{ Math.round(record.best * 100) }}%</n-tag>
-                    <span class="muted">{{ lesson.summary }}</span>
+                    <span class="muted" v-html="label(lesson.summary)" />
                 </n-space>
             </header>
 
@@ -137,16 +137,16 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
                 </div>
             </n-card>
 
-            <!-- Quranic practice (Sarf) -->
+            <!-- Quranic practice -->
             <n-card v-if="content.practice?.length" class="section-card" title="Quranic practice">
                 <p class="muted note">Say your answer before opening each question.</p>
                 <n-collapse>
                     <n-collapse-item v-for="(item, i) in content.practice" :key="i" :name="i">
-                        <template #header><span class="practice-q" v-html="item.q" /></template>
-                        <div class="lesson-content"><p v-html="item.a" /></div>
+                        <template #header><span class="practice-q" v-html="item.rich ? rich(item.q) : item.q" /></template>
+                        <div class="lesson-content"><p v-html="item.rich ? rich(item.a) : item.a" /></div>
                         <router-link :to="ayahLink(item)" class="practice-link">
                             <n-button size="small" secondary type="primary">
-                                Open word in Ayah Study
+                                {{ item.word ? 'Open word' : 'Open ayah' }} in Ayah Study
                                 <template #icon><n-icon><open-outline /></n-icon></template>
                             </n-button>
                         </router-link>
@@ -202,7 +202,7 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
                             <n-icon :class="{ ok: progress.lessons[item.id]?.done }">
                                 <checkmark-circle v-if="progress.lessons[item.id]?.done" /><ellipse-outline v-else />
                             </n-icon>
-                            {{ item.title }}
+                            <span v-html="label(item.title)" />
                         </router-link>
                     </li>
                 </ol>
@@ -230,7 +230,7 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
 .aside-list .n-icon { flex: none; color: var(--ink-3); }
 .aside-list .n-icon.ok { color: var(--right); }
 @media (max-width: 1000px) {
-    .lesson-layout { grid-template-columns: 1fr; }
+    .lesson-layout { grid-template-columns: minmax(0, 1fr); }
     .lesson-aside { position: static; }
 }
 </style>

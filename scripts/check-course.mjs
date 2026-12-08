@@ -7,6 +7,7 @@ const curriculum = read('course/curriculum.json');
 const ids = new Set();
 let lessons = 0;
 let questions = 0;
+const drillTopics = [];
 
 for (const level of curriculum.levels) {
     const file = read(level.file).lessons;
@@ -25,6 +26,11 @@ for (const level of curriculum.levels) {
             if (q.options?.length !== 4 || new Set(q.options).size !== 4) problems.push(`${where}: needs four different options`);
             if (!(q.a >= 0 && q.a < 4)) problems.push(`${where}: answer index out of range`);
         }
+        for (const [i, item] of (content.practice || []).entries()) {
+            if (!item.q || !item.a || !(item.surah >= 1 && item.surah <= 114) || !(item.ayah >= 1)) problems.push(`${lesson.id} practice ${i + 1}: needs a question, an answer, a surah and an ayah`);
+        }
+        if (content.passage && !(content.passage[0] >= 1 && content.passage[0] <= 114 && content.passage[1] <= content.passage[2])) problems.push(`${lesson.id}: bad passage range`);
+        for (const topic of content.drills || []) drillTopics.push([lesson.id, topic]);
         for (const block of content.blocks || []) {
             if (block.t === 'table' && block.rows.some(row => row.length !== block.head.length)) problems.push(`${lesson.id}: table row length differs from header`);
         }
@@ -36,7 +42,13 @@ const glossary = read('course/glossary.json');
 for (const term of glossary) if (!ids.has(term.lesson)) problems.push(`Glossary term ${term.tr} links to missing lesson ${term.lesson}`);
 
 const drills = read('course/drills.json');
-for (const drill of drills.drills) if (!drills.topics[drill.topic]) problems.push(`Drill ${drill.id} has unknown topic ${drill.topic}`);
+const drillIds = new Set();
+for (const drill of drills.drills) {
+    if (!drills.topics[drill.topic]) problems.push(`Drill ${drill.id} has unknown topic ${drill.topic}`);
+    if (drillIds.has(drill.id)) problems.push(`Duplicate drill id ${drill.id}`);
+    drillIds.add(drill.id);
+}
+for (const [id, topic] of drillTopics) if (!drills.drills.some(drill => drill.topic === topic)) problems.push(`${id}: no drills for topic ${topic}`);
 
 if (problems.length) {
     console.error(problems.join('\n'));

@@ -1,0 +1,354 @@
+{
+  "lessons": {
+    "n8-2-passive": {
+      "blocks": [
+        { "t": "p", "x": "In the **passive** [[الْفِعْل الْمَبْنِيّ لِلْمَجْهُول]], the doer is not mentioned. “Man was created” instead of “Allah created man”." },
+        { "t": "h", "x": "Sentence structure" },
+        { "t": "p", "x": "A passive sentence has two core parts:" },
+        {
+          "t": "table",
+          "head": ["Part", "Status"],
+          "rows": [
+            ["the passive fiʿl", "—"],
+            ["nāʾib al-fāʿil [[نَائِب الْفَاعِل]], the “stand-in doer”", "marfūʿ"]
+          ]
+        },
+        { "t": "p", "x": "There is **no fāʿil** and **no mafʿūl bihi**. A mutaʿalliq bil-fiʿl and a ẓarf can still appear." },
+        { "t": "h", "x": "Recognising the passive" },
+        {
+          "t": "table",
+          "head": ["Tense", "Vowel pattern", "Example", "Translation"],
+          "rows": [
+            ["Past", "**u – i** on the first and second-to-last letters: [[فُعِلَ]]", "[[خُلِقَ]]", "X was ___ed"],
+            ["Present", "**u – a**: ḍammah on the prefix, fatḥah before the last letter: [[يُفْعَلُ]]", "[[يُخْلَقُ]]", "X is ___ed"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كُتِبَ عَلَيْكُمُ الصِّيَامُ", "en": "Fasting was prescribed for you: [[كُتِبَ]] passive fiʿl, [[عَلَيْكُمُ]] mutaʿalliq bil-fiʿl, [[الصِّيَامُ]] nāʾib al-fāʿil" },
+            { "ar": "يُوحَى إِلَيَّ", "en": "it is revealed to me" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What replaces the fāʿil in a passive sentence?",
+          "options": ["Mafʿūl bihi", "Nāʾib al-fāʿil", "Mubtadaʾ", "Nothing at all"],
+          "a": 1,
+          "why": "The stand-in doer."
+        },
+        {
+          "q": "What status is nāʾib al-fāʿil?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "Light"],
+          "a": 0,
+          "why": "Like the fāʿil, marfūʿ."
+        },
+        {
+          "q": "[[خُلِقَ]] means…",
+          "options": ["he created", "he was created", "he creates", "create!"],
+          "a": 1,
+          "why": "Past passive: u – i."
+        },
+        {
+          "q": "Which is a present passive?",
+          "options": ["[[يَخْلُقُ]]", "[[يُخْلَقُ]]", "[[خَلَقَ]]", "[[خُلِقَ]]"],
+          "a": 1,
+          "why": "u – a."
+        },
+        {
+          "q": "Can a passive sentence have a mafʿūl bihi?",
+          "options": ["Yes", "No", "Only two", "Only a pronoun"],
+          "a": 1,
+          "why": "It becomes the nāʾib al-fāʿil."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[كُتِبَ عَلَيْكُمُ الصِّيَامُ]].", "a": "[[كُتِبَ]] passive fiʿl; [[عَلَيْكُمُ]] mutaʿalliq bil-fiʿl; [[الصِّيَامُ]] nāʾib al-fāʿil (marfūʿ).", "surah": 2, "ayah": 183, "rich": true },
+        { "q": "Label [[وَخُلِقَ الْإِنْسَانُ ضَعِيفًا]].", "a": "[[خُلِقَ]] passive fiʿl; [[الْإِنْسَانُ]] nāʾib al-fāʿil; [[ضَعِيفًا]] ḥāl.", "surah": 4, "ayah": 28, "rich": true }
+      ]
+    },
+    "n8-3-benefits": {
+      "blocks": [
+        { "t": "p", "x": "Why leave the doer out? The Quran uses the passive for clear rhetorical reasons." },
+        { "t": "h", "x": "1. No reason to mention the doer" },
+        { "t": "p", "x": "The rule applies whoever does the action: [[وَإِذَا قُرِئَ الْقُرْآنُ فَاسْتَمِعُوا لَهُ]] “When the Quran is recited, listen to it”, whoever is reciting." },
+        { "t": "h", "x": "2. Respect for Allah" },
+        { "t": "p", "x": "Good is linked to Allah by name, while harm is left in the passive: [[أَشَرٌّ أُرِيدَ بِمَنْ فِي الْأَرْضِ أَمْ أَرَادَ بِهِمْ رَبُّهُمْ رَشَدًا]] “whether harm is intended for those on earth, or their Lord intends for them right guidance”." },
+        { "t": "h", "x": "3. Expanding the scope" },
+        { "t": "p", "x": "Without a named doer, the action can include anyone and everyone it applies to: [[كُتِبَ عَلَيْكُمُ الصِّيَامُ]] states the duty itself, not who wrote it." }
+      ],
+      "quiz": [
+        {
+          "q": "Which is one of the benefits of the passive?",
+          "options": ["Making the sentence past", "Showing respect for Allah", "Making a question", "Negating"],
+          "a": 1,
+          "why": "Harm is not linked to Allah by name."
+        },
+        {
+          "q": "In 72:10, why is [[أُرِيدَ]] passive?",
+          "options": ["The doer is unknown to Allah", "Out of respect: harm is not attributed by name", "It is a command", "It is plural"],
+          "a": 1,
+          "why": "Respect for Allah."
+        },
+        {
+          "q": "[[قُرِئَ الْقُرْآنُ]] leaves out the reciter because…",
+          "options": ["there is no reason to mention who recites", "the reciter is Allah", "the Quran is a fiʿl", "it is a mistake"],
+          "a": 0,
+          "why": "The rule holds whoever recites."
+        },
+        {
+          "q": "“Expanding the scope” means…",
+          "options": ["the action can apply to anyone", "the sentence becomes longer", "the fiʿl becomes plural", "the doer is repeated"],
+          "a": 0,
+          "why": "No named doer limits it."
+        },
+        {
+          "q": "How many benefits does this lesson list?",
+          "options": ["One", "Two", "Three", "Five"],
+          "a": 2,
+          "why": "Three."
+        }
+      ],
+      "practice": [
+        { "q": "Which fiʿl in this ayah is passive and which is active? Why the difference?", "a": "[[أُرِيدَ]] (harm) is passive; [[أَرَادَ]] with [[رَبُّهُمْ]] (guidance) is active. Good is attributed to Allah by name; harm is not, out of respect.", "surah": 72, "ayah": 10, "rich": true }
+      ]
+    },
+    "n8-4-transitivity": {
+      "blocks": [
+        { "t": "p", "x": "Only a fiʿl that takes a mafʿūl bihi can be made passive in the usual way. When the active sentence becomes passive, the **mafʿūl bihi becomes the nāʾib al-fāʿil** and turns marfūʿ." },
+        {
+          "t": "table",
+          "head": ["Active", "Passive"],
+          "rows": [
+            ["[[خَلَقَ اللَّهُ الْإِنْسَانَ]] Allah created man", "[[خُلِقَ الْإِنْسَانُ]] Man was created"],
+            ["fāʿil [[اللَّهُ]], mafʿūl bihi [[الْإِنْسَانَ]]", "nāʾib al-fāʿil [[الْإِنْسَانُ]]"]
+          ]
+        },
+        { "t": "h", "x": "Afʿāl with two mafʿūls" },
+        { "t": "p", "x": "Some afʿāl take two mafʿūl bihi, such as [[أَعْطَى]] “to give”. In the passive the first becomes the nāʾib al-fāʿil and the second stays manṣūb." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أُوتُوا الْكِتَابَ", "en": "they were given the Book: [[ـُوا]] nāʾib al-fāʿil, [[الْكِتَابَ]] still mafʿūl bihi" }
+          ]
+        },
+        { "t": "h", "x": "Afʿāl that need a ḥarf" },
+        { "t": "p", "x": "A fiʿl that reaches its object through a ḥarf can be passive with the jārr-majrūr kept: [[غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ]], “those upon whom anger has come”." }
+      ],
+      "quiz": [
+        {
+          "q": "In the passive, the mafʿūl bihi becomes…",
+          "options": ["the fāʿil", "the nāʾib al-fāʿil", "a ḥāl", "a mubtadaʾ"],
+          "a": 1,
+          "why": "It stands in for the doer."
+        },
+        {
+          "q": "Passive of [[خَلَقَ اللَّهُ الْإِنْسَانَ]]?",
+          "options": ["[[خُلِقَ الْإِنْسَانَ]]", "[[خُلِقَ الْإِنْسَانُ]]", "[[خَلَقَ الْإِنْسَانُ]]", "[[يُخْلَقُ اللَّهُ]]"],
+          "a": 1,
+          "why": "The new nāʾib al-fāʿil is marfūʿ."
+        },
+        {
+          "q": "With a two-object fiʿl in the passive, the second object is…",
+          "options": ["marfūʿ", "manṣūb", "majrūr", "removed"],
+          "a": 1,
+          "why": "It stays mafʿūl bihi."
+        },
+        {
+          "q": "In [[أُوتُوا الْكِتَابَ]], the nāʾib al-fāʿil is…",
+          "options": ["[[الْكِتَابَ]]", "[[ـُوا]]", "none", "[[أُوتِيَ]]"],
+          "a": 1,
+          "why": "The plural pronoun."
+        },
+        {
+          "q": "What happens to the fāʿil of the active sentence?",
+          "options": ["It becomes mafʿūl", "It is left out", "It becomes jarr", "It stays"],
+          "a": 1,
+          "why": "The passive omits the doer."
+        }
+      ]
+    },
+    "n9-2-filiyyah": {
+      "blocks": [
+        { "t": "p", "x": "Chapter 9 brings together the tools of **negation** [[النَّفْي]]. Each tool has its own tense, and some add a special meaning. This lesson covers negating a **jumla fiʿliyya**." },
+        {
+          "t": "table",
+          "head": ["Tense", "Tool", "Example"],
+          "rows": [
+            ["Past", "[[لَمْ]] + muḍāriʿ (lightest)", "[[لَمْ يَلِدْ]] He did not beget"],
+            ["Past (refuting a claim)", "[[مَا]] + māḍī", "[[مَا وَدَّعَكَ رَبُّكَ]] Your Lord has not abandoned you"],
+            ["Not yet", "[[لَمَّا]] + muḍāriʿ (lightest)", "[[وَلَمَّا يَدْخُلِ الْإِيمَانُ]] faith has not yet entered"],
+            ["Present", "[[لَا]] + muḍāriʿ (no effect)", "[[لَا يُكَلِّفُ اللَّهُ نَفْسًا]] Allah does not burden a soul"],
+            ["Present (refuting a claim)", "[[مَا]] + muḍāriʿ", "[[وَمَا يَنْطِقُ عَنِ الْهَوَى]] He does not speak from desire"],
+            ["Future", "[[لَنْ]] + muḍāriʿ (light)", "[[لَنْ تَنَالُوا الْبِرَّ]] You will never attain righteousness"]
+          ]
+        },
+        { "t": "h", "x": "Two kinds of لَا" },
+        { "t": "p", "x": "**Lā al-nāfiya** [[لَا النَّافِيَة]] negates and has **no effect** on the fiʿl. **Lā al-nāhiya** [[لَا النَّاهِيَة]] forbids and makes the fiʿl **lightest** (7.4). Compare [[لَا يَعْلَمُونَ]] “they do not know” with [[لَا تَحْزَنْ]] “do not grieve”." },
+        { "t": "note", "x": "[[مَا]] is used when answering an argument or denying something said: it is the tool of refutation and debate." }
+      ],
+      "quiz": [
+        {
+          "q": "Which negates the past with a muḍāriʿ?",
+          "options": ["[[لَنْ]]", "[[لَمْ]]", "[[لَا]]", "[[لَيْسَ]]"],
+          "a": 1,
+          "why": "[[لَمْ]] + lightest."
+        },
+        {
+          "q": "Which negates the future?",
+          "options": ["[[لَمْ]]", "[[مَا]]", "[[لَنْ]]", "[[لَمَّا]]"],
+          "a": 2,
+          "why": "[[لَنْ]] + light."
+        },
+        {
+          "q": "[[لَمَّا]] + muḍāriʿ means…",
+          "options": ["when", "not yet", "never", "did not"],
+          "a": 1,
+          "why": "“Not yet”."
+        },
+        {
+          "q": "Lā al-nāfiya does what to the fiʿl?",
+          "options": ["Makes it light", "Makes it lightest", "Nothing", "Makes it past"],
+          "a": 2,
+          "why": "It has no effect."
+        },
+        {
+          "q": "[[مَا]] + māḍī is used especially for…",
+          "options": ["future", "refuting a claim", "commands", "questions"],
+          "a": 1,
+          "why": "Refutation."
+        }
+      ],
+      "practice": [
+        { "q": "Which negation tool is used in [[مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَى]], and why fits it?", "a": "[[مَا]] + māḍī: it refutes a claim (that the Prophet had been abandoned).", "surah": 93, "ayah": 3, "rich": true },
+        { "q": "Is the [[لَا]] in [[لَا يُكَلِّفُ اللَّهُ نَفْسًا]] nāfiya or nāhiya?", "a": "Nāfiya: it negates (“does not burden”) and [[يُكَلِّفُ]] keeps its normal ḍammah.", "surah": 2, "ayah": 286, "rich": true }
+      ]
+    },
+    "n9-3-ismiyyah": {
+      "blocks": [
+        { "t": "p", "x": "A **jumla ismiyya** is negated with three tools." },
+        {
+          "t": "table",
+          "head": ["Tool", "Effect", "Example"],
+          "rows": [
+            ["[[لَيْسَ]]", "khabar becomes manṣūb, often with [[بِـ]]", "[[لَيْسَ كَمِثْلِهِ شَيْءٌ]]"],
+            ["[[مَا]]", "khabar often manṣūb or with [[بِـ]]", "[[مَا هَٰذَا بَشَرًا]]"],
+            ["[[لَا]] al-nāfiya lil-jins", "absolute negation of a whole category", "[[لَا رَيْبَ فِيهِ]]"]
+          ]
+        },
+        { "t": "h", "x": "Absolute categorical negation" },
+        { "t": "p", "x": "**Lā al-nāfiya lil-jins** [[لَا النَّافِيَة لِلْجِنْس]] denies a whole category: “there is **absolutely no** doubt”. Its ism comes right after it and is **light and manṣūb**: [[رَيْبَ]], [[إِلَٰهَ]]. This is the **third reason** for an ism to be light." },
+        {
+          "t": "table",
+          "head": ["Words", "Sentence level"],
+          "rows": [
+            ["[[لَا رَيْبَ]]", "mubtadaʾ ([[لَا]] + its ism)"],
+            ["[[فِيهِ]]", "mutaʿalliq bil-khabar"]
+          ]
+        },
+        { "t": "note", "x": "If the ism after [[لَا]] is **marfūʿ and heavy**, it is an ordinary lā al-nāfiya, and exceptions are possible: [[لَا بَيْعٌ فِيهِ وَلَا خُلَّةٌ]]." }
+      ],
+      "quiz": [
+        {
+          "q": "The ism after lā al-nāfiya lil-jins is…",
+          "options": ["heavy and marfūʿ", "light and manṣūb", "majrūr", "non-flexible"],
+          "a": 1,
+          "why": "Light and manṣūb."
+        },
+        {
+          "q": "In [[لَا رَيْبَ فِيهِ]], [[فِيهِ]] is…",
+          "options": ["mubtadaʾ", "khabar", "mutaʿalliq bil-khabar", "mafʿūl"],
+          "a": 2,
+          "why": "A jārr-majrūr after “is”."
+        },
+        {
+          "q": "Lā al-nāfiya lil-jins is which reason for a light ism?",
+          "options": ["First", "Second", "Third", "It is not a reason"],
+          "a": 2,
+          "why": "After muḍāf and partly flexible."
+        },
+        {
+          "q": "[[لَا بَيْعٌ]] has an ism that is marfūʿ and heavy, so [[لَا]] is…",
+          "options": ["lā al-nāfiya lil-jins", "an ordinary lā al-nāfiya", "lā al-nāhiya", "a ḥarf of jarr"],
+          "a": 1,
+          "why": "Not the categorical kind."
+        },
+        {
+          "q": "Which tool negates a jumla ismiyya?",
+          "options": ["[[لَمْ]]", "[[لَنْ]]", "[[لَيْسَ]]", "[[لَمَّا]]"],
+          "a": 2,
+          "why": "[[لَيْسَ]]."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[لَا رَيْبَ فِيهِ]] on both levels.", "a": "Mubtadaʾ: [[لَا رَيْبَ]] ([[لَا]] al-nāfiya lil-jins + its ism [[رَيْبَ]], light and manṣūb). Mutaʿalliq bil-khabar: [[فِيهِ]] (jārr + majrūr).", "surah": 2, "ayah": 2, "rich": true },
+        { "q": "What is the khabar in [[مَا هَٰذَا بَشَرًا]], and what status is it?", "a": "[[بَشَرًا]], manṣūb because the sentence is negated with [[مَا]].", "surah": 12, "ayah": 31, "rich": true }
+      ]
+    },
+    "n9-4-shared": {
+      "blocks": [
+        { "t": "p", "x": "Some negation tools work with both kinds of sentence. They are **add-ons**: they add meaning and have **no grammatical effect**." },
+        { "t": "h", "x": "“Nothing but”" },
+        { "t": "p", "x": "[[مَا … إِلَّا]] and [[إِنْ … إِلَّا]] both mean “nothing but”, “only”. Here [[إِنْ]] is a negating [[إِنْ]], not “if”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ", "en": "Muhammad is nothing but a messenger." },
+            { "ar": "إِنْ هُوَ إِلَّا وَحْيٌ يُوحَى", "en": "It is nothing but revelation revealed." }
+          ]
+        },
+        { "t": "h", "x": "Summary of negation" },
+        {
+          "t": "table",
+          "head": ["Sentence", "Tool", "Tense / meaning", "Effect"],
+          "rows": [
+            ["Fiʿliyya", "[[لَمْ]]", "past", "lightest"],
+            ["Fiʿliyya", "[[لَمَّا]]", "not yet", "lightest"],
+            ["Fiʿliyya", "[[لَنْ]]", "future", "light"],
+            ["Fiʿliyya", "[[لَا]]", "present", "none"],
+            ["Both", "[[مَا]]", "refutation", "none on a fiʿl"],
+            ["Ismiyya", "[[لَيْسَ]]", "is not", "khabar manṣūb"],
+            ["Ismiyya", "[[لَا]] lil-jins", "absolutely no", "ism light, manṣūb"],
+            ["Both", "[[إِنْ / مَا … إِلَّا]]", "nothing but", "none"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "[[مَا … إِلَّا]] means…",
+          "options": ["never", "nothing but", "not yet", "did not"],
+          "a": 1,
+          "why": "Restriction: only."
+        },
+        {
+          "q": "In [[إِنْ هُوَ إِلَّا وَحْيٌ]], [[إِنْ]] means…",
+          "options": ["if", "not", "indeed", "that"],
+          "a": 1,
+          "why": "Negating [[إِنْ]]."
+        },
+        {
+          "q": "Do these shared tools change status?",
+          "options": ["Yes, naṣb", "Yes, jarr", "No", "Only on afʿāl"],
+          "a": 2,
+          "why": "No grammatical effect."
+        },
+        {
+          "q": "Which tool makes the muḍāriʿ light?",
+          "options": ["[[لَمْ]]", "[[لَنْ]]", "[[لَا]]", "[[مَا]]"],
+          "a": 1,
+          "why": "[[لَنْ]]."
+        },
+        {
+          "q": "[[وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ]] is…",
+          "options": ["a negated jumla ismiyya with restriction", "a question", "a command", "a fragment"],
+          "a": 0,
+          "why": "“Nothing but a messenger”."
+        }
+      ],
+      "practice": [
+        { "q": "What does [[وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ]] restrict?", "a": "It limits Muhammad’s role to being a messenger, through [[مَا … إِلَّا]] “nothing but”.", "surah": 3, "ayah": 144, "rich": true }
+      ]
+    }
+  }
+}
