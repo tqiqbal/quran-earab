@@ -45,6 +45,23 @@ export async function loadAllContent() {
 
 export const loadDrills = () => getJSON('course/drills.json');
 
+// Balāghah "spot the device" drills, shown as quiz questions. The three wrong options come from the same branch.
+export const loadSpotDrills = () => getJSON('course/balaghah-drills.json');
+export const SPOT_PREFIX = 'spot:';
+export function spotQuestion(item, data) {
+    const device = data.devices[item.device];
+    const others = shuffle(Object.keys(data.devices).filter(key => key !== item.device && data.devices[key].branch === device.branch)).slice(0, 3);
+    const span = item.to ? `${item.surah}:${item.ayah}–${item.to}` : `${item.surah}:${item.ayah}`;
+    return {
+        q: `Which device is at work in ${item.look}? (${span})`,
+        ar: item.ar,
+        options: [item.device, ...others].map(key => data.devices[key].name),
+        a: 0,
+        why: item.why,
+        ref: SPOT_PREFIX + item.id
+    };
+}
+
 const escapeHTML = text => String(text).replace(/[&<>"]/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[char]);
 
 // Lesson text marks Arabic as [[...]] and emphasis as **...**.

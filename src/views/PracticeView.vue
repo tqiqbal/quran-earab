@@ -1,21 +1,23 @@
 <script setup>
 import { computed, onMounted, ref, watch } from 'vue';
-import { RouterLink } from 'vue-router';
+import { RouterLink, useRoute } from 'vue-router';
 import { NCard, NTabs, NTabPane, NButton, NSpace, NResult, NSelect, NEmpty, NSkeleton, NRadioGroup, NRadioButton, NTag } from 'naive-ui';
-import { loadAllContent, loadDrills, shuffle, curriculum } from '../lib/course.js';
-import { progress, recordReview } from '../store/progress.js';
+import { loadAllContent, loadDrills, loadSpotDrills, spotQuestion, shuffle, curriculum, SPOT_PREFIX } from '../lib/course.js';
+import { progress, recordReview, recordDrill } from '../store/progress.js';
 import QuizRunner from '../components/QuizRunner.vue';
 import DrillRunner from '../components/DrillRunner.vue';
 
 const content = ref(null);
 const drillData = ref(null);
+const spotData = ref(null);
 const failed = ref(false);
-const tab = ref('review');
+const route = useRoute();
+const tab = ref(['review', 'mixed', 'spot', 'drills'].includes(route.query.tab) ? route.query.tab : 'review');
 
 async function load() {
     failed.value = false;
     try {
-        [content.value, drillData.value] = await Promise.all([loadAllContent(), loadDrills()]);
+        [content.value, drillData.value, spotData.value] = await Promise.all([loadAllContent(), loadDrills(), loadSpotDrills()]);
     } catch {
         failed.value = true;
     }
@@ -73,9 +75,25 @@ const drillItems = computed(() => {
     return all.filter(drill => drill.topic === drillTopic.value);
 });
 const drillStats = computed(() => {
-    const entries = Object.values(progress.drills);
+    const entries = Object.entries(progress.drills).filter(([id]) => !id.startsWith(SPOT_PREFIX)).map(([, entry]) => entry);
     return { tried: entries.length, mastered: entries.filter(entry => entry.last).length };
 });
+
+/* ---------- Balāghah: spot the device ---------- */
+const spotBranch = ref('all');
+const spotSet = ref([]);
+const spotRound = ref(0);
+const branchOptions = computed(() => [
+    { label: 'All three branches', value: 'all' },
+    ...Object.entries(spotData.value?.branches || {}).map(([value, label]) => ({ label, value }))
+]);
+const spotItems = computed(() => (spotData.value?.drills || [])
+    .filter(item => spotBranch.value === 'all' || spotData.value.devices[item.device].branch === spotBranch.value));
+function startSpot() {
+    spotSet.value = shuffle(spotItems.value).slice(0, 10).map(item => spotQuestion(item, spotData.value));
+    spotRound.value += 1;
+}
+watch([spotData, spotBranch], () => { if (spotData.value) startSpot(); });
 
 const missedFor = key => progress.missed[key];
 </script>
@@ -139,6 +157,22 @@ const missedFor = key => progress.missed[key];
                                         <n-button @click="mixedSet = []">Change scope</n-button>
                                     </n-space>
                                 </template>
+                            </n-result>
+                        </template>
+                    </quiz-runner>
+                </n-tab-pane>
+
+                <n-tab-pane name="spot" tab="Spot the device">
+                    <n-space align="center" justify="space-between" class="drill-bar">
+                        <n-select v-model:value="spotBranch" :options="branchOptions" style="width: 18rem; max-width: 100%" />
+                        <span class="muted">{{ spotItems.length }} ayahs</span>
+                    </n-space>
+                    <p class="muted hint">Read the ayah and name the Balāghah device. The choices come from the same branch.</p>
+                    <quiz-runner :key="spotRound" :questions="spotSet" @answer="answer => recordDrill(answer.ref, answer.right)">
+                        <template #result="{ answers }">
+                            <n-result :status="answers.filter(a => a.right).length >= 8 ? 'success' : 'info'" :title="`${answers.filter(a => a.right).length} of ${answers.length} correct`"
+                                description="Each answer counts towards your Balāghah drill accuracy.">
+                                <template #footer><n-button type="primary" @click="startSpot">Another round</n-button></template>
                             </n-result>
                         </template>
                     </quiz-runner>
