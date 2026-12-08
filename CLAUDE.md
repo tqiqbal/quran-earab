@@ -25,6 +25,17 @@ npx http-server
 
 **[index.html](index.html)** - Bayān homepage
 
+**[learn.html](learn.html)** - Learning path (the main course)
+- Seven levels from the alphabet to Quran Iʿrab, rendered by [learn.js](learn.js) from `course/curriculum.json` and `course/level-N.json`
+- Lesson player with a five-question check; progress handled by `Bayan` in [app.js](app.js)
+- Lesson text must be original; never copy from the reference PDFs (they are git-ignored)
+
+**[account.html](account.html)** - Optional sign-in
+- Supabase auth and progress sync, enabled by filling in [config.js](config.js); schema in `supabase/schema.sql`
+- With config empty the site runs in guest mode using localStorage
+
+**PWA** - `manifest.webmanifest` and [sw.js](sw.js) (network first, cache fallback). Add new files to `SHELL` in `sw.js`.
+
 **[nahw.html](nahw.html)** - Ayah Study (Nahw and Iʿrab)
 - Surah/Ayah selection interface
 - **Loads E'arab data from local JSON files** (pre-scraped via Python scraper)
@@ -185,7 +196,7 @@ const firstTwoCards = Array.from(cards).slice(0, 2);
 - Desktop: Top navigation bar with logo and page links
 - Mobile: Bottom navigation bar (≤768px) with icons and labels
 - Active page highlighting via [script.js](script.js)
-- Navigation links include Home (index.html), Nahw (nahw.html), Sarf (sarf-learn.html), and About (about.html)
+- Navigation links are Home, Learn (learn.html), Nahw (nahw.html), Sarf (sarf-learn.html), plus an account link added by app.js; About and Haadi are in the footer
 
 **Ayah Browsing (E'arab page):**
 - Previous/Next buttons with boundary detection
@@ -204,7 +215,7 @@ const firstTwoCards = Array.from(cards).slice(0, 2);
 **No Backend:**
 - Entirely client-side processing
 - All JavaScript runs in browser
-- No user data collection or storage
+- No user data is stored unless accounts are enabled in `config.js`, in which case email and lesson progress are held in the site owner's Supabase project
 - Requests subject to third-party API privacy policies
 
 **External Font Dependencies:**

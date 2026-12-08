@@ -1,0 +1,287 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "title": "Reading the script",
+      "arabic": "الْقِرَاءَة",
+      "summary": "Learn the 28 letters, how they join, and the marks that tell you how each one sounds. By the end you can sound out the opening ayahs of the Quran.",
+      "file": "course/level-1.json",
+      "lessons": [
+        {
+          "id": "r-alphabet",
+          "title": "The 28 letters",
+          "summary": "Names and sounds of the Arabic alphabet."
+        },
+        {
+          "id": "r-joining",
+          "title": "Joining letters",
+          "summary": "How a letter changes shape inside a word."
+        },
+        {
+          "id": "r-short-vowels",
+          "title": "Short vowels",
+          "summary": "Fatḥah, kasrah and ḍammah."
+        },
+        {
+          "id": "r-long-vowels",
+          "title": "Long vowels and sukūn",
+          "summary": "Stretching a vowel and stopping on a letter."
+        },
+        {
+          "id": "r-shaddah-tanwin",
+          "title": "Shaddah, tanwīn and الـ",
+          "summary": "Doubled letters, the n-ending and the word for “the”."
+        },
+        {
+          "id": "r-first-words",
+          "title": "Reading your first ayahs",
+          "summary": "Sound out the opening of Al-Fātiḥah word by word."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Words",
+      "arabic": "الْكَلِمَة",
+      "summary": "Every Arabic word is one of three kinds. Learn to recognise them and the four properties every ism carries: status, number, gender and definiteness.",
+      "file": "course/level-2.json",
+      "lessons": [
+        {
+          "id": "w-three-kinds",
+          "title": "Three kinds of words",
+          "summary": "Ism, fiʿl and ḥarf."
+        },
+        {
+          "id": "w-status",
+          "title": "Status: rafʿ, naṣb and jarr",
+          "summary": "How a word’s ending shows its role."
+        },
+        {
+          "id": "w-number",
+          "title": "Number",
+          "summary": "Singular, dual and plural endings."
+        },
+        {
+          "id": "w-gender",
+          "title": "Gender",
+          "summary": "Recognising masculine and feminine words."
+        },
+        {
+          "id": "w-definite",
+          "title": "Definite and indefinite",
+          "summary": "“The book” and “a book”."
+        },
+        {
+          "id": "w-pronouns",
+          "title": "Pronouns",
+          "summary": "Detached and attached pronouns."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Phrases",
+      "arabic": "الْمُرَكَّبَات",
+      "summary": "Words combine into small units before they form sentences. These five phrase types appear in almost every ayah.",
+      "file": "course/level-3.json",
+      "lessons": [
+        {
+          "id": "p-jarr",
+          "title": "The ḥarf of jarr",
+          "summary": "“In”, “from”, “to” and the word after them."
+        },
+        {
+          "id": "p-idafah",
+          "title": "Iḍāfah: the “of” phrase",
+          "summary": "Possession and belonging."
+        },
+        {
+          "id": "p-sifah",
+          "title": "Noun and adjective",
+          "summary": "How a description matches its noun."
+        },
+        {
+          "id": "p-pointing",
+          "title": "Pointing words",
+          "summary": "“This”, “that”, “these” and “those”."
+        },
+        {
+          "id": "p-inna",
+          "title": "إِنَّ and its sisters",
+          "summary": "The ḥarfs that cause naṣb."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Sentences",
+      "arabic": "الْجُمْلَة",
+      "summary": "Build and take apart the two kinds of Arabic sentence, then meet the verb in each of its tenses.",
+      "file": "course/level-4.json",
+      "lessons": [
+        {
+          "id": "s-nominal",
+          "title": "The nominal sentence",
+          "summary": "Subject and predicate without a word for “is”."
+        },
+        {
+          "id": "s-past",
+          "title": "The past tense verb",
+          "summary": "Conjugating “he did” for every person."
+        },
+        {
+          "id": "s-verbal",
+          "title": "The verbal sentence",
+          "summary": "Verb, doer and object."
+        },
+        {
+          "id": "s-present",
+          "title": "The present tense verb",
+          "summary": "“He does” and its three moods."
+        },
+        {
+          "id": "s-command",
+          "title": "Commands and prohibitions",
+          "summary": "“Do!” and “do not!”"
+        },
+        {
+          "id": "s-passive",
+          "title": "The passive voice",
+          "summary": "When the doer is left unnamed."
+        },
+        {
+          "id": "s-negation",
+          "title": "Negation and questions",
+          "summary": "Saying “not” and asking."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Word patterns (Sarf)",
+      "arabic": "الصَّرْف",
+      "summary": "See how one root grows into a family of related words. These lessons open in the Sarf course, which has its own conjugation drills; mark each one done when you finish it.",
+      "lessons": [
+        {
+          "id": "sarf-roots",
+          "title": "Roots and patterns",
+          "summary": "Three letters that carry a meaning.",
+          "href": "sarf-learn.html#roots"
+        },
+        {
+          "id": "sarf-families",
+          "title": "Verb families",
+          "summary": "The ten common forms.",
+          "href": "sarf-learn.html#families"
+        },
+        {
+          "id": "sarf-members",
+          "title": "Conjugating a family",
+          "summary": "Every word a family produces.",
+          "href": "sarf-learn.html#members"
+        },
+        {
+          "id": "sarf-weak-verbs",
+          "title": "Weak verbs",
+          "summary": "Roots containing و or ي.",
+          "href": "sarf-learn.html#weak-verbs"
+        },
+        {
+          "id": "sarf-hamza-doubling",
+          "title": "Hamza and doubling",
+          "summary": "Roots with ء or a repeated letter.",
+          "href": "sarf-learn.html#hamza-doubling"
+        },
+        {
+          "id": "sarf-quadriliterals",
+          "title": "Four-letter verbs",
+          "summary": "Roots of four letters.",
+          "href": "sarf-learn.html#quadriliterals"
+        },
+        {
+          "id": "sarf-derived-nouns",
+          "title": "Derived nouns in use",
+          "summary": "Doer, done-to, time and place.",
+          "href": "sarf-learn.html#derived-nouns"
+        },
+        {
+          "id": "sarf-plurals",
+          "title": "Plural patterns",
+          "summary": "Recognising broken plurals.",
+          "href": "sarf-learn.html#plurals"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Advanced grammar",
+      "arabic": "النَّحْوُ الْمُتَقَدِّم",
+      "summary": "The longer structures of Quranic Arabic: clauses inside clauses, conditions, and the fine detail of naṣb.",
+      "file": "course/level-6.json",
+      "lessons": [
+        {
+          "id": "a-relative",
+          "title": "Relative clauses",
+          "summary": "الَّذِي, مَنْ and مَا."
+        },
+        {
+          "id": "a-kana",
+          "title": "كَانَ and its sisters",
+          "summary": "Verbs that reshape the nominal sentence."
+        },
+        {
+          "id": "a-conditional",
+          "title": "Conditional sentences",
+          "summary": "“If… then…”"
+        },
+        {
+          "id": "a-hal-tamyiz",
+          "title": "Ḥāl and tamyīz",
+          "summary": "Describing how and specifying what."
+        },
+        {
+          "id": "a-exception",
+          "title": "Exception with إِلَّا",
+          "summary": "“None… except…”"
+        },
+        {
+          "id": "a-special-isms",
+          "title": "Partly flexible words",
+          "summary": "Isms that resist the usual endings."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Quran Iʿrab",
+      "arabic": "إِعْرَابُ الْقُرْآن",
+      "summary": "Put everything together on real ayahs. Each passage opens in Ayah Study with word meanings, roots and the full Iʿrab; work through it and mark it done.",
+      "lessons": [
+        {
+          "id": "q-fatihah",
+          "title": "Al-Fātiḥah",
+          "summary": "Seven ayahs, 1:1 to 1:7.",
+          "href": "nahw.html?surah=1&ayah=1"
+        },
+        {
+          "id": "q-ikhlas",
+          "title": "Al-Ikhlāṣ",
+          "summary": "Four short nominal and verbal sentences.",
+          "href": "nahw.html?surah=112&ayah=1"
+        },
+        {
+          "id": "q-asr",
+          "title": "Al-ʿAṣr",
+          "summary": "An oath, إِنَّ, and an exception.",
+          "href": "nahw.html?surah=103&ayah=1"
+        },
+        {
+          "id": "q-kursi",
+          "title": "Āyat al-Kursī",
+          "summary": "One long ayah, 2:255, sentence by sentence.",
+          "href": "nahw.html?surah=2&ayah=255"
+        }
+      ]
+    }
+  ]
+}

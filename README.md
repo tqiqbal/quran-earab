@@ -4,6 +4,31 @@ A web application for learning Arabic grammatical analysis (E'arab/إعراب) o
 
 Project domain: `baynastudy.com`.
 
+## Learning path
+
+`learn.html` is a step-by-step course in seven levels, from the alphabet to full Quran Iʿrab. Each lesson ends with a five-question check; 80% completes it.
+
+- `course/curriculum.json` lists the levels and lessons. A lesson is either written (its content is in the level's `file`), external (`href`, opens the Sarf course or Ayah Study and is marked done by hand), or `planned` (shown as "Coming soon").
+- `course/level-N.json` holds lesson content as blocks (`p`, `h`, `note`, `examples`, `table`) and a `quiz`. In text, wrap Arabic in `[[...]]` and emphasis in `**...**`.
+- To add a lesson: add an entry to `curriculum.json`, add its content under the same id in the level file, and remove `planned`.
+
+Lesson text is original to this project. Do not copy passages or exercises from published textbooks.
+
+## Learner accounts
+
+Progress is saved in the browser. Accounts are optional and add sign-in and sync across devices through [Supabase](https://supabase.com); the site stays fully static.
+
+1. Create a Supabase project.
+2. In its SQL editor, run `supabase/schema.sql`. It creates one `progress` table protected by row level security, so learners can only read and write their own row.
+3. Under Authentication → URL Configuration, set the site URL to the deployed address and add `account.html` on that address as a redirect URL.
+4. Copy the project URL and the anon (public) key into `config.js`. Set `googleSignIn: true` only after enabling the Google provider in Supabase.
+
+With `config.js` left empty, everything works in guest mode.
+
+## Install and offline use
+
+`manifest.webmanifest` and `sw.js` make the site installable on phones and desktops. The service worker fetches from the network first and falls back to the last saved copy when offline. Add new pages and scripts to the `SHELL` list in `sw.js` and bump `CACHE` when removing files.
+
 ## Disclaimer
 
 **IMPORTANT: Please read this disclaimer carefully before using this application.**

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account | Bayān</title>
+    <meta name="description" content="Sign in to keep your Bayān study progress on every device.">
+    <script src="script.js"></script>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#254c3e">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Amiri+Quran&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-to-main">Skip to content</a>
+    <header class="top-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo" aria-label="Bayān home">
+                <span class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C9.4 4.6 6 4.4 3 5.6v12.8c3-1.2 6.4-1 9 .9 2.6-1.9 6-2.1 9-.9V5.6c-3-1.2-6.4-1-9 .9Zm0 0v12.8"/></svg></span>
+                Bayān
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="learn.html" class="nav-item">Learn</a>
+                <a href="nahw.html" class="nav-item">Nahw</a>
+                <a href="sarf-learn.html" class="nav-item">Sarf</a>
+            </nav>
+            <button type="button" class="theme-toggle" aria-label="Toggle dark theme" aria-pressed="false" hidden>
+                <span class="moon-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 14.1A9 9 0 0 1 9.9 3.2a9 9 0 1 0 10.9 10.9Z"/></svg></span>
+                <span class="sun-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="app-container account" id="main-content" tabindex="-1">
+        <section class="card account-card" aria-labelledby="account-title">
+            <p class="hero-kicker">Your account</p>
+            <h1 id="account-title">Account</h1>
+            <div id="account-view"><p>Loading…</p></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <span class="footer-brand">Bayān</span>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="about.html">About</a>
+                <a href="haadi.html">Haadi</a>
+            </nav>
+        </div>
+    </footer>
+    <script src="account.js"></script>
+</body>
+</html>

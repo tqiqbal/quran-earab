@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bayān | Quranic Arabic Study</title>
-    <meta name="description" content="Learn Quranic Arabic through word-by-word meanings, Iʿrab, and guided Sarf lessons.">
+    <meta name="description" content="Learn Quranic Arabic step by step, from the alphabet to the full Iʿrab of any ayah.">
     <script>
         // Keep bookmarks from before Nahw moved to its own page.
         const legacyAyah = new URLSearchParams(location.search);
@@ -20,6 +20,12 @@
         }
     </script>
     <script src="script.js"></script>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#254c3e">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,6 +44,7 @@
             </a>
             <nav class="nav-links" aria-label="Main navigation">
                 <a href="index.html" class="nav-item" aria-current="page">Home</a>
+                <a href="learn.html" class="nav-item">Learn</a>
                 <a href="nahw.html" class="nav-item">Nahw</a>
                 <a href="sarf-learn.html" class="nav-item">Sarf</a>
             </nav>
@@ -53,10 +60,10 @@
             <div class="hero-copy">
                 <p class="hero-kicker">Quranic Arabic study</p>
                 <h1 id="home-title">Understand the Arabic <em>of the Quran</em></h1>
-                <p class="page-description">Study how Quranic sentences fit together and how Arabic words are formed, one ayah at a time.</p>
+                <p class="page-description">Start from the alphabet and work up, lesson by lesson, to analysing the grammar of any ayah.</p>
                 <div class="lesson-actions home-actions">
-                    <a class="btn btn-primary" href="nahw.html">Open Ayah Study</a>
-                    <a class="btn btn-secondary" href="sarf-learn.html#course">Explore Sarf lessons</a>
+                    <a class="btn btn-primary" id="home-continue" href="learn.html">Start learning</a>
+                    <a class="btn btn-secondary" href="nahw.html">Open Ayah Study</a>
                 </div>
                 <a class="study-link home-resume" id="home-resume" hidden>Resume study</a>
             </div>
@@ -68,8 +75,22 @@
             </a>
         </section>
 
+        <section class="home-path" aria-labelledby="home-path-title">
+            <h2 id="home-path-title">One path, seven levels</h2>
+            <p>Short lessons with a quick check at the end of each. Your progress is saved as you go.</p>
+            <ol class="home-path-list">
+                <li><a class="card" href="learn.html#level-1" data-level="1"><span class="hero-kicker">Level 1</span><strong>Reading the script</strong><span>Letters, vowels and marks.</span></a></li>
+                <li><a class="card" href="learn.html#level-2" data-level="2"><span class="hero-kicker">Level 2</span><strong>Words</strong><span>Ism, fiʿl, ḥarf and the four properties.</span></a></li>
+                <li><a class="card" href="learn.html#level-3" data-level="3"><span class="hero-kicker">Level 3</span><strong>Phrases</strong><span>Jarr, iḍāfah, adjectives and more.</span></a></li>
+                <li><a class="card" href="learn.html#level-4" data-level="4"><span class="hero-kicker">Level 4</span><strong>Sentences</strong><span>Nominal and verbal sentences.</span></a></li>
+                <li><a class="card" href="learn.html#level-5" data-level="5"><span class="hero-kicker">Level 5</span><strong>Word patterns (Sarf)</strong><span>Roots, verb families and weak verbs.</span></a></li>
+                <li><a class="card" href="learn.html#level-6" data-level="6"><span class="hero-kicker">Level 6</span><strong>Advanced grammar</strong><span>Clauses, conditions and exceptions.</span></a></li>
+                <li><a class="card" href="learn.html#level-7" data-level="7"><span class="hero-kicker">Level 7</span><strong>Quran Iʿrab</strong><span>Full analysis of real ayahs.</span></a></li>
+            </ol>
+        </section>
+
         <section class="home-tools" aria-labelledby="home-tools-title">
-            <h2 id="home-tools-title">Choose what to study</h2>
+            <h2 id="home-tools-title">Study tools</h2>
             <div class="home-tools-grid">
                 <a class="card home-tool" href="nahw.html">
                     <div class="home-tool-header">
@@ -101,5 +122,6 @@
         </div>
     </footer>
     <script src="home-resume.js"></script>
+    <script src="home.js"></script>
 </body>
 </html>

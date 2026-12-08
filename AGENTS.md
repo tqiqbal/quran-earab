@@ -4,7 +4,8 @@ Bayān is a static Quranic Arabic learning site for Nahw (grammar and Iʿrab) an
 
 ## Where to work
 
-- `index.html` is Home, with a link to resume the last ayah. The main menu contains Home, Nahw, and Sarf. About and Haadi are in the footer.
+- `index.html` is Home, with a link to resume the last ayah. The main menu contains Home, Learn, Nahw, Sarf, and an account link. About and Haadi are in the footer.
+- `learn.html` is the course path and lesson player (`learn.js`), driven by `course/curriculum.json` and `course/level-N.json`. `app.js` holds learner progress (`window.Bayan`), optional Supabase sync configured in `config.js`, and service worker registration. `account.html` handles sign-in. See README for the lesson format and account setup.
 - `nahw.html` contains the ayah picker, word-by-word English, and Iʿrab. `word-meanings.js` fetches the English glosses. `word-analysis.js` renders the root, Sarf form, and grammatical role from the local annotation indexes under `data/`.
 - `sarf-learn.html` contains eight lessons and Quranic examples. `sarf-course.js` manages lesson navigation and resume. `sarf-drills.js` saves rounds, draft answers, and missed questions by topic or lesson in the browser.
 - `style.css` is shared across the site. Verify layout and interactions at desktop and phone widths.
