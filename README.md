@@ -24,8 +24,8 @@ Built with [Vue 3](https://vuejs.org), [Naive UI](https://www.naiveui.com) and [
 |---|---|---|
 | Home | `#/` | Landing page for new learners; dashboard with next lesson, stats and review count for returning ones |
 | Course | `#/learn` | 5 studies, 27 levels, 186 lessons, 775 quiz questions, one tab per study. Each lesson has a five-question check; 80% completes it |
-| Lesson | `#/learn/:id` | Lesson content, Quranic practice questions linked to Ayah Study, writing drills (Sarf), spot-the-device drills (Balāghah), quiz, and Iʿrab passages |
-| Practice | `#/practice` | Review missed questions, mixed quizzes by scope, 41 Balāghah spot-the-device drills by branch, 96 Sarf writing drills by topic. `?tab=spot` opens a tab directly |
+| Lesson | `#/learn/:id` | Lesson content, Quranic practice questions linked to Ayah Study, writing drills (Sarf), spot-the-role drills (Nahw), spot-the-device drills (Balāghah), quiz, and Iʿrab passages |
+| Practice | `#/practice` | Review missed questions, mixed quizzes by scope, spot drills (56 Nahw roles, 41 Balāghah devices) by branch, 96 Sarf writing drills by topic. `?tab=spot` opens a tab directly |
 | Ayah Study | `#/ayah/:surah/:ayah` | Translation, word-by-word meanings, word analysis (root, form, role) and the full Iʿrab |
 | Progress | `#/progress` | Streaks, XP, activity calendar, progress by level, quiz history |
 | Glossary | `#/glossary` | Grammar terms with meanings and links to their lessons |
@@ -49,7 +49,7 @@ src/
   lib/course.js         Course data loading and text formatting
   lib/quran.js          Ayah data, Iʿrab sanitising, word meanings, word analysis
 public/
-  course/               curriculum.json, level-1…27.json, drills.json, balaghah-drills.json, glossary.json
+  course/               curriculum.json, level-1…27.json, drills.json, nahw-drills.json, balaghah-drills.json, glossary.json
   data/                 Pre-scraped ayah data and word annotation indexes
   sw.js                 Offline support (network first, cache fallback)
 scripts/check-course.mjs
@@ -63,7 +63,7 @@ scraper/                Python scraper for public/data
 
 - `blocks`: `p`, `h`, `note`, `examples` (`items` of `ar`, `tr`, `en`), `table` (`head`, `rows`), or `html` (course-authored HTML only). In text, wrap Arabic in `[[...]]` and emphasis in `**...**`.
 - `quiz`: five questions of `q`, four `options`, the answer index `a`, and `why`.
-- `balaghah-drills.json` holds `branches`, `devices` (name, Arabic, branch, and the lessons that show them) and `drills` (`surah`, `ayah`, optional `to`, `ar`, `look`, `why`). `ar` must be cut exactly from `public/data/surah-N.json`; `check:course` compares it with that text. Answers are stored in `progress.drills` under `spot:<id>`.
+- `nahw-drills.json` and `balaghah-drills.json` share one shape: `branches`, `labels` (name, Arabic, branch, and the lessons that show them) and `drills` (`label`, `surah`, `ayah`, optional `to`, `ar`, `why`, plus `mark`, the index of the word to name in Nahw, or `look`, what to read for in Balāghah). The wrong choices come from the label's own branch. `ar` must be cut exactly from `public/data/surah-N.json`; `check:course` compares it with that text. Answers are stored in `progress.drills` as `role:<id>` (Nahw) or `spot:<id>` (Balāghah).
 - Optional `practice` (Quranic questions `q`/`a` with `surah`, `ayah` and optional `word`, linking into Ayah Study; set `rich: true` to write them with `[[...]]` markup instead of HTML), `drills` (drill topics from `drills.json`), or `passage` (`[surah, from, to]`, completed by studying each ayah).
 
 Run `npm run check:course` after editing. Lesson text is original to this project: do not copy passages or exercises from published textbooks.

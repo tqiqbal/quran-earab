@@ -4,7 +4,7 @@
     "maani": "ʿIlm al-maʿānī: shaping the sentence",
     "badi": "ʿIlm al-badīʿ: beautifying speech"
   },
-  "devices": {
+  "labels": {
     "tashbih": {
       "name": "Tashbīh",
       "arabic": "تَشْبِيه",
@@ -149,7 +149,7 @@
   "drills": [
     {
       "id": "ships-mountains",
-      "device": "tashbih",
+      "label": "tashbih",
       "surah": 55,
       "ayah": 24,
       "ar": "فِى ٱلْبَحْرِ كَٱلْأَعْلَـٰمِ",
@@ -158,7 +158,7 @@
     },
     {
       "id": "wool",
-      "device": "tashbih",
+      "label": "tashbih",
       "surah": 101,
       "ayah": 5,
       "ar": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ",
@@ -167,7 +167,7 @@
     },
     {
       "id": "locusts",
-      "device": "tashbih",
+      "label": "tashbih",
       "surah": 54,
       "ayah": 7,
       "ar": "كَأَنَّهُمْ جَرَادٌ مُّنتَشِرٌ",
@@ -176,7 +176,7 @@
     },
     {
       "id": "night-garment",
-      "device": "tashbih",
+      "label": "tashbih",
       "surah": 78,
       "ayah": 10,
       "ar": "وَجَعَلْنَا ٱلَّيْلَ لِبَاسًا",
@@ -185,7 +185,7 @@
     },
     {
       "id": "kindled-fire",
-      "device": "tashbih",
+      "label": "tashbih",
       "surah": 2,
       "ayah": 17,
       "ar": "مَثَلُهُمْ كَمَثَلِ ٱلَّذِى ٱسْتَوْقَدَ نَارًا",
@@ -194,7 +194,7 @@
     },
     {
       "id": "darkness-light",
-      "device": "istiarah",
+      "label": "istiarah",
       "surah": 14,
       "ayah": 1,
       "ar": "لِتُخْرِجَ ٱلنَّاسَ مِنَ ٱلظُّلُمَـٰتِ إِلَى ٱلنُّورِ",
@@ -203,7 +203,7 @@
     },
     {
       "id": "anger-silent",
-      "device": "istiarah",
+      "label": "istiarah",
       "surah": 7,
       "ayah": 154,
       "ar": "وَلَمَّا سَكَتَ عَن مُّوسَى ٱلْغَضَبُ",
@@ -212,7 +212,7 @@
     },
     {
       "id": "strip-day",
-      "device": "istiarah",
+      "label": "istiarah",
       "surah": 36,
       "ayah": 37,
       "ar": "ٱلَّيْلُ نَسْلَخُ مِنْهُ ٱلنَّهَارَ",
@@ -221,7 +221,7 @@
     },
     {
       "id": "truth-hurled",
-      "device": "istiarah",
+      "label": "istiarah",
       "surah": 21,
       "ayah": 18,
       "ar": "بَلْ نَقْذِفُ بِٱلْحَقِّ عَلَى ٱلْبَـٰطِلِ فَيَدْمَغُهُۥ",
@@ -230,7 +230,7 @@
     },
     {
       "id": "fingers-ears",
-      "device": "mursal",
+      "label": "mursal",
       "surah": 71,
       "ayah": 7,
       "ar": "جَعَلُوٓا۟ أَصَـٰبِعَهُمْ فِىٓ ءَاذَانِهِمْ",
@@ -239,7 +239,7 @@
     },
     {
       "id": "free-neck",
-      "device": "mursal",
+      "label": "mursal",
       "surah": 90,
       "ayah": 13,
       "ar": "فَكُّ رَقَبَةٍ",
@@ -248,7 +248,7 @@
     },
     {
       "id": "tongue-honour",
-      "device": "mursal",
+      "label": "mursal",
       "surah": 26,
       "ayah": 84,
       "ar": "وَٱجْعَل لِّى لِسَانَ صِدْقٍ فِى ٱلْـَٔاخِرِينَ",
@@ -257,7 +257,7 @@
     },
     {
       "id": "in-bliss",
-      "device": "mursal",
+      "label": "mursal",
       "surah": 82,
       "ayah": 13,
       "ar": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ",
@@ -266,7 +266,7 @@
     },
     {
       "id": "trade-profit",
-      "device": "aqli",
+      "label": "aqli",
       "surah": 2,
       "ayah": 16,
       "ar": "فَمَا رَبِحَت تِّجَـٰرَتُهُمْ",
@@ -275,7 +275,7 @@
     },
     {
       "id": "day-grey",
-      "device": "aqli",
+      "label": "aqli",
       "surah": 73,
       "ayah": 17,
       "ar": "يَوْمًا يَجْعَلُ ٱلْوِلْدَٰنَ شِيبًا",
@@ -284,7 +284,7 @@
     },
     {
       "id": "verses-faith",
-      "device": "aqli",
+      "label": "aqli",
       "surah": 8,
       "ayah": 2,
       "ar": "وَإِذَا تُلِيَتْ عَلَيْهِمْ ءَايَـٰتُهُۥ زَادَتْهُمْ إِيمَـٰنًا",
@@ -293,7 +293,7 @@
     },
     {
       "id": "hands-spread",
-      "device": "kinayah",
+      "label": "kinayah",
       "surah": 5,
       "ayah": 64,
       "ar": "يَدُ ٱللَّهِ مَغْلُولَةٌ ۚ غُلَّتْ أَيْدِيهِمْ وَلُعِنُوا۟ بِمَا قَالُوا۟ ۘ بَلْ يَدَاهُ مَبْسُوطَتَانِ",
@@ -302,7 +302,7 @@
     },
     {
       "id": "bite-fingertips",
-      "device": "kinayah",
+      "label": "kinayah",
       "surah": 3,
       "ayah": 119,
       "ar": "عَضُّوا۟ عَلَيْكُمُ ٱلْأَنَامِلَ مِنَ ٱلْغَيْظِ",
@@ -311,7 +311,7 @@
     },
     {
       "id": "we-guard",
-      "device": "khabar",
+      "label": "khabar",
       "surah": 15,
       "ayah": 9,
       "ar": "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَـٰفِظُونَ",
@@ -320,7 +320,7 @@
     },
     {
       "id": "sincere-advisers",
-      "device": "khabar",
+      "label": "khabar",
       "surah": 12,
       "ayah": 11,
       "ar": "وَإِنَّا لَهُۥ لَنَـٰصِحُونَ",
@@ -329,7 +329,7 @@
     },
     {
       "id": "how-disbelieve",
-      "device": "insha",
+      "label": "insha",
       "surah": 2,
       "ayah": 28,
       "ar": "كَيْفَ تَكْفُرُونَ بِٱللَّهِ",
@@ -338,7 +338,7 @@
     },
     {
       "id": "reward-good",
-      "device": "insha",
+      "label": "insha",
       "surah": 55,
       "ayah": 60,
       "ar": "هَلْ جَزَآءُ ٱلْإِحْسَـٰنِ إِلَّا ٱلْإِحْسَـٰنُ",
@@ -347,7 +347,7 @@
     },
     {
       "id": "be-stones",
-      "device": "insha",
+      "label": "insha",
       "surah": 17,
       "ayah": 50,
       "ar": "قُلْ كُونُوا۟ حِجَارَةً أَوْ حَدِيدًا",
@@ -356,7 +356,7 @@
     },
     {
       "id": "take-pardon",
-      "device": "ijaz",
+      "label": "ijaz",
       "surah": 7,
       "ayah": 199,
       "ar": "خُذِ ٱلْعَفْوَ وَأْمُرْ بِٱلْعُرْفِ وَأَعْرِضْ عَنِ ٱلْجَـٰهِلِينَ",
@@ -365,7 +365,7 @@
     },
     {
       "id": "strike-rock",
-      "device": "hadhf",
+      "label": "hadhf",
       "surah": 2,
       "ayah": 60,
       "ar": "فَقُلْنَا ٱضْرِب بِّعَصَاكَ ٱلْحَجَرَ ۖ فَٱنفَجَرَتْ",
@@ -374,7 +374,7 @@
     },
     {
       "id": "never-cease",
-      "device": "hadhf",
+      "label": "hadhf",
       "surah": 12,
       "ayah": 85,
       "ar": "تَٱللَّهِ تَفْتَؤُا۟ تَذْكُرُ يُوسُفَ",
@@ -383,7 +383,7 @@
     },
     {
       "id": "angels-spirit",
-      "device": "itnab",
+      "label": "itnab",
       "surah": 97,
       "ayah": 4,
       "ar": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ وَٱلرُّوحُ",
@@ -392,7 +392,7 @@
     },
     {
       "id": "you-will-know",
-      "device": "itnab",
+      "label": "itnab",
       "surah": 102,
       "ayah": 3,
       "to": 4,
@@ -402,7 +402,7 @@
     },
     {
       "id": "to-us-return",
-      "device": "taqdim",
+      "label": "taqdim",
       "surah": 88,
       "ayah": 25,
       "ar": "إِنَّ إِلَيْنَآ إِيَابَهُمْ",
@@ -411,7 +411,7 @@
     },
     {
       "id": "on-allah-rely",
-      "device": "taqdim",
+      "label": "taqdim",
       "surah": 7,
       "ayah": 89,
       "ar": "عَلَى ٱللَّهِ تَوَكَّلْنَا",
@@ -420,7 +420,7 @@
     },
     {
       "id": "forbid-avoid",
-      "device": "jinas",
+      "label": "jinas",
       "surah": 6,
       "ayah": 26,
       "ar": "وَهُمْ يَنْهَوْنَ عَنْهُ وَيَنْـَٔوْنَ عَنْهُ",
@@ -429,7 +429,7 @@
     },
     {
       "id": "raised-thrones",
-      "device": "saj",
+      "label": "saj",
       "surah": 88,
       "ayah": 13,
       "to": 14,
@@ -439,7 +439,7 @@
     },
     {
       "id": "awake-asleep",
-      "device": "tibaq",
+      "label": "tibaq",
       "surah": 18,
       "ayah": 18,
       "ar": "وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُودٌ",
@@ -448,7 +448,7 @@
     },
     {
       "id": "good-foul",
-      "device": "tibaq",
+      "label": "tibaq",
       "surah": 7,
       "ayah": 157,
       "ar": "وَيُحِلُّ لَهُمُ ٱلطَّيِّبَـٰتِ وَيُحَرِّمُ عَلَيْهِمُ ٱلْخَبَـٰٓئِثَ",
@@ -457,7 +457,7 @@
     },
     {
       "id": "lord-of-worlds",
-      "device": "hakim",
+      "label": "hakim",
       "surah": 26,
       "ayah": 23,
       "to": 24,
@@ -467,7 +467,7 @@
     },
     {
       "id": "tidings-pain",
-      "device": "tahakkum",
+      "label": "tahakkum",
       "surah": 4,
       "ayah": 138,
       "ar": "بَشِّرِ ٱلْمُنَـٰفِقِينَ بِأَنَّ لَهُمْ عَذَابًا أَلِيمًا",
@@ -476,7 +476,7 @@
     },
     {
       "id": "justice-goodness",
-      "device": "ijaz",
+      "label": "ijaz",
       "surah": 16,
       "ayah": 90,
       "ar": "إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَـٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ",
@@ -485,7 +485,7 @@
     },
     {
       "id": "saba-naba",
-      "device": "jinas",
+      "label": "jinas",
       "surah": 27,
       "ayah": 22,
       "ar": "وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍ يَقِينٍ",
@@ -494,7 +494,7 @@
     },
     {
       "id": "dignity-stages",
-      "device": "saj",
+      "label": "saj",
       "surah": 71,
       "ayah": 13,
       "to": 14,
@@ -504,7 +504,7 @@
     },
     {
       "id": "new-moons",
-      "device": "hakim",
+      "label": "hakim",
       "surah": 2,
       "ayah": 189,
       "ar": "يَسْـَٔلُونَكَ عَنِ ٱلْأَهِلَّةِ ۖ قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ",
@@ -513,7 +513,7 @@
     },
     {
       "id": "forbearing",
-      "device": "tahakkum",
+      "label": "tahakkum",
       "surah": 11,
       "ayah": 87,
       "ar": "إِنَّكَ لَأَنتَ ٱلْحَلِيمُ ٱلرَّشِيدُ",

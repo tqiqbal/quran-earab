@@ -3,7 +3,7 @@ import { computed, h } from 'vue';
 import { RouterLink } from 'vue-router';
 import { NCard, NGrid, NGi, NStatistic, NProgress, NHeatmap, NDataTable, NButton, NEmpty, NSpace, NTag, useDialog, useMessage } from 'naive-ui';
 import { useCourse } from '../lib/useCourse.js';
-import { SPOT_PREFIX } from '../lib/course.js';
+import { drillKind } from '../lib/course.js';
 import { progress, streak, longestStreak, xp, resetProgress, auth } from '../store/progress.js';
 
 const { tracks, lessons, doneCount } = useCourse();
@@ -30,9 +30,10 @@ const accuracy = entries => {
     const total = right + entries.reduce((sum, entry) => sum + entry.wrong, 0);
     return { right, total, accuracy: total ? Math.round(right / total * 100) : 0 };
 };
-const drillEntries = spot => Object.entries(progress.drills).filter(([id]) => id.startsWith(SPOT_PREFIX) === spot).map(([, entry]) => entry);
-const drills = computed(() => accuracy(drillEntries(false)));
-const spotDrills = computed(() => accuracy(drillEntries(true)));
+const drillEntries = kind => Object.entries(progress.drills).filter(([id]) => drillKind(id) === kind).map(([, entry]) => entry);
+const drills = computed(() => accuracy(drillEntries('sarf')));
+const roleDrills = computed(() => accuracy(drillEntries('nahw')));
+const spotDrills = computed(() => accuracy(drillEntries('balaghah')));
 const titles = computed(() => Object.fromEntries(lessons.value.map(lesson => [lesson.id, lesson.title])));
 
 const columns = [
@@ -104,6 +105,7 @@ function confirmReset() {
             <n-card title="Practice" class="section">
                 <n-space vertical size="large">
                     <n-statistic label="Sarf drill accuracy" :value="drills.accuracy"><template #suffix>% of {{ drills.total }} answers</template></n-statistic>
+                    <n-statistic label="Nahw drill accuracy" :value="roleDrills.accuracy"><template #suffix>% of {{ roleDrills.total }} answers</template></n-statistic>
                     <n-statistic label="Balāghah drill accuracy" :value="spotDrills.accuracy"><template #suffix>% of {{ spotDrills.total }} answers</template></n-statistic>
                     <n-statistic label="Quizzes taken" :value="quizzesTaken" />
                     <div>
