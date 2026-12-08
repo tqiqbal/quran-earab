@@ -1,33 +1,86 @@
 # Bayān · Quranic Arabic Study
 
-A web application for learning Arabic grammatical analysis (E'arab/إعراب) of Quranic verses with integrated translations and morphological analysis (Sarf/صرف).
+A learning platform for the Arabic of the Quran: a seven-level course from the alphabet to Nahw, Sarf and full Iʿrab, with quizzes, writing drills, review, progress tracking, and Ayah Study for analysing any ayah word by word.
 
 Project domain: `baynastudy.com`.
 
-## Learning path
+## Quick start
 
-`learn.html` is a step-by-step course in seven levels, from the alphabet to full Quran Iʿrab. Each lesson ends with a five-question check; 80% completes it.
+Requires Node.js 20 or later.
 
-- `course/curriculum.json` lists the levels and lessons. A lesson is either written (its content is in the level's `file`), external (`href`, opens the Sarf course or Ayah Study and is marked done by hand), or `planned` (shown as "Coming soon").
-- `course/level-N.json` holds lesson content as blocks (`p`, `h`, `note`, `examples`, `table`) and a `quiz`. In text, wrap Arabic in `[[...]]` and emphasis in `**...**`.
-- To add a lesson: add an entry to `curriculum.json`, add its content under the same id in the level file, and remove `planned`.
+```bash
+npm install
+npm run dev          # http://localhost:5173
+npm run build        # production build in dist/
+npm run preview      # serve the production build
+npm run check:course # validate lesson, quiz, drill and glossary data
+```
 
-Lesson text is original to this project. Do not copy passages or exercises from published textbooks.
+Built with [Vue 3](https://vuejs.org), [Naive UI](https://www.naiveui.com) and [Vite](https://vitejs.dev). There is no backend: the build is static files.
+
+## What learners get
+
+| Area | Route | What it does |
+|---|---|---|
+| Home | `#/` | Landing page for new learners; dashboard with next lesson, stats and review count for returning ones |
+| Course | `#/learn` | Seven levels, 45 lessons. Each lesson has a five-question check; 80% completes it |
+| Lesson | `#/learn/:id` | Lesson content, Quranic practice (Sarf), writing drills (Sarf), quiz, and Iʿrab passages |
+| Practice | `#/practice` | Review missed questions, mixed quizzes by scope, Sarf writing drills by topic |
+| Ayah Study | `#/ayah/:surah/:ayah` | Translation, word-by-word meanings, word analysis (root, form, role) and the full Iʿrab |
+| Progress | `#/progress` | Streaks, XP, activity calendar, progress by level, quiz history |
+| Glossary | `#/glossary` | Grammar terms with meanings and links to their lessons |
+| Account | `#/account` | Optional sign-in and cross-device sync |
+
+The levels: 1 Reading the script · 2 Words · 3 Phrases · 4 Sentences · 5 Word patterns (Sarf) · 6 Advanced grammar · 7 Quran Iʿrab.
+
+Old URLs (`nahw.html?surah=…`, `sarf-learn.html#…`, `learn.html#lesson/…`) redirect into the app. `haadi.html` is a separate support page and is served unchanged.
+
+## Project structure
+
+```
+index.html              Vite entry
+src/
+  main.js, router.js    App start and hash routes
+  App.vue               Theme (light/dark) and Naive UI providers
+  components/           AppShell (sidebar, header, mobile nav), QuizRunner, DrillRunner,
+                        ArabicKeyboard, LessonBlocks
+  views/                One file per route
+  store/progress.js     Learner progress, streaks, XP and Supabase sync
+  lib/course.js         Course data loading and text formatting
+  lib/quran.js          Ayah data, Iʿrab sanitising, word meanings, word analysis
+public/
+  course/               curriculum.json, level-1…7.json, drills.json, glossary.json
+  data/                 Pre-scraped ayah data and word annotation indexes
+  sw.js                 Offline support (network first, cache fallback)
+scripts/check-course.mjs
+supabase/schema.sql
+scraper/                Python scraper for public/data
+```
+
+## Writing lessons
+
+`public/course/curriculum.json` lists levels and lessons. Each level points to a `level-N.json` file whose `lessons` object holds, per lesson id:
+
+- `blocks`: `p`, `h`, `note`, `examples` (`items` of `ar`, `tr`, `en`), `table` (`head`, `rows`), or `html` (course-authored HTML only). In text, wrap Arabic in `[[...]]` and emphasis in `**...**`.
+- `quiz`: five questions of `q`, four `options`, the answer index `a`, and `why`.
+- Optional `practice` (Quranic examples linking into Ayah Study), `drills` (drill topics from `drills.json`), or `passage` (`[surah, from, to]`, completed by studying each ayah).
+
+Run `npm run check:course` after editing. Lesson text is original to this project: do not copy passages or exercises from published textbooks.
 
 ## Learner accounts
 
-Progress is saved in the browser. Accounts are optional and add sign-in and sync across devices through [Supabase](https://supabase.com); the site stays fully static.
+Progress is saved in the browser. Accounts are optional and add sign-in and sync across devices through [Supabase](https://supabase.com).
 
-1. Create a Supabase project.
-2. In its SQL editor, run `supabase/schema.sql`. It creates one `progress` table protected by row level security, so learners can only read and write their own row.
-3. Under Authentication → URL Configuration, set the site URL to the deployed address and add `account.html` on that address as a redirect URL.
-4. Copy the project URL and the anon (public) key into `config.js`. Set `googleSignIn: true` only after enabling the Google provider in Supabase.
+1. Create a Supabase project and run `supabase/schema.sql` in its SQL editor. It creates one `progress` table with row level security, so learners can only read and write their own row.
+2. Under Authentication → URL Configuration, add the site address as the site URL and as a redirect URL.
+3. Copy `.env.example` to `.env.local` and fill in the project URL and anon key. For GitHub Pages, add the same names as repository **variables** (Settings → Secrets and variables → Actions → Variables).
+4. Set `VITE_GOOGLE_SIGN_IN=true` only after enabling the Google provider in Supabase.
 
-With `config.js` left empty, everything works in guest mode.
+## Deploying
 
-## Install and offline use
+`.github/workflows/deploy.yml` validates the course, builds, and publishes `dist/` to GitHub Pages on every push to `main`. In the repository settings, set **Pages → Source** to **GitHub Actions**. For the custom domain, set it under Pages settings or add `public/CNAME`.
 
-`manifest.webmanifest` and `sw.js` make the site installable on phones and desktops. The service worker fetches from the network first and falls back to the last saved copy when offline. Add new pages and scripts to the `SHELL` list in `sw.js` and bump `CACHE` when removing files.
+The build uses relative paths and hash routes, so it also works from any static host or subfolder.
 
 ## Disclaimer
 
@@ -62,7 +115,7 @@ This application is an educational tool created for learning purposes only. User
 - This application uses public CORS proxy services to fetch content:
   - api.allorigins.win
   - corsproxy.io
-  - thingproxy.freeboard.io
+  - 
   - api.codetabs.com
 - **These are third-party services** with their own terms and usage policies
 - The availability and reliability of these proxies are beyond our control
@@ -101,29 +154,6 @@ For the most authentic and reliable content, users are encouraged to visit the s
 
 ---
 
-## Features
-
-### Ayah Study (nahw.html)
-- **Surah Selection**: Dropdown menu with all 114 Surahs (Arabic and English names)
-- **Ayah Input**: Smart validation preventing invalid ayah numbers
-- **E'arab Display**: Grammatical analysis fetched and displayed from surahquran.com
-- **Translations**: English and Urdu translations for selected verses
-- **Word by Word**: Arabic words paired with English meanings. Select a word to open its root, Sarf form, and grammatical role.
-- **Navigation**: Previous/Next buttons for seamless ayah browsing
-
-### Sarf Study (sarf-learn.html)
-- PDF-based lessons on roots, patterns, weak verbs, derived nouns, and plurals
-- Interactive conjugation drills with answer explanations
-- Resume the same drill question, draft answer, or missed-question retry round after a refresh or tab close
-- Worked Quranic examples with references to the Quranic Arabic Corpus
-
-### Common Features
-- **Responsive Design**: Mobile-friendly layout with optimized spacing
-- **RTL Support**: Proper right-to-left rendering for Arabic and Urdu text
-- **Loading States**: Visual feedback with spinners during content fetching
-- **Error Handling**: Graceful error messages in Arabic and English
-- **Cross-page Navigation**: Easy navigation between E'arab and Sarf tools
-
 ## Performance Enhancement: Python Scraper
 
 ### Overview
@@ -146,7 +176,7 @@ To eliminate dependency on unreliable CORS proxy servers and improve performance
 - Committed to repository for instant availability
 
 **Loading Strategy:**
-1. **Primary**: Load from local JSON files (`data/surah-{N}.json`)
+1. **Primary**: Load from local JSON files (`public/data/surah-{N}.json`)
 2. **Fallback**: Use CORS proxies if local data unavailable
 
 ### Using the Scraper
@@ -182,9 +212,9 @@ python scraper.py --start 1 --end 10
 
 #### Output
 
-- **Data files**: `data/surah-{1-114}.json`
-- **Manifest**: `data/manifest.json` (index of all files)
-- **Errors**: `data/scraping_errors.json` (if any errors occur)
+- **Data files**: `public/data/surah-{1-114}.json`
+- **Manifest**: `public/data/manifest.json` (index of all files)
+- **Errors**: `public/data/scraping_errors.json` (if any errors occur)
 
 ### Scraper Features
 
@@ -258,273 +288,13 @@ Nahw calls the Quran.com verse endpoint with `words=true&language=en&word_fields
 
 The current static site uses the unauthenticated endpoint while it remains available. The supported Quran Foundation replacement requires server-side credentials. [Migration guide](https://api-docs.quran.com/docs/quickstart/migration/)
 
-## Technical Architecture
-
-### CORS Proxy Implementation
-
-Since surahquran.com doesn't allow direct cross-origin requests, the application uses multiple fallback CORS proxy services:
-
-1. **api.allorigins.win** (Primary)
-   - Format: `https://api.allorigins.win/get?url={encoded_url}`
-   - Returns JSON with content in `contents` field
-
-2. **corsproxy.io** (Fallback #1)
-   - Format: `https://corsproxy.io/?{encoded_url}`
-   - Returns raw HTML
-
-3. **thingproxy.freeboard.io** (Fallback #2)
-   - Format: `https://thingproxy.freeboard.io/fetch/{url}`
-   - Returns raw HTML
-
-4. **api.codetabs.com** (Fallback #3)
-   - Format: `https://api.codetabs.com/v1/proxy?quest={encoded_url}`
-   - Returns raw HTML
-
-**Fallback Strategy**:
-- Each proxy has 10-second timeout
-- Automatically tries next proxy on failure
-- Validates response content length (>100 chars)
-- Proper JSON parsing for api.allorigins.win
-
-### HTML Parsing
-
-The application extracts E'arab content using the DOMParser API:
-
-```javascript
-const parser = new DOMParser();
-const doc = parser.parseFromString(html, 'text/html');
-
-// Extract title with id="e3rab"
-const earabTitle = doc.querySelector('#e3rab');
-
-// Extract first two .card.mt-3 elements
-const cards = doc.querySelectorAll('.card.mt-3');
-const firstTwoCards = Array.from(cards).slice(0, 2);
-```
-
-**Extracted Elements**:
-- Title section (id="e3rab")
-- First two card elements containing grammatical analysis
-
-### Navigation System
-
-**Features**:
-- Previous/Next buttons for sequential ayah browsing
-- Automatic boundary detection (disables at first/last ayah)
-- Updates input field dynamically
-- Fetches new E'arab and translation content
-- Smooth scrolling to results section
-
-**Implementation**:
-```javascript
-function navigateAyah(direction) {
-    // Calculate new ayah number
-    // Validate boundaries
-    // Update UI and fetch new content
-    // Smooth scroll to results
-}
-```
-
-## How to Use
-
-### Ayah Study (nahw.html)
-
-1. **Select a Surah**: Choose from the dropdown menu (shows Arabic and English names)
-2. **Enter Ayah Number**: Type the ayah number (validated against total ayahs)
-3. **Click "عرض الإعراب"**: Displays E'arab content and translations
-4. **Navigate**: Use Previous/Next buttons to browse sequential ayahs
-5. **View Source**: Click "عرض الصفحة الأصلية" to open original page
-6. **Study word meanings**: The Word by word panel appears below the selected ayah
-
-### Sarf Study (sarf-learn.html)
-
-Open **Sarf** in the navigation to read the lessons, practice conjugation, and work through Quranic examples.
-
-## Project Structure
-
-### Application Files
-
-- `index.html` is the Bayān homepage.
-- `nahw.html` serves Ayah Study with ayah selection, word meanings, analysis, and translations.
-- `word-meanings.js` loads and displays the English word meanings.
-- `word-analysis.js` opens the selected word’s annotations from the [Quranic Arabic Corpus and MASAQ indexes](data/word-analysis-sources.md).
-- `sarf-learn.html` serves the PDF-based Sarf course. The previous `sarf.html` URL forwards here.
-- `sarf-drills.js` runs the conjugation drills.
-
-### Key Components
-
-**1. Form Section**
-- Surah dropdown (populated from API)
-- Ayah number input (with validation)
-- Submit button
-
-**2. Results Section**
-- Navigation buttons (Previous/Next)
-- E'arab content display
-- Translation display (English and Urdu)
-- Source link
-
-**3. Loading States**
-- Spinner animation during content fetch
-- Disabled navigation during loading
-
-## Responsive Design
-
-### Breakpoints
-
-**Desktop (default)**
-- Max-width: 1000px
-- Padding: 35px 30px
-- Body padding: 20px 8px
-
-**Tablet (≤768px)**
-- Padding: 28px 22px
-- Body padding: 15px 6px
-- Reduced font sizes
-
-**Mobile (≤480px)**
-- Padding: 24px 18px
-- Body padding: 12px 4px
-- Compact layout
-- Smaller borders and shadows
-
-### Design Features
-- Minimized side margins for maximum reading space
-- Clean grey background (#f5f5f5)
-- White card-style content container
-- Soft shadows for depth
-- Smooth animations (slide-in effects)
-
-## Browser Compatibility
-
-**Requirements**:
-- Modern browser with JavaScript enabled
-- Fetch API support
-- DOMParser support
-- CSS Flexbox support
-
-**Tested On**:
-- Chrome/Edge (Chromium)
-- Firefox
-- Safari
-
-## Technical Details
-
-### Technologies Used
-- HTML5
-- CSS3 (Flexbox, Media Queries, Animations)
-- Vanilla JavaScript (ES6+)
-- Fetch API
-- DOMParser API
-- AbortController (for timeouts)
-
-### Key Functions
-
-**`fetchSurahs()`**
-- Fetches Surah list on page load
-- Populates dropdown with 114 Surahs
-- Error handling for API failures
-
-**`populateSurahDropdown()`**
-- Creates dropdown options
-- Formats: "number. Arabic Name (English Name)"
-
-**`validateAyah()`**
-- Real-time validation of ayah input
-- Enforces min (1) and max (totalAyah) boundaries
-
-**`generateEarab()`**
-- Main form submission handler
-- Generates E'arab URL
-- Fetches both E'arab and translation content
-- Updates UI and navigation state
-
-**`fetchEarabContent(url)`**
-- Tries multiple CORS proxies with fallback
-- Parses HTML to extract E'arab content
-- Displays with loading states
-
-**`fetchTranslation(surahNo, ayahNo)`**
-- Fetches translation from API
-- Displays English and Urdu
-- Shows Surah info (name, ayah count)
-
-**`navigateAyah(direction)`**
-- Handles Previous/Next navigation
-- Updates current ayah
-- Fetches new content
-- Smooth scrolling
-
-**`updateNavigationButtons()`**
-- Enables/disables buttons based on boundaries
-- Prevents navigation beyond valid range
-
-## Installation
-
-No installation required! Simply:
-
-1. Download `index.html`
-2. Open in any modern web browser
-3. Start learning E'arab
-
-**OR**
-
-Host on any static web server:
-```bash
-# Using Python
-python -m http.server 8000
-
-# Using Node.js (http-server)
-npx http-server
-
-# Then open http://localhost:8000
-```
-
-## Error Handling
-
-**Common Errors and Solutions**:
-
-1. **"عذراً، حدث خطأ أثناء تحميل السور"**
-   - Cause: Failed to fetch Surah list
-   - Solution: Check internet connection, refresh page
-
-2. **"عذراً، حدث خطأ أثناء تحميل الإعراب"**
-   - Cause: All CORS proxies failed
-   - Solution: Use "عرض الصفحة الأصلية" link to view original page
-
-3. **"عذراً، حدث خطأ أثناء تحميل الترجمة"**
-   - Cause: Translation API failed
-   - Solution: Check internet connection, try different ayah
-
-## Future Enhancements
-
-Potential features for future development:
-- Offline support with Service Workers
-- Bookmark favorite ayahs
-- Search functionality
-- Additional translations (Bengali, Turkish, etc.)
-- Audio recitation integration
-- Tafsir (commentary) display
-- Dark mode toggle
-- Export to PDF
-
 ## Credits
 
-**Data Sources**:
-- Surah and Translation API: [quranapi.pages.dev](https://quranapi.pages.dev)
-- E'arab Content: [surahquran.com](https://surahquran.com)
+- Surah list and translations: [quranapi.pages.dev](https://quranapi.pages.dev)
+- Iʿrab: [surahquran.com](https://surahquran.com)
 - Word-by-word meanings: [Quran.com](https://quran.com)
-
-**CORS Proxies**:
-- api.allorigins.win
-- corsproxy.io
-- thingproxy.freeboard.io
-- api.codetabs.com
+- Morphology: [Quranic Arabic Corpus](https://corpus.quran.com); syntactic roles: MASAQ (see `public/data/word-analysis-sources.md`)
 
 ## License
 
 This project is open source and available for educational purposes.
-
----
-
-**Note**: This application requires an active internet connection to fetch Surah data, E'arab content, morphological analysis, and translations from external APIs.

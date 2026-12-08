@@ -96,7 +96,7 @@ def main():
     parser.add_argument("corpus", type=Path, help="Original Quranic Arabic Corpus 0.4 morphology text")
     parser.add_argument("masaq", type=Path, help="MASAQ v6 CSV")
     args = parser.parse_args()
-    output = Path(__file__).resolve().parent.parent / "data"
+    output = Path(__file__).resolve().parent.parent / "public" / "data"
     write_index(output / "word-morphology.json", read_morphology(args.corpus))
     write_index(output / "word-syntax.json", read_syntax(args.masaq))
 

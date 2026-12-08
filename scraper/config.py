@@ -7,7 +7,7 @@ from pathlib import Path
 
 # Project root
 PROJECT_ROOT = Path(__file__).parent.parent
-DATA_DIR = PROJECT_ROOT / "data"
+DATA_DIR = PROJECT_ROOT / "public" / "data"
 SURAH_JSON_PATH = PROJECT_ROOT / "surah.json"
 
 # API Endpoints

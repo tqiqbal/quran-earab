@@ -1,0 +1,155 @@
+{
+ "lessons": {
+  "q-fatihah": {
+   "passage": [
+    1,
+    1,
+    7
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Al-Fātiḥah brings together most of what you have learned: jārr and majrūr, iḍāfah, noun and adjective, and both kinds of sentence."
+    },
+    {
+     "t": "h",
+     "x": "What to look for"
+    },
+    {
+     "t": "p",
+     "x": "In 1:2, find the subject in rafʿ and the jārr and majrūr that serves as its predicate. Follow the chain of iḍāfah in [[رَبِّ الْعَالَمِينَ]] and [[مَالِكِ يَوْمِ الدِّينِ]]."
+    },
+    {
+     "t": "p",
+     "x": "In 1:5, notice that the object [[إِيَّاكَ]] comes before its verb for emphasis. In 1:7, find the relative ism [[الَّذِينَ]] and the pronoun that points back to it."
+    }
+   ]
+  },
+  "q-ikhlas": {
+   "passage": [
+    112,
+    1,
+    4
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Four short ayahs that alternate between nominal and verbal sentences."
+    },
+    {
+     "t": "h",
+     "x": "What to look for"
+    },
+    {
+     "t": "p",
+     "x": "In 112:1, decide which words are the subject and predicate after the command [[قُلْ]]. In 112:3, see how [[لَمْ]] puts both verbs into jazm. In 112:4, look for the predicate of [[يَكُنْ]] in naṣb."
+    }
+   ]
+  },
+  "q-asr": {
+   "passage": [
+    103,
+    1,
+    3
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "An oath, a sentence opened by [[إِنَّ]], and an exception with [[إِلَّا]]."
+    },
+    {
+     "t": "h",
+     "x": "What to look for"
+    },
+    {
+     "t": "p",
+     "x": "In 103:2, find the ism of [[إِنَّ]] in naṣb and the [[لَـ]] that adds emphasis to its predicate. In 103:3, identify what [[إِلَّا]] excepts and the relative clause that describes them."
+    }
+   ]
+  },
+  "q-kawthar": {
+   "passage": [
+    108,
+    1,
+    3
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The shortest surah, with [[إِنَّ]], a command, and a nominal sentence."
+    },
+    {
+     "t": "h",
+     "x": "What to look for"
+    },
+    {
+     "t": "p",
+     "x": "In 108:1, notice the attached pronoun on [[إِنَّا]] and the object of [[أَعْطَيْنَا]]. In 108:2, find the two commands joined by [[وَ]]."
+    }
+   ]
+  },
+  "q-nas": {
+   "passage": [
+    114,
+    1,
+    6
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "A chain of iḍāfah phrases and a relative clause."
+    },
+    {
+     "t": "h",
+     "x": "What to look for"
+    },
+    {
+     "t": "p",
+     "x": "In 114:1–3, follow the three phrases built on [[النَّاسِ]] as the second word of an iḍāfah. In 114:5, find the relative ism and its clause."
+    }
+   ]
+  },
+  "q-baqarah-opening": {
+   "passage": [
+    2,
+    1,
+    5
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The opening of Al-Baqarah describes the Book and those who are guided by it."
+    },
+    {
+     "t": "h",
+     "x": "What to look for"
+    },
+    {
+     "t": "p",
+     "x": "In 2:2, find the pointing word with [[الْكِتَابُ]] and the [[لَا]] that denies a whole category. In 2:3–4, follow the relative clauses that describe the people of taqwā. In 2:5, see [[أُولَٰئِكَ]] used as a subject."
+    }
+   ]
+  },
+  "q-kursi": {
+   "passage": [
+    2,
+    255,
+    255
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "One long ayah built from many short sentences. Take it one sentence at a time."
+    },
+    {
+     "t": "h",
+     "x": "What to look for"
+    },
+    {
+     "t": "p",
+     "x": "Find the [[لَا]] of denial with [[إِلَٰهَ]] followed by an exception. Look for predicates placed before their subjects, such as [[لَهُ مَا فِي السَّمَاوَاتِ]], and the question [[مَنْ ذَا الَّذِي]]."
+    }
+   ]
+  }
+ }
+}

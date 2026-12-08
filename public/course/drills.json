@@ -1,0 +1,282 @@
+{
+ "topics": {
+  "roots": "Roots and patterns",
+  "families": "Verb families",
+  "members": "Conjugating a family",
+  "initial": "Initial weak",
+  "hollow": "Hollow",
+  "final": "Final weak",
+  "double": "Doubly weak",
+  "hamza": "Hamzated",
+  "doubled": "Doubled",
+  "four": "Four-letter verbs",
+  "derived-nouns": "Derived nouns",
+  "plurals": "Plurals"
+ },
+ "drills": [
+  {
+   "id": "promise-imperfect",
+   "topic": "initial",
+   "stem": "وَعَدَ",
+   "prompt": "Write the imperfect for “he promises.”",
+   "answer": "يَعِدُ",
+   "why": "The initial wāw of the root drops in this imperfect. The initial yā is the imperfect prefix."
+  },
+  {
+   "id": "promise-command",
+   "topic": "initial",
+   "stem": "وَعَدَ",
+   "prompt": "Write “Promise!” to one male addressee.",
+   "answer": "عِدْ",
+   "why": "The root wāw was already absent from the imperfect. The command begins directly with ʿayn."
+  },
+  {
+   "id": "connect-viii",
+   "topic": "initial",
+   "stem": "وَصَلَ",
+   "prompt": "Write the Form VIII past for “he connected.”",
+   "answer": "اِتَّصَلَ",
+   "why": "The initial wāw of the root assimilates to the Form VIII tā. The shadda marks the resulting doubled tā."
+  },
+  {
+   "id": "say-imperfect",
+   "topic": "hollow",
+   "stem": "قَالَ",
+   "prompt": "Write the imperfect for “he says.”",
+   "answer": "يَقُولُ",
+   "why": "The imperfect has long ū and makes the weak middle wāw visible."
+  },
+  {
+   "id": "say-first-person",
+   "topic": "hollow",
+   "stem": "قَالَ",
+   "prompt": "Write the first-person singular past, “I said.”",
+   "answer": "قُلْتُ",
+   "why": "Before the suffix -tu, the long vowel shortens to ḍamma and the alif is absent."
+  },
+  {
+   "id": "say-command",
+   "topic": "hollow",
+   "stem": "قَالَ",
+   "prompt": "Write “Say!” to one male addressee.",
+   "answer": "قُلْ",
+   "why": "The long ū of the imperfect shortens to ḍamma in the singular command."
+  },
+  {
+   "id": "sell-imperfect",
+   "topic": "hollow",
+   "stem": "بَاعَ",
+   "prompt": "Write the imperfect for “he sells.”",
+   "answer": "يَبِيعُ",
+   "why": "The imperfect has long ī and makes the weak middle yā visible."
+  },
+  {
+   "id": "fear-command",
+   "topic": "hollow",
+   "stem": "خَافَ",
+   "prompt": "Write “Be afraid!” to one male addressee.",
+   "answer": "خَفْ",
+   "why": "The long ā of the imperfect shortens to fatḥa in the singular command."
+  },
+  {
+   "id": "seek-help-imperfect",
+   "topic": "hollow",
+   "stem": "اِسْتَعَانَ",
+   "prompt": "Write the imperfect for “he seeks help.”",
+   "answer": "يَسْتَعِينُ",
+   "why": "This is Form X from a middle-wāw root. The imperfect has long ī where the past has long ā."
+  },
+  {
+   "id": "call-imperfect",
+   "topic": "final",
+   "stem": "دَعَا",
+   "prompt": "Write the imperfect for “he calls.”",
+   "answer": "يَدْعُو",
+   "why": "The final weak consonant is a wāw, visible in the imperfect."
+  },
+  {
+   "id": "call-first-person",
+   "topic": "final",
+   "stem": "دَعَا",
+   "prompt": "Write the first-person singular past, “I called.”",
+   "answer": "دَعَوْتُ",
+   "why": "Before the suffix -tu, the final alif is replaced by the root wāw."
+  },
+  {
+   "id": "call-jussive",
+   "topic": "final",
+   "stem": "دَعَا",
+   "prompt": "Write the imperfect verb alone as it appears after lam (لَمْ) in “he did not call.”",
+   "answer": "يَدْعُ",
+   "why": "The jussive drops the final wāw and retains the preceding ḍamma."
+  },
+  {
+   "id": "throw-command",
+   "topic": "final",
+   "stem": "رَمَى",
+   "prompt": "Write “Throw!” to one male addressee.",
+   "answer": "اِرْمِ",
+   "why": "The final yā drops in the singular command, leaving the kasra on mīm."
+  },
+  {
+   "id": "give-command",
+   "topic": "final",
+   "stem": "أَعْطَى",
+   "prompt": "Write “Give!” to one male addressee.",
+   "answer": "أَعْطِ",
+   "why": "This Form IV command keeps the initial hamza and drops the final weak letter."
+  },
+  {
+   "id": "protect-imperfect",
+   "topic": "double",
+   "stem": "وَقَى",
+   "prompt": "Write the imperfect for “he protects.”",
+   "answer": "يَقِي",
+   "why": "This root is weak in positions one and three. The initial wāw drops and final yā remains in this imperfect."
+  },
+  {
+   "id": "protect-command",
+   "topic": "double",
+   "stem": "وَقَى",
+   "prompt": "Write “Protect!” to one male addressee.",
+   "answer": "قِ",
+   "why": "The weak initial wāw and final yā are both absent from the command. Qāf is the only consonant left."
+  },
+  {
+   "id": "twist-imperfect",
+   "topic": "double",
+   "stem": "لَوَى",
+   "prompt": "Write the imperfect for “he twists.”",
+   "answer": "يَلْوِي",
+   "why": "The root has two adjacent weak consonants. Both the middle wāw and final yā appear in this imperfect."
+  },
+  {
+   "id": "eat-command",
+   "topic": "hamza",
+   "stem": "أَكَلَ",
+   "prompt": "Write “Eat!” to one male addressee.",
+   "answer": "كُلْ",
+   "why": "This common command loses the hamza that begins its root."
+  },
+  {
+   "id": "ask-imperfect",
+   "topic": "hamza",
+   "stem": "سَأَلَ",
+   "prompt": "Write the imperfect for “he asks.”",
+   "answer": "يَسْأَلُ",
+   "why": "The root has a middle hamza. Keep it on the alif seat in this imperfect."
+  },
+  {
+   "id": "extend-first-person",
+   "topic": "doubled",
+   "stem": "مَدَّ",
+   "prompt": "Write the first-person singular past, “I extended.”",
+   "answer": "مَدَدْتُ",
+   "why": "Write the two root dāls separately before the first-person suffix -tu."
+  },
+  {
+   "id": "lower-command",
+   "topic": "doubled",
+   "stem": "غَضَّ",
+   "prompt": "Write the separated command for “Lower!” to one male addressee, as in 31:19. Leave out “and.”",
+   "answer": "اُغْضُضْ",
+   "why": "The separated command spells out both copies of ḍād."
+  },
+  {
+   "id": "whisper-imperfect",
+   "topic": "four",
+   "stem": "وَسْوَسَ",
+   "prompt": "Write the imperfect for “she whispers,” as in 50:16.",
+   "answer": "تُوَسْوِسُ",
+   "why": "Add the feminine singular imperfect prefix to the four-consonant stem."
+  },
+  {
+   "id": "roll-augmented",
+   "topic": "four",
+   "stem": "دَحْرَجَ",
+   "prompt": "Write the augmented past for “it rolled.”",
+   "answer": "تَدَحْرَجَ",
+   "why": "The augmented pattern adds an initial tā before the four root consonants."
+  },
+  {
+   "id": "learn-pattern",
+   "topic": "roots",
+   "stem": "ع ل م",
+   "prompt": "Put these root letters into the pattern تَفَعَّلَ to write “he learned.”",
+   "answer": "تَعَلَّمَ",
+   "why": "The initial tā comes from the pattern. The shadda doubles lām, the second root consonant."
+  },
+  {
+   "id": "forgiveness-root",
+   "topic": "roots",
+   "stem": "اِسْتَغْفَرَ",
+   "prompt": "Write the three root letters in order, without spaces.",
+   "answer": "غفر",
+   "why": "The root is ghayn, fāʾ, rāʾ. The opening alif, sīn, and tāʾ belong to the Form X pattern."
+  },
+  {
+   "id": "open-imperfect",
+   "topic": "families",
+   "stem": "فَتَحَ",
+   "prompt": "Write the Form I imperfect for “he opens.”",
+   "answer": "يَفْتَحُ",
+   "why": "The imperfect follows يَفْعَلُ, with a fatḥa on the middle root consonant."
+  },
+  {
+   "id": "forgiveness-past",
+   "topic": "families",
+   "stem": "غ ف ر",
+   "prompt": "Write the Form X past for “he sought forgiveness.”",
+   "answer": "اِسْتَغْفَرَ",
+   "why": "The root letters fill the three root positions of اِسْتَفْعَلَ."
+  },
+  {
+   "id": "help-command",
+   "topic": "members",
+   "stem": "نَصَرَ",
+   "prompt": "Write “Help!” to one male addressee.",
+   "answer": "اُنْصُرْ",
+   "why": "The command follows اُفْعُلْ, with a ḍamma before the final root consonant."
+  },
+  {
+   "id": "teach-prohibition",
+   "topic": "members",
+   "stem": "عَلَّمَ",
+   "prompt": "Write “Do not teach!” to one male addressee.",
+   "answer": "لَا تُعَلِّمْ",
+   "why": "The prohibition uses lā followed by the jussive imperfect for “you.”"
+  },
+  {
+   "id": "teaching-verbal-noun",
+   "topic": "derived-nouns",
+   "stem": "عَلَّمَ",
+   "prompt": "Write the Form II verbal noun meaning “teaching.”",
+   "answer": "تَعْلِيمٌ",
+   "why": "The verbal noun follows تَفْعِيل, with an initial tāʾ and a long ī."
+  },
+  {
+   "id": "help-participle",
+   "topic": "derived-nouns",
+   "stem": "نَصَرَ",
+   "prompt": "Write the Form I active participle meaning “one who helps.”",
+   "answer": "نَاصِرٌ",
+   "why": "The active participle follows فَاعِل, with a long ā after the first root consonant."
+  },
+  {
+   "id": "messenger-plural",
+   "topic": "plurals",
+   "stem": "رَسُولٌ",
+   "prompt": "Write the broken plural of “messenger.”",
+   "answer": "رُسُلٌ",
+   "why": "The plural follows فُعُل. The singular’s wāw is absent."
+  },
+  {
+   "id": "believer-plural",
+   "topic": "plurals",
+   "stem": "مُؤْمِنٌ",
+   "prompt": "Write the nominative sound masculine plural of “believer.”",
+   "answer": "مُؤْمِنُونَ",
+   "why": "The singular stem stays intact and takes the nominative ending ـُونَ."
+  }
+ ]
+}
