@@ -448,6 +448,47 @@
         { "id": "q-baqarah-opening", "title": "Opening of Al-Baqarah", "summary": "2:1–5. Pointing words and relative clauses." },
         { "id": "q-kursi", "title": "Āyat al-Kursī", "summary": "2:255. One long ayah, sentence by sentence." }
       ]
+    },
+    {
+      "id": 26,
+      "track": "Iʿrab",
+      "number": 2,
+      "title": "Juz ʿAmma: more short surahs",
+      "arabic": "جُزْءُ عَمَّ",
+      "summary": "Eleven more short surahs, shortest first. The notes now draw on all three studies: Nahw for roles, Sarf for how each word is built, Balāghah for why it is said that way.",
+      "file": "course/level-26.json",
+      "lessons": [
+        { "id": "q-qadr", "title": "Al-Qadr", "summary": "97:1–5. A hidden pronoun, a question of awe and a fronted khabar." },
+        { "id": "q-fil", "title": "Al-Fīl", "summary": "105:1–5. Questions with لَمْ, a sentence as ṣifah, and a simile." },
+        { "id": "q-masad", "title": "Al-Masad", "summary": "111:1–5. A dual in iḍāfah, kinds of مَا, and a word read for blame." },
+        { "id": "q-sharh", "title": "Ash-Sharḥ", "summary": "94:1–8. A question that affirms, an ism of إِنَّ that comes late, and a condition with فَـ." },
+        { "id": "q-takathur", "title": "At-Takāthur", "summary": "102:1–8. An object before its doer, a dropped answer, and the nūn of emphasis." },
+        { "id": "q-zalzalah", "title": "Az-Zalzalah", "summary": "99:1–8. إِذَا and its answer, a four-letter verb, and a condition with مَنْ." },
+        { "id": "q-tin", "title": "At-Tīn", "summary": "95:1–8. Oaths, a pointing word, a doubled root, and لَيْسَ with an extra bāʾ." },
+        { "id": "q-humazah", "title": "Al-Humazah", "summary": "104:1–9. Intensive patterns, أَنَّ after حَسِبَ, and a passive with nūn." },
+        { "id": "q-qariah", "title": "Al-Qāriʿah", "summary": "101:1–11. A question of awe, kāna with a likeness, and a life described as \"pleased\"." },
+        { "id": "q-adiyat", "title": "Al-ʿĀdiyāt", "summary": "100:1–11. Oaths by participles, fronted phrases, and the lām of emphasis." },
+        { "id": "q-duha", "title": "Aḍ-Ḍuḥā", "summary": "93:1–11. Oaths, a dropped object, wajada with two objects, and fronted objects." }
+      ]
+    },
+    {
+      "id": 27,
+      "track": "Iʿrab",
+      "number": 3,
+      "title": "Longer passages",
+      "arabic": "مَقَاطِعُ أَطْوَل",
+      "summary": "Well-known passages of two to five ayahs from across the Quran, with longer sentences, more ḥāls and conditions, and a full tashbīh at-tamthīl.",
+      "file": "course/level-27.json",
+      "lessons": [
+        { "id": "q-isra-parents", "title": "Kindness to parents", "summary": "17:23–24. أَلَّا, a maṣdar for its verb, إِمَّا with nūn, and an image of humility." },
+        { "id": "q-luqman", "title": "Luqmān's advice", "summary": "31:16–19. The vocative, a shortened كَانَ, a kināyah and a comparative as ism of إِنَّ." },
+        { "id": "q-imran-reflect", "title": "Those who reflect", "summary": "3:190–191. A fronted khabar of إِنَّ, ḥāls of three kinds, and a prayer." },
+        { "id": "q-baqarah-end", "title": "End of Al-Baqarah", "summary": "2:285–286. Tanwīn for a missing word, an exception from a negation, and prayers in command form." },
+        { "id": "q-hashr-names", "title": "Names of Allah", "summary": "59:22–24. Khabar after khabar, a maṣdar of praise, and three kinds of ism fāʿil." },
+        { "id": "q-nur-light", "title": "Āyat an-Nūr", "summary": "24:35. A tashbīh built from a scene, kaʾanna, a badal and kāda." },
+        { "id": "q-mulk", "title": "Opening of Al-Mulk", "summary": "67:1–4. A Family VI verb, tamyīz, an extra مِنْ and the answer of a command." },
+        { "id": "q-furqan-servants", "title": "Servants of the Most Merciful", "summary": "25:63–67. A long mubtadaʾ, Family III, ḥāls in plural patterns, and kāna with its khabar." }
+      ]
     }
   ]
 }
