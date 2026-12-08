@@ -1,7 +1,7 @@
 <script setup>
 import { computed, onMounted, ref } from 'vue';
 import { RouterLink } from 'vue-router';
-import { NInput, NCard, NTag, NSpace, NEmpty, NSkeleton, NIcon } from 'naive-ui';
+import { NInput, NCard, NTag, NSpace, NEmpty, NSkeleton, NIcon, NButton } from 'naive-ui';
 import { SearchOutline } from '@vicons/ionicons5';
 
 const terms = ref(null);
@@ -16,6 +16,7 @@ onMounted(async () => {
     }
 });
 
+const practiseLink = computed(() => area.value === 'All' ? '/practice?tab=terms' : `/practice?tab=terms&area=${encodeURIComponent(area.value)}`);
 const strip = text => text.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase();
 const areas = computed(() => ['All', ...new Set((terms.value || []).map(term => term.area))]);
 const shown = computed(() => (terms.value || []).filter(term =>
@@ -28,9 +29,12 @@ const shown = computed(() => (terms.value || []).filter(term =>
         <header class="page-head">
             <p class="kicker">Glossary</p>
             <h1>Grammar terms</h1>
-            <p>The Arabic terms used across the course, with a plain-English meaning and the lesson that teaches each one.</p>
+            <p>The Arabic terms used across the course, with a plain-English meaning and the lesson that teaches each one. Test yourself on them in Practice; the ones you miss come back for review.</p>
         </header>
         <n-space vertical>
+            <n-space align="center">
+                <router-link :to="practiseLink"><n-button type="primary" secondary>Practise {{ area === 'All' ? 'these terms' : area }}</n-button></router-link>
+            </n-space>
             <n-input v-model:value="query" placeholder="Search in English, Arabic or transliteration" clearable style="max-width: 28rem">
                 <template #prefix><n-icon><search-outline /></n-icon></template>
             </n-input>

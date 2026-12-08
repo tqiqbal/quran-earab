@@ -80,7 +80,7 @@ export function recordQuiz(lessonId, answers) {
 // Days until a question comes back after each correct review. A correct answer at the last step retires it.
 export const REVIEW_DAYS = [1, 3, 7, 21];
 
-// progress.missed[key] = { step, due, misses, seen }. Keys are quiz questions (`lesson#index`) or spot drills (`role:id`, `spot:id`).
+// progress.missed[key] = { step, due, misses, seen }. Keys are quiz questions (`lesson#index`), spot drills (`role:id`, `spot:id`) or glossary terms (`term:tr@lesson`).
 // A miss puts the question at step 0, due today. A correct answer moves a due question one step on; answering early changes nothing.
 function schedule(key, right) {
     const entry = progress.missed[key];
@@ -133,7 +133,7 @@ export const isDone = id => Boolean(progress.lessons[id]?.done);
 export function recordDrill(id, right) {
     const entry = progress.drills[id] || { right: 0, wrong: 0 };
     progress.drills[id] = { ...entry, [right ? 'right' : 'wrong']: entry[right ? 'right' : 'wrong'] + 1, last: right };
-    // Spot drills (Nahw roles, Balāghah devices) join the review queue; Sarf writing drills keep their own retry.
+    // Spot drills (Nahw roles, Balāghah devices) and glossary terms join the review queue; Sarf writing drills keep their own retry.
     if (id.includes(':')) schedule(id, right);
     logActivity();
 }
