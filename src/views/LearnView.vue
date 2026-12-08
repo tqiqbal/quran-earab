@@ -2,9 +2,10 @@
 import { computed, ref, watch } from 'vue';
 import { RouterLink, useRoute, useRouter } from 'vue-router';
 import { NCollapse, NCollapseItem, NProgress, NIcon, NTag, NButton, NResult, NSkeleton, NTabs, NTabPane } from 'naive-ui';
-import { CheckmarkCircle, EllipseOutline, PlayCircleOutline } from '@vicons/ionicons5';
+import { CheckmarkCircle, EllipseOutline, PlayCircleOutline, TrophyOutline, RibbonOutline } from '@vicons/ionicons5';
 import { useCourse } from '../lib/useCourse.js';
-import { label } from '../lib/course.js';
+import { label, hasCheckpoint, CHECKPOINT_SIZE } from '../lib/course.js';
+import { progress } from '../store/progress.js';
 
 const route = useRoute();
 const router = useRouter();
@@ -37,7 +38,7 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
             <div>
                 <p class="kicker">Course</p>
                 <h1>From the alphabet to Iʿrab</h1>
-                <p>Five separate studies: Reading, then Nahw, Sarf and Balāghah, each following its own book chapter by chapter, and Iʿrab to put them together. Every lesson ends with a five-question check; score 80% to complete it. Many lessons add Quranic practice questions, Sarf lessons add writing drills, and Iʿrab passages are completed by studying each ayah.</p>
+                <p>Five separate studies: Reading, then Nahw, Sarf and Balāghah, each following its own book chapter by chapter, and Iʿrab to put them together. Every lesson ends with a five-question check; score 80% to complete it. Many lessons add Quranic practice questions, Sarf lessons add writing drills, Iʿrab passages are completed by studying each ayah, and each level ends with a checkpoint test that marks it mastered.</p>
             </div>
             <div class="course-ring">
                 <n-progress type="circle" :percentage="percent" :stroke-width="9" style="width: 110px" />
@@ -75,6 +76,9 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
                             </div>
                         </template>
                         <template #header-extra>
+                            <n-tag v-if="progress.levels[level.id]?.passed" type="success" size="small" round :bordered="false" class="mastered-tag" title="Level mastered">
+                                <template #icon><n-icon><trophy-outline /></n-icon></template><span class="mastered-text">Mastered</span>
+                            </n-tag>
                             <span class="level-ar" lang="ar" dir="rtl">{{ level.arabic }}</span>
                             <span class="muted level-count">{{ level.done }}/{{ level.total }}</span>
                         </template>
@@ -98,6 +102,21 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
                                 </router-link>
                             </li>
                         </ol>
+                        <router-link v-if="hasCheckpoint(level)" :to="`/checkpoint/${level.id}`" class="lesson-row checkpoint-row"
+                            :class="{ done: progress.levels[level.id]?.passed, next: level.done === level.total && !progress.levels[level.id]?.passed }">
+                            <n-icon size="24" class="status">
+                                <trophy-outline v-if="progress.levels[level.id]?.passed" />
+                                <ribbon-outline v-else />
+                            </n-icon>
+                            <span class="lesson-main">
+                                <span class="lesson-title">Level checkpoint</span>
+                                <span class="lesson-summary">{{ CHECKPOINT_SIZE }} questions from the whole level. Score 80% to master it.</span>
+                            </span>
+                            <span class="lesson-meta">
+                                <template v-if="progress.levels[level.id]">Best {{ Math.round(progress.levels[level.id].best * 100) }}%</template>
+                                <n-tag v-else-if="level.done === level.total" type="primary" size="small" round>Ready</n-tag>
+                            </span>
+                        </router-link>
                     </n-collapse-item>
                 </n-collapse>
             </n-tab-pane>
@@ -142,9 +161,13 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
 .lesson-title { font-weight: 600; color: var(--ink); }
 .lesson-summary { color: var(--ink-3); font-size: .875rem; }
 .lesson-meta { flex: none; color: var(--ink-3); font-size: .85rem; }
+.checkpoint-row { margin-top: .35rem; border-top: 1px dashed var(--line); border-radius: 0 0 10px 10px; }
+.mastered-tag { margin-right: .6rem; }
 @media (max-width: 800px) {
     .course-head { flex-direction: column; align-items: flex-start; }
     .course-ring { display: none; }
     .level-ar { display: none; }
+    .mastered-tag { margin-right: .3rem; }
+    .mastered-text { display: none; }
 }
 </style>

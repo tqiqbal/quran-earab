@@ -1,5 +1,5 @@
 /* Offline support: network first, falling back to the last saved copy. */
-const CACHE = 'bayan-v14';
+const CACHE = 'bayan-v15';
 const LEVELS = 27;
 const SHELL = ['./', 'index.html', 'surah.json', 'course/curriculum.json', 'course/drills.json', 'course/balaghah-drills.json', 'course/nahw-drills.json', 'course/irab-drills.json', 'course/glossary.json',
     ...Array.from({ length: LEVELS }, (_, i) => `course/level-${i + 1}.json`), 'manifest.webmanifest', 'icons/icon.svg'];

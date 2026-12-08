@@ -51,7 +51,7 @@ const menuOptions = computed(() => [
     }))
 ]);
 
-const active = computed(() => route.name === 'lesson' ? 'learn' : String(route.name));
+const active = computed(() => ['lesson', 'checkpoint'].includes(route.name) ? 'learn' : String(route.name));
 const mobileTabs = items.slice(0, 5);
 </script>
 
