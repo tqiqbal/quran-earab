@@ -23,7 +23,7 @@ Built with [Vue 3](https://vuejs.org), [Naive UI](https://www.naiveui.com) and [
 | Area | Route | What it does |
 |---|---|---|
 | Home | `#/` | Landing page for new learners; dashboard with next lesson, stats and review count for returning ones |
-| Course | `#/learn` | 5 studies, 25 levels, 167 lessons, 775 quiz questions, one tab per study. Each lesson has a five-question check; 80% completes it |
+| Course | `#/learn` | 5 studies, 27 levels, 186 lessons, 775 quiz questions, one tab per study. Each lesson has a five-question check; 80% completes it |
 | Lesson | `#/learn/:id` | Lesson content, Quranic practice questions linked to Ayah Study, writing drills (Sarf), spot-the-device drills (Balāghah), quiz, and Iʿrab passages |
 | Practice | `#/practice` | Review missed questions, mixed quizzes by scope, 41 Balāghah spot-the-device drills by branch, 96 Sarf writing drills by topic. `?tab=spot` opens a tab directly |
 | Ayah Study | `#/ayah/:surah/:ayah` | Translation, word-by-word meanings, word analysis (root, form, role) and the full Iʿrab |
@@ -31,7 +31,7 @@ Built with [Vue 3](https://vuejs.org), [Naive UI](https://www.naiveui.com) and [
 | Glossary | `#/glossary` | Grammar terms with meanings and links to their lessons |
 | Account | `#/account` | Optional sign-in and cross-device sync |
 
-The studies, each numbered from level 1: **Reading** (1 level) · **Nahw** (13: chapters 1–20, the extra chapters on Quranic style, and topics beyond the book) · **Sarf** (6: chapters 1–13 and nisbah) · **Balāghah** (4: chapters 1–13) · **Iʿrab** (1). `curriculum.json` lists the studies under `tracks`; each level has a `track` and a `number` within it, and its `id` names its file. Each study follows its book chapter by chapter, using the book's terms and labels: in Nahw, mubtadaʾ, khabar and mutaʿalliq bil-khabar, the six kinds of mafʿūl, normal, light and lightest; in Sarf, jidhr, bāb and ṣīghah, the ṣarf ṣaghīr and Families II–X by their bāb names; in Balāghah, the four components of tashbīh, istiʿārah taṣrīḥiyyah and makniyyah, majāz mursal and ʿaqlī, khabar and inshāʾ, ījāz and iṭnāb, through to jinās, sajʿ and tahakkum. Explanations and examples are original; examples are taken from the Quran.
+The studies, each numbered from level 1: **Reading** (1 level) · **Nahw** (13: chapters 1–20, the extra chapters on Quranic style, and topics beyond the book) · **Sarf** (6: chapters 1–13 and nisbah) · **Balāghah** (4: chapters 1–13) · **Iʿrab** (3: famous short surahs and ayahs, the rest of Juz ʿAmma, and longer passages; notes cite Nahw, Sarf and Balāghah sections). `curriculum.json` lists the studies under `tracks`; each level has a `track` and a `number` within it, and its `id` names its file. Each study follows its book chapter by chapter, using the book's terms and labels: in Nahw, mubtadaʾ, khabar and mutaʿalliq bil-khabar, the six kinds of mafʿūl, normal, light and lightest; in Sarf, jidhr, bāb and ṣīghah, the ṣarf ṣaghīr and Families II–X by their bāb names; in Balāghah, the four components of tashbīh, istiʿārah taṣrīḥiyyah and makniyyah, majāz mursal and ʿaqlī, khabar and inshāʾ, ījāz and iṭnāb, through to jinās, sajʿ and tahakkum. Explanations and examples are original; examples are taken from the Quran.
 
 Old URLs (`nahw.html?surah=…`, `sarf-learn.html#…`, `learn.html#lesson/…`) redirect into the app. `haadi.html` is a separate support page and is served unchanged.
 
@@ -49,7 +49,7 @@ src/
   lib/course.js         Course data loading and text formatting
   lib/quran.js          Ayah data, Iʿrab sanitising, word meanings, word analysis
 public/
-  course/               curriculum.json, level-1…25.json, drills.json, balaghah-drills.json, glossary.json
+  course/               curriculum.json, level-1…27.json, drills.json, balaghah-drills.json, glossary.json
   data/                 Pre-scraped ayah data and word annotation indexes
   sw.js                 Offline support (network first, cache fallback)
 scripts/check-course.mjs

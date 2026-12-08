@@ -1,0 +1,100 @@
+{
+  "lessons": {
+    "q-isra-parents": {
+      "passage": [17, 23, 24],
+      "blocks": [
+        { "t": "p", "x": "Two ayahs that pack a whole code of conduct towards parents. Many words do double work." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "17:23: [[وَقَضَى رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ]]: [[أَلَّا]] is [[أَنْ]] joined to [[لَا]]; [[تَعْبُدُوا]] has lost its nūn. The exception after a negation restricts worship to Him alone (Nahw: exception with إِلَّا)." },
+        { "t": "p", "x": "17:23: [[وَبِالْوَالِدَيْنِ إِحْسَانًا]]: [[إِحْسَانًا]] is a maṣdar standing in for its command, \"be good\" (Sarf 12.4), and [[بِالْوَالِدَيْنِ]] comes before it (Balāghah 8)." },
+        { "t": "p", "x": "17:23: [[إِمَّا يَبْلُغَنَّ عِنْدَكَ الْكِبَرَ أَحَدُهُمَا]]: [[إِمَّا]] is [[إِنْ]] with an extra [[مَا]] (Nahw extra chapter 5); the verb takes the nūn of emphasis (Nahw 7.7). [[الْكِبَرَ]] is the mafʿūl bihi before the fāʿil [[أَحَدُهُمَا]] (Nahw 6.6)." },
+        { "t": "p", "x": "17:23: [[فَلَا تَقُلْ لَهُمَا أُفٍّ]]: [[لَا]] forbids, so the hollow [[تَقُلْ]] is majzūm and loses its wāw (Nahw 7.4; Sarf 8). [[أُفٍّ]] is a word that acts like a verb, \"ugh!\" (Nahw 7.8)." },
+        { "t": "p", "x": "17:24: [[وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ]]: humility is given a wing to lower, like a bird sheltering its young: istiʿārah (Balāghah 2). In [[كَمَا رَبَّيَانِي صَغِيرًا]], [[صَغِيرًا]] is a ḥāl (Nahw 15.2)." }
+      ]
+    },
+    "q-luqman": {
+      "passage": [31, 16, 19],
+      "blocks": [
+        { "t": "p", "x": "A father's advice to his son. Each ayah opens or turns on a command or prohibition." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "31:16: [[يَا بُنَيَّ]] is a vocative (Nahw: calling). [[بُنَيَّ]] is the diminutive of [[ابْن]] with the pronoun \"my\", a word of tenderness (Sarf: nisbah and diminutive)." },
+        { "t": "p", "x": "31:16: [[إِنَّهَا إِنْ تَكُ مِثْقَالَ حَبَّةٍ]]: [[هَا]] refers to the deed, or to the matter at hand (Nahw extra chapter 3). [[تَكُ]] is [[تَكُنْ]] majzūm by [[إِنْ]] with its nūn dropped (Balāghah 6); [[مِثْقَالَ]] is its khabar (Nahw 10.2). [[يَأْتِ]] answers the condition and loses its yāʾ (Sarf 9)." },
+        { "t": "p", "x": "31:17: [[أَقِمِ الصَّلَاةَ]] is a Family IV command from a hollow root (Sarf 2.4, 8); its mīm takes a kasrah so that two sukūns do not meet." },
+        { "t": "p", "x": "31:18: [[وَلَا تُصَعِّرْ خَدَّكَ لِلنَّاسِ]]: turning the cheek away is a kināyah for arrogance (Balāghah 4). In [[وَلَا تَمْشِ فِي الْأَرْضِ مَرَحًا]], [[مَرَحًا]] is a maṣdar as ḥāl (Nahw 15.2) and [[تَمْشِ]] has lost its yāʾ to jazm." },
+        { "t": "p", "x": "31:19: [[إِنَّ أَنْكَرَ الْأَصْوَاتِ لَصَوْتُ الْحَمِيرِ]]: the comparative [[أَنْكَرَ]] is the ism of [[إِنَّ]] and [[لَصَوْتُ]] its khabar with the lām of emphasis. A loud voice is likened to braying without saying so: an implied tashbīh (Balāghah 1)." }
+      ]
+    },
+    "q-imran-reflect": {
+      "passage": [3, 190, 191],
+      "blocks": [
+        { "t": "p", "x": "A sign in creation, the people who see it, and what they say. Label the three ḥāls in 3:191 by type." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "3:190: [[إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ]] … [[لَآيَاتٍ]]: the khabar of [[إِنَّ]] comes first and its ism [[آيَاتٍ]] last, with the lām of emphasis (Nahw 2.8, 5.4). [[آيَاتٍ]] is a feminine plural, so its naṣb shows as kasrah." },
+        { "t": "p", "x": "3:190: [[وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ]]: [[اخْتِلَافِ]] is a Family VIII maṣdar (Sarf 2.8); night against day is ṭibāq (Balāghah 11). [[لِأُولِي الْأَلْبَابِ]]: [[أُولِي]] is majrūr with yāʾ, like a sound plural." },
+        { "t": "p", "x": "3:191: [[يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَى جُنُوبِهِمْ]]: [[قِيَامًا]] and [[قُعُودًا]] are ḥāls as isms, and [[عَلَى جُنُوبِهِمْ]] a ḥāl as jārr-majrūr (Nahw 15.2–15.4)." },
+        { "t": "p", "x": "3:191: [[رَبَّنَا مَا خَلَقْتَ هَذَا بَاطِلًا]]: a vocative without [[يَا]] (Nahw: calling); [[بَاطِلًا]] is a ḥāl. [[سُبْحَانَكَ]] is a maṣdar for an implied verb (Sarf 12.4)." },
+        { "t": "p", "x": "3:191: [[فَقِنَا عَذَابَ النَّارِ]]: [[قِ]] is the command of [[وَقَى]], a root weak at both ends, which keeps only its middle letter (Sarf 10). A command addressed to Allah is a prayer (Balāghah 5)." }
+      ]
+    },
+    "q-baqarah-end": {
+      "passage": [2, 285, 286],
+      "blocks": [
+        { "t": "p", "x": "The closing ayahs of the longest surah. The second ayah is a string of prayers; notice the form each one takes." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "2:285: [[آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ]]: [[آمَنَ]] is a Family IV verb from a hamzated root (Sarf 5); [[أُنْزِلَ]] is passive (Nahw 8.1–8.2) in the ṣilah of [[مَا]]." },
+        { "t": "p", "x": "2:285: [[كُلٌّ آمَنَ بِاللَّهِ]]: the tanwīn on [[كُلٌّ]] replaces its muḍāf ilayh, \"each of them\". It is the mubtadaʾ, and the verbal sentence is its khabar. Before [[لَا نُفَرِّقُ]], \"saying\" is left unsaid (Balāghah 6)." },
+        { "t": "p", "x": "2:285: [[غُفْرَانَكَ رَبَّنَا]]: [[غُفْرَانَكَ]] is a maṣdar for an implied verb, \"forgive us\" (Sarf 12.4)." },
+        { "t": "p", "x": "2:286: [[لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا]]: the exception completes the verb, so [[وُسْعَهَا]] takes the role of second object (Nahw: exception with إِلَّا). [[كَسَبَتْ]] and the Family VIII [[اكْتَسَبَتْ]] (Sarf 2.8) sit in a muqābalah with [[لَهَا]] and [[عَلَيْهَا]] (Balāghah 11)." },
+        { "t": "p", "x": "2:286: [[رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا]]: [[لَا]] forbids in form but is a prayer in meaning (Balāghah 5). [[تُؤَاخِذْ]] is Family III (Sarf 2.3). The answer of [[إِنْ]] is left unsaid." }
+      ]
+    },
+    "q-hashr-names": {
+      "passage": [59, 22, 24],
+      "blocks": [
+        { "t": "p", "x": "A run of the Names, almost all of them khabars. Note how each Name is built." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "59:22: [[هُوَ اللَّهُ الَّذِي لَا إِلَهَ إِلَّا هُوَ]]: [[هُوَ]] is the mubtadaʾ and [[اللَّهُ]] the khabar; [[الَّذِي]] describes it. [[لَا]] denies the whole kind (Nahw 9.3)." },
+        { "t": "p", "x": "59:22: [[عَالِمُ الْغَيْبِ وَالشَّهَادَةِ]] is another khabar; the unseen against the seen is ṭibāq (Balāghah 11)." },
+        { "t": "p", "x": "59:23: the Names follow one another with no [[وَ]] between them, each a further khabar. [[سُبْحَانَ اللَّهِ]] is a maṣdar for an implied verb (Sarf 12.4). [[عَمَّا]] is [[عَنْ]] with [[مَا]] (Nahw extra chapter 2)." },
+        { "t": "p", "x": "59:24: [[الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ]]: two ism fāʿil of Family I, the second from a hamzated root (Sarf 5), and one of Family II (Sarf 2.2)." },
+        { "t": "p", "x": "59:24: [[لَهُ الْأَسْمَاءُ الْحُسْنَى]] is a \"He has\" sentence (Nahw 5.5). [[يُسَبِّحُ لَهُ مَا فِي السَّمَاوَاتِ]]: [[مَا]] is an ism mawṣūl as fāʿil." }
+      ]
+    },
+    "q-nur-light": {
+      "passage": [24, 35, 35],
+      "blocks": [
+        { "t": "p", "x": "One ayah that builds a single image piece by piece. Label each new piece as you meet it." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "[[اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ]]: mubtadaʾ and a khabar in iḍāfah (Nahw 2.9)." },
+        { "t": "p", "x": "[[مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ]]: a likeness drawn from a whole scene is tashbīh at-tamthīl (Balāghah 1). [[فِيهَا مِصْبَاحٌ]] is a sentence describing [[مِشْكَاةٍ]] (Nahw 13.2–13.3). [[مِصْبَاحٌ]] is on the mifʿāl pattern of tools." },
+        { "t": "p", "x": "[[الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ]]: [[كَأَنَّ]] is a ḥarf of naṣb with its ism [[هَا]] (Nahw 2.8), and a second tashbīh. [[دُرِّيٌّ]] ends in the ـِيّ of relation (Sarf: nisbah)." },
+        { "t": "p", "x": "[[يُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ زَيْتُونَةٍ]]: a passive Family IV verb from a mithāl root (Sarf 6). [[زَيْتُونَةٍ]] is a badal of [[شَجَرَةٍ]] (Nahw 20)." },
+        { "t": "p", "x": "[[يَكَادُ زَيْتُهَا يُضِيءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌ]]: [[يَكَادُ]] takes [[زَيْتُهَا]] as its ism and [[يُضِيءُ]] as its khabar (Nahw 18). [[تَمْسَسْ]] keeps its two sīns apart in jazm (Sarf 7). [[نُورٌ عَلَى نُورٍ]] is the khabar of an implied mubtadaʾ." }
+      ]
+    },
+    "q-mulk": {
+      "passage": [67, 1, 4],
+      "blocks": [
+        { "t": "p", "x": "Four ayahs on creation and its flawlessness. The last ayah invites the reader to look, and look again." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "67:1: [[تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ]]: [[تَبَارَكَ]] is Family VI (Sarf 2.6) and [[الَّذِي]] its fāʿil. Its ṣilah [[بِيَدِهِ الْمُلْكُ]] puts the khabar first (Nahw 5.4). [[قَدِيرٌ]] is on the intensive faʿīl pattern, with [[عَلَى كُلِّ شَيْءٍ]] before it (Balāghah 8)." },
+        { "t": "p", "x": "67:2: [[خَلَقَ الْمَوْتَ وَالْحَيَاةَ]]: death against life is ṭibāq (Balāghah 11). [[لِيَبْلُوَكُمْ]]: the lām of purpose makes the verb manṣūb (Nahw 11.2)." },
+        { "t": "p", "x": "67:2: [[أَيُّكُمْ أَحْسَنُ عَمَلًا]]: [[أَيُّ]] is a question word as mubtadaʾ and [[أَحْسَنُ]] its khabar; [[عَمَلًا]] is a tamyīz (Nahw 16.1–16.2)." },
+        { "t": "p", "x": "67:3: [[مَا تَرَى فِي خَلْقِ الرَّحْمَنِ مِنْ تَفَاوُتٍ]]: [[مِنْ]] is extra, for emphasis; [[تَفَاوُتٍ]] is majrūr in form but the mafʿūl bihi in role. It is a Family VI maṣdar." },
+        { "t": "p", "x": "67:4: [[كَرَّتَيْنِ]] is a dual maṣdar of number. [[يَنْقَلِبْ]] is the majzūm answer of the command [[ارْجِعِ]] (Nahw 14.6), Family VII (Sarf 2.7). [[خَاسِئًا]] is a ḥāl as an ism and [[وَهُوَ حَسِيرٌ]] a ḥāl as a sentence (Nahw 15.2–15.4)." }
+      ]
+    },
+    "q-furqan-servants": {
+      "passage": [25, 63, 67],
+      "blocks": [
+        { "t": "p", "x": "The first traits of ʿibād ar-Raḥmān. Each new trait is a relative clause joined with [[وَالَّذِينَ]]." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "25:63: [[وَعِبَادُ الرَّحْمَنِ]] is the mubtadaʾ. One reading takes [[الَّذِينَ يَمْشُونَ]] as its khabar; another takes it as a ṣifah, with the khabar coming later in the passage. [[هَوْنًا]] tells how they walk." },
+        { "t": "p", "x": "25:63: [[وَإِذَا خَاطَبَهُمُ الْجَاهِلُونَ قَالُوا سَلَامًا]]: [[خَاطَبَ]] is Family III (Sarf 2.3); [[هُمُ]] is the mafʿūl bihi before the fāʿil (Nahw 6.6). [[سَلَامًا]] is a maṣdar as the object of [[قَالُوا]]." },
+        { "t": "p", "x": "25:64: [[يَبِيتُونَ لِرَبِّهِمْ سُجَّدًا وَقِيَامًا]]: [[سُجَّدًا]] and [[قِيَامًا]] are plural patterns describing their state (Sarf 13.1–13.4); [[لِرَبِّهِمْ]] comes first (Balāghah 8). Prostrating against standing is ṭibāq." },
+        { "t": "p", "x": "25:65: [[رَبَّنَا اصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ]]: a command used as a prayer (Balāghah 5). [[جَهَنَّمَ]] is partly flexible, so it is majrūr with a fatḥah (Nahw: partly flexible words)." },
+        { "t": "p", "x": "25:67: [[إِذَا أَنْفَقُوا لَمْ يُسْرِفُوا وَلَمْ يَقْتُرُوا]]: excess against stinginess is ṭibāq (Balāghah 11). [[وَكَانَ بَيْنَ ذَلِكَ قَوَامًا]]: [[قَوَامًا]] is the khabar of [[كَانَ]] (Nahw 10.2)." }
+      ]
+    }
+  }
+}
