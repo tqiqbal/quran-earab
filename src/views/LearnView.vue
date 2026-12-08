@@ -29,7 +29,7 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
             <div>
                 <p class="kicker">Course</p>
                 <h1>From the alphabet to Iʿrab</h1>
-                <p>{{ levels.length || 'Eleven' }} levels of short lessons covering reading, Nahw, Sarf and Quranic style. Every lesson ends with a five-question check; score 80% to complete it. Many lessons add Quranic practice questions, Sarf lessons add writing drills, and the Iʿrab level is completed by studying each ayah of a passage.</p>
+                <p>{{ levels.length || 'Fifteen' }} levels of short lessons covering reading, Nahw, Sarf and Quranic style. Every lesson ends with a five-question check; score 80% to complete it. Many lessons add Quranic practice questions, Sarf lessons add writing drills, and the Iʿrab level is completed by studying each ayah of a passage.</p>
             </div>
             <div class="course-ring">
                 <n-progress type="circle" :percentage="percent" :stroke-width="9" style="width: 110px" />

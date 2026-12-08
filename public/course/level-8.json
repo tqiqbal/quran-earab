@@ -1,596 +1,353 @@
 {
   "lessons": {
-    "a-relative": {
+    "n8-2-passive": {
       "blocks": [
-        { "t": "p", "x": "A relative ism [[الِاسْمُ الْمَوْصُولُ]] means “the one who” or “that which”. It links a noun to a whole clause that describes it." },
+        { "t": "p", "x": "In the **passive** [[الْفِعْل الْمَبْنِيّ لِلْمَجْهُول]], the doer is not mentioned. “Man was created” instead of “Allah created man”." },
+        { "t": "h", "x": "Sentence structure" },
+        { "t": "p", "x": "A passive sentence has two core parts:" },
         {
           "t": "table",
-          "head": ["Word", "Used for", "Meaning"],
+          "head": ["Part", "Status"],
           "rows": [
-            ["[[الَّذِي]]", "Masculine singular", "the one who, which"],
-            ["[[الَّتِي]]", "Feminine singular", "the one who, which"],
-            ["[[الَّذِينَ]]", "Masculine plural", "those who"],
-            ["[[اللَّاتِي]]", "Feminine plural", "those who"],
-            ["[[مَنْ]]", "People, any number", "whoever, the one who"],
-            ["[[مَا]]", "Things, any number", "whatever, that which"]
+            ["the passive fiʿl", "—"],
+            ["nāʾib al-fāʿil [[نَائِب الْفَاعِل]], the “stand-in doer”", "marfūʿ"]
           ]
         },
-        { "t": "h", "x": "The clause after it" },
-        { "t": "p", "x": "A relative ism is incomplete on its own. It is always followed by a clause, the **ṣilah** [[صِلَة]], and that clause normally contains a pronoun pointing back to the relative ism." },
+        { "t": "p", "x": "There is **no fāʿil** and **no mafʿūl bihi**. A mutaʿalliq bil-fiʿl and a ẓarf can still appear." },
+        { "t": "h", "x": "Recognising the passive" },
+        {
+          "t": "table",
+          "head": ["Tense", "Vowel pattern", "Example", "Translation"],
+          "rows": [
+            ["Past", "**u – i** on the first and second-to-last letters: [[فُعِلَ]]", "[[خُلِقَ]]", "X was ___ed"],
+            ["Present", "**u – a**: ḍammah on the prefix, fatḥah before the last letter: [[يُفْعَلُ]]", "[[يُخْلَقُ]]", "X is ___ed"]
+          ]
+        },
         {
           "t": "examples",
           "items": [
-            { "ar": "الَّذِي خَلَقَكُمْ", "tr": "alladhī khalaqakum", "en": "the One who created you (2:21). The “he” inside [[خَلَقَ]] points back." },
-            { "ar": "الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ", "tr": "alladhīna yuʾminūna bil-ghaybi", "en": "those who believe in the unseen (2:3)" },
-            { "ar": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ", "tr": "ṣirāṭa lladhīna anʿamta ʿalayhim", "en": "the path of those upon whom You bestowed favour (1:7). [[هِمْ]] points back." }
+            { "ar": "كُتِبَ عَلَيْكُمُ الصِّيَامُ", "en": "Fasting was prescribed for you: [[كُتِبَ]] passive fiʿl, [[عَلَيْكُمُ]] mutaʿalliq bil-fiʿl, [[الصِّيَامُ]] nāʾib al-fāʿil" },
+            { "ar": "يُوحَى إِلَيَّ", "en": "it is revealed to me" }
           ]
-        },
-        { "t": "p", "x": "After a definite noun, the relative ism and its clause work as a long ṣifah: [[الْكِتَابِ الَّذِي نَزَّلَ]], “the Book which He sent down” (4:136)." },
-        { "t": "h", "x": "مَنْ and مَا" },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَمِنَ النَّاسِ مَنْ يَقُولُ", "tr": "wa-mina n-nāsi man yaqūlu", "en": "And among the people are those who say (2:8)" },
-            { "ar": "لِلَّهِ مَا فِي السَّمَاوَاتِ", "tr": "lillāhi mā fi s-samāwāti", "en": "To Allah belongs whatever is in the heavens (2:284)" }
-          ]
-        },
-        { "t": "note", "x": "Relative isms do not change their endings. Their status comes from their position in the sentence." }
+        }
       ],
       "quiz": [
         {
-          "q": "What does [[الَّذِينَ]] mean?",
-          "options": ["the one who (masculine)", "those who", "the one who (feminine)", "whatever"],
+          "q": "What replaces the fāʿil in a passive sentence?",
+          "options": ["Mafʿūl bihi", "Nāʾib al-fāʿil", "Mubtadaʾ", "Nothing at all"],
           "a": 1,
-          "why": "It is the masculine plural relative ism."
+          "why": "The stand-in doer."
         },
         {
-          "q": "Which relative ism is feminine singular?",
-          "options": ["[[الَّذِي]]", "[[الَّذِينَ]]", "[[مَنْ]]", "[[الَّتِي]]"],
-          "a": 3,
-          "why": "[[الَّتِي]] is the feminine of [[الَّذِي]]."
-        },
-        {
-          "q": "In [[الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ]], which word points back to [[الَّذِينَ]]?",
-          "options": ["[[هِمْ]]", "[[أَنْعَمْتَ]]", "[[عَلَى]]", "None"],
+          "q": "What status is nāʾib al-fāʿil?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "Light"],
           "a": 0,
-          "why": "The attached pronoun “them” refers back to “those”."
+          "why": "Like the fāʿil, marfūʿ."
         },
         {
-          "q": "What does [[مَنْ يَقُولُ]] mean in 2:8?",
-          "options": ["what he says", "he did not say", "those who say", "who said?"],
-          "a": 2,
-          "why": "[[مَنْ]] is the relative ism for people."
-        },
-        {
-          "q": "What does [[مَا فِي السَّمَاوَاتِ]] mean?",
-          "options": ["not in the heavens", "whatever is in the heavens", "what is in the heavens?", "whoever is in the heavens"],
+          "q": "[[خُلِقَ]] means…",
+          "options": ["he created", "he was created", "he creates", "create!"],
           "a": 1,
-          "why": "Here [[مَا]] is relative, used for things."
+          "why": "Past passive: u – i."
+        },
+        {
+          "q": "Which is a present passive?",
+          "options": ["[[يَخْلُقُ]]", "[[يُخْلَقُ]]", "[[خَلَقَ]]", "[[خُلِقَ]]"],
+          "a": 1,
+          "why": "u – a."
+        },
+        {
+          "q": "Can a passive sentence have a mafʿūl bihi?",
+          "options": ["Yes", "No", "Only two", "Only a pronoun"],
+          "a": 1,
+          "why": "It becomes the nāʾib al-fāʿil."
         }
-      ]
-    },
-    "a-sentence-sifah": {
-      "blocks": [
-        { "t": "p", "x": "An adjective does not have to be one word. A whole sentence, or a jarr phrase, can describe a noun. The rule that decides how to read it:" },
-        { "t": "note", "x": "**After an indefinite noun, a sentence is usually a ṣifah. After a definite noun, it is usually a ḥāl.**" },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ", "en": "And fear a Day in which you will be returned to Allah (2:281). [[يَوْمًا]] is indefinite, so the sentence after it describes it." },
-            { "ar": "رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ", "en": "Our Lord, and send among them a messenger from themselves who will recite to them Your verses (2:129). Two descriptions of [[رَسُولًا]]: the jarr phrase [[مِنْهُمْ]] and the sentence [[يَتْلُو …]]." }
-          ]
-        },
-        { "t": "h", "x": "The linking pronoun" },
-        { "t": "p", "x": "A describing sentence must contain a pronoun that points back to the noun. In 2:281 it is the [[ـهِ]] of [[فِيهِ]]: a day, in **it** you will be returned. In 2:129 it is the hidden [[هُوَ]] in [[يَتْلُو]]." },
-        { "t": "h", "x": "Ṣifah or relative clause?" },
-        { "t": "p", "x": "English uses “who” or “which” in both cases. Arabic uses [[الَّذِي]] only when the noun is definite; after an indefinite noun the sentence follows directly." },
-        {
-          "t": "table",
-          "head": ["Noun", "Arabic", "English"],
-          "rows": [
-            ["Indefinite", "[[رَسُولًا يَتْلُو]]", "a messenger who recites"],
-            ["Definite", "[[الرَّسُولَ الَّذِي يَتْلُو]]", "the messenger who recites"]
-          ]
-        },
-        { "t": "p", "x": "Its status is “in the place of” the status of the noun it describes: in 2:281 the sentence is in the place of naṣb, like [[يَوْمًا]]." }
       ],
       "practice": [
-        { "q": "Al-Baqarah 2:281 · Find the linking pronoun in [[يَوْمًا تُرْجَعُونَ فِيهِ]].", "a": "The [[ـهِ]] in [[فِيهِ]], pointing back to [[يَوْمًا]]. The sentence describes the day.", "surah": 2, "ayah": 281, "rich": true },
-        { "q": "Al-Baqarah 2:129 · How many descriptions does [[رَسُولًا]] have?", "a": "Several: [[مِنْهُمْ]], then the sentences [[يَتْلُو عَلَيْهِمْ آيَاتِكَ]], [[وَيُعَلِّمُهُمُ]] and [[وَيُزَكِّيهِمْ]], joined by [[وَ]].", "surah": 2, "ayah": 129, "rich": true }
+        { "q": "Label [[كُتِبَ عَلَيْكُمُ الصِّيَامُ]].", "a": "[[كُتِبَ]] passive fiʿl; [[عَلَيْكُمُ]] mutaʿalliq bil-fiʿl; [[الصِّيَامُ]] nāʾib al-fāʿil (marfūʿ).", "surah": 2, "ayah": 183, "rich": true },
+        { "q": "Label [[وَخُلِقَ الْإِنْسَانُ ضَعِيفًا]].", "a": "[[خُلِقَ]] passive fiʿl; [[الْإِنْسَانُ]] nāʾib al-fāʿil; [[ضَعِيفًا]] ḥāl.", "surah": 4, "ayah": 28, "rich": true }
+      ]
+    },
+    "n8-3-benefits": {
+      "blocks": [
+        { "t": "p", "x": "Why leave the doer out? The Quran uses the passive for clear rhetorical reasons." },
+        { "t": "h", "x": "1. No reason to mention the doer" },
+        { "t": "p", "x": "The rule applies whoever does the action: [[وَإِذَا قُرِئَ الْقُرْآنُ فَاسْتَمِعُوا لَهُ]] “When the Quran is recited, listen to it”, whoever is reciting." },
+        { "t": "h", "x": "2. Respect for Allah" },
+        { "t": "p", "x": "Good is linked to Allah by name, while harm is left in the passive: [[أَشَرٌّ أُرِيدَ بِمَنْ فِي الْأَرْضِ أَمْ أَرَادَ بِهِمْ رَبُّهُمْ رَشَدًا]] “whether harm is intended for those on earth, or their Lord intends for them right guidance”." },
+        { "t": "h", "x": "3. Expanding the scope" },
+        { "t": "p", "x": "Without a named doer, the action can include anyone and everyone it applies to: [[كُتِبَ عَلَيْكُمُ الصِّيَامُ]] states the duty itself, not who wrote it." }
       ],
       "quiz": [
         {
-          "q": "After an indefinite noun, a following sentence is usually:",
-          "options": ["A ḥāl", "A ṣifah", "A khabar", "An object"],
+          "q": "Which is one of the benefits of the passive?",
+          "options": ["Making the sentence past", "Showing respect for Allah", "Making a question", "Negating"],
           "a": 1,
-          "why": "Indefinite noun + sentence = description."
+          "why": "Harm is not linked to Allah by name."
         },
         {
-          "q": "What must a describing sentence contain?",
-          "options": ["A pronoun referring back to the noun", "The word [[الَّذِي]]", "A past verb", "A jarr phrase"],
+          "q": "In 72:10, why is [[أُرِيدَ]] passive?",
+          "options": ["The doer is unknown to Allah", "Out of respect: harm is not attributed by name", "It is a command", "It is plural"],
+          "a": 1,
+          "why": "Respect for Allah."
+        },
+        {
+          "q": "[[قُرِئَ الْقُرْآنُ]] leaves out the reciter because…",
+          "options": ["there is no reason to mention who recites", "the reciter is Allah", "the Quran is a fiʿl", "it is a mistake"],
           "a": 0,
-          "why": "The linking pronoun ties it to the noun."
+          "why": "The rule holds whoever recites."
         },
         {
-          "q": "When is [[الَّذِي]] used to describe a noun?",
-          "options": ["After an indefinite noun", "Only after verbs", "After a definite noun", "Never"],
+          "q": "“Expanding the scope” means…",
+          "options": ["the action can apply to anyone", "the sentence becomes longer", "the fiʿl becomes plural", "the doer is repeated"],
+          "a": 0,
+          "why": "No named doer limits it."
+        },
+        {
+          "q": "How many benefits does this lesson list?",
+          "options": ["One", "Two", "Three", "Five"],
           "a": 2,
-          "why": "Relative pronouns follow definite nouns."
-        },
-        {
-          "q": "In 2:281, what status is the sentence [[تُرْجَعُونَ فِيهِ]] in the place of?",
-          "options": ["Rafʿ", "Jarr", "Jazm", "Naṣb"],
-          "a": 3,
-          "why": "It describes [[يَوْمًا]], which is naṣb."
-        },
-        {
-          "q": "After a definite noun, a sentence is usually:",
-          "options": ["A ḥāl", "A ṣifah", "A muḍāf ilayh", "A badal"],
-          "a": 0,
-          "why": "Definite noun + sentence = state."
+          "why": "Three."
         }
-      ]
-    },
-    "a-masdar-clause": {
-      "blocks": [
-        { "t": "p", "x": "A small particle can wrap a whole clause and turn it into a single noun. The result, a **maṣdar muʾawwal**, can then be a subject, an object or a majrūr, just like any ism." },
-        {
-          "t": "table",
-          "head": ["Particle", "Followed by", "Example"],
-          "rows": [
-            ["[[أَنْ]]", "a verb (present in naṣb, or past)", "[[أَنْ تَصُومُوا]] = your fasting"],
-            ["[[أَنَّ]]", "an ism and khabar", "[[أَنَّ اللَّهَ شَدِيدُ الْعِقَابِ]] = Allah’s being severe in penalty"],
-            ["[[مَا]]", "a verb", "[[بِمَا كَانُوا يَكْذِبُونَ]] = because of their lying"]
-          ]
-        },
-        { "t": "h", "x": "Find the role of the whole clause" },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ", "en": "And that you fast is better for you (2:184). The clause is the **mubtadaʾ**; [[خَيْرٌ]] is the khabar." },
-            { "ar": "اعْلَمُوا أَنَّ اللَّهَ شَدِيدُ الْعِقَابِ", "en": "Know that Allah is severe in penalty (5:98). The clause is the **object** of [[اعْلَمُوا]]." },
-            { "ar": "مِنْ قَبْلِ أَنْ يَأْتِيَ يَوْمٌ", "en": "Before a day comes (2:254). The clause is **muḍāf ilayh** after [[قَبْلِ]]." },
-            { "ar": "وَلَهُمْ عَذَابٌ أَلِيمٌ بِمَا كَانُوا يَكْذِبُونَ", "en": "And for them is a painful punishment because they used to lie (2:10). The clause is **majrūr** after [[بِـ]]." }
-          ]
-        },
-        { "t": "note", "x": "In Iʿrab, the clause is said to be “in the place of” a status (fī maḥall rafʿ, naṣb or jarr), because its words keep their own endings." },
-        { "t": "h", "x": "أَنْ versus أَنَّ" },
-        { "t": "p", "x": "[[أَنْ]] with a sukūn is followed by a verb and puts a present verb into naṣb. [[أَنَّ]] with a shaddah is a sister of [[إِنَّ]]: its ism is naṣb and its khabar rafʿ." }
       ],
       "practice": [
-        { "q": "Al-Baqarah 2:184 · What is the mubtadaʾ of [[وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ]]?", "a": "The whole clause [[أَنْ تَصُومُوا]], read as “your fasting”. [[تَصُومُوا]] is naṣb after [[أَنْ]], so its nūn has dropped.", "surah": 2, "ayah": 184, "rich": true },
-        { "q": "Al-Baqarah 2:10 · What does [[مَا]] do in [[بِمَا كَانُوا يَكْذِبُونَ]]?", "a": "It is a maṣdar-making [[مَا]]: “because of their lying”. The clause is majrūr after [[بِـ]].", "surah": 2, "ayah": 10, "rich": true }
-      ],
-      "quiz": [
-        {
-          "q": "What does a maṣdar muʾawwal act as?",
-          "options": ["A verb", "A particle", "A single ism", "A sentence that stands alone"],
-          "a": 2,
-          "why": "The clause fills one ism slot."
-        },
-        {
-          "q": "In [[وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ]], what is [[خَيْرٌ]]?",
-          "options": ["The khabar", "The mubtadaʾ", "An object", "A ḥāl"],
-          "a": 0,
-          "why": "The [[أَنْ]] clause is the mubtadaʾ."
-        },
-        {
-          "q": "What follows [[أَنَّ]]?",
-          "options": ["A jussive verb", "A command", "Only a past verb", "An ism in naṣb and a khabar"],
-          "a": 3,
-          "why": "[[أَنَّ]] is a sister of [[إِنَّ]]."
-        },
-        {
-          "q": "Why is [[يَأْتِيَ]] in naṣb in [[مِنْ قَبْلِ أَنْ يَأْتِيَ يَوْمٌ]]?",
-          "options": ["It follows [[قَبْلِ]]", "It follows [[أَنْ]]", "It is a command", "It is passive"],
-          "a": 1,
-          "why": "[[أَنْ]] puts a present verb into naṣb."
-        },
-        {
-          "q": "Which particle is NOT used to make a maṣdar muʾawwal?",
-          "options": ["[[أَنْ]]", "[[أَنَّ]]", "[[لَمْ]]", "[[مَا]]"],
-          "a": 2,
-          "why": "[[لَمْ]] negates; it does not make a noun clause."
-        }
+        { "q": "Which fiʿl in this ayah is passive and which is active? Why the difference?", "a": "[[أُرِيدَ]] (harm) is passive; [[أَرَادَ]] with [[رَبُّهُمْ]] (guidance) is active. Good is attributed to Allah by name; harm is not, out of respect.", "surah": 72, "ayah": 10, "rich": true }
       ]
     },
-    "a-kana": {
+    "n8-4-transitivity": {
       "blocks": [
-        { "t": "p", "x": "[[كَانَ]] (“he was”) is a verb that steps into a nominal sentence. It leaves the subject in rafʿ and puts the **predicate into naṣb**." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "اللَّهُ غَفُورٌ رَحِيمٌ", "en": "Nominal sentence: Allah is Forgiving, Merciful. Both parts are rafʿ." },
-            { "ar": "وَكَانَ اللَّهُ غَفُورًا رَحِيمًا", "tr": "wa-kāna llāhu ghafūran raḥīman", "en": "With [[كَانَ]]: Allah is ever Forgiving, Merciful (4:96). The predicate is naṣb." }
-          ]
-        },
-        { "t": "p", "x": "This is the reverse of [[إِنَّ]], which puts the subject into naṣb and leaves the predicate in rafʿ." },
-        { "t": "note", "x": "Used of Allah, [[كَانَ]] does not mean that something was once true and has stopped. It describes what has always been so." },
-        { "t": "h", "x": "Its sisters" },
-        {
-          "t": "examples",
-          "compact": true,
-          "items": [
-            { "ar": "كَانَ", "en": "was" },
-            { "ar": "أَصْبَحَ", "en": "became" },
-            { "ar": "صَارَ", "en": "became" },
-            { "ar": "ظَلَّ", "en": "remained" },
-            { "ar": "لَيْسَ", "en": "is not" },
-            { "ar": "مَا زَالَ", "en": "is still" },
-            { "ar": "مَا دَامَ", "en": "as long as" }
-          ]
-        },
-        { "t": "h", "x": "It conjugates like any verb" },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "كَانُوا", "en": "they were" },
-            { "ar": "كُنْتُمْ", "en": "you (plural) were" },
-            { "ar": "يَكُونُ", "en": "he is, he will be" },
-            { "ar": "كُنْ", "en": "be!" }
-          ]
-        },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "كُنْتُمْ خَيْرَ أُمَّةٍ", "tr": "kuntum khayra ummatin", "en": "You are the best nation (3:110). [[خَيْرَ]] is the predicate, in naṣb." },
-            { "ar": "لَسْتَ مُرْسَلًا", "tr": "lasta mursalan", "en": "You are not a messenger (13:43). [[لَيْسَ]] conjugated for “you”." }
-          ]
-        },
-        { "t": "p", "x": "When the predicate is a present tense verb, the meaning is a repeated or continuing action in the past: [[كَانُوا يَعْمَلُونَ]], “they used to do”." }
-      ],
-      "quiz": [
-        {
-          "q": "What status does the predicate of [[كَانَ]] take?",
-          "options": ["Naṣb", "Rafʿ", "Jarr", "Jazm"],
-          "a": 0,
-          "why": "[[كَانَ]] leaves its subject in rafʿ and puts its predicate in naṣb."
-        },
-        {
-          "q": "Which of these is correct?",
-          "options": ["[[كَانَ اللَّهَ غَفُورٌ]]", "[[كَانَ اللَّهُ غَفُورٌ]]", "[[كَانَ اللَّهُ غَفُورًا]]", "[[كَانَ اللَّهِ غَفُورًا]]"],
-          "a": 2,
-          "why": "Subject in rafʿ, predicate in naṣb."
-        },
-        {
-          "q": "What does [[كَانُوا يَعْمَلُونَ]] mean?",
-          "options": ["they will do", "they do", "they did not do", "they used to do"],
-          "a": 3,
-          "why": "[[كَانَ]] with a present tense verb gives a continuing past."
-        },
-        {
-          "q": "What does [[كُنْتُمْ]] mean?",
-          "options": ["they were", "you (plural) were", "we were", "I was"],
-          "a": 1,
-          "why": "The ending [[ـتُمْ]] is “you” plural, as on any past tense verb."
-        },
-        {
-          "q": "How do [[إِنَّ]] and [[كَانَ]] differ?",
-          "options": ["They have the same effect", "[[إِنَّ]] affects verbs and [[كَانَ]] affects isms", "[[إِنَّ]] makes the subject naṣb; [[كَانَ]] makes the predicate naṣb", "[[إِنَّ]] makes the predicate naṣb; [[كَانَ]] makes the subject naṣb"],
-          "a": 2,
-          "why": "They are mirror images of each other."
-        }
-      ]
-    },
-    "a-conditional": {
-      "blocks": [
-        { "t": "p", "x": "A conditional sentence [[الْجُمْلَةُ الشَّرْطِيَّةُ]] has two halves: the **condition** [[الشَّرْط]] and the **response** [[جَوَابُ الشَّرْطِ]]. The word that opens it tells you how likely the condition is." },
+        { "t": "p", "x": "Only a fiʿl that takes a mafʿūl bihi can be made passive in the usual way. When the active sentence becomes passive, the **mafʿūl bihi becomes the nāʾib al-fāʿil** and turns marfūʿ." },
         {
           "t": "table",
-          "head": ["Word", "Meaning", "Effect on present tense verbs"],
+          "head": ["Active", "Passive"],
           "rows": [
-            ["[[إِنْ]]", "if (it may or may not happen)", "Jazm on both verbs"],
-            ["[[مَنْ]]", "whoever", "Jazm on both verbs"],
-            ["[[مَا]]", "whatever", "Jazm on both verbs"],
-            ["[[إِذَا]]", "when (it is expected to happen)", "None"],
-            ["[[لَوْ]]", "if (it did not or will not happen)", "None"]
+            ["[[خَلَقَ اللَّهُ الْإِنْسَانَ]] Allah created man", "[[خُلِقَ الْإِنْسَانُ]] Man was created"],
+            ["fāʿil [[اللَّهُ]], mafʿūl bihi [[الْإِنْسَانَ]]", "nāʾib al-fāʿil [[الْإِنْسَانُ]]"]
           ]
         },
-        { "t": "h", "x": "Conditions with jazm" },
+        { "t": "h", "x": "Afʿāl with two mafʿūls" },
+        { "t": "p", "x": "Some afʿāl take two mafʿūl bihi, such as [[أَعْطَى]] “to give”. In the passive the first becomes the nāʾib al-fāʿil and the second stays manṣūb." },
         {
           "t": "examples",
           "items": [
-            { "ar": "إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ", "tr": "in tanṣuru llāha yanṣurkum", "en": "If you help Allah, He will help you (47:7). [[تَنْصُرُوا]] has lost its nūn and [[يَنْصُرْ]] ends in sukūn." },
-            { "ar": "مَنْ يَعْمَلْ سُوءًا يُجْزَ بِهِ", "tr": "man yaʿmal sūʾan yujza bihi", "en": "Whoever does evil will be repaid for it (4:123)" },
-            { "ar": "وَمَا تَفْعَلُوا مِنْ خَيْرٍ يَعْلَمْهُ اللَّهُ", "tr": "wa-mā tafʿalū min khayrin yaʿlamhu llāhu", "en": "Whatever good you do, Allah knows it (2:197)" }
+            { "ar": "أُوتُوا الْكِتَابَ", "en": "they were given the Book: [[ـُوا]] nāʾib al-fāʿil, [[الْكِتَابَ]] still mafʿūl bihi" }
           ]
         },
-        { "t": "h", "x": "إِذَا and لَوْ" },
-        { "t": "p", "x": "[[إِذَا]] is usually followed by a past tense verb, but the meaning is future. [[لَوْ]] imagines something contrary to fact, and its response often begins with [[لَـ]]." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "إِذَا جَاءَ نَصْرُ اللَّهِ", "tr": "idhā jāʾa naṣru llāhi", "en": "When the help of Allah comes (110:1)" },
-            { "ar": "لَوْ شَاءَ اللَّهُ لَجَعَلَكُمْ أُمَّةً وَاحِدَةً", "tr": "law shāʾa llāhu la-jaʿalakum ummatan wāḥidatan", "en": "Had Allah willed, He would have made you one nation (5:48)" }
-          ]
-        },
-        { "t": "h", "x": "A response with فَـ" },
-        { "t": "p", "x": "When the response is not a plain statement verb, for example a command or a nominal sentence, it is introduced by [[فَـ]]: [[إِنْ كُنْتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي]], “If you love Allah, then follow me” (3:31)." }
+        { "t": "h", "x": "Afʿāl that need a ḥarf" },
+        { "t": "p", "x": "A fiʿl that reaches its object through a ḥarf can be passive with the jārr-majrūr kept: [[غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ]], “those upon whom anger has come”." }
       ],
       "quiz": [
         {
-          "q": "What mood do present tense verbs take after conditional [[إِنْ]]?",
-          "options": ["Rafʿ", "Naṣb", "Jazm", "No change"],
-          "a": 2,
-          "why": "[[إِنْ]] puts both the condition and the response in jazm."
-        },
-        {
-          "q": "In [[إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ]], which word is the response?",
-          "options": ["[[يَنْصُرْكُمْ]]", "[[تَنْصُرُوا]]", "[[اللَّهَ]]", "[[إِنْ]]"],
-          "a": 0,
-          "why": "“He will help you” is what follows from the condition."
-        },
-        {
-          "q": "What does [[لَوْ]] tell you about the condition?",
-          "options": ["It is certain to happen", "It is a command", "It happens repeatedly", "It did not or will not happen"],
-          "a": 3,
-          "why": "[[لَوْ]] introduces something contrary to fact."
-        },
-        {
-          "q": "What does [[إِذَا جَاءَ نَصْرُ اللَّهِ]] mean?",
-          "options": ["If only the help of Allah had come", "When the help of Allah comes", "The help of Allah did not come", "Whoever brings the help of Allah"],
+          "q": "In the passive, the mafʿūl bihi becomes…",
+          "options": ["the fāʿil", "the nāʾib al-fāʿil", "a ḥāl", "a mubtadaʾ"],
           "a": 1,
-          "why": "[[إِذَا]] is “when”, with a past tense verb carrying a future meaning."
+          "why": "It stands in for the doer."
         },
         {
-          "q": "When does the response begin with [[فَـ]]?",
-          "options": ["Always", "Never", "When it is a command or a nominal sentence", "Only after [[لَوْ]]"],
-          "a": 2,
-          "why": "A response that is not a plain statement verb is linked with [[فَـ]]."
+          "q": "Passive of [[خَلَقَ اللَّهُ الْإِنْسَانَ]]?",
+          "options": ["[[خُلِقَ الْإِنْسَانَ]]", "[[خُلِقَ الْإِنْسَانُ]]", "[[خَلَقَ الْإِنْسَانُ]]", "[[يُخْلَقُ اللَّهُ]]"],
+          "a": 1,
+          "why": "The new nāʾib al-fāʿil is marfūʿ."
+        },
+        {
+          "q": "With a two-object fiʿl in the passive, the second object is…",
+          "options": ["marfūʿ", "manṣūb", "majrūr", "removed"],
+          "a": 1,
+          "why": "It stays mafʿūl bihi."
+        },
+        {
+          "q": "In [[أُوتُوا الْكِتَابَ]], the nāʾib al-fāʿil is…",
+          "options": ["[[الْكِتَابَ]]", "[[ـُوا]]", "none", "[[أُوتِيَ]]"],
+          "a": 1,
+          "why": "The plural pronoun."
+        },
+        {
+          "q": "What happens to the fāʿil of the active sentence?",
+          "options": ["It becomes mafʿūl", "It is left out", "It becomes jarr", "It stays"],
+          "a": 1,
+          "why": "The passive omits the doer."
         }
       ]
     },
-    "a-hal-tamyiz": {
+    "n9-2-filiyyah": {
       "blocks": [
-        { "t": "p", "x": "Many naṣb words in the Quran are neither the object of a verb nor governed by a ḥarf. Two of the most common are the **ḥāl** and the **tamyīz**. Both are indefinite and both are in naṣb." },
-        { "t": "h", "x": "Ḥāl: in what state?" },
-        { "t": "p", "x": "A ḥāl [[حَال]] describes the state of the doer or the object while the action takes place. It answers the question “how?” or “in what condition?”. The person or thing it describes is definite, and the ḥāl agrees with it in number and gender." },
+        { "t": "p", "x": "Chapter 9 brings together the tools of **negation** [[النَّفْي]]. Each tool has its own tense, and some add a special meaning. This lesson covers negating a **jumla fiʿliyya**." },
         {
-          "t": "examples",
-          "items": [
-            { "ar": "وَخُلِقَ الْإِنْسَانُ ضَعِيفًا", "tr": "wa-khuliqa l-insānu ḍaʿīfan", "en": "Man was created weak (4:28)" },
-            { "ar": "فَخَرَجَ مِنْهَا خَائِفًا", "tr": "fa-kharaja minhā khāʾifan", "en": "So he left it, fearful (28:21)" },
-            { "ar": "وَادْخُلُوا الْبَابَ سُجَّدًا", "tr": "wa-dkhulu l-bāba sujjadan", "en": "Enter the gate bowing (2:58)" }
+          "t": "table",
+          "head": ["Tense", "Tool", "Example"],
+          "rows": [
+            ["Past", "[[لَمْ]] + muḍāriʿ (lightest)", "[[لَمْ يَلِدْ]] He did not beget"],
+            ["Past (refuting a claim)", "[[مَا]] + māḍī", "[[مَا وَدَّعَكَ رَبُّكَ]] Your Lord has not abandoned you"],
+            ["Not yet", "[[لَمَّا]] + muḍāriʿ (lightest)", "[[وَلَمَّا يَدْخُلِ الْإِيمَانُ]] faith has not yet entered"],
+            ["Present", "[[لَا]] + muḍāriʿ (no effect)", "[[لَا يُكَلِّفُ اللَّهُ نَفْسًا]] Allah does not burden a soul"],
+            ["Present (refuting a claim)", "[[مَا]] + muḍāriʿ", "[[وَمَا يَنْطِقُ عَنِ الْهَوَى]] He does not speak from desire"],
+            ["Future", "[[لَنْ]] + muḍāriʿ (light)", "[[لَنْ تَنَالُوا الْبِرَّ]] You will never attain righteousness"]
           ]
         },
-        { "t": "p", "x": "A whole sentence can serve as a ḥāl, usually joined by [[وَ]], which is then translated “while”: [[لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَىٰ]], “do not approach the prayer while you are intoxicated” (4:43)." },
-        { "t": "h", "x": "Tamyīz: in terms of what?" },
-        { "t": "p", "x": "A tamyīz [[تَمْيِيز]] is a noun that removes vagueness from what came before. Translate it with “in” or “in terms of”." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "أَنَا أَكْثَرُ مِنْكَ مَالًا", "tr": "ana aktharu minka mālan", "en": "I am greater than you in wealth (18:34)" },
-            { "ar": "وَاشْتَعَلَ الرَّأْسُ شَيْبًا", "tr": "wa-shtaʿala r-raʾsu shayban", "en": "My head has flared with grey (19:4)" },
-            { "ar": "أَحَدَ عَشَرَ كَوْكَبًا", "tr": "aḥada ʿashara kawkaban", "en": "eleven stars (12:4)" }
-          ]
-        },
-        { "t": "p", "x": "After the numbers 11 to 99 the thing counted is always a tamyīz: singular, indefinite and naṣb." },
-        { "t": "note", "x": "To tell them apart: a ḥāl is usually a describing word such as “fearful” or “weak”. A tamyīz is usually a plain noun such as “wealth” or “stars”." }
+        { "t": "h", "x": "Two kinds of لَا" },
+        { "t": "p", "x": "**Lā al-nāfiya** [[لَا النَّافِيَة]] negates and has **no effect** on the fiʿl. **Lā al-nāhiya** [[لَا النَّاهِيَة]] forbids and makes the fiʿl **lightest** (7.4). Compare [[لَا يَعْلَمُونَ]] “they do not know” with [[لَا تَحْزَنْ]] “do not grieve”." },
+        { "t": "note", "x": "[[مَا]] is used when answering an argument or denying something said: it is the tool of refutation and debate." }
       ],
       "quiz": [
         {
-          "q": "What form does a single-word ḥāl take?",
-          "options": ["Definite and rafʿ", "Indefinite and jarr", "Definite and naṣb", "Indefinite and naṣb"],
-          "a": 3,
-          "why": "A ḥāl is indefinite and in naṣb, while the one it describes is definite."
-        },
-        {
-          "q": "In [[فَخَرَجَ مِنْهَا خَائِفًا]], what does [[خَائِفًا]] tell you?",
-          "options": ["Who left", "The state he was in when he left", "Where he went", "What he took"],
+          "q": "Which negates the past with a muḍāriʿ?",
+          "options": ["[[لَنْ]]", "[[لَمْ]]", "[[لَا]]", "[[لَيْسَ]]"],
           "a": 1,
-          "why": "It is a ḥāl describing the doer during the action."
+          "why": "[[لَمْ]] + lightest."
         },
         {
-          "q": "In [[أَنَا أَكْثَرُ مِنْكَ مَالًا]], what is [[مَالًا]]?",
-          "options": ["A tamyīz", "A ḥāl", "An object", "A predicate"],
-          "a": 0,
-          "why": "It specifies in what respect he is “greater”."
-        },
-        {
-          "q": "How is [[وَأَنْتُمْ سُكَارَىٰ]] translated in 4:43?",
-          "options": ["and you are intoxicated", "because you are intoxicated", "while you are intoxicated", "if you are intoxicated"],
+          "q": "Which negates the future?",
+          "options": ["[[لَمْ]]", "[[مَا]]", "[[لَنْ]]", "[[لَمَّا]]"],
           "a": 2,
-          "why": "The sentence is a ḥāl, and its [[وَ]] means “while”."
+          "why": "[[لَنْ]] + light."
         },
         {
-          "q": "In [[أَحَدَ عَشَرَ كَوْكَبًا]], why is [[كَوْكَبًا]] singular and naṣb?",
-          "options": ["It is the object of a verb", "It is a ḥāl", "It follows a ḥarf of naṣb", "It is the tamyīz after a number from 11 to 99"],
-          "a": 3,
-          "why": "The counted noun after these numbers is a singular, indefinite tamyīz."
-        }
-      ]
-    },
-    "a-exception": {
-      "blocks": [
-        { "t": "p", "x": "An exception [[الِاسْتِثْنَاء]] removes one thing from a larger group, usually with [[إِلَّا]] (“except”). What happens to the word after [[إِلَّا]] depends on the sentence before it." },
-        { "t": "h", "x": "1. A positive sentence" },
-        { "t": "p", "x": "When the sentence is positive and the larger group is mentioned, the excepted word is in **naṣb**." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "فَسَجَدُوا إِلَّا إِبْلِيسَ", "tr": "fa-sajadū illā Iblīsa", "en": "So they prostrated, except Iblīs (2:34)" },
-            { "ar": "فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِنْهُمْ", "tr": "fa-sharibū minhu illā qalīlan minhum", "en": "They drank from it, except a few of them (2:249)" }
-          ]
-        },
-        { "t": "h", "x": "2. A negative sentence that names the group" },
-        { "t": "p", "x": "The excepted word may be naṣb, or it may copy the status of the group it is taken from: [[مَا فَعَلُوهُ إِلَّا قَلِيلٌ مِنْهُمْ]], “they would not have done it, except a few of them” (4:66). Here [[قَلِيلٌ]] is rafʿ, matching the “they” who are the doers." },
-        { "t": "h", "x": "3. A negative sentence with no group named" },
-        { "t": "p", "x": "This is the most common pattern in the Quran. The negative and [[إِلَّا]] together mean **“only”** or “nothing but”. The word after [[إِلَّا]] takes whatever status the sentence would give it if the negative and [[إِلَّا]] were removed." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ", "tr": "wa-mā Muḥammadun illā rasūlun", "en": "Muḥammad is only a messenger (3:144). [[رَسُولٌ]] is the predicate, in rafʿ." },
-            { "ar": "لَا إِلَٰهَ إِلَّا اللَّهُ", "tr": "lā ilāha illa llāhu", "en": "There is no god except Allah" },
-            { "ar": "إِنْ هُوَ إِلَّا ذِكْرٌ لِلْعَالَمِينَ", "tr": "in huwa illā dhikrun lil-ʿālamīna", "en": "It is nothing but a reminder to the worlds (81:27)" }
-          ]
-        },
-        { "t": "note", "x": "In the last example [[إِنْ]] does not mean “if”. When [[إِنْ]] is followed by [[إِلَّا]], it means “not”." },
-        { "t": "h", "x": "غَيْر" },
-        { "t": "p", "x": "[[غَيْر]] means “other than”. It is the first word of an iḍāfah, so the word after it is in jarr: [[غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ]], “not of those who earned anger” (1:7)." }
-      ],
-      "quiz": [
-        {
-          "q": "Why is [[إِبْلِيسَ]] in naṣb in [[فَسَجَدُوا إِلَّا إِبْلِيسَ]]?",
-          "options": ["It is the object of the verb", "It is excepted from a positive sentence", "It follows a ḥarf of jarr", "It is a ḥāl"],
+          "q": "[[لَمَّا]] + muḍāriʿ means…",
+          "options": ["when", "not yet", "never", "did not"],
           "a": 1,
-          "why": "After [[إِلَّا]] in a positive sentence that names the group, the excepted word is naṣb."
+          "why": "“Not yet”."
         },
         {
-          "q": "What does [[وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ]] mean?",
-          "options": ["Muḥammad is not a messenger", "Whatever Muḥammad is, he is a messenger", "Muḥammad is only a messenger", "Except Muḥammad the messenger"],
+          "q": "Lā al-nāfiya does what to the fiʿl?",
+          "options": ["Makes it light", "Makes it lightest", "Nothing", "Makes it past"],
           "a": 2,
-          "why": "A negative followed by [[إِلَّا]] restricts: “nothing but”, “only”."
+          "why": "It has no effect."
         },
         {
-          "q": "What does a negative word followed by [[إِلَّا]] express when no group is named?",
-          "options": ["Restriction: “only”", "A condition", "A question", "A wish"],
-          "a": 0,
-          "why": "The two together limit the statement to one thing."
-        },
-        {
-          "q": "In [[إِنْ هُوَ إِلَّا ذِكْرٌ]], what does [[إِنْ]] mean?",
-          "options": ["if", "indeed", "that", "not"],
-          "a": 3,
-          "why": "[[إِنْ]] followed by [[إِلَّا]] is a negative."
-        },
-        {
-          "q": "What status does the word after [[غَيْر]] take?",
-          "options": ["Rafʿ", "Naṣb", "Jarr", "The same as [[غَيْر]]"],
-          "a": 2,
-          "why": "[[غَيْر]] forms an iḍāfah, and the second word of an iḍāfah is always jarr."
+          "q": "[[مَا]] + māḍī is used especially for…",
+          "options": ["future", "refuting a claim", "commands", "questions"],
+          "a": 1,
+          "why": "Refutation."
         }
-      ]
-    },
-    "a-badal": {
-      "blocks": [
-        { "t": "p", "x": "A **badal** (substitute) is a second noun that names the same thing as the first more precisely, or a part or aspect of it. It takes the same status as the noun it replaces, and it could stand in that noun’s place." },
-        { "t": "h", "x": "Whole for whole" },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ۝ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ", "en": "Guide us to the straight path, the path of those You have blessed (1:6–7). The second [[صِرَاطَ]] is a badal, in naṣb." },
-            { "ar": "إِلَىٰ صِرَاطِ الْعَزِيزِ الْحَمِيدِ ۝ اللَّهِ", "en": "To the path of the Almighty, the Praiseworthy: Allah (14:1–2). [[اللَّهِ]] is jarr like the words before it." }
-          ]
-        },
-        { "t": "h", "x": "Part for whole" },
-        { "t": "p", "x": "The badal names part of the first noun and carries a pronoun pointing back to it, stated or understood." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا", "en": "And pilgrimage to the House is a duty owed to Allah by the people, whoever is able to find a way there (3:97). [[مَنِ]] is a badal of [[النَّاسِ]]: only those of them who are able." }
-          ]
-        },
-        { "t": "h", "x": "Aspect for whole" },
-        { "t": "p", "x": "The badal names something connected with the first noun." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "يَسْأَلُونَكَ عَنِ الشَّهْرِ الْحَرَامِ قِتَالٍ فِيهِ", "en": "They ask you about the sacred month, about fighting in it (2:217). [[قِتَالٍ]] is jarr like [[الشَّهْرِ]]." }
-          ]
-        },
-        { "t": "h", "x": "Badal or ṣifah?" },
-        { "t": "p", "x": "A ṣifah describes a quality; a badal is a noun that names the thing again. After [[يَا أَيُّهَا]] and after pointing words, a noun with [[الـ]] is often explained as a badal: [[هَٰذَا الْكِتَابُ]], this book." },
-        { "t": "note", "x": "Test: delete the first noun. If the sentence still works with the badal in its place, you have found a badal." }
       ],
       "practice": [
-        { "q": "Al-Fātiḥah 1:7 · Why is [[صِرَاطَ]] in naṣb?", "a": "It is a badal of [[الصِّرَاطَ]] in 1:6, the object of [[اهْدِنَا]], so it copies its naṣb.", "surah": 1, "ayah": 7, "rich": true },
-        { "q": "Āl ʿImrān 3:97 · Which word is [[مَنِ اسْتَطَاعَ]] a badal of?", "a": "[[النَّاسِ]]. It narrows “the people” to those of them who are able: part for whole.", "surah": 3, "ayah": 97, "rich": true }
-      ],
-      "quiz": [
-        {
-          "q": "What status does a badal take?",
-          "options": ["Always naṣb", "Always rafʿ", "Jarr only", "The same as the noun it replaces"],
-          "a": 3,
-          "why": "It copies the status of the replaced noun."
-        },
-        {
-          "q": "In 1:6–7, what is the second [[صِرَاطَ]]?",
-          "options": ["A badal", "A ṣifah", "A second object", "A ḥāl"],
-          "a": 0,
-          "why": "It names the path more precisely."
-        },
-        {
-          "q": "What kind of badal is [[قِتَالٍ فِيهِ]] after [[الشَّهْرِ الْحَرَامِ]]?",
-          "options": ["Whole for whole", "Part for whole", "Aspect for whole", "It is not a badal"],
-          "a": 2,
-          "why": "Fighting is connected with the month, not part of it."
-        },
-        {
-          "q": "What does a part-for-whole badal need?",
-          "options": ["[[الـ]]", "A pronoun referring back, stated or understood", "A verb", "Tanwīn"],
-          "a": 1,
-          "why": "It links the part to the whole."
-        },
-        {
-          "q": "How can you test for a badal?",
-          "options": ["Remove the first noun and see if the sentence still works", "Look for [[وَ]]", "Check for a past verb", "It always comes first"],
-          "a": 0,
-          "why": "A badal can replace the noun it follows."
-        }
+        { "q": "Which negation tool is used in [[مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَى]], and why fits it?", "a": "[[مَا]] + māḍī: it refutes a claim (that the Prophet had been abandoned).", "surah": 93, "ayah": 3, "rich": true },
+        { "q": "Is the [[لَا]] in [[لَا يُكَلِّفُ اللَّهُ نَفْسًا]] nāfiya or nāhiya?", "a": "Nāfiya: it negates (“does not burden”) and [[يُكَلِّفُ]] keeps its normal ḍammah.", "surah": 2, "ayah": 286, "rich": true }
       ]
     },
-    "a-special-isms": {
+    "n9-3-ismiyyah": {
       "blocks": [
-        { "t": "p", "x": "So far, status has shown itself as ḍammah, fatḥah or kasrah. Three groups of isms do not follow that pattern fully. Recognising them prevents most mistakes in reading iʿrāb." },
-        { "t": "h", "x": "1. Partly flexible words" },
-        { "t": "p", "x": "A **partly flexible** ism [[الْمَمْنُوعُ مِنَ الصَّرْفِ]] never takes tanwīn, and it shows jarr with a **fatḥah** instead of a kasrah." },
+        { "t": "p", "x": "A **jumla ismiyya** is negated with three tools." },
         {
           "t": "table",
-          "head": ["Kind", "Examples", "In jarr"],
+          "head": ["Tool", "Effect", "Example"],
           "rows": [
-            ["Names that are non-Arabic or feminine", "[[إِبْرَاهِيمُ]], [[مَرْيَمُ]], [[مَكَّةُ]]", "[[إِلَىٰ إِبْرَاهِيمَ]]"],
-            ["Comparatives and colours on the pattern [[أَفْعَل]]", "[[أَكْبَرُ]], [[أَحْسَنُ]]", "[[بِأَحْسَنَ مِنْهَا]] (4:86)"],
-            ["Plurals shaped like [[مَفَاعِل]] or [[مَفَاعِيل]]", "[[مَسَاجِدُ]], [[مَصَابِيحُ]]", "[[بِمَصَابِيحَ]] (67:5)"]
+            ["[[لَيْسَ]]", "khabar becomes manṣūb, often with [[بِـ]]", "[[لَيْسَ كَمِثْلِهِ شَيْءٌ]]"],
+            ["[[مَا]]", "khabar often manṣūb or with [[بِـ]]", "[[مَا هَٰذَا بَشَرًا]]"],
+            ["[[لَا]] al-nāfiya lil-jins", "absolute negation of a whole category", "[[لَا رَيْبَ فِيهِ]]"]
           ]
         },
-        { "t": "p", "x": "The restriction is lifted when the word carries [[الـ]] or is the first word of an iḍāfah. Then it takes kasrah as usual: [[فِي الْمَسَاجِدِ]] (2:187) and [[فِي أَحْسَنِ تَقْوِيمٍ]] (95:4)." },
-        { "t": "h", "x": "2. Words whose ending never changes" },
-        { "t": "p", "x": "Pronouns, pointing words and relative isms are **fixed** [[مَبْنِيّ]]. [[هَٰذَا]], [[الَّذِينَ]] and [[مَنْ]] look the same in every status. Words that end in a long alif, such as [[مُوسَىٰ]] and [[الْهُدَىٰ]], cannot display a vowel on it either. In both cases you work out the status from the word’s position in the sentence." },
-        { "t": "h", "x": "3. The five isms" },
-        { "t": "p", "x": "A handful of words, including [[أَبٌ]] (father), [[أَخٌ]] (brother) and [[ذُو]] (possessor of), show their status with a **letter** when they are the first word of an iḍāfah." },
+        { "t": "h", "x": "Absolute categorical negation" },
+        { "t": "p", "x": "**Lā al-nāfiya lil-jins** [[لَا النَّافِيَة لِلْجِنْس]] denies a whole category: “there is **absolutely no** doubt”. Its ism comes right after it and is **light and manṣūb**: [[رَيْبَ]], [[إِلَٰهَ]]. This is the **third reason** for an ism to be light." },
         {
           "t": "table",
-          "head": ["Status", "Sign", "Father", "Possessor of"],
+          "head": ["Words", "Sentence level"],
           "rows": [
-            ["Rafʿ", "[[و]]", "[[أَبُوكَ]]", "[[ذُو]]"],
-            ["Naṣb", "[[ا]]", "[[أَبَاكَ]]", "[[ذَا]]"],
-            ["Jarr", "[[ي]]", "[[أَبِيكَ]]", "[[ذِي]]"]
+            ["[[لَا رَيْبَ]]", "mubtadaʾ ([[لَا]] + its ism)"],
+            ["[[فِيهِ]]", "mutaʿalliq bil-khabar"]
           ]
         },
-        { "t": "p", "x": "For example, [[وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ]], “Allah is the possessor of great bounty” (2:105), where [[ذُو]] is the predicate, in rafʿ." },
-        { "t": "note", "x": "You have now covered the grammar needed to follow a full iʿrāb. Level 7 applies it to complete ayahs." }
+        { "t": "note", "x": "If the ism after [[لَا]] is **marfūʿ and heavy**, it is an ordinary lā al-nāfiya, and exceptions are possible: [[لَا بَيْعٌ فِيهِ وَلَا خُلَّةٌ]]." }
       ],
       "quiz": [
         {
-          "q": "How does a partly flexible ism show jarr?",
-          "options": ["With a fatḥah", "With a kasrah", "With tanwīn", "With a ḍammah"],
-          "a": 0,
-          "why": "It takes fatḥah in place of kasrah and never takes tanwīn."
-        },
-        {
-          "q": "Which of these is correct?",
-          "options": ["[[إِلَىٰ إِبْرَاهِيمِ]]", "[[إِلَىٰ إِبْرَاهِيمٍ]]", "[[إِلَىٰ إِبْرَاهِيمَ]]", "[[إِلَىٰ إِبْرَاهِيمُ]]"],
-          "a": 2,
-          "why": "A non-Arabic name is partly flexible, so its jarr is shown with fatḥah."
-        },
-        {
-          "q": "Why does [[فِي الْمَسَاجِدِ]] end in kasrah although [[مَسَاجِد]] is partly flexible?",
-          "options": ["It is singular", "It carries [[الـ]]", "It is in naṣb", "It is a mistake"],
+          "q": "The ism after lā al-nāfiya lil-jins is…",
+          "options": ["heavy and marfūʿ", "light and manṣūb", "majrūr", "non-flexible"],
           "a": 1,
-          "why": "With [[الـ]], or as the first word of an iḍāfah, the word takes kasrah normally."
+          "why": "Light and manṣūb."
         },
         {
-          "q": "How do you know the status of [[مُوسَىٰ]] in a sentence?",
-          "options": ["From its last vowel", "It is always rafʿ", "It has no status", "From its position in the sentence"],
-          "a": 3,
-          "why": "The final alif cannot carry a vowel, so the ending looks the same in all three statuses."
-        },
-        {
-          "q": "What is the status of [[أَبَاكَ]]?",
-          "options": ["Rafʿ", "Jarr", "Naṣb", "It cannot be known"],
+          "q": "In [[لَا رَيْبَ فِيهِ]], [[فِيهِ]] is…",
+          "options": ["mubtadaʾ", "khabar", "mutaʿalliq bil-khabar", "mafʿūl"],
           "a": 2,
-          "why": "The five isms show naṣb with alif."
+          "why": "A jārr-majrūr after “is”."
+        },
+        {
+          "q": "Lā al-nāfiya lil-jins is which reason for a light ism?",
+          "options": ["First", "Second", "Third", "It is not a reason"],
+          "a": 2,
+          "why": "After muḍāf and partly flexible."
+        },
+        {
+          "q": "[[لَا بَيْعٌ]] has an ism that is marfūʿ and heavy, so [[لَا]] is…",
+          "options": ["lā al-nāfiya lil-jins", "an ordinary lā al-nāfiya", "lā al-nāhiya", "a ḥarf of jarr"],
+          "a": 1,
+          "why": "Not the categorical kind."
+        },
+        {
+          "q": "Which tool negates a jumla ismiyya?",
+          "options": ["[[لَمْ]]", "[[لَنْ]]", "[[لَيْسَ]]", "[[لَمَّا]]"],
+          "a": 2,
+          "why": "[[لَيْسَ]]."
         }
+      ],
+      "practice": [
+        { "q": "Label [[لَا رَيْبَ فِيهِ]] on both levels.", "a": "Mubtadaʾ: [[لَا رَيْبَ]] ([[لَا]] al-nāfiya lil-jins + its ism [[رَيْبَ]], light and manṣūb). Mutaʿalliq bil-khabar: [[فِيهِ]] (jārr + majrūr).", "surah": 2, "ayah": 2, "rich": true },
+        { "q": "What is the khabar in [[مَا هَٰذَا بَشَرًا]], and what status is it?", "a": "[[بَشَرًا]], manṣūb because the sentence is negated with [[مَا]].", "surah": 12, "ayah": 31, "rich": true }
+      ]
+    },
+    "n9-4-shared": {
+      "blocks": [
+        { "t": "p", "x": "Some negation tools work with both kinds of sentence. They are **add-ons**: they add meaning and have **no grammatical effect**." },
+        { "t": "h", "x": "“Nothing but”" },
+        { "t": "p", "x": "[[مَا … إِلَّا]] and [[إِنْ … إِلَّا]] both mean “nothing but”, “only”. Here [[إِنْ]] is a negating [[إِنْ]], not “if”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ", "en": "Muhammad is nothing but a messenger." },
+            { "ar": "إِنْ هُوَ إِلَّا وَحْيٌ يُوحَى", "en": "It is nothing but revelation revealed." }
+          ]
+        },
+        { "t": "h", "x": "Summary of negation" },
+        {
+          "t": "table",
+          "head": ["Sentence", "Tool", "Tense / meaning", "Effect"],
+          "rows": [
+            ["Fiʿliyya", "[[لَمْ]]", "past", "lightest"],
+            ["Fiʿliyya", "[[لَمَّا]]", "not yet", "lightest"],
+            ["Fiʿliyya", "[[لَنْ]]", "future", "light"],
+            ["Fiʿliyya", "[[لَا]]", "present", "none"],
+            ["Both", "[[مَا]]", "refutation", "none on a fiʿl"],
+            ["Ismiyya", "[[لَيْسَ]]", "is not", "khabar manṣūb"],
+            ["Ismiyya", "[[لَا]] lil-jins", "absolutely no", "ism light, manṣūb"],
+            ["Both", "[[إِنْ / مَا … إِلَّا]]", "nothing but", "none"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "[[مَا … إِلَّا]] means…",
+          "options": ["never", "nothing but", "not yet", "did not"],
+          "a": 1,
+          "why": "Restriction: only."
+        },
+        {
+          "q": "In [[إِنْ هُوَ إِلَّا وَحْيٌ]], [[إِنْ]] means…",
+          "options": ["if", "not", "indeed", "that"],
+          "a": 1,
+          "why": "Negating [[إِنْ]]."
+        },
+        {
+          "q": "Do these shared tools change status?",
+          "options": ["Yes, naṣb", "Yes, jarr", "No", "Only on afʿāl"],
+          "a": 2,
+          "why": "No grammatical effect."
+        },
+        {
+          "q": "Which tool makes the muḍāriʿ light?",
+          "options": ["[[لَمْ]]", "[[لَنْ]]", "[[لَا]]", "[[مَا]]"],
+          "a": 1,
+          "why": "[[لَنْ]]."
+        },
+        {
+          "q": "[[وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ]] is…",
+          "options": ["a negated jumla ismiyya with restriction", "a question", "a command", "a fragment"],
+          "a": 0,
+          "why": "“Nothing but a messenger”."
+        }
+      ],
+      "practice": [
+        { "q": "What does [[وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ]] restrict?", "a": "It limits Muhammad’s role to being a messenger, through [[مَا … إِلَّا]] “nothing but”.", "surah": 3, "ayah": 144, "rich": true }
       ]
     }
   }

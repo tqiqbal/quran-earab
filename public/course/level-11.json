@@ -1,100 +1,630 @@
 {
   "lessons": {
-    "q-fatihah": {
-      "passage": [1, 1, 7],
+    "sarf-weak-verbs": {
       "blocks": [
-        { "t": "p", "x": "Al-Fātiḥah brings together most of what you have learned: jārr and majrūr, iḍāfah, noun and adjective, and both kinds of sentence." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 1:2, find the subject in rafʿ and the jārr and majrūr that serves as its predicate. Follow the chain of iḍāfah in [[رَبِّ الْعَالَمِينَ]] and [[مَالِكِ يَوْمِ الدِّينِ]]." },
-        { "t": "p", "x": "In 1:5, notice that the object [[إِيَّاكَ]] comes before its verb for emphasis. In 1:7, find the relative ism [[الَّذِينَ]] and the pronoun that points back to it." }
+        { "t": "html", "x": "<p>When <bdi lang=\"ar\" dir=\"rtl\">و</bdi> or <bdi lang=\"ar\" dir=\"rtl\">ي</bdi> is a root consonant, its spelling can change across forms or disappear altogether. Compare a past form, an imperfect, and a command before deciding which letters belong to the root.</p>\n<details class=\"lesson-details\" open>\n<summary>Initial weak <bdi lang=\"ar\" dir=\"rtl\">مِثَال</bdi></summary>\n<p>The first root consonant is weak. In the Form I pair <bdi lang=\"ar\" dir=\"rtl\">وَعَدَ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">يَعِدُ</bdi>, “to promise,” the initial <bdi lang=\"ar\" dir=\"rtl\">و</bdi> drops from the imperfect and the command <bdi lang=\"ar\" dir=\"rtl\">عِدْ</bdi>. Some verbs retain it, as in <bdi lang=\"ar\" dir=\"rtl\">وَجِلَ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">يَوْجَلُ</bdi>. Initial <bdi lang=\"ar\" dir=\"rtl\">ي</bdi> is typically retained in the Form I active imperfect.</p>\n<p>In some augmented patterns, the weak letter changes instead. In Form VIII <bdi lang=\"ar\" dir=\"rtl\">اِتَّصَلَ</bdi>, the initial <bdi lang=\"ar\" dir=\"rtl\">و</bdi> of <bdi lang=\"ar\" dir=\"rtl\">و ص ل</bdi> merges with the pattern’s <bdi lang=\"ar\" dir=\"rtl\">ت</bdi>.</p>\n</details>\n<details class=\"lesson-details\" open>\n<summary>Hollow <bdi lang=\"ar\" dir=\"rtl\">أَجْوَف</bdi></summary>\n<p>The middle root consonant is weak. In Form I the singular past often has <bdi lang=\"ar\" dir=\"rtl\">ا</bdi>, as in <bdi lang=\"ar\" dir=\"rtl\">قَالَ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">بَاعَ</bdi>. The imperfect and short forms help you recover the root and its vowel pattern.</p>\n<table class=\"lesson-table weak-table\">\n<thead><tr><th scope=\"col\">Root</th><th scope=\"col\">Past</th><th scope=\"col\">Imperfect</th><th scope=\"col\">Command</th></tr></thead>\n<tbody>\n<tr><td lang=\"ar\" dir=\"rtl\">ق و ل</td><td lang=\"ar\" dir=\"rtl\">قَالَ</td><td lang=\"ar\" dir=\"rtl\">يَقُولُ</td><td lang=\"ar\" dir=\"rtl\">قُلْ</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">ب ي ع</td><td lang=\"ar\" dir=\"rtl\">بَاعَ</td><td lang=\"ar\" dir=\"rtl\">يَبِيعُ</td><td lang=\"ar\" dir=\"rtl\">بِعْ</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">خ و ف</td><td lang=\"ar\" dir=\"rtl\">خَافَ</td><td lang=\"ar\" dir=\"rtl\">يَخَافُ</td><td lang=\"ar\" dir=\"rtl\">خَفْ</td></tr>\n</tbody>\n</table>\n<p>Compare <bdi lang=\"ar\" dir=\"rtl\">قَالَ</bdi> with <bdi lang=\"ar\" dir=\"rtl\">قُلْتُ</bdi> (“I said”) and <bdi lang=\"ar\" dir=\"rtl\">لَمْ يَقُلْ</bdi> (“he did not say”). The long vowel shortens before the closed syllable. In Form X, compare <bdi lang=\"ar\" dir=\"rtl\">اِسْتَعَانَ</bdi> with <bdi lang=\"ar\" dir=\"rtl\">يَسْتَعِينُ</bdi>, both from <bdi lang=\"ar\" dir=\"rtl\">ع و ن</bdi>.</p>\n</details>\n<details class=\"lesson-details\" open>\n<summary>Final weak <bdi lang=\"ar\" dir=\"rtl\">نَاقِص</bdi></summary>\n<p>The weak root consonant is at the end. Compare the singular forms for “call” and “throw.”</p>\n<table class=\"lesson-table weak-table\">\n<thead><tr><th scope=\"col\">Root</th><th scope=\"col\">Past</th><th scope=\"col\">Imperfect</th><th scope=\"col\">Command</th></tr></thead>\n<tbody>\n<tr><td lang=\"ar\" dir=\"rtl\">د ع و</td><td lang=\"ar\" dir=\"rtl\">دَعَا</td><td lang=\"ar\" dir=\"rtl\">يَدْعُو</td><td lang=\"ar\" dir=\"rtl\">اُدْعُ</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">ر م ي</td><td lang=\"ar\" dir=\"rtl\">رَمَى</td><td lang=\"ar\" dir=\"rtl\">يَرْمِي</td><td lang=\"ar\" dir=\"rtl\">اِرْمِ</td></tr>\n</tbody>\n</table>\n<p>The final weak letter returns before <bdi lang=\"ar\" dir=\"rtl\">ـتُ</bdi> in <bdi lang=\"ar\" dir=\"rtl\">دَعَوْتُ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">رَمَيْتُ</bdi>. In the singular jussive after <bdi lang=\"ar\" dir=\"rtl\">لَمْ</bdi>, it drops: <bdi lang=\"ar\" dir=\"rtl\">لَمْ يَدْعُ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">لَمْ يَرْمِ</bdi>. In Form IV, compare <bdi lang=\"ar\" dir=\"rtl\">أَعْطَى</bdi>, <bdi lang=\"ar\" dir=\"rtl\">يُعْطِي</bdi>, and <bdi lang=\"ar\" dir=\"rtl\">أَعْطِ</bdi>.</p>\n</details>\n<details class=\"lesson-details\">\n<summary>Double weak <bdi lang=\"ar\" dir=\"rtl\">لَفِيف</bdi></summary>\n<p><strong>Separated</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَفْرُوق</bdi> has weak letters in positions one and three. In <bdi lang=\"ar\" dir=\"rtl\">وَقَى</bdi>, <bdi lang=\"ar\" dir=\"rtl\">يَقِي</bdi>, and <bdi lang=\"ar\" dir=\"rtl\">قِ</bdi>, the first <bdi lang=\"ar\" dir=\"rtl\">و</bdi> drops in the imperfect. The final <bdi lang=\"ar\" dir=\"rtl\">ي</bdi> also drops in the singular command, leaving just <bdi lang=\"ar\" dir=\"rtl\">ق</bdi>.</p>\n<p><strong>Adjacent</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَقْرُون</bdi> has weak letters in positions two and three. <bdi lang=\"ar\" dir=\"rtl\">لَوَى</bdi>, <bdi lang=\"ar\" dir=\"rtl\">يَلْوِي</bdi>, and <bdi lang=\"ar\" dir=\"rtl\">اِلْوِ</bdi> follow the final-weak pattern here, with the middle <bdi lang=\"ar\" dir=\"rtl\">و</bdi> still visible.</p>\n</details>" }
+      ],
+      "practice": [
+        { "q": "Al-Fātiḥah 1:5 · Who is asking for help in <bdi lang=\"ar\" dir=\"rtl\">نَسْتَعِينُ</bdi>?", "a": "<p>“We” are asking. The initial <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">نَـ</bdi> marks the first-person plural imperfect. The verb is Form X, from the hollow root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ع و ن</bdi>. The long <em>ī</em> in the surface form reflects a change involving the weak middle root letter.</p>", "surah": 1, "ayah": 5, "word": 4 },
+        { "q": "An-Nisāʾ 4:95 · What is the weak letter in <bdi lang=\"ar\" dir=\"rtl\">وَعَدَ</bdi>?", "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و ع د</bdi>. Initial <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و</bdi> is visible in this past form (“promised”), but it drops from the familiar imperfect <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَعِدُ</bdi>.</p>", "surah": 4, "ayah": 95, "word": 24 },
+        { "q": "Al-Baqarah 2:30 · What root lies behind <bdi lang=\"ar\" dir=\"rtl\">قَالَ</bdi>?", "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ق و ل</bdi>. Compare the past <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">قَالَ</bdi> (“said”) with <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَقُولُ</bdi>. The imperfect shows the middle <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و</bdi> that appears as <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ا</bdi> in the past.</p>", "surah": 2, "ayah": 30, "word": 2 },
+        { "q": "Fuṣṣilat 41:33 · Which weak letter does <bdi lang=\"ar\" dir=\"rtl\">دَعَا</bdi> hide?", "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">د ع و</bdi>. The verse uses the perfect “invited.” The final <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ا</bdi> of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">دَعَا</bdi> corresponds to the weak <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و</bdi> seen in the imperfect <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَدْعُو</bdi>.</p>", "surah": 41, "ayah": 33, "word": 5 },
+        { "q": "Al-Baqarah 2:24 · Which parts of the root are weak in <bdi lang=\"ar\" dir=\"rtl\">فَاتَّقُوا</bdi>?", "a": "<p>Root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و ق ي</bdi> is weak at both ends. The verse has a Form VIII plural command, with prefixed <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">فَ</bdi> (“then”) and the masculine plural ending <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ـُوا</bdi>. Its Form I relatives include <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">وَقَى</bdi> and <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَقِي</bdi>.</p>", "surah": 2, "ayah": 24, "word": 6 },
+        { "q": "Āl ʿImrān 3:78 · What does the long ū in <bdi lang=\"ar\" dir=\"rtl\">يَلْوُونَ</bdi> mark?", "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ل و ي</bdi>, with adjacent weak letters. The verb is masculine plural (“they twist”). The long <em>ū</em> is the plural ending. Compare the singular <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">يَلْوِي</bdi>, where the final root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ي</bdi> is visible.</p>", "surah": 3, "ayah": 78, "word": 4 }
+      ],
+      "drills": ["initial", "hollow", "final", "double"],
+      "quiz": [
+        {
+          "q": "What makes a verb “weak” (مُعْتَلّ)?",
+          "options": ["It has fewer than three letters", "A root letter is [[و]] or [[ي]]", "It is in the passive", "It has a hamza"],
+          "a": 1,
+          "why": "Weak letters change or disappear across forms."
+        },
+        {
+          "q": "What is the root of [[قَالَ]]?",
+          "options": ["[[ق ا ل]]", "[[ق ي ل]]", "[[ق و ل]]", "[[ق ل ل]]"],
+          "a": 2,
+          "why": "The present [[يَقُولُ]] shows the hidden middle wāw."
+        },
+        {
+          "q": "What is the present tense of [[وَعَدَ]] (he promised)?",
+          "options": ["[[يَوْعِدُ]]", "[[يَعِدُ]]", "[[يَعُودُ]]", "[[يُوعِدُ]]"],
+          "a": 1,
+          "why": "The initial wāw drops in the Form I present."
+        },
+        {
+          "q": "What does [[لَمْ يَدْعُ]] mean?",
+          "options": ["he did not call", "he calls", "call!", "he will not call"],
+          "a": 0,
+          "why": "The jussive after [[لَمْ]] drops the final wāw of [[يَدْعُو]]."
+        },
+        {
+          "q": "What is the command “Say!” to one male?",
+          "options": ["[[قَالْ]]", "[[قُولْ]]", "[[قُلْ]]", "[[قِلْ]]"],
+          "a": 2,
+          "why": "The long ū shortens before the final sukūn."
+        }
       ]
     },
-    "q-ikhlas": {
-      "passage": [112, 1, 4],
+    "sarf-mithal": {
+      "drills": ["initial"],
       "blocks": [
-        { "t": "p", "x": "Four short ayahs that alternate between nominal and verbal sentences." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 112:1, decide which words are the subject and predicate after the command [[قُلْ]]. In 112:3, see how [[لَمْ]] puts both verbs into jazm. In 112:4, look for the predicate of [[يَكُنْ]] in naṣb." }
+        { "t": "p", "x": "A **mithāl** verb has [[و]] or [[ي]] as its first root letter. The past is regular. The change comes in the present." },
+        { "t": "h", "x": "The wāw drops in the present" },
+        { "t": "p", "x": "When a Form I present has a kasrah on the middle letter, the [[و]] drops. A few verbs with a fatḥah drop it too." },
+        {
+          "t": "table",
+          "head": ["Past", "Present", "Command", "Maṣdar"],
+          "rows": [
+            ["[[وَعَدَ]] promised", "[[يَعِدُ]]", "[[عِدْ]]", "[[وَعْد]]"],
+            ["[[وَجَدَ]] found", "[[يَجِدُ]]", "[[جِدْ]]", "[[وُجُود]]"],
+            ["[[وَلَدَ]] gave birth", "[[يَلِدُ]]", "[[لِدْ]]", "[[وِلَادَة]]"],
+            ["[[وَضَعَ]] placed", "[[يَضَعُ]]", "[[ضَعْ]]", "[[وَضْع]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لَمْ يَلِدْ وَلَمْ يُولَدْ", "en": "He neither begets nor was He begotten (112:3). The active [[يَلِدْ]] loses the [[و]]; the passive [[يُولَدْ]] keeps it." }
+          ]
+        },
+        { "t": "p", "x": "Verbs with a fatḥah in the present usually keep it: [[وَجِلَ يَوْجَلُ]], be afraid, as in [[لَا تَوْجَلْ]] (15:53). Verbs beginning with [[ي]] keep it too." },
+        { "t": "h", "x": "In the other forms" },
+        {
+          "t": "table",
+          "head": ["Form", "Change", "Example"],
+          "rows": [
+            ["IV", "[[و]] stays; [[ي]] becomes [[و]] after a ḍammah", "[[أَوْرَثَ]] made inherit; [[يُوقِنُ]] is certain, from [[ي ق ن]]"],
+            ["VIII", "[[و]] merges into the [[ت]]", "[[اِتَّقَىٰ]] from [[و ق ي]]"],
+            ["X", "regular", "[[اِسْتَوْقَدَ]] kindled"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَبِالْآخِرَةِ هُمْ يُوقِنُونَ", "en": "And of the Hereafter they are certain (2:4). The root [[ي]] is written [[و]] after the ḍammah." }
+          ]
+        },
+        { "t": "note", "x": "If a present verb seems to have only two root letters and the first vowel is a kasrah, try adding [[و]] at the front of the root." }
+      ],
+      "practice": [
+        { "q": "Al-Ikhlāṣ 112:3 · Why does [[يُولَدْ]] keep the wāw?", "a": "It is passive. The [[و]] drops only from the active present [[يَلِدُ]], where it is followed by a kasrah.", "surah": 112, "ayah": 3, "rich": true },
+        { "q": "Al-Baqarah 2:17 · What is the root and form of [[اسْتَوْقَدَ]]?", "a": "Root [[و ق د]], Form X: “kindled”, literally sought to light. The [[و]] stays in Form X.", "surah": 2, "ayah": 17, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the present tense of [[وَعَدَ]]?",
+          "options": ["[[يَوْعِدُ]]", "[[يَعِدُ]]", "[[يُوعِدُ]]", "[[يَعَدُ]]"],
+          "a": 1,
+          "why": "The [[و]] drops before the kasrah."
+        },
+        {
+          "q": "Which verb keeps its wāw in the present?",
+          "options": ["[[وَجِلَ]]", "[[وَلَدَ]]", "[[وَجَدَ]]", "[[وَضَعَ]]"],
+          "a": 0,
+          "why": "[[يَوْجَلُ]] has a fatḥah, so the [[و]] stays."
+        },
+        {
+          "q": "What is the command “find!” from [[وَجَدَ]]?",
+          "options": ["[[اُوجُدْ]]", "[[وَجِدْ]]", "[[اِجِدْ]]", "[[جِدْ]]"],
+          "a": 3,
+          "why": "The command comes from [[يَجِدُ]] with the prefix dropped."
+        },
+        {
+          "q": "In [[يُوقِنُونَ]], what has happened to the root letter [[ي]]?",
+          "options": ["It has dropped", "It has become [[ت]]", "It is written [[و]] after the ḍammah", "Nothing"],
+          "a": 2,
+          "why": "A sukūn [[ي]] after a ḍammah becomes [[و]]."
+        },
+        {
+          "q": "What is the root of [[اِتَّقَىٰ]]?",
+          "options": ["[[و ق ي]]", "[[ت ق ي]]", "[[ت ق و]]", "[[ق و ي]]"],
+          "a": 0,
+          "why": "Form VIII: the [[و]] merges into the [[ت]]."
+        }
       ]
     },
-    "q-asr": {
-      "passage": [103, 1, 3],
+    "sarf-ajwaf": {
+      "drills": ["hollow"],
       "blocks": [
-        { "t": "p", "x": "An oath, a sentence opened by [[إِنَّ]], and an exception with [[إِلَّا]]." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 103:2, find the ism of [[إِنَّ]] in naṣb and the [[لَـ]] that adds emphasis to its predicate. In 103:3, identify what [[إِلَّا]] excepts and the relative clause that describes them." }
+        { "t": "p", "x": "An **ajwaf** (hollow) verb has [[و]] or [[ي]] as its middle root letter. You rarely see that letter: it usually shows up as a long vowel." },
+        {
+          "t": "table",
+          "head": ["Root", "Past", "Present", "Command", "Maṣdar"],
+          "rows": [
+            ["[[ق و ل]]", "[[قَالَ]]", "[[يَقُولُ]]", "[[قُلْ]]", "[[قَوْل]]"],
+            ["[[ك و ن]]", "[[كَانَ]]", "[[يَكُونُ]]", "[[كُنْ]]", "[[كَوْن]]"],
+            ["[[ب ي ع]]", "[[بَاعَ]]", "[[يَبِيعُ]]", "[[بِعْ]]", "[[بَيْع]]"],
+            ["[[خ و ف]]", "[[خَافَ]]", "[[يَخَافُ]]", "[[خَفْ]]", "[[خَوْف]]"]
+          ]
+        },
+        { "t": "h", "x": "Long in the past, short before a consonant ending" },
+        { "t": "p", "x": "[[قَالَ]] has a long ā. When an ending that begins with a consonant is added, the vowel shortens, and its quality hints at the root:" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "قُلْتُ", "en": "I said (root [[و]] → ḍammah)" },
+            { "ar": "بِعْتُ", "en": "I sold (root [[ي]] → kasrah)" },
+            { "ar": "خِفْتُ", "en": "I feared ([[خَافَ]] is a [[فَعِلَ]] verb → kasrah)" },
+            { "ar": "كُنْتُمْ", "en": "you were" }
+          ],
+          "compact": true
+        },
+        { "t": "h", "x": "Short again in the jussive and command" },
+        { "t": "p", "x": "A long vowel cannot sit before a sukūn, so it shortens:" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ", "en": "[[يَكُونُ]] → [[لَمْ يَكُنْ]] (112:4)." },
+            { "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ", "en": "[[يَقُولُ]] → [[قُلْ]] (112:1)." }
+          ]
+        },
+        { "t": "h", "x": "In the derived forms" },
+        {
+          "t": "table",
+          "head": ["Form", "Past", "Present", "Maṣdar"],
+          "rows": [
+            ["IV", "[[أَقَامَ]]", "[[يُقِيمُ]]", "[[إِقَامَة]]"],
+            ["VIII", "[[اِخْتَارَ]]", "[[يَخْتَارُ]]", "[[اِخْتِيَار]]"],
+            ["X", "[[اِسْتَقَامَ]]", "[[يَسْتَقِيمُ]]", "[[اِسْتِقَامَة]]"]
+          ]
+        },
+        { "t": "p", "x": "The Form I doer replaces the middle letter with a hamzah: [[قَائِل]], [[قَائِم]]. In [[قَائِمًا بِالْقِسْطِ]] (3:18), “maintaining justice”." },
+        { "t": "note", "x": "If a verb has a long vowel in the middle, or only two visible root letters with a sukūn ending, suspect a hollow root." }
+      ],
+      "practice": [
+        { "q": "Al-Baqarah 2:3 · Find the root and form of [[وَيُقِيمُونَ]].", "a": "Root [[ق و م]], Form IV present: [[يُقِيمُونَ]], they establish. The middle [[و]] appears as a long ī.", "surah": 2, "ayah": 3, "rich": true },
+        { "q": "Maryam 19:35 · Why is [[كُنْ]] so short?", "a": "It is the command of [[يَكُونُ]]. The final sukūn shortens the long ū, so the [[و]] disappears: [[كُنْ فَيَكُونُ]].", "surah": 19, "ayah": 35, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the root of [[قَالَ]]?",
+          "options": ["[[ق ا ل]]", "[[ق و ل]]", "[[ق ي ل]]", "[[ق ل ل]]"],
+          "a": 1,
+          "why": "The ā hides a [[و]]: see [[يَقُولُ]] and [[قَوْل]]."
+        },
+        {
+          "q": "Why is “I sold” [[بِعْتُ]] with a kasrah?",
+          "options": ["The root middle letter is [[ي]]", "It is passive", "It is a command", "All hollow verbs do this"],
+          "a": 0,
+          "why": "A [[ي]] root shows a kasrah when the vowel shortens."
+        },
+        {
+          "q": "What is the jussive of [[يَكُونُ]] after [[لَمْ]]?",
+          "options": ["[[يَكُونْ]]", "[[يَكُونَ]]", "[[يَكُنْ]]", "[[يَكُونُ]]"],
+          "a": 2,
+          "why": "The long ū shortens before the sukūn."
+        },
+        {
+          "q": "What is the Form IV maṣdar of [[ق و م]]?",
+          "options": ["[[إِقْوَام]]", "[[تَقْوِيم]]", "[[قِيَام]]", "[[إِقَامَة]]"],
+          "a": 3,
+          "why": "The weak letter drops and [[ة]] is added."
+        },
+        {
+          "q": "What is the Form I doer of [[ق و م]]?",
+          "options": ["[[قَائِم]]", "[[قَاوِم]]", "[[قَيِّم]]", "[[مُقِيم]]"],
+          "a": 0,
+          "why": "The middle weak letter becomes a hamzah."
+        }
       ]
     },
-    "q-kawthar": {
-      "passage": [108, 1, 3],
+    "sarf-naqis": {
+      "drills": ["final"],
       "blocks": [
-        { "t": "p", "x": "The shortest surah, with [[إِنَّ]], a command, and a nominal sentence." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 108:1, notice the attached pronoun on [[إِنَّا]] and the object of [[أَعْطَيْنَا]]. In 108:2, find the two commands joined by [[وَ]]." }
+        { "t": "p", "x": "A **nāqiṣ** verb has [[و]] or [[ي]] as its last root letter. The last letter is weak, so the endings are where it changes." },
+        {
+          "t": "table",
+          "head": ["Root", "Past", "Present", "Command", "Maṣdar"],
+          "rows": [
+            ["[[د ع و]]", "[[دَعَا]]", "[[يَدْعُو]]", "[[اُدْعُ]]", "[[دُعَاء]]"],
+            ["[[ر م ي]]", "[[رَمَىٰ]]", "[[يَرْمِي]]", "[[اِرْمِ]]", "[[رَمْي]]"],
+            ["[[ر ض ي]]", "[[رَضِيَ]]", "[[يَرْضَىٰ]]", "[[اِرْضَ]]", "[[رِضًا]]"]
+          ]
+        },
+        { "t": "h", "x": "The past" },
+        { "t": "p", "x": "Before a consonant ending, the root letter returns: [[دَعَوْتُ]], [[رَمَيْتُ]]. With “they”, it drops: [[دَعَوْا]], [[رَمَوْا]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ اللَّهَ رَمَىٰ", "en": "And you did not throw when you threw, but it was Allah who threw (8:17). [[رَمَىٰ]] and [[رَمَيْتَ]] side by side." }
+          ]
+        },
+        { "t": "h", "x": "The present and the jussive" },
+        { "t": "p", "x": "In the plain present the final long vowel cannot show a ḍammah. In the jussive and the command it **drops**, leaving only the short vowel." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ", "en": "Invite to the way of your Lord (16:125). [[يَدْعُو]] → [[اُدْعُ]]." },
+            { "ar": "وَلَا تَنْسَ نَصِيبَكَ مِنَ الدُّنْيَا", "en": "And do not forget your share of the world (28:77). [[تَنْسَىٰ]] → [[لَا تَنْسَ]]." }
+          ]
+        },
+        { "t": "note", "x": "[[يَدْعُونَ]] can mean “they (m) call” or “they (f) call”. The context decides." },
+        { "t": "h", "x": "The doer noun" },
+        { "t": "p", "x": "The doer of a nāqiṣ verb ends in [[ـٍ]] when indefinite in rafʿ and jarr, and in [[ـِي]] with [[الـ]]: [[دَاعٍ]], [[الدَّاعِي]]. The Quran sometimes drops even that [[ي]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ", "en": "I answer the call of the caller when he calls Me (2:186)." },
+            { "ar": "فَاقْضِ مَا أَنْتَ قَاضٍ", "en": "So decree whatever you will decree (20:72)." }
+          ]
+        },
+        { "t": "h", "x": "In the derived forms" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَعْطَىٰ يُعْطِي", "en": "Form IV, gave" },
+            { "ar": "اِهْتَدَىٰ يَهْتَدِي", "en": "Form VIII, was guided" },
+            { "ar": "تَوَلَّىٰ يَتَوَلَّىٰ", "en": "Form V, turned away" },
+            { "ar": "اِشْتَرَىٰ يَشْتَرِي", "en": "Form VIII, bought" }
+          ],
+          "compact": true
+        }
+      ],
+      "practice": [
+        { "q": "Al-Baqarah 2:186 · What has happened to the end of [[الدَّاعِ]] and [[دَعَانِ]]?", "a": "Both have lost a final [[ي]]: [[الدَّاعِي]] and [[دَعَانِي]]. The kasrah is left to show it, a common Quranic spelling.", "surah": 2, "ayah": 186, "rich": true },
+        { "q": "Al-ʿAlaq 96:9 · Which root is [[يَنْهَىٰ]]?", "a": "[[ن ه ي]], a nāqiṣ verb with a fatḥah: [[نَهَىٰ يَنْهَىٰ]], forbid.", "surah": 96, "ayah": 9, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the command of [[يَدْعُو]]?",
+          "options": ["[[اُدْعُو]]", "[[اُدْعُ]]", "[[دَعْ]]", "[[اِدْعِ]]"],
+          "a": 1,
+          "why": "The final long vowel drops in the command."
+        },
+        {
+          "q": "What is “I threw” from [[رَمَىٰ]]?",
+          "options": ["[[رَمَيْتُ]]", "[[رَمَوْتُ]]", "[[رَمْتُ]]", "[[رَمَاتُ]]"],
+          "a": 0,
+          "why": "The root [[ي]] returns before a consonant ending."
+        },
+        {
+          "q": "In [[لَا تَنْسَ]], why is there no final [[ى]]?",
+          "options": ["It is a past verb", "It is a typing error", "The root has two letters", "The prohibition makes it jussive, so the long vowel drops"],
+          "a": 3,
+          "why": "[[تَنْسَىٰ]] → [[لَا تَنْسَ]]."
+        },
+        {
+          "q": "How is the indefinite doer of [[قَضَىٰ]] written in rafʿ?",
+          "options": ["[[قَاضِيٌ]]", "[[قَاضٌ]]", "[[قَاضٍ]]", "[[قَاضِيًا]]"],
+          "a": 2,
+          "why": "A nāqiṣ doer ends in kasrah tanwīn in rafʿ and jarr."
+        },
+        {
+          "q": "What is the root of [[اِهْتَدَىٰ]]?",
+          "options": ["[[ه د ي]]", "[[ه د و]]", "[[ه ت د]]", "[[د ي ه]]"],
+          "a": 0,
+          "why": "Form VIII of [[ه د ي]]."
+        }
       ]
     },
-    "q-nas": {
-      "passage": [114, 1, 6],
+    "sarf-lafif": {
+      "drills": ["double"],
       "blocks": [
-        { "t": "p", "x": "A chain of iḍāfah phrases and a relative clause." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 114:1–3, follow the three phrases built on [[النَّاسِ]] as the second word of an iḍāfah. In 114:5, find the relative ism and its clause." }
+        { "t": "p", "x": "A **lafīf** verb has two weak root letters. Each weak letter behaves as it would on its own, so you combine what you know." },
+        { "t": "h", "x": "Separated: first and last letter weak" },
+        { "t": "p", "x": "Like [[وَقَىٰ]] (protect). The first [[و]] drops as in a mithāl verb, and the last letter behaves as in a nāqiṣ verb. The command can shrink to a single letter." },
+        {
+          "t": "table",
+          "head": ["Past", "Present", "Jussive", "Command"],
+          "rows": [
+            ["[[وَقَىٰ]]", "[[يَقِي]]", "[[لَمْ يَقِ]]", "[[قِ]]"],
+            ["[[وَفَىٰ]]", "[[يَفِي]]", "[[لَمْ يَفِ]]", "[[فِ]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً … وَقِنَا عَذَابَ النَّارِ", "en": "… and protect us from the punishment of the Fire (2:201). [[قِ]] + [[نَا]]." },
+            { "ar": "وَأَوْفُوا بِعَهْدِي أُوفِ بِعَهْدِكُمْ", "en": "Fulfil My covenant; I will fulfil your covenant (2:40). Form IV of [[و ف ي]]." }
+          ]
+        },
+        { "t": "h", "x": "Joined: middle and last letter weak" },
+        { "t": "p", "x": "Like [[طَوَىٰ]] (fold). The middle letter acts like a normal consonant; only the last letter is treated as weak." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "يَوْمَ نَطْوِي السَّمَاءَ", "en": "The Day We fold the heaven (21:104)." },
+            { "ar": "ثُمَّ اسْتَوَىٰ عَلَى الْعَرْشِ", "en": "Then He rose over the Throne (7:54). Form X of [[س و ي]]." },
+            { "ar": "يُحْيِي وَيُمِيتُ", "en": "He gives life and causes death. Form IV of [[ح ي ي]]." }
+          ]
+        },
+        { "t": "h", "x": "رَأَىٰ: a special case" },
+        { "t": "p", "x": "[[رَأَىٰ]] (see) has a hamzah in the middle and a weak last letter. In the present the hamzah drops: [[يَرَىٰ]]. In the jussive the last letter drops too." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ", "en": "Have you not seen how your Lord dealt with the companions of the elephant? (105:1). Only [[تَرَ]] is left of [[ر أ ي]]." }
+          ]
+        },
+        { "t": "note", "x": "A one- or two-letter verb is almost always lafīf or [[رَأَىٰ]]. Rebuild the root by adding back a [[و]] at the front and a weak letter at the end." }
+      ],
+      "practice": [
+        { "q": "Al-Fīl 105:1 · Rebuild the root of [[تَرَ]].", "a": "[[ر أ ي]]. The present [[تَرَىٰ]] has already lost the hamzah; the jussive after [[لَمْ]] removes the final [[ى]].", "surah": 105, "ayah": 1, "rich": true },
+        { "q": "At-Taḥrīm 66:6 · What is [[قُوا]] in [[قُوا أَنْفُسَكُمْ]]?", "a": "The plural command of [[وَقَىٰ]]: [[قِ]] for one, [[قُوا]] for many. Protect yourselves.", "surah": 66, "ayah": 6, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the command of [[وَقَىٰ]] to one man?",
+          "options": ["[[قِ]]", "[[قِي]]", "[[اِوْقِ]]", "[[وَقِ]]"],
+          "a": 0,
+          "why": "Both weak letters go, leaving [[قِ]]."
+        },
+        {
+          "q": "In joined lafīf like [[طَوَىٰ]], which letter acts weak?",
+          "options": ["Only the first", "Only the middle", "Only the last", "Both"],
+          "a": 2,
+          "why": "The middle behaves like a normal consonant."
+        },
+        {
+          "q": "What is the root of [[اِسْتَوَىٰ]]?",
+          "options": ["[[س و ء]]", "[[س ي ي]]", "[[و س ي]]", "[[س و ي]]"],
+          "a": 3,
+          "why": "Form X of [[س و ي]]."
+        },
+        {
+          "q": "Why is [[تَرَ]] in 105:1 so short?",
+          "options": ["It is a different verb", "The hamzah dropped in the present and the last letter in the jussive", "It is a noun", "It is a typing variant"],
+          "a": 1,
+          "why": "[[يَرَىٰ]] loses the hamzah; [[لَمْ تَرَ]] loses the final letter."
+        },
+        {
+          "q": "Which verb in 2:40 is Form IV of [[و ف ي]]?",
+          "options": ["[[أَوْفُوا]]", "[[عَهْدِي]]", "[[اذْكُرُوا]]", "[[فَارْهَبُونِ]]"],
+          "a": 0,
+          "why": "[[أَوْفَىٰ يُوفِي]]: fulfil."
+        }
       ]
     },
-    "q-falaq": {
-      "passage": [113, 1, 5],
+    "sarf-hamza-doubling": {
       "blocks": [
-        { "t": "p", "x": "A command followed by a chain of jarr phrases, each joined by [[وَ]]." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 113:1, [[قُلْ]] is a hollow-verb command and [[أَعُوذُ]] is a hollow present. In 113:2, [[مِنْ شَرِّ مَا خَلَقَ]]: [[مَا]] is relative. In 113:3–5, each [[وَمِنْ شَرِّ]] repeats the jarr phrase; find the [[إِذَا]] clauses that limit each evil to a time, and the doer nouns [[غَاسِقٍ]], [[حَاسِدٍ]] and the intensive [[النَّفَّاثَاتِ]]." }
+        { "t": "html", "x": "<p><strong>Hamzated</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَهْمُوز</bdi> verbs have hamza in the root. In <bdi lang=\"ar\" dir=\"rtl\">سَأَلَ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">يَسْأَلُ</bdi>, the middle consonant is hamza, even when it sits on an alif. A few common commands lose a root hamza, as in <bdi lang=\"ar\" dir=\"rtl\">أَكَلَ</bdi> → <bdi lang=\"ar\" dir=\"rtl\">كُلْ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">أَخَذَ</bdi> → <bdi lang=\"ar\" dir=\"rtl\">خُذْ</bdi>.</p>\n<p><strong>Doubled</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مُضَاعَف</bdi> triliteral verbs have identical second and third root consonants. In <bdi lang=\"ar\" dir=\"rtl\">مَدَّ</bdi>, the shadda represents the two dāls of <bdi lang=\"ar\" dir=\"rtl\">م د د</bdi>. They separate before <bdi lang=\"ar\" dir=\"rtl\">ـتُ</bdi> in <bdi lang=\"ar\" dir=\"rtl\">مَدَدْتُ</bdi>. Some commands allow both contracted and separated forms, such as <bdi lang=\"ar\" dir=\"rtl\">رُدَّ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">اُرْدُدْ</bdi>.</p>\n<p>A shadda may also come from the pattern. Form II <bdi lang=\"ar\" dir=\"rtl\">عَلَّمَ</bdi> doubles the middle root consonant, while the root itself has three different letters <bdi lang=\"ar\" dir=\"rtl\">ع ل م</bdi>.</p>" }
+      ],
+      "practice": [
+        { "q": "Al-ʿAlaq 96:4 · What marks <bdi lang=\"ar\" dir=\"rtl\">عَلَّمَ</bdi> as Form II?", "a": "<p>The shadda doubles <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ل</bdi>, the middle consonant of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ع ل م</bdi>. It matches the past pattern <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">فَعَّلَ</bdi> and means “he taught” here.</p>", "surah": 96, "ayah": 4, "word": 2 },
+        { "q": "Al-Baqarah 2:186 · What is left when you remove the object suffix from <bdi lang=\"ar\" dir=\"rtl\">سَأَلَكَ</bdi>?", "a": "<p><bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">سَأَلَ</bdi> remains. The root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">س أ ل</bdi> has a middle hamza, and <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ـكَ</bdi> is the object pronoun “you.”</p>", "surah": 2, "ayah": 186, "word": 2 },
+        { "q": "Luqmān 31:19 · Why does <bdi lang=\"ar\" dir=\"rtl\">وَاغْضُضْ</bdi> show two letters ض?", "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">غ ض ض</bdi>. The verse uses the separated singular command <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">اُغْضُضْ</bdi>, so both occurrences of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ض</bdi> are written. Compare the contracted past <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">غَضَّ</bdi>.</p>", "surah": 31, "ayah": 19, "word": 4 }
+      ],
+      "drills": ["hamza", "doubled"],
+      "quiz": [
+        {
+          "q": "What kind of root does [[سَأَلَ]] have?",
+          "options": ["Doubled", "Hollow", "Hamzated", "Four-letter"],
+          "a": 2,
+          "why": "Its middle root letter is a hamza: [[س ء ل]]."
+        },
+        {
+          "q": "What is the command of [[أَكَلَ]] (he ate)?",
+          "options": ["[[أُكُلْ]]", "[[كُلْ]]", "[[اِكْلْ]]", "[[أَكِّلْ]]"],
+          "a": 1,
+          "why": "A few common commands lose the root hamza."
+        },
+        {
+          "q": "What does the shadda in [[مَدَّ]] represent?",
+          "options": ["Two identical root letters", "The Form II pattern", "A feminine ending", "A lost hamza"],
+          "a": 0,
+          "why": "The root is [[م د د]]; the two dāls merge."
+        },
+        {
+          "q": "How is “I extended” written?",
+          "options": ["[[مَدَّتُ]]", "[[مَدْتُ]]", "[[مَدَدْتُ]]", "[[مُدِدْتُ]]"],
+          "a": 2,
+          "why": "The two dāls separate before [[ـتُ]]."
+        },
+        {
+          "q": "In [[عَلَّمَ]], where does the shadda come from?",
+          "options": ["A doubled root", "The Form II pattern", "A hamza", "Tanwīn"],
+          "a": 1,
+          "why": "The root [[ع ل م]] has three different letters; Form II doubles the middle one."
+        }
       ]
     },
-    "q-nasr": {
-      "passage": [110, 1, 3],
+    "sarf-mahmuz": {
+      "drills": ["hamza"],
       "blocks": [
-        { "t": "p", "x": "A short surah built on a condition with [[إِذَا]], answered by commands." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 110:1, [[جَاءَ]] is past in form but refers to the future after [[إِذَا]]; [[وَالْفَتْحُ]] is joined to [[نَصْرُ]]. In 110:2, find the ḥāl [[يَدْخُلُونَ]] and the word [[أَفْوَاجًا]] describing how they enter. In 110:3, the answer to [[إِذَا]] begins with [[فَـ]]: two commands, then [[إِنَّهُ كَانَ تَوَّابًا]] with an intensive doer pattern." }
+        { "t": "p", "x": "A **mahmūz** verb has a hamzah as a root letter. Hamzah is a full consonant, so most of these verbs are regular. What changes is how the hamzah is written, and a few common verbs that shorten." },
+        { "t": "h", "x": "The seat of the hamzah" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَمَرَ", "en": "first letter: [[أ]]" },
+            { "ar": "سَأَلَ", "en": "middle letter" },
+            { "ar": "قَرَأَ", "en": "last letter" },
+            { "ar": "يَسْأَلُونَ", "en": "they ask" }
+          ],
+          "compact": true
+        },
+        { "t": "p", "x": "The hamzah sits on [[ا]], [[و]] or [[ي]] depending on the vowels around it, or on the line. It is the same letter in every spelling." },
+        { "t": "h", "x": "Short commands" },
+        {
+          "t": "table",
+          "head": ["Verb", "Expected", "Quranic"],
+          "rows": [
+            ["[[أَخَذَ]] take", "[[اُؤْخُذْ]]", "[[خُذْ]]: [[خُذِ الْعَفْوَ]] (7:199)"],
+            ["[[أَكَلَ]] eat", "[[اُؤْكُلْ]]", "[[كُلْ]]: [[كُلُوا وَاشْرَبُوا]]"],
+            ["[[أَمَرَ]] command", "[[اُؤْمُرْ]]", "[[مُرْ]], but [[وَأْمُرْ أَهْلَكَ]] after [[وَ]] (20:132)"],
+            ["[[سَأَلَ]] ask", "[[اِسْأَلْ]]", "[[سَلْ]]: [[سَلْ بَنِي إِسْرَائِيلَ]] (2:211)"]
+          ]
+        },
+        { "t": "h", "x": "Two hamzahs together" },
+        { "t": "p", "x": "When a second hamzah would follow a first, it turns into a long vowel. This is common in Form IV of roots that begin with hamzah." },
+        {
+          "t": "table",
+          "head": ["Root", "Past", "Present", "Maṣdar", "Meaning"],
+          "rows": [
+            ["[[أ م ن]]", "[[آمَنَ]]", "[[يُؤْمِنُ]]", "[[إِيمَان]]", "believed"],
+            ["[[أ ت ي]]", "[[آتَىٰ]]", "[[يُؤْتِي]]", "[[إِيتَاء]]", "gave"],
+            ["[[أ ث ر]]", "[[آثَرَ]]", "[[يُؤْثِرُ]]", "[[إِيثَار]]", "preferred"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَتَىٰ أَمْرُ اللَّهِ", "en": "The command of Allah has come (16:1). Form I: came." },
+            { "ar": "وَآتُوا الزَّكَاةَ", "en": "And give zakāh (2:43). Form IV: gave. One long ā changes the meaning." }
+          ]
+        },
+        { "t": "note", "x": "[[رَأَىٰ]] drops its hamzah in the present ([[يَرَىٰ]]) and in Form IV ([[أَرَىٰ]], show): [[رَبِّ أَرِنِي]] (2:260)." }
+      ],
+      "practice": [
+        { "q": "Al-Baqarah 2:43 · How do you tell [[آتُوا]] from a form of [[أَتَىٰ]]?", "a": "The long [[آ]] marks Form IV, “give”. Form I [[أَتَىٰ]], “come”, has a short a and its plural command is [[ائْتُوا]], “bring” (45:25).", "surah": 2, "ayah": 43, "rich": true },
+        { "q": "Al-Baqarah 2:211 · What verb is [[سَلْ]]?", "a": "The command of [[سَأَلَ]], ask, with the hamzah dropped: [[اِسْأَلْ]] → [[سَلْ]].", "surah": 2, "ayah": 211, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the usual command of [[أَخَذَ]]?",
+          "options": ["[[اُؤْخُذْ]]", "[[أَخِذْ]]", "[[خُذْ]]", "[[خِذْ]]"],
+          "a": 2,
+          "why": "The hamzah drops: [[خُذْ]]."
+        },
+        {
+          "q": "What does [[آتَىٰ]] mean?",
+          "options": ["Gave", "Came", "Believed", "Saw"],
+          "a": 0,
+          "why": "Form IV of [[أ ت ي]]."
+        },
+        {
+          "q": "What is the maṣdar of [[آمَنَ]]?",
+          "options": ["[[أَمْن]]", "[[أَمَانَة]]", "[[مُؤْمِن]]", "[[إِيمَان]]"],
+          "a": 3,
+          "why": "Form IV maṣdar [[إِفْعَال]] with the second hamzah as ī."
+        },
+        {
+          "q": "In 20:132, why is [[وَأْمُرْ]] not shortened to [[مُرْ]]?",
+          "options": ["It is a different verb", "After [[وَ]], the hamzah is kept", "It is past tense", "It is passive"],
+          "a": 1,
+          "why": "With a preceding [[وَ]] or [[فَـ]], the Quran keeps the hamzah."
+        },
+        {
+          "q": "Which letter can a hamzah sit on?",
+          "options": ["Only [[ا]]", "Only [[و]]", "[[ا]], [[و]], [[ي]] or the line", "Only the line"],
+          "a": 2,
+          "why": "The seat depends on the surrounding vowels."
+        }
       ]
     },
-    "q-kafirun": {
-      "passage": [109, 1, 6],
+    "sarf-mudaaf": {
+      "drills": ["doubled"],
       "blocks": [
-        { "t": "p", "x": "A surah of clear contrasts: negation, relative [[مَا]], and a reversed nominal sentence at the end." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 109:1, [[يَا أَيُّهَا]] calls those addressed. In 109:2–5, notice how [[لَا]] negates present verbs and [[مَا]] negates nominal sentences, and decide which [[مَا]] is relative (“what”). In 109:6, [[لَكُمْ دِينُكُمْ]] puts the khabar first for restriction; the final [[دِينِ]] has lost the [[ي]] of “my”." }
+        { "t": "p", "x": "A **muḍāʿaf** (doubled) verb has the same letter as its second and third root letters, as in [[م د د]]. Usually the two merge into one letter with a shaddah." },
+        {
+          "t": "table",
+          "head": ["Root", "Past", "Present", "Meaning"],
+          "rows": [
+            ["[[م د د]]", "[[مَدَّ]]", "[[يَمُدُّ]]", "extend"],
+            ["[[ظ ن ن]]", "[[ظَنَّ]]", "[[يَظُنُّ]]", "think"],
+            ["[[ض ل ل]]", "[[ضَلَّ]]", "[[يَضِلُّ]]", "go astray"],
+            ["[[م س س]]", "[[مَسَّ]]", "[[يَمَسُّ]]", "touch"]
+          ]
+        },
+        { "t": "h", "x": "They split before a consonant ending" },
+        { "t": "p", "x": "When the last letter must have a sukūn, the two letters separate:" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "قُلْ إِنْ ضَلَلْتُ فَإِنَّمَا أَضِلُّ عَلَىٰ نَفْسِي", "en": "Say: if I go astray, I only go astray against myself (34:50). [[ضَلَلْتُ]] split, [[أَضِلُّ]] merged." }
+          ]
+        },
+        { "t": "h", "x": "Jussive and command: two ways" },
+        { "t": "p", "x": "In the jussive both spellings are correct, and the Quran uses both:" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَمَنْ يَرْتَدِدْ مِنْكُمْ عَنْ دِينِهِ", "en": "And whoever of you turns back from his religion (2:217). Split." },
+            { "ar": "مَنْ يَرْتَدَّ مِنْكُمْ عَنْ دِينِهِ", "en": "Whoever of you turns back from his religion (5:54). Merged, with a fatḥah." },
+            { "ar": "وَلَمْ يَمْسَسْنِي بَشَرٌ", "en": "When no man has touched me (3:47). Split." }
+          ]
+        },
+        { "t": "h", "x": "In the derived forms" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَحَبَّ يُحِبُّ", "en": "Form IV, love" },
+            { "ar": "أَضَلَّ يُضِلُّ", "en": "Form IV, lead astray" },
+            { "ar": "اِرْتَدَّ يَرْتَدُّ", "en": "Form VIII, turn back" },
+            { "ar": "اِسْتَحَبَّ يَسْتَحِبُّ", "en": "Form X, prefer" }
+          ],
+          "compact": true
+        },
+        { "t": "p", "x": "The doer noun also has a shaddah: [[ضَالّ]], plural [[ضَالُّونَ]]. [[وَلَا الضَّالِّينَ]] (1:7)." },
+        { "t": "note", "x": "A shaddah on the last letter of a verb is a strong sign of a doubled root." }
+      ],
+      "practice": [
+        { "q": "Al-Fātiḥah 1:7 · What is the root of [[الضَّالِّينَ]]?", "a": "[[ض ل ل]]. It is the Form I doer [[ضَالّ]] in the plural; the two [[ل]] letters merge with a shaddah.", "surah": 1, "ayah": 7, "rich": true },
+        { "q": "Āl ʿImrān 3:31 · Which form is [[يُحْبِبْكُمُ]]?", "a": "Form IV of [[ح ب ب]], jussive as the answer to [[فَاتَّبِعُونِي]], with the two [[ب]] letters split.", "surah": 3, "ayah": 31, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is “I went astray” from [[ضَلَّ]]?",
+          "options": ["[[ضَلْتُ]]", "[[ضَلَلْتُ]]", "[[ضَلَّتُ]]", "[[ضِلْتُ]]"],
+          "a": 1,
+          "why": "Before a consonant ending, the two letters split."
+        },
+        {
+          "q": "Which two jussive spellings of [[يَرْتَدُّ]] does the Quran use?",
+          "options": ["[[يَرْتَدِدْ]] and [[يَرْتَدَّ]]", "[[يَرْتَدْ]] and [[يَرْتَدُّ]]", "Only [[يَرْتَدِدْ]]", "Only [[يَرْتَدَّ]]"],
+          "a": 0,
+          "why": "2:217 and 5:54."
+        },
+        {
+          "q": "What is the root of [[أَحَبَّ]]?",
+          "options": ["[[ح ب ي]]", "[[أ ح ب]]", "[[ح و ب]]", "[[ح ب ب]]"],
+          "a": 3,
+          "why": "Form IV of a doubled root."
+        },
+        {
+          "q": "What usually marks a doubled verb?",
+          "options": ["A long vowel in the middle", "A hamzah", "A shaddah on the last letter", "A [[ت]] after the first letter"],
+          "a": 2,
+          "why": "[[مَدَّ]], [[يَمُدُّ]]."
+        },
+        {
+          "q": "What is the Form I doer of [[ض ل ل]]?",
+          "options": ["[[ضَالّ]]", "[[ضَلِيل]]", "[[مُضِلّ]]", "[[ضَلَال]]"],
+          "a": 0,
+          "why": "[[فَاعِل]] with the two [[ل]] merged."
+        }
       ]
     },
-    "q-quraysh": {
-      "passage": [106, 1, 4],
+    "sarf-quadriliterals": {
       "blocks": [
-        { "t": "p", "x": "A surah that opens with a jarr phrase whose attachment the grammarians discuss." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 106:1, [[لِإِيلَافِ]] is a Form IV maṣdar after [[لِـ]]; the surah does not say at once what it attaches to. In 106:2, [[إِيلَافِهِمْ]] is a badal of the first. In 106:3, [[فَلْيَعْبُدُوا]] is a command made with [[لِـ]] and a jussive verb. In 106:4, [[الَّذِي]] and two verbs describe [[رَبَّ]], each followed by [[مِنْ]], “against”: fed them against hunger, made them safe from fear." }
-      ]
-    },
-    "q-maun": {
-      "passage": [107, 1, 7],
-      "blocks": [
-        { "t": "p", "x": "A question that opens a description, then a chain of relative clauses." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 107:1, [[أَرَأَيْتَ]] is a question built on [[رَأَىٰ]]. In 107:2, [[فَذَٰلِكَ]] begins the answer and [[يَدُعُّ]] is a doubled verb. In 107:4, [[فَوَيْلٌ]] is an indefinite mubtadaʾ used for a warning. In 107:5–7, follow [[الَّذِينَ]] and the joined clauses that describe the same people, to the final object [[الْمَاعُونَ]], small kindnesses." }
-      ]
-    },
-    "q-baqarah-opening": {
-      "passage": [2, 1, 5],
-      "blocks": [
-        { "t": "p", "x": "The opening of Al-Baqarah describes the Book and those who are guided by it." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 2:2, find the pointing word with [[الْكِتَابُ]] and the [[لَا]] that denies a whole category. In 2:3–4, follow the relative clauses that describe the people of taqwā. In 2:5, see [[أُولَٰئِكَ]] used as a subject." }
-      ]
-    },
-    "q-kursi": {
-      "passage": [2, 255, 255],
-      "blocks": [
-        { "t": "p", "x": "One long ayah built from many short sentences. Take it one sentence at a time." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "Find the [[لَا]] of denial with [[إِلَٰهَ]] followed by an exception. Look for predicates placed before their subjects, such as [[لَهُ مَا فِي السَّمَاوَاتِ]], and the question [[مَنْ ذَا الَّذِي]]." }
+        { "t": "html", "x": "<p>The basic quadriliteral past pattern <bdi lang=\"ar\" dir=\"rtl\">فَعْلَلَ</bdi> has four root positions. In <bdi lang=\"ar\" dir=\"rtl\">وَسْوَسَ</bdi> and <bdi lang=\"ar\" dir=\"rtl\">يُوَسْوِسُ</bdi>, all four consonants belong to the root <bdi lang=\"ar\" dir=\"rtl\">و س و س</bdi>. <bdi lang=\"ar\" dir=\"rtl\">زَلْزَلَ</bdi> (“he shook”) follows the same basic pattern.</p>\n<p>Augmented quadriliterals add material to the four-letter base. Compare <bdi lang=\"ar\" dir=\"rtl\">دَحْرَجَ</bdi> (“he rolled something”) and <bdi lang=\"ar\" dir=\"rtl\">تَدَحْرَجَ</bdi> (“it rolled”). The added <bdi lang=\"ar\" dir=\"rtl\">تَـ</bdi> gives the pattern <bdi lang=\"ar\" dir=\"rtl\">تَفَعْلَلَ</bdi>. The textbook also shows the augmented pattern <bdi lang=\"ar\" dir=\"rtl\">اِفْعَلَلَّ</bdi>, as in <bdi lang=\"ar\" dir=\"rtl\">اِقْشَعَرَّ</bdi> (“it shivered”).</p>" }
+      ],
+      "practice": [
+        { "q": "Qāf 50:16 · Which four consonants make up the root of <bdi lang=\"ar\" dir=\"rtl\">تُوَسْوِسُ</bdi>?", "a": "<p>The root is <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و س و س</bdi>. The preceding <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">تُـ</bdi> is the third-person feminine singular imperfect prefix here, matching <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">نَفْسُهُ</bdi> (“his soul”).</p>", "surah": 50, "ayah": 16, "word": 6 }
+      ],
+      "drills": ["four"],
+      "quiz": [
+        {
+          "q": "How many root letters does [[وَسْوَسَ]] have?",
+          "options": ["Two", "Three", "Four", "Five"],
+          "a": 2,
+          "why": "Its root is [[و س و س]]."
+        },
+        {
+          "q": "What is the basic four-letter past pattern?",
+          "options": ["[[فَعَّلَ]]", "[[فَعْلَلَ]]", "[[فَاعَلَ]]", "[[تَفَعَّلَ]]"],
+          "a": 1,
+          "why": "[[فَعْلَلَ]] has four root positions."
+        },
+        {
+          "q": "What is added in [[تَدَحْرَجَ]] compared with [[دَحْرَجَ]]?",
+          "options": ["A final [[ت]]", "An initial [[تَـ]]", "A shadda", "A long vowel"],
+          "a": 1,
+          "why": "The augmented pattern is [[تَفَعْلَلَ]]."
+        },
+        {
+          "q": "What does [[تُوَسْوِسُ]] mean?",
+          "options": ["he whispers", "she whispers", "whisper!", "she whispered"],
+          "a": 1,
+          "why": "The present prefix [[تُـ]] here marks “she”."
+        },
+        {
+          "q": "Which verb follows the same pattern as [[وَسْوَسَ]]?",
+          "options": ["[[زَلْزَلَ]]", "[[عَلَّمَ]]", "[[قَاتَلَ]]", "[[اِسْتَغْفَرَ]]"],
+          "a": 0,
+          "why": "[[زَلْزَلَ]] is [[فَعْلَلَ]] from [[ز ل ز ل]]."
+        }
       ]
     }
   }

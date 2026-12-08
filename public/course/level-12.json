@@ -1,0 +1,652 @@
+{
+  "lessons": {
+    "sarf-derived-nouns": {
+      "blocks": [
+        { "t": "html", "x": "<p>Morphology identifies the word form. Nahw explains how that form works in the sentence.</p>\n<ul>\n<li><strong>Description.</strong> An active participle can describe someone doing an action. A passive participle describes someone or something affected by it. A descriptive adjective <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">صِفَة مُشَبَّهَة</bdi> often expresses a quality, as in <bdi lang=\"ar\" dir=\"rtl\">كَرِيمٌ</bdi> (“generous”).</li>\n<li><strong>Verb-like use.</strong> A participle or verbal noun can govern another word. In 26:3, the active participle <bdi lang=\"ar\" dir=\"rtl\">بَاخِعٌ</bdi> takes the object <bdi lang=\"ar\" dir=\"rtl\">نَفْسَكَ</bdi>. In 4:161, the verbal noun <bdi lang=\"ar\" dir=\"rtl\">أَكْل</bdi> has an attached pronoun for the doer and <bdi lang=\"ar\" dir=\"rtl\">أَمْوَالَ</bdi> as its object.</li>\n<li><strong>Cognate accusative</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَفْعُول مُطْلَق</bdi>. A related verbal noun can emphasize the action or specify its kind or number. In 73:8, <bdi lang=\"ar\" dir=\"rtl\">تَبْتِيلًا</bdi> reinforces the command <bdi lang=\"ar\" dir=\"rtl\">تَبَتَّلْ</bdi>.</li>\n<li><strong>Reason or purpose</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَفْعُول لِأَجْلِهِ</bdi>. A verbal noun can explain why an action happens. In 43:58, <bdi lang=\"ar\" dir=\"rtl\">جَدَلًا</bdi> expresses the purpose of raising the comparison: to argue.</li>\n<li><strong>Noun-like clause</strong> <bdi class=\"arabic-term\" lang=\"ar\" dir=\"rtl\">مَصْدَر مُؤَوَّل</bdi>. <bdi lang=\"ar\" dir=\"rtl\">أَنْ</bdi> with a verb or <bdi lang=\"ar\" dir=\"rtl\">أَنَّ</bdi> with a subject and predicate can function as a noun phrase. In 2:184, <bdi lang=\"ar\" dir=\"rtl\">أَنْ تَصُومُوا</bdi> (“that you fast”) is what the sentence calls better.</li>\n</ul>" }
+      ],
+      "practice": [
+        { "q": "Ash-Shuʿarāʾ 26:3 · Which word is governed by <bdi lang=\"ar\" dir=\"rtl\">بَاخِعٌ</bdi>?", "a": "<p>The active participle <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">بَاخِعٌ</bdi> governs the following object <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">نَفْسَكَ</bdi> (“yourself”). The participle functions like a verb while retaining its noun form.</p>", "surah": 26, "ayah": 3, "word": 2 },
+        { "q": "Al-Muzzammil 73:8 · What is the function of <bdi lang=\"ar\" dir=\"rtl\">تَبْتِيلًا</bdi>?", "a": "<p>It is a verbal noun from the same root <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ب ت ل</bdi> as the command <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">تَبَتَّلْ</bdi>. It reinforces the action as a cognate accusative, though it takes a different derived pattern.</p>", "surah": 73, "ayah": 8, "word": 6 },
+        { "q": "Al-Baqarah 2:184 · How does <bdi lang=\"ar\" dir=\"rtl\">أَنْ تَصُومُوا</bdi> function as a noun clause?", "a": "<p>The clause “that you fast” serves as the subject of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">خَيْرٌ</bdi> (“better”). After <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">أَنْ</bdi>, the imperfect is subjunctive, so the final <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ن</bdi> of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">تَصُومُونَ</bdi> drops.</p>", "surah": 2, "ayah": 184, "word": 27 }
+      ],
+      "drills": ["derived-nouns"],
+      "quiz": [
+        {
+          "q": "What does an active participle describe?",
+          "options": ["Someone doing the action", "Someone affected by the action", "The time of the action", "The reason for the action"],
+          "a": 0,
+          "why": "For example, [[نَاصِرٌ]], one who helps."
+        },
+        {
+          "q": "What is a cognate accusative (مَفْعُول مُطْلَق)?",
+          "options": ["Any object of a verb", "A verbal noun from the same root that emphasises or specifies the action", "A noun of place", "A plural object"],
+          "a": 1,
+          "why": "In 73:8, [[تَبْتِيلًا]] reinforces [[تَبَتَّلْ]]."
+        },
+        {
+          "q": "What does the مَفْعُول لِأَجْلِهِ express?",
+          "options": ["Place", "Manner", "Reason or purpose", "Number"],
+          "a": 2,
+          "why": "It explains why the action happens, as with [[جَدَلًا]] in 43:58."
+        },
+        {
+          "q": "In 2:184, what does [[أَنْ تَصُومُوا]] function as?",
+          "options": ["A command", "A noun phrase: “your fasting”", "A conditional clause", "An adjective"],
+          "a": 1,
+          "why": "[[أَنْ]] with a verb can stand in for a verbal noun."
+        },
+        {
+          "q": "What is [[كَرِيمٌ]]?",
+          "options": ["An active participle", "A passive participle", "A descriptive adjective (صِفَة مُشَبَّهَة)", "A verbal noun"],
+          "a": 2,
+          "why": "It expresses a lasting quality: generous."
+        }
+      ]
+    },
+    "sarf-masdar": {
+      "drills": ["masdar"],
+      "blocks": [
+        { "t": "p", "x": "The **maṣdar** is the verbal noun: the action as an idea, with no time and no doer. [[نَصَرَ]] he helped; [[نَصْر]] help, helping." },
+        { "t": "h", "x": "Form I: learned one by one" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "عِلْم", "en": "knowledge" },
+            { "ar": "ذِكْر", "en": "remembrance" },
+            { "ar": "دُخُول", "en": "entering" },
+            { "ar": "رَحْمَة", "en": "mercy" },
+            { "ar": "خَلْق", "en": "creating" },
+            { "ar": "صَبْر", "en": "patience" }
+          ],
+          "compact": true
+        },
+        { "t": "h", "x": "Forms II–X: fixed patterns" },
+        {
+          "t": "table",
+          "head": ["Form", "Verb", "Maṣdar pattern", "Example"],
+          "rows": [
+            ["II", "[[نَزَّلَ]]", "[[تَفْعِيل]]", "[[تَنْزِيل]]"],
+            ["III", "[[جَاهَدَ]]", "[[مُفَاعَلَة]], [[فِعَال]]", "[[جِهَاد]]"],
+            ["IV", "[[أَسْلَمَ]]", "[[إِفْعَال]]", "[[إِسْلَام]]"],
+            ["V", "[[تَوَكَّلَ]]", "[[تَفَعُّل]]", "[[تَوَكُّل]]"],
+            ["VI", "[[تَعَاوَنَ]]", "[[تَفَاعُل]]", "[[تَعَاوُن]]"],
+            ["VII", "[[اِنْقَلَبَ]]", "[[اِنْفِعَال]]", "[[اِنْقِلَاب]]"],
+            ["VIII", "[[اِخْتَلَفَ]]", "[[اِفْتِعَال]]", "[[اِخْتِلَاف]]"],
+            ["X", "[[اِسْتَغْفَرَ]]", "[[اِسْتِفْعَال]]", "[[اِسْتِغْفَار]]"]
+          ]
+        },
+        { "t": "h", "x": "Maṣdars with [[مَـ]], and for one time" },
+        { "t": "p", "x": "Some maṣdars begin with [[مَـ]] (**maṣdar mīmī**), and look like place nouns: [[مَرْجِع]] returning, [[مَصِير]] destination, outcome. A [[فَعْلَة]] maṣdar counts the action once." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَإِذَا نُفِخَ فِي الصُّورِ نَفْخَةٌ وَاحِدَةٌ", "en": "When the Horn is blown with a single blast (69:13). [[نَفْخَة]] is one blowing." }
+          ]
+        },
+        { "t": "h", "x": "A maṣdar can act like its verb" },
+        { "t": "p", "x": "It can take a doer, usually as muḍāf ilayh, and an object in naṣb." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَوْلَا دَفْعُ اللَّهِ النَّاسَ بَعْضَهُمْ بِبَعْضٍ", "en": "And if not for Allah repelling people, some by means of others (2:251). [[اللَّهِ]] is the doer; [[النَّاسَ]] the object." }
+          ]
+        },
+        { "t": "note", "x": "A maṣdar in naṣb after its own verb is a mafʿūl muṭlaq (Level 9); one explaining the reason is a mafʿūl li-ajlih." }
+      ],
+      "practice": [
+        { "q": "Al-Baqarah 2:251 · Why is [[النَّاسَ]] in naṣb after a noun?", "a": "[[دَفْعُ]] is a maṣdar acting like its verb [[دَفَعَ]]. Its doer [[اللَّهِ]] is the muḍāf ilayh, and [[النَّاسَ]] is its object.", "surah": 2, "ayah": 251, "rich": true },
+        { "q": "An-Naṣr 110:3 · What form is the maṣdar behind [[وَاسْتَغْفِرْهُ]]?", "a": "Form X: [[اِسْتَغْفَرَ]], maṣdar [[اِسْتِغْفَار]], seeking forgiveness.", "surah": 110, "ayah": 3, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the maṣdar of [[أَنْزَلَ]] (Form IV)?",
+          "options": ["[[تَنْزِيل]]", "[[نُزُول]]", "[[إِنْزَال]]", "[[مُنْزَل]]"],
+          "a": 2,
+          "why": "Form IV maṣdar: [[إِفْعَال]]."
+        },
+        {
+          "q": "Which maṣdar pattern belongs to Form VIII?",
+          "options": ["[[اِفْتِعَال]]", "[[اِنْفِعَال]]", "[[تَفَاعُل]]", "[[اِسْتِفْعَال]]"],
+          "a": 0,
+          "why": "[[اِخْتَلَفَ]] → [[اِخْتِلَاف]]."
+        },
+        {
+          "q": "What does [[نَفْخَةٌ وَاحِدَةٌ]] express?",
+          "options": ["Many blowings", "The place of blowing", "The blower", "A single blowing"],
+          "a": 3,
+          "why": "A [[فَعْلَة]] maṣdar counts one occurrence."
+        },
+        {
+          "q": "In [[دَفْعُ اللَّهِ النَّاسَ]], what is [[اللَّهِ]]?",
+          "options": ["The object", "The doer of the maṣdar, as muḍāf ilayh", "A ḥāl", "The khabar"],
+          "a": 1,
+          "why": "A maṣdar takes its doer as muḍāf ilayh."
+        },
+        {
+          "q": "Which word is a maṣdar mīmī?",
+          "options": ["[[مَصِير]]", "[[مُسْلِم]]", "[[مِفْتَاح]]", "[[مَسَاجِد]]"],
+          "a": 0,
+          "why": "It means “becoming, outcome”."
+        }
+      ]
+    },
+    "sarf-doer-done": {
+      "drills": ["participles"],
+      "blocks": [
+        { "t": "p", "x": "Every verb gives two describing nouns: the **ism fāʿil** (the one doing) and the **ism mafʿūl** (the one it is done to)." },
+        {
+          "t": "table",
+          "head": ["Form", "Doer", "Done to"],
+          "rows": [
+            ["I", "[[فَاعِل]]: [[نَاصِر]]", "[[مَفْعُول]]: [[مَنْصُور]]"],
+            ["II", "[[مُفَعِّل]]: [[مُعَلِّم]]", "[[مُفَعَّل]]: [[مُعَلَّم]]"],
+            ["IV", "[[مُفْعِل]]: [[مُخْرِج]]", "[[مُفْعَل]]: [[مُخْرَج]]"],
+            ["X", "[[مُسْتَفْعِل]]: [[مُسْتَغْفِر]]", "[[مُسْتَفْعَل]]"]
+          ]
+        },
+        { "t": "p", "x": "**Forms II to X share one rule**: take the present tense, replace the prefix with [[مُـ]], then put a **kasrah** before the last letter for the doer and a **fatḥah** for the done-to." },
+        { "t": "h", "x": "One vowel, opposite meanings" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "مُخْلِصِينَ لَهُ الدِّينَ", "en": "Sincere to Him in religion (98:5). [[مُخْلِص]]: making their worship pure." },
+            { "ar": "إِلَّا عِبَادَكَ مِنْهُمُ الْمُخْلَصِينَ", "en": "Except Your servants among them who are purified (15:40). [[مُخْلَص]]: made pure by Allah." }
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ", "en": "Not of those who earned anger (1:7). Form I [[مَفْعُول]], reaching its doer through [[عَلَى]]." }
+          ]
+        },
+        { "t": "h", "x": "They can act like verbs" },
+        { "t": "p", "x": "An ism fāʿil with tanwīn can take an object in naṣb, like its verb." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً", "en": "Indeed I will make upon the earth a successor (2:30). [[خَلِيفَةً]] is the object of [[جَاعِلٌ]]." },
+            { "ar": "وَكَلْبُهُمْ بَاسِطٌ ذِرَاعَيْهِ", "en": "While their dog stretched out its forelegs (18:18)." }
+          ]
+        },
+        { "t": "note", "x": "An ism fāʿil often describes something ongoing or about to happen, where a past verb would describe a finished act. [[جَاعِلٌ]] is “will make”." }
+      ],
+      "practice": [
+        { "q": "Al-Baqarah 2:30 · Why is [[خَلِيفَةً]] in naṣb?", "a": "It is the object of the ism fāʿil [[جَاعِلٌ]], which works like the verb [[جَعَلَ]].", "surah": 2, "ayah": 30, "rich": true },
+        { "q": "Al-Bayyinah 98:5 · Is [[مُخْلِصِينَ]] doer or done-to?", "a": "Doer: Form IV [[مُفْعِل]] with a kasrah. It is a ḥāl in naṣb: worshipping while making the religion sincere to Him.", "surah": 98, "ayah": 5, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the Form I done-to pattern?",
+          "options": ["[[فَاعِل]]", "[[مُفْعَل]]", "[[فَعِيل]]", "[[مَفْعُول]]"],
+          "a": 3,
+          "why": "[[مَنْصُور]], [[مَغْضُوب]]."
+        },
+        {
+          "q": "In Forms II–X, what separates doer from done-to?",
+          "options": ["The prefix", "The vowel before the last letter", "A shaddah", "Nothing"],
+          "a": 1,
+          "why": "Kasrah for doer, fatḥah for done-to."
+        },
+        {
+          "q": "What does [[الْمُخْلَصِينَ]] mean?",
+          "options": ["Those made pure", "Those who make pure", "Purity", "The place of purity"],
+          "a": 0,
+          "why": "A fatḥah: done-to."
+        },
+        {
+          "q": "In [[جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً]], what is [[خَلِيفَةً]]?",
+          "options": ["A ḥāl", "The doer", "The object of [[جَاعِلٌ]]", "Muḍāf ilayh"],
+          "a": 2,
+          "why": "An ism fāʿil can take an object."
+        },
+        {
+          "q": "What is the Form X doer of [[اِسْتَغْفَرَ]]?",
+          "options": ["[[مُسْتَغْفَر]]", "[[مُسْتَغْفِر]]", "[[اِسْتِغْفَار]]", "[[غَافِر]]"],
+          "a": 1,
+          "why": "Kasrah before the last letter."
+        }
+      ]
+    },
+    "sarf-place-tool": {
+      "drills": ["places"],
+      "blocks": [
+        { "t": "p", "x": "Two more nouns come from the root: the **ism ẓarf** names the time or place of an action, and the **ism ālah** names the tool used for it." },
+        { "t": "h", "x": "Time and place" },
+        { "t": "p", "x": "For Form I the pattern is [[مَفْعَل]] or [[مَفْعِل]]. Some add [[ة]]." },
+        {
+          "t": "table",
+          "head": ["Verb", "Place or time", "Meaning"],
+          "rows": [
+            ["[[طَلَعَ]] rose", "[[مَطْلَع]]", "rising place or time"],
+            ["[[غَرَبَ]] set", "[[مَغْرِب]]", "place or time of setting, west"],
+            ["[[سَجَدَ]] prostrated", "[[مَسْجِد]]", "place of prostration"],
+            ["[[وَعَدَ]] promised", "[[مَوْعِد]]", "appointed time or place"],
+            ["[[قَبَرَ]] buried", "[[مَقْبَرَة]]", "graveyard"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "سَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ", "en": "Peace it is until the rising of the dawn (97:5)." },
+            { "ar": "إِنَّ مَوْعِدَهُمُ الصُّبْحُ", "en": "Indeed their appointed time is the morning (11:81)." }
+          ]
+        },
+        { "t": "p", "x": "For Forms II–X, the time or place noun looks exactly like the done-to noun." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَكُمْ فِي الْأَرْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَىٰ حِينٍ", "en": "And for you on earth is a dwelling place and provision for a time (2:36). [[مُسْتَقَرّ]], Form X." },
+            { "ar": "إِلَىٰ رَبِّكَ مُنْتَهَاهَا", "en": "To your Lord is its finality (79:44). [[مُنْتَهَىٰ]], Form VIII." }
+          ]
+        },
+        { "t": "note", "x": "[[مَفْعَل]] can also be a maṣdar mīmī. [[مَرْجِعُكُمْ]] can mean “your return” or “your place of return”. Let the context decide." },
+        { "t": "h", "x": "Tools" },
+        {
+          "t": "table",
+          "head": ["Pattern", "Example", "Meaning"],
+          "rows": [
+            ["[[مِفْعَال]]", "[[مِيزَان]] (w z n)", "scale"],
+            ["[[مِفْعَال]]", "[[مِصْبَاح]]", "lamp"],
+            ["[[مِفْعَل]]", "[[مِخْيَط]]", "needle"],
+            ["[[مِفْعَلَة]]", "[[مِكْنَسَة]]", "broom"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَعِنْدَهُ مَفَاتِحُ الْغَيْبِ", "en": "And with Him are the keys of the unseen (6:59). [[مَفَاتِح]] is a plural of a tool noun from [[ف ت ح]]." }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Al-Qadr 97:5 · What kind of noun is [[مَطْلَعِ]]?", "a": "A noun of time from [[طَلَعَ]] on the [[مَفْعَل]] pattern: the time the dawn rises.", "surah": 97, "ayah": 5, "rich": true },
+        { "q": "Ar-Raḥmān 55:7 · What is the root of [[الْمِيزَانَ]]?", "a": "[[و ز ن]], weigh. The tool pattern [[مِفْعَال]] gives [[مِوْزَان]], and the [[و]] after a kasrah becomes [[ي]].", "surah": 55, "ayah": 7, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What does [[مَسْجِد]] name?",
+          "options": ["A tool", "A doer", "A place of the action", "The action itself"],
+          "a": 2,
+          "why": "The place where one prostrates."
+        },
+        {
+          "q": "Which pattern is used for tools?",
+          "options": ["[[مِفْعَال]]", "[[مَفْعُول]]", "[[فَاعِل]]", "[[تَفْعِيل]]"],
+          "a": 0,
+          "why": "[[مِيزَان]], [[مِصْبَاح]]."
+        },
+        {
+          "q": "Why is it [[مِيزَان]] and not [[مِوْزَان]]?",
+          "options": ["It is plural", "The root is [[ي ز ن]]", "It is Form IV", "A [[و]] with sukūn after a kasrah becomes [[ي]]"],
+          "a": 3,
+          "why": "The same change as in [[مِيعَاد]]."
+        },
+        {
+          "q": "For Forms II–X, the place noun looks like which noun?",
+          "options": ["The doer", "The done-to noun", "The maṣdar", "The command"],
+          "a": 1,
+          "why": "[[مُسْتَقَرّ]] has the done-to shape."
+        },
+        {
+          "q": "In [[إِنَّ مَوْعِدَهُمُ الصُّبْحُ]], what does [[مَوْعِد]] mean?",
+          "options": ["Appointed time", "Promise maker", "Promised thing", "Promising"],
+          "a": 0,
+          "why": "A time noun from [[وَعَدَ]]."
+        }
+      ]
+    },
+    "sarf-tafdil": {
+      "drills": ["tafdil"],
+      "blocks": [
+        { "t": "p", "x": "The **ism tafḍīl** on the pattern [[أَفْعَل]] says “more” or “most”: [[أَكْبَر]] greater, greatest. Its feminine is [[فُعْلَىٰ]]: [[كُبْرَىٰ]]." },
+        { "t": "h", "x": "Three ways to use it" },
+        {
+          "t": "table",
+          "head": ["Use", "Meaning", "Example"],
+          "rows": [
+            ["With [[مِنْ]]", "more than", "[[وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ الْوَرِيدِ]] (50:16)"],
+            ["As muḍāf", "the most … of", "[[فَتَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ]] (23:14)"],
+            ["With [[الـ]]", "the most …", "[[سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى]] (87:1)"]
+          ]
+        },
+        { "t": "p", "x": "With [[مِنْ]] or alone, [[أَفْعَل]] stays masculine singular whatever it describes. With [[الـ]] it agrees: [[الْأَسْمَاءُ الْحُسْنَىٰ]], the most beautiful names." },
+        { "t": "h", "x": "No tanwīn" },
+        { "t": "p", "x": "[[أَفْعَل]] is partly flexible: no tanwīn, and a fatḥah in jarr when it has no [[الـ]] and is not muḍāf. [[بِأَحْسَنَ مِنْهَا]], with better than it." },
+        { "t": "h", "x": "خَيْر and شَرّ" },
+        { "t": "p", "x": "“Better” and “worse” drop the hamzah and are fully flexible." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ", "en": "And the Hereafter is better and more lasting (87:17). [[أَبْقَىٰ]] is a regular [[أَفْعَل]] from a nāqiṣ root." }
+          ]
+        },
+        { "t": "h", "x": "When [[أَفْعَل]] cannot be formed" },
+        { "t": "p", "x": "For verbs of more than three letters, or colours, use [[أَشَدّ]] or [[أَكْثَر]] followed by a noun in naṣb (tamyīz)." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَالَّذِينَ آمَنُوا أَشَدُّ حُبًّا لِلَّهِ", "en": "And those who believe are stronger in love for Allah (2:165)." }
+          ]
+        },
+        { "t": "note", "x": "Not every [[أَفْعَل]] compares. Colours and bodily traits use [[أَفْعَل]]/[[فَعْلَاء]]: [[أَبْيَض]], [[بَيْضَاء]], white. [[الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ]] (2:187) uses [[مِنْ]] for “from”, not “than”." }
+      ],
+      "practice": [
+        { "q": "Al-Aʿlā 87:1 · What does [[الْأَعْلَى]] mean, and what does it describe?", "a": "“The Most High”, an ism tafḍīl with [[الـ]] from [[ع ل و]]. It describes [[رَبِّكَ]].", "surah": 87, "ayah": 1, "rich": true },
+        { "q": "Al-Baqarah 2:165 · Why is [[حُبًّا]] in naṣb?", "a": "It is tamyīz after [[أَشَدُّ]], saying in what respect the believers are stronger: in love.", "surah": 2, "ayah": 165, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the feminine of [[أَكْبَر]]?",
+          "options": ["[[كَبِيرَة]]", "[[أَكْبَرَة]]", "[[كُبْرَىٰ]]", "[[كَبْرَاء]]"],
+          "a": 2,
+          "why": "The feminine of [[أَفْعَل]] is [[فُعْلَىٰ]]."
+        },
+        {
+          "q": "What does [[أَحْسَنُ الْخَالِقِينَ]] mean?",
+          "options": ["Better than creators", "The best of creators", "A good creator", "Creators of good"],
+          "a": 1,
+          "why": "As muḍāf, [[أَفْعَل]] is a superlative."
+        },
+        {
+          "q": "Which word means “better” without the [[أَفْعَل]] shape?",
+          "options": ["[[خَيْر]]", "[[أَبْقَىٰ]]", "[[أَشَدّ]]", "[[أَكْثَر]]"],
+          "a": 0,
+          "why": "[[خَيْر]] and [[شَرّ]] drop the hamzah."
+        },
+        {
+          "q": "How do you compare with a quality that has no [[أَفْعَل]] form?",
+          "options": ["Use [[جِدًّا]]", "Add [[الـ]]", "Use a sound plural", "Use [[أَشَدّ]] or [[أَكْثَر]] + tamyīz"],
+          "a": 3,
+          "why": "[[أَشَدُّ حُبًّا]]."
+        },
+        {
+          "q": "Why does [[أَبْيَض]] in 2:187 not mean “whiter”?",
+          "options": ["It is plural", "It is a colour adjective, not a comparison", "It has [[الـ]]", "It is a verb"],
+          "a": 1,
+          "why": "Colours use [[أَفْعَل]] for the plain adjective."
+        }
+      ]
+    },
+    "sarf-adjectives": {
+      "drills": ["adjectives"],
+      "blocks": [
+        { "t": "p", "x": "Besides the ism fāʿil, Arabic has two more families of describing words: the **ṣifah mushabbahah**, for lasting qualities, and the **ṣīghat al-mubālaghah**, for doing something a great deal." },
+        { "t": "h", "x": "Lasting qualities" },
+        {
+          "t": "table",
+          "head": ["Pattern", "Example", "Meaning"],
+          "rows": [
+            ["[[فَعِيل]]", "[[كَرِيم]], [[عَلِيم]]", "generous, all-knowing"],
+            ["[[فَعَل]]", "[[حَسَن]]", "good"],
+            ["[[فَعِل]]", "[[فَرِح]]", "exultant"],
+            ["[[فَعْلَان]]", "[[غَضْبَان]]", "angry"],
+            ["[[فَعْل]]", "[[صَعْب]]", "difficult"],
+            ["[[أَفْعَل]]", "[[أَعْمَىٰ]]", "blind"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَمَّا رَجَعَ مُوسَىٰ إِلَىٰ قَوْمِهِ غَضْبَانَ أَسِفًا", "en": "And when Moses returned to his people, angry and grieved (7:150)." }
+          ]
+        },
+        { "t": "h", "x": "Intensive doers" },
+        {
+          "t": "table",
+          "head": ["Pattern", "Example", "Meaning"],
+          "rows": [
+            ["[[فَعَّال]]", "[[غَفَّار]], [[رَزَّاق]]", "who forgives, provides, again and again"],
+            ["[[فَعُول]]", "[[غَفُور]], [[شَكُور]]", "very forgiving, very grateful"],
+            ["[[فِعِّيل]]", "[[صِدِّيق]]", "utterly truthful"],
+            ["[[فَعِيل]]", "[[رَحِيم]]", "very merciful"]
+          ]
+        },
+        { "t": "h", "x": "One root, three strengths" },
+        { "t": "p", "x": "The Quran describes Allah from [[غ ف ر]] in all three ways:" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "غَافِرِ الذَّنْبِ", "en": "Forgiver of sin (40:3). The ism fāʿil." },
+            { "ar": "إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ", "en": "Indeed Allah is Forgiving, Merciful. Very forgiving." },
+            { "ar": "إِنَّهُ كَانَ غَفَّارًا", "en": "Indeed He is ever a Perpetual Forgiver (71:10). Forgiving again and again." }
+          ]
+        },
+        { "t": "note", "x": "[[فَعِيل]] can also be a done-to noun, as in [[قَتِيل]] (killed). Context and the verb’s meaning tell you which." }
+      ],
+      "practice": [
+        { "q": "Adh-Dhāriyāt 51:58 · Which pattern is [[الرَّزَّاقُ]]?", "a": "[[فَعَّال]], an intensive doer: the One who provides constantly and abundantly.", "surah": 51, "ayah": 58, "rich": true },
+        { "q": "Al-Qaṣaṣ 28:76 · What kind of word is [[الْفَرِحِينَ]]?", "a": "A ṣifah mushabbahah on [[فَعِل]], in the plural: those exultant, delighting arrogantly.", "surah": 28, "ayah": 76, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What does a ṣifah mushabbahah describe?",
+          "options": ["A one-time action", "A place", "A lasting quality", "A tool"],
+          "a": 2,
+          "why": "[[كَرِيم]], [[حَسَن]]."
+        },
+        {
+          "q": "Which pattern is an intensive doer?",
+          "options": ["[[فَعَّال]]", "[[مَفْعَل]]", "[[فَاعِل]]", "[[تَفْعِيل]]"],
+          "a": 0,
+          "why": "[[غَفَّار]], [[تَوَّاب]]."
+        },
+        {
+          "q": "Rank by intensity, weakest first:",
+          "options": ["[[غَفَّار]], [[غَافِر]], [[غَفُور]]", "[[غَافِر]], [[غَفُور]], [[غَفَّار]]", "They are all equal", "[[غَفُور]], [[غَافِر]], [[غَفَّار]]"],
+          "a": 1,
+          "why": "The plain doer is weakest; the intensive patterns add “very” and “again and again”."
+        },
+        {
+          "q": "What is [[غَضْبَان]]?",
+          "options": ["A maṣdar", "An intensive doer", "A place noun", "A ṣifah mushabbahah on [[فَعْلَان]]"],
+          "a": 3,
+          "why": "It describes a state of anger."
+        },
+        {
+          "q": "What can [[فَعِيل]] also be besides a quality?",
+          "options": ["A done-to noun", "A verb", "A tool", "A plural"],
+          "a": 0,
+          "why": "[[قَتِيل]], one killed."
+        }
+      ]
+    },
+    "sarf-nisbah": {
+      "drills": ["nisbah"],
+      "blocks": [
+        { "t": "p", "x": "Two small endings make new nouns from old ones: the **nisbah** [[ـِيّ]] (“related to”) and the **taṣghīr**, the diminutive." },
+        { "t": "h", "x": "Nisbah: belonging to" },
+        { "t": "p", "x": "Add [[ـِيّ]] for masculine and [[ـِيَّة]] for feminine." },
+        {
+          "t": "table",
+          "head": ["Base", "Nisbah", "Meaning"],
+          "rows": [
+            ["[[عَرَب]]", "[[عَرَبِيّ]]", "Arabic, an Arab"],
+            ["[[أُمّ]]", "[[أُمِّيّ]]", "unlettered"],
+            ["[[شَرْق]]", "[[شَرْقِيّ]]", "eastern"],
+            ["[[مَكَّة]]", "[[مَكِّيّ]]", "Meccan; [[ة]] drops"],
+            ["[[مَدِينَة]]", "[[مَدَنِيّ]]", "Medinan; [[فَعِيلَة]] becomes [[فَعَلِيّ]]"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّا أَنْزَلْنَاهُ قُرْآنًا عَرَبِيًّا", "en": "Indeed We sent it down as an Arabic Quran (12:2)." },
+            { "ar": "الرَّسُولَ النَّبِيَّ الْأُمِّيَّ", "en": "The Messenger, the unlettered prophet (7:157)." }
+          ]
+        },
+        { "t": "note", "x": "Do not confuse a nisbah with a word whose root ends in [[ي]]: [[نَبِيّ]] has its own root, [[ن ب أ]] or [[ن ب و]], not a nisbah ending." },
+        { "t": "h", "x": "Taṣghīr: small or dear" },
+        { "t": "p", "x": "The pattern [[فُعَيْل]] makes something small, or shows tenderness." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "اِبْن ← بُنَيّ", "en": "son → dear son" },
+            { "ar": "قُرَيْش", "en": "a diminutive name" },
+            { "ar": "جَبَل ← جُبَيْل", "en": "mountain → hill" }
+          ],
+          "compact": true
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ", "en": "O my dear son, do not associate anything with Allah (31:13). Luqmān speaks tenderly to his son." }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Yūsuf 12:2 · What part of speech is [[عَرَبِيًّا]], and why naṣb?", "a": "A nisbah adjective describing [[قُرْآنًا]], which is a ḥāl in naṣb, so it agrees.", "surah": 12, "ayah": 2, "rich": true },
+        { "q": "Luqmān 31:13 · What does the pattern of [[بُنَيَّ]] add?", "a": "It is the diminutive [[فُعَيْل]] of [[اِبْن]] with “my”: a tender “my dear son”.", "surah": 31, "ayah": 13, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What does the ending [[ـِيّ]] mean?",
+          "options": ["Plural", "Related to", "Small", "Very"],
+          "a": 1,
+          "why": "The nisbah links a noun to a place, people or thing."
+        },
+        {
+          "q": "What is the nisbah of [[مَكَّة]]?",
+          "options": ["[[مَكِّيّ]]", "[[مَكَّتِيّ]]", "[[مَكِّيَة]]", "[[مُكَيْك]]"],
+          "a": 0,
+          "why": "The [[ة]] drops before [[ـِيّ]]."
+        },
+        {
+          "q": "Which pattern is the diminutive?",
+          "options": ["[[فَعِيل]]", "[[أَفْعَل]]", "[[فَعَّال]]", "[[فُعَيْل]]"],
+          "a": 3,
+          "why": "[[بُنَيّ]], [[جُبَيْل]]."
+        },
+        {
+          "q": "What is the feminine of [[عَرَبِيّ]]?",
+          "options": ["[[عَرَبِيّ]]", "[[عَرْبَاء]]", "[[عَرَبِيَّة]]", "[[عُرَيْبَة]]"],
+          "a": 2,
+          "why": "Add [[ة]] after [[ـِيّ]]."
+        },
+        {
+          "q": "What tone does [[يَا بُنَيَّ]] carry?",
+          "options": ["Anger", "Tenderness", "Distance", "Command only"],
+          "a": 1,
+          "why": "The diminutive shows affection."
+        }
+      ]
+    },
+    "sarf-plurals": {
+      "blocks": [
+        { "t": "html", "x": "<p>Sound plurals retain the stem and add endings. Compare <bdi lang=\"ar\" dir=\"rtl\">مُؤْمِنٌ</bdi> with nominative <bdi lang=\"ar\" dir=\"rtl\">مُؤْمِنُونَ</bdi> and accusative or genitive <bdi lang=\"ar\" dir=\"rtl\">مُؤْمِنِينَ</bdi>. The sound feminine plural uses <bdi lang=\"ar\" dir=\"rtl\">ـَات</bdi>, as in <bdi lang=\"ar\" dir=\"rtl\">مُؤْمِنَاتٌ</bdi>.</p>\n<p>Broken plurals change the stem internally. Learn the singular and plural together: the plural pattern alone does not identify a unique singular.</p>\n<table class=\"lesson-table\">\n<thead><tr><th scope=\"col\">Singular</th><th scope=\"col\">Plural</th><th scope=\"col\">Plural pattern</th></tr></thead>\n<tbody>\n<tr><td lang=\"ar\" dir=\"rtl\">شَهْرٌ</td><td lang=\"ar\" dir=\"rtl\">أَشْهُرٌ</td><td lang=\"ar\" dir=\"rtl\">أَفْعُل</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">عَمَلٌ</td><td lang=\"ar\" dir=\"rtl\">أَعْمَالٌ</td><td lang=\"ar\" dir=\"rtl\">أَفْعَال</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">رَسُولٌ</td><td lang=\"ar\" dir=\"rtl\">رُسُلٌ</td><td lang=\"ar\" dir=\"rtl\">فُعُل</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">شَدِيدٌ</td><td lang=\"ar\" dir=\"rtl\">شِدَادٌ</td><td lang=\"ar\" dir=\"rtl\">فِعَال</td></tr>\n<tr><td lang=\"ar\" dir=\"rtl\">صَاعِقَةٌ</td><td lang=\"ar\" dir=\"rtl\">صَوَاعِقُ</td><td lang=\"ar\" dir=\"rtl\">فَوَاعِل</td></tr>\n</tbody>\n</table>" }
+      ],
+      "practice": [
+        { "q": "Āl ʿImrān 3:184 · How is the plural <bdi lang=\"ar\" dir=\"rtl\">رُسُلٌ</bdi> formed?", "a": "<p>It is the broken plural of <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">رَسُولٌ</bdi>, on the pattern <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">فُعُل</bdi>. The internal vowels change and the singular’s long <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">و</bdi> is absent.</p>", "surah": 3, "ayah": 184, "word": 5 },
+        { "q": "Al-Muʾminūn 23:1 · What ending makes <bdi lang=\"ar\" dir=\"rtl\">الْمُؤْمِنُونَ</bdi> a sound plural?", "a": "<p><bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">ـُونَ</bdi> marks the nominative sound masculine plural. The singular stem <bdi class=\"arabic-text\" lang=\"ar\" dir=\"rtl\">مُؤْمِن</bdi> stays intact.</p>", "surah": 23, "ayah": 1, "word": 3 }
+      ],
+      "drills": ["plurals"],
+      "quiz": [
+        {
+          "q": "How does a sound plural form?",
+          "options": ["By changing the vowels inside", "By keeping the stem and adding an ending", "By adding [[الـ]]", "By doubling a letter"],
+          "a": 1,
+          "why": "As in [[مُؤْمِنٌ]] → [[مُؤْمِنُونَ]]."
+        },
+        {
+          "q": "What is the plural of [[رَسُولٌ]]?",
+          "options": ["[[رَسُولُونَ]]", "[[رُسُلٌ]]", "[[رَسَائِلُ]]", "[[أَرْسَالٌ]]"],
+          "a": 1,
+          "why": "It follows the broken pattern [[فُعُل]]."
+        },
+        {
+          "q": "Which pattern does [[أَعْمَالٌ]] follow?",
+          "options": ["[[أَفْعُل]]", "[[فِعَال]]", "[[أَفْعَال]]", "[[فَوَاعِل]]"],
+          "a": 2,
+          "why": "From the singular [[عَمَلٌ]]."
+        },
+        {
+          "q": "Why learn singular and plural together?",
+          "options": ["Plurals are always regular", "The plural pattern does not identify a unique singular", "Singulars have no pattern", "Only for feminine words"],
+          "a": 1,
+          "why": "Several singular shapes can share one plural pattern, and vice versa."
+        },
+        {
+          "q": "What is the feminine sound plural of [[مُؤْمِنَةٌ]]?",
+          "options": ["[[مُؤْمِنُونَ]]", "[[مُؤْمِنِينَ]]", "[[مُؤْمِنَاتٌ]]", "[[مَآمِنُ]]"],
+          "a": 2,
+          "why": "The feminine sound plural ends in [[ـَات]]."
+        }
+      ]
+    },
+    "sarf-broken-plurals": {
+      "drills": ["plurals"],
+      "blocks": [
+        { "t": "p", "x": "Broken plurals reshape the word inside. There are many patterns, but about a dozen cover most Quranic words. Learn each plural with its singular." },
+        {
+          "t": "table",
+          "head": ["Pattern", "Singular → plural", "Meaning"],
+          "rows": [
+            ["[[أَفْعَال]]", "[[عَمَل]] → [[أَعْمَال]]", "deeds"],
+            ["[[فُعُول]]", "[[قَلْب]] → [[قُلُوب]]", "hearts"],
+            ["[[فِعَال]]", "[[جَبَل]] → [[جِبَال]]", "mountains"],
+            ["[[فُعُل]]", "[[رَسُول]] → [[رُسُل]]", "messengers"],
+            ["[[أَفْعُل]]", "[[نَفْس]] → [[أَنْفُس]]", "souls"],
+            ["[[فُعَلَاء]]", "[[شَهِيد]] → [[شُهَدَاء]]", "witnesses"],
+            ["[[أَفْعِلَاء]]", "[[وَلِيّ]] → [[أَوْلِيَاء]]", "allies"],
+            ["[[فُعَّل]]", "[[رَاكِع]] → [[رُكَّع]]", "those bowing"],
+            ["[[فَعَلَة]]", "[[سَاحِر]] → [[سَحَرَة]]", "magicians"],
+            ["[[فِعْلَة]]", "[[فَتًى]] → [[فِتْيَة]]", "young men"],
+            ["[[فَوَاعِل]]", "[[كَوْكَب]] → [[كَوَاكِب]]", "stars"],
+            ["[[مَفَاعِل]], [[مَفَاعِيل]]", "[[مِصْبَاح]] → [[مَصَابِيح]]", "lamps"]
+          ]
+        },
+        { "t": "h", "x": "Two grammar rules" },
+        { "t": "p", "x": "**1. Non-human plurals are treated as feminine singular.** The verb and pronoun that go with them are [[هِيَ]] forms." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَإِذَا الْكَوَاكِبُ انْتَثَرَتْ", "en": "And when the stars are scattered (82:2). [[انْتَثَرَتْ]] is feminine singular." }
+          ]
+        },
+        { "t": "p", "x": "**2. Plurals with two vowels after the alif are partly flexible.** [[مَفَاعِل]], [[مَفَاعِيل]], [[فَوَاعِل]] and similar take no tanwīn, and a fatḥah in jarr." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَقَدْ زَيَّنَّا السَّمَاءَ الدُّنْيَا بِمَصَابِيحَ", "en": "And We have certainly adorned the nearest heaven with lamps (67:5). [[مَصَابِيحَ]] after [[بِـ]] takes a fatḥah." }
+          ]
+        },
+        { "t": "note", "x": "Human plurals like [[فُعَلَاء]] also take no tanwīn because of the final [[اء]]: [[شُهَدَاءَ]]." }
+      ],
+      "practice": [
+        { "q": "Al-Baqarah 2:125 · What are the singulars of [[الرُّكَّعِ السُّجُودِ]]?", "a": "[[رَاكِع]] and [[سَاجِد]]. Plurals on [[فُعَّل]] and [[فُعُول]]: those who bow and prostrate.", "surah": 2, "ayah": 125, "rich": true },
+        { "q": "Al-Kahf 18:13 · What pattern is [[فِتْيَةٌ]]?", "a": "[[فِعْلَة]], a plural of [[فَتًى]], young man, used for a small group.", "surah": 18, "ayah": 13, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the plural of [[قَلْب]]?",
+          "options": ["[[أَقْلَاب]]", "[[قُلُوب]]", "[[قِلَاب]]", "[[قَلْبَات]]"],
+          "a": 1,
+          "why": "[[فُعُول]]."
+        },
+        {
+          "q": "Why is [[انْتَثَرَتْ]] feminine singular with [[الْكَوَاكِبُ]]?",
+          "options": ["Non-human plurals take feminine singular agreement", "Stars are grammatically dual", "It is a mistake", "The verb is passive"],
+          "a": 0,
+          "why": "This is the standard rule."
+        },
+        {
+          "q": "Why does [[مَصَابِيحَ]] take a fatḥah after [[بِـ]]?",
+          "options": ["It is an object", "It is a ḥāl", "It is a verb", "Its pattern is partly flexible"],
+          "a": 3,
+          "why": "[[مَفَاعِيل]] plurals take no tanwīn and a fatḥah in jarr."
+        },
+        {
+          "q": "Which plural pattern is [[شُهَدَاء]]?",
+          "options": ["[[أَفْعَال]]", "[[فِعَال]]", "[[فُعَلَاء]]", "[[فَعَلَة]]"],
+          "a": 2,
+          "why": "[[شَهِيد]] → [[شُهَدَاء]]."
+        },
+        {
+          "q": "What is the singular of [[رُسُل]]?",
+          "options": ["[[رَسُول]]", "[[رِسَالَة]]", "[[مُرْسَل]]", "[[رَاسِل]]"],
+          "a": 0,
+          "why": "[[فُعُل]] from [[فَعُول]]."
+        }
+      ]
+    }
+  }
+}

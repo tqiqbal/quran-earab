@@ -1,6 +1,6 @@
 # Bayān · Quranic Arabic Study
 
-A learning platform for the Arabic of the Quran: an eleven-level course from the alphabet through Nahw and Sarf to full Iʿrab, with quizzes, writing drills, review, progress tracking, and Ayah Study for analysing any ayah word by word.
+A learning platform for the Arabic of the Quran: a fifteen-level course from the alphabet through Nahw and Sarf to full Iʿrab, with quizzes, writing drills, review, progress tracking, and Ayah Study for analysing any ayah word by word.
 
 Project domain: `baynastudy.com`.
 
@@ -23,7 +23,7 @@ Built with [Vue 3](https://vuejs.org), [Naive UI](https://www.naiveui.com) and [
 | Area | Route | What it does |
 |---|---|---|
 | Home | `#/` | Landing page for new learners; dashboard with next lesson, stats and review count for returning ones |
-| Course | `#/learn` | 11 levels, 93 lessons, 405 quiz questions. Each lesson has a five-question check; 80% completes it |
+| Course | `#/learn` | 15 levels, 116 lessons, 520 quiz questions. Each lesson has a five-question check; 80% completes it |
 | Lesson | `#/learn/:id` | Lesson content, Quranic practice questions linked to Ayah Study, writing drills (Sarf), quiz, and Iʿrab passages |
 | Practice | `#/practice` | Review missed questions, mixed quizzes by scope, 96 Sarf writing drills by topic |
 | Ayah Study | `#/ayah/:surah/:ayah` | Translation, word-by-word meanings, word analysis (root, form, role) and the full Iʿrab |
@@ -31,7 +31,7 @@ Built with [Vue 3](https://vuejs.org), [Naive UI](https://www.naiveui.com) and [
 | Glossary | `#/glossary` | Grammar terms with meanings and links to their lessons |
 | Account | `#/account` | Optional sign-in and cross-device sync |
 
-The levels: 1 Reading the script · 2 Words · 3 Phrases · 4 Sentences · 5 Sarf I: roots and verb forms · 6 Sarf II: irregular verbs · 7 Sarf III: derived nouns · 8 Advanced grammar I: clauses · 9 Advanced grammar II: objects and set patterns · 10 Quranic style · 11 Quran Iʿrab. Each level's `track` (Reading, Nahw, Sarf, Iʿrab) sets its tag on the course page.
+The levels: 1 Reading the script · 2–9 Nahw chapters 1–11 · 10–12 Sarf I–III · 13 Nahw chapters 12–20 · 14 Quranic style · 15 Quran Iʿrab. Levels 2–9 follow the Nahw book chapter by chapter, one lesson per section (numbered as in the book), with its terms and labels: mubtadaʾ, khabar and mutaʿalliq bil-khabar; inside and outside fāʿil; the six kinds of mafʿūl; normal, light and lightest. Explanations and examples are original; examples are taken from the Quran. Each level's `track` (Reading, Nahw, Sarf, Iʿrab) sets its tag on the course page.
 
 Old URLs (`nahw.html?surah=…`, `sarf-learn.html#…`, `learn.html#lesson/…`) redirect into the app. `haadi.html` is a separate support page and is served unchanged.
 
@@ -49,7 +49,7 @@ src/
   lib/course.js         Course data loading and text formatting
   lib/quran.js          Ayah data, Iʿrab sanitising, word meanings, word analysis
 public/
-  course/               curriculum.json, level-1…11.json, drills.json, glossary.json
+  course/               curriculum.json, level-1…15.json, drills.json, glossary.json
   data/                 Pre-scraped ayah data and word annotation indexes
   sw.js                 Offline support (network first, cache fallback)
 scripts/check-course.mjs
