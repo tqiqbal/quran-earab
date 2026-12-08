@@ -1,520 +1,436 @@
 {
   "lessons": {
-    "n17-1-small": {
+    "s3-1-intro": {
+      "drills": ["form1", "places"],
       "blocks": [
-        { "t": "p", "x": "Every number phrase has two parts: the **ʿadad** [[الْعَدَد]], the number, and the **maʿdūd** [[الْمَعْدُود]], the thing counted. The grammar of the two changes with the range of the number. This chapter studies the numbers that occur in the Quran." },
-        { "t": "note", "x": "The status of the number always comes from the role it plays in the sentence." },
-        { "t": "h", "x": "17.2 Numbers 1–2" },
-        { "t": "p", "x": "The singular already means “one” and the pair already means “two”. [[وَاحِد]] and [[اثْنَانِ]] are added only for **emphasis or clarity**. Then the number is a **ṣifah** of the maʿdūd." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَإِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ", "en": "and your god is one God: [[وَاحِدٌ]] is ṣifah" },
-            { "ar": "لَا تَتَّخِذُوا إِلَٰهَيْنِ اثْنَيْنِ", "en": "do not take two gods: [[اثْنَيْنِ]] is ṣifah" }
-          ]
-        },
-        { "t": "h", "x": "17.3 Numbers 3–10" },
+        { "t": "h", "x": "One family, six clans" },
+        { "t": "p", "x": "The thulāthī mujarrad is **Family I**. Unlike the mazīd fīh families, its māḍī and muḍāriʿ do not have one fixed pattern. The ḥarakah on the ʿayn al-kalimah changes, and this splits the family into **six clans**, each named after a well-known fiʿl." },
+        { "t": "h", "x": "Forms that never change" },
+        { "t": "p", "x": "Whatever the clan, these ṣiyagh always have the same pattern:" },
         {
           "t": "table",
-          "head": ["", "Rule"],
+          "head": ["Ṣīghah", "Pattern"],
           "rows": [
-            ["1", "The number and the maʿdūd form an **iḍāfah**: the number is muḍāf, the maʿdūd muḍāf ilayh (plural, jarr)."],
-            ["2", "The number takes the **opposite gender** of the **singular** of the maʿdūd."]
+            ["Ism fāʿil", "[[فَاعِل]]"],
+            ["Ism mafʿūl", "[[مَفْعُول]]"],
+            ["Ism ẓarf", "[[مَفْعَل]], [[مَفْعِل]], [[مَفْعَلَة]]"],
+            ["Ism āla", "[[مِفْعَل]], [[مِفْعَلَة]], [[مِفْعَال]]"],
+            ["Fiʿl māḍī majhūl", "[[فُعِلَ]]"],
+            ["Fiʿl muḍāriʿ majhūl", "[[يُفْعَلُ]]"]
           ]
         },
+        { "t": "p", "x": "The **amr** and **nahy** are made from the muḍāriʿ, so they follow its vowel." },
+        { "t": "h", "x": "The maṣdar" },
+        { "t": "p", "x": "The mujarrad maṣdar has **many** patterns: [[ذِكْر]], [[دُخُول]], [[رَحْمَة]], [[عِلْم]], [[شُكْر]]. It does not follow from the clan, so it **must be memorised** with each fiʿl." },
         {
           "t": "examples",
           "items": [
-            { "ar": "فَصِيَامُ ثَلَاثَةِ أَيَّامٍ", "en": "fasting three days: [[يَوْم]] is masculine, so [[ثَلَاثَة]] is feminine" },
-            { "ar": "سَبْعَ سَمَاوَاتٍ", "en": "seven heavens: [[سَمَاء]] is feminine, so [[سَبْع]] is masculine" }
+            { "ar": "اللَّهُ نُورُ السَّمَاوَاتِ وَالْأَرْضِ ۚ مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ", "tr": "miṣbāḥ", "en": "Allah is the light of the heavens and the earth. His light is like a niche in which is a lamp. (24:35)" }
           ]
-        }
+        },
+        { "t": "note", "x": "[[مِصْبَاحٌ]] is an ism āla on [[مِفْعَال]]: the thing used to give morning light." }
+      ],
+      "practice": [
+        { "q": "Which ṣīghah is [[مِصْبَاحٌ]], and which pattern does it use?", "a": "**Ism āla**, on the pattern [[مِفْعَال]].", "surah": 24, "ayah": 35, "rich": true }
       ],
       "quiz": [
         {
-          "q": "The thing counted is called…",
-          "options": ["ʿadad", "maʿdūd", "tamyīz", "muḍāf"],
-          "a": 1,
-          "why": "Maʿdūd."
-        },
-        {
-          "q": "In [[إِلَٰهٌ وَاحِدٌ]], [[وَاحِدٌ]] is…",
-          "options": ["muḍāf", "ṣifah", "tamyīz", "khabar"],
-          "a": 1,
-          "why": "Numbers 1–2 act as ṣifah."
-        },
-        {
-          "q": "For 3–10, the number takes which gender?",
-          "options": ["The same as the maʿdūd", "The opposite of the maʿdūd’s singular", "Always masculine", "Always feminine"],
-          "a": 1,
-          "why": "Opposite gender."
-        },
-        {
-          "q": "Why is it [[ثَلَاثَةِ أَيَّامٍ]] with ة?",
-          "options": ["[[يَوْم]] is masculine", "أَيَّام is feminine", "It is jarr", "It is plural"],
+          "q": "What splits Family I into clans?",
+          "options": ["The ḥarakah on the ʿayn al-kalimah", "The number of root letters", "The maṣdar", "The extra letters"],
           "a": 0,
-          "why": "Opposite of the singular."
+          "why": "In the māḍī and the muḍāriʿ."
         },
         {
-          "q": "For 3–10, the maʿdūd is…",
-          "options": ["tamyīz, singular", "muḍāf ilayh, plural and jarr", "ṣifah", "mubtadaʾ"],
-          "a": 1,
-          "why": "Iḍāfah."
+          "q": "How many clans does Family I have?",
+          "options": ["Six", "Nine", "Ten", "Three"],
+          "a": 0,
+          "why": "Each named after a well-known fiʿl."
+        },
+        {
+          "q": "What is the ism mafʿūl pattern in every clan?",
+          "options": ["مَفْعُول", "مُفْعَل", "فَعِيل", "مَفْعَل"],
+          "a": 0,
+          "why": "It never changes."
+        },
+        {
+          "q": "Which mujarrad ṣīghah must be memorised?",
+          "options": ["The maṣdar", "The ism fāʿil", "The māḍī majhūl", "The ism mafʿūl"],
+          "a": 0,
+          "why": "It has many patterns."
+        },
+        {
+          "q": "Which is an ism āla pattern?",
+          "options": ["مِفْعَال", "مَفْعَل", "فَاعِل", "أَفْعَل"],
+          "a": 0,
+          "why": "Also [[مِفْعَل]] and [[مِفْعَلَة]]."
         }
-      ],
-      "practice": [
-        { "q": "Why is it [[سَبْعَ سَمَاوَاتٍ]] and not [[سَبْعَةَ سَمَاوَاتٍ]]?", "a": "The singular [[سَمَاء]] is feminine, so the number takes the opposite gender: masculine [[سَبْع]].", "surah": 2, "ayah": 29, "rich": true }
       ]
     },
-    "n17-4-middle": {
+    "s3-2-fatha": {
+      "drills": ["form1"],
       "blocks": [
-        { "t": "h", "x": "17.4 Numbers 11–12" },
-        { "t": "p", "x": "Compound numbers: a one or two, then a ten. **Both parts match** the maʿdūd in gender. The maʿdūd is a **tamyīz**: singular, common, manṣūb. [[أَحَدَ عَشَرَ]] is non-flexible; [[اثْنَا / اثْنَيْ]] changes like a pair." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "اثْنَيْ عَشَرَ نَقِيبًا", "en": "twelve leaders" },
-            { "ar": "اثْنَا عَشَرَ شَهْرًا", "en": "twelve months" }
-          ]
-        },
-        { "t": "note", "x": "The feminine of [[أَحَد]] is [[إِحْدَى]], and [[عَشَرَ]] becomes [[عَشْرَةَ]]." },
-        { "t": "h", "x": "17.5 Numbers 13–19" },
-        { "t": "p", "x": "The first digit takes the **opposite** gender of the maʿdūd; the [[عَشَرَ]] **matches** it. In other words, the word closest to the maʿdūd matches it. The maʿdūd is a tamyīz." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "عَلَيْهَا تِسْعَةَ عَشَرَ", "en": "over it are nineteen: the maʿdūd (angels, masculine) is left out" }
-          ]
-        },
-        { "t": "h", "x": "17.6 Numbers 20–90" },
-        { "t": "p", "x": "The tens have **no gender** and take the masculine plural endings of the Muslim chart: [[عِشْرُونَ / عِشْرِينَ]]. The maʿdūd is a tamyīz." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَوَاعَدْنَا مُوسَى ثَلَاثِينَ لَيْلَةً", "en": "and We appointed for Musa thirty nights" }
-          ]
-        },
-        { "t": "h", "x": "17.7 Number 99" },
-        { "t": "p", "x": "Arabic says “nine and ninety”. The units digit takes the opposite gender of the maʿdūd: [[تِسْعٌ وَتِسْعُونَ نَعْجَةً]] “ninety-nine ewes”." }
-      ],
-      "quiz": [
-        {
-          "q": "For 11–12, both parts…",
-          "options": ["take the opposite gender", "match the maʿdūd", "are always masculine", "have no gender"],
-          "a": 1,
-          "why": "Both match."
-        },
-        {
-          "q": "For 13–19, which part matches the maʿdūd?",
-          "options": ["The units digit", "The ten", "Both", "Neither"],
-          "a": 1,
-          "why": "The word closest to the maʿdūd."
-        },
-        {
-          "q": "After 11–99, the maʿdūd is…",
-          "options": ["plural, jarr", "singular, common, manṣūb tamyīz", "ṣifah", "muḍāf ilayh"],
-          "a": 1,
-          "why": "Tamyīz."
-        },
-        {
-          "q": "The tens 20–90…",
-          "options": ["have no gender", "take opposite gender", "are partly flexible", "are always jarr"],
-          "a": 0,
-          "why": "Genderless, Muslim chart endings."
-        },
-        {
-          "q": "In [[تِسْعٌ وَتِسْعُونَ نَعْجَةً]], why is [[تِسْعٌ]] without ة?",
-          "options": ["[[نَعْجَة]] is feminine, so the unit is masculine", "It is a pair", "It is jarr", "It is a ṣifah"],
-          "a": 0,
-          "why": "Opposite gender."
-        }
-      ],
-      "practice": [
-        { "q": "Label [[ثَلَاثِينَ لَيْلَةً]].", "a": "[[ثَلَاثِينَ]]: the ʿadad, manṣūb (Muslim chart ending) as mafʿūl bihi of [[وَاعَدْنَا]]. [[لَيْلَةً]]: tamyīz, singular, common, manṣūb.", "surah": 7, "ayah": 142, "rich": true }
-      ]
-    },
-    "n17-8-large": {
-      "blocks": [
-        { "t": "h", "x": "17.8–17.9 Hundreds" },
-        { "t": "p", "x": "[[مِائَة]] and [[مِائَتَانِ]] form an **iḍāfah** with a **singular** maʿdūd in jarr. Hundreds from 300 up put the units digit before [[مِائَة]], which stays singular: [[ثَلَاثَ مِائَةٍ]]." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "فَأَمَاتَهُ اللَّهُ مِائَةَ عَامٍ", "en": "so Allah caused him to die for a hundred years" },
-            { "ar": "يَغْلِبُوا مِائَتَيْنِ", "en": "they will overcome two hundred" }
-          ]
-        },
-        { "t": "h", "x": "17.10–17.13 Thousands" },
-        { "t": "p", "x": "[[أَلْف]] also takes a singular maʿdūd as muḍāf ilayh. With 3–10 thousand, [[أَلْف]] is itself a maʿdūd, so it becomes plural [[آلَاف]] and follows the 3–10 rules. With larger numbers, the number before it takes [[أَلْف]] as a tamyīz or muḍāf ilayh." },
+        { "t": "p", "x": "In these three clans the **māḍī** has a **fatḥah** on the ʿayn al-kalimah. They differ in the **muḍāriʿ**." },
         {
           "t": "table",
-          "head": ["Number", "Quran", "Meaning"],
+          "head": ["Clan", "Māḍī", "Muḍāriʿ", "Example from another root"],
           "rows": [
-            ["1,000", "[[أَلْفَ سَنَةٍ]]", "a thousand years"],
-            ["2,000", "[[أَلْفَيْنِ]]", "two thousand"],
-            ["3,000", "[[بِثَلَاثَةِ آلَافٍ]]", "three thousand"],
-            ["50,000", "[[خَمْسِينَ أَلْفَ سَنَةٍ]]", "fifty thousand years"],
-            ["100,000", "[[مِائَةِ أَلْفٍ]]", "a hundred thousand"]
+            ["3.2 [[نَصَرَ يَنْصُرُ]]", "a", "u", "[[كَتَبَ يَكْتُبُ]]"],
+            ["3.3 [[ضَرَبَ يَضْرِبُ]]", "a", "i", "[[غَفَرَ يَغْفِرُ]]"],
+            ["3.4 [[فَتَحَ يَفْتَحُ]]", "a", "a", "[[جَعَلَ يَجْعَلُ]]"]
+          ]
+        },
+        { "t": "h", "x": "3.2 The clan نَصَرَ" },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[كَتَبَ يَكْتُبُ كِتَابَةً فَهُوَ كَاتِبٌ]]"],
+            ["Majhūl", "[[كُتِبَ يُكْتَبُ كِتَابَةً فَهُوَ مَكْتُوبٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اُكْتُبْ وَالنَّهْيُ عَنْهُ لَا تَكْتُبْ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِكْتَبٌ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَكْتَبٌ]]"]
+          ]
+        },
+        { "t": "note", "x": "The amr starts with a hamzat al-waṣl carrying a ḍammah, to match the ḍammah of the muḍāriʿ: [[اُكْتُبْ]]." },
+        { "t": "h", "x": "3.3 The clan ضَرَبَ" },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[غَفَرَ يَغْفِرُ مَغْفِرَةً فَهُوَ غَافِرٌ]]"],
+            ["Majhūl", "[[غُفِرَ يُغْفَرُ مَغْفِرَةً فَهُوَ مَغْفُورٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِغْفِرْ وَالنَّهْيُ عَنْهُ لَا تَغْفِرْ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِغْفَرٌ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَغْفِرٌ]]"]
+          ]
+        },
+        { "t": "h", "x": "3.4 The clan فَتَحَ" },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[جَعَلَ يَجْعَلُ جَعْلًا فَهُوَ جَاعِلٌ]]"],
+            ["Majhūl", "[[جُعِلَ يُجْعَلُ جَعْلًا فَهُوَ مَجْعُولٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِجْعَلْ وَالنَّهْيُ عَنْهُ لَا تَجْعَلْ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِجْعَلٌ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَجْعَلٌ]]"]
+          ]
+        },
+        { "t": "note", "x": "Most fiʿls in the فَتَحَ clan have a throat letter (ء ه ع ح غ خ) as their ʿayn or lām al-kalimah." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كُتِبَ عَلَيْكُمُ الصِّيَامُ", "tr": "kutiba", "en": "Fasting has been prescribed for you. (2:183)" },
+            { "ar": "إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا", "tr": "yaghfiru", "en": "Indeed, Allah forgives all sins. (39:53)" }
           ]
         }
       ],
+      "practice": [
+        { "q": "Which ṣīghah is [[كُتِبَ]]? Would it look the same in another clan?", "a": "**Fiʿl māḍī majhūl**, [[فُعِلَ]]; yes, it is the **same in every clan**.", "surah": 2, "ayah": 183, "rich": true }
+      ],
       "quiz": [
         {
-          "q": "After [[مِائَة]], the maʿdūd is…",
-          "options": ["plural, jarr", "singular, jarr (muḍāf ilayh)", "singular, naṣb", "ṣifah"],
-          "a": 1,
-          "why": "Iḍāfah with a singular."
-        },
-        {
-          "q": "“Three thousand” is…",
-          "options": ["[[ثَلَاثُ أَلْفٍ]]", "[[ثَلَاثَةُ آلَافٍ]]", "[[ثَلَاثَةُ أَلْفٍ]]", "[[ثَلَاثُ آلَافٍ]]"],
-          "a": 1,
-          "why": "[[أَلْف]] is masculine, plural after 3–10."
-        },
-        {
-          "q": "In [[خَمْسِينَ أَلْفَ سَنَةٍ]], [[أَلْفَ]] is…",
-          "options": ["tamyīz of [[خَمْسِينَ]]", "muḍāf ilayh", "ṣifah", "mubtadaʾ"],
+          "q": "Which clan is [[كَتَبَ يَكْتُبُ]]?",
+          "options": ["نَصَرَ", "ضَرَبَ", "فَتَحَ", "سَمِعَ"],
           "a": 0,
-          "why": "After 20–90, a tamyīz."
+          "why": "a in the māḍī, u in the muḍāriʿ."
         },
         {
-          "q": "In [[ثَلَاثَ مِائَةٍ]], [[مِائَة]] is…",
-          "options": ["plural", "singular", "a pair", "feminine plural"],
-          "a": 1,
-          "why": "It stays singular."
-        },
-        {
-          "q": "[[أَلْفَيْنِ]] is…",
-          "options": ["a pair: two thousand", "a plural", "a tamyīz", "a ṣifah"],
+          "q": "Which clan is [[غَفَرَ يَغْفِرُ]]?",
+          "options": ["ضَرَبَ", "نَصَرَ", "فَتَحَ", "حَسِبَ"],
           "a": 0,
-          "why": "The pair of [[أَلْف]]."
+          "why": "a then i."
+        },
+        {
+          "q": "What is the amr of [[كَتَبَ]]?",
+          "options": ["اُكْتُبْ", "اِكْتِبْ", "اِكْتَبْ", "كَتِّبْ"],
+          "a": 0,
+          "why": "The hamzah takes ḍammah to match the muḍāriʿ."
+        },
+        {
+          "q": "Which clan has fatḥah in both māḍī and muḍāriʿ?",
+          "options": ["فَتَحَ", "نَصَرَ", "ضَرَبَ", "كَرُمَ"],
+          "a": 0,
+          "why": "As [[جَعَلَ يَجْعَلُ]]."
+        },
+        {
+          "q": "What do most فَتَحَ-clan fiʿls have?",
+          "options": ["A throat letter as ʿayn or lām", "A shaddah", "A weak letter", "Four root letters"],
+          "a": 0,
+          "why": "Such as ع in [[جَعَلَ]]."
         }
-      ],
-      "practice": [
-        { "q": "Break down [[خَمْسِينَ أَلْفَ سَنَةٍ]].", "a": "[[خَمْسِينَ]] (50, genderless, Muslim chart); [[أَلْفَ]] its tamyīz, and also muḍāf; [[سَنَةٍ]] muḍāf ilayh, singular and jarr.", "surah": 70, "ayah": 4, "rich": true }
       ]
     },
-    "n17-14-ordinal": {
+    "s3-5-kasra": {
+      "drills": ["form1"],
       "blocks": [
-        { "t": "h", "x": "17.14 Ordinal numbers" },
-        { "t": "p", "x": "Ordinals (“second”, “third”) are built on the pattern [[فَاعِل]] from the number’s root, and they **match** what they describe in gender. “First” is [[أَوَّل]] / [[أُولَى]]." },
         {
-          "t": "examples",
-          "items": [
-            { "ar": "ثَانٍ / ثَانِيَة", "en": "second" },
-            { "ar": "ثَالِث / ثَالِثَة", "en": "third" },
-            { "ar": "رَابِع / رَابِعَة", "en": "fourth" },
-            { "ar": "خَامِس / خَامِسَة", "en": "fifth" },
-            { "ar": "سَادِس / سَادِسَة", "en": "sixth" }
-          ],
-          "compact": true
-        },
-        { "t": "p", "x": "In the Quran an ordinal often appears as a muḍāf: “one of”, “the ___ of them”." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "ثَانِيَ اثْنَيْنِ", "en": "the second of two" },
-            { "ar": "ثَالِثُ ثَلَاثَةٍ", "en": "the third of three" },
-            { "ar": "رَابِعُهُمْ كَلْبُهُمْ", "en": "the fourth of them was their dog" }
+          "t": "table",
+          "head": ["Clan", "Māḍī", "Muḍāriʿ", "Example from another root"],
+          "rows": [
+            ["3.5 [[سَمِعَ يَسْمَعُ]]", "i", "a", "[[عَلِمَ يَعْلَمُ]]"],
+            ["3.6 [[حَسِبَ يَحْسِبُ]]", "i", "i", "[[وَرِثَ يَرِثُ]]"],
+            ["3.7 [[كَرُمَ يَكْرُمُ]]", "u", "u", "[[كَبُرَ يَكْبُرُ]]"]
           ]
         },
-        { "t": "h", "x": "17.15 Fractions" },
-        { "t": "p", "x": "Fractions are built on [[فُعُل]] or [[فُعْل]] from the number’s root; “half” is [[نِصْف]]." },
+        { "t": "h", "x": "3.5 The clan سَمِعَ" },
+        {
+          "t": "table",
+          "head": ["Line", "Recitation"],
+          "rows": [
+            ["Maʿlūm", "[[عَلِمَ يَعْلَمُ عِلْمًا فَهُوَ عَالِمٌ]]"],
+            ["Majhūl", "[[عُلِمَ يُعْلَمُ عِلْمًا فَهُوَ مَعْلُومٌ]]"],
+            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِعْلَمْ وَالنَّهْيُ عَنْهُ لَا تَعْلَمْ]]"],
+            ["Āla", "[[وَالْآلَةُ مِنْهُ مِعْلَمٌ]]"],
+            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مَعْلَمٌ]]"]
+          ]
+        },
+        { "t": "h", "x": "3.6 The clan حَسِبَ" },
+        { "t": "p", "x": "This clan is **rare**. Many of its fiʿls have [[و]] as the first root letter, which drops in the muḍāriʿ: [[وَرِثَ يَرِثُ]]." },
         {
           "t": "examples",
           "items": [
-            { "ar": "نِصْف", "en": "half" },
-            { "ar": "ثُلُث", "en": "a third" },
-            { "ar": "رُبُع", "en": "a quarter" },
-            { "ar": "خُمُس", "en": "a fifth" },
-            { "ar": "سُدُس", "en": "a sixth" },
-            { "ar": "ثُمُن", "en": "an eighth" }
-          ],
-          "compact": true
-        }
-      ],
-      "quiz": [
-        {
-          "q": "Ordinals follow which pattern?",
-          "options": ["[[فَاعِل]]", "[[مَفْعُول]]", "[[فُعُل]]", "[[أَفْعَل]]"],
-          "a": 0,
-          "why": "[[ثَالِث]], [[رَابِع]]."
+            { "ar": "وَوَرِثَ سُلَيْمَانُ دَاوُودَ", "tr": "wa-waritha", "en": "And Sulaymān inherited from Dāwūd. (27:16)" },
+            { "ar": "يَرِثُنِي وَيَرِثُ مِنْ آلِ يَعْقُوبَ", "tr": "yarithunī", "en": "Who will inherit from me and inherit from the family of Yaʿqūb. (19:6)" }
+          ]
         },
+        { "t": "h", "x": "3.7 The clan كَرُمَ" },
+        { "t": "p", "x": "This clan has a ḍammah in both. It is **always lāzim**, so it has **no majhūl**. Its fiʿls describe **permanent qualities**, and in place of an ism fāʿil they use the **ism ṣifah**: [[كَرِيم]], [[كَبِير]]." },
         {
-          "q": "Do ordinals match what they describe in gender?",
-          "options": ["Yes", "No: opposite", "Only in the plural", "They have no gender"],
-          "a": 0,
-          "why": "They match."
-        },
-        {
-          "q": "[[ثَالِثُ ثَلَاثَةٍ]] means…",
-          "options": ["three thirds", "the third of three", "three times", "thirty"],
-          "a": 1,
-          "why": "An ordinal as muḍāf."
-        },
-        {
-          "q": "“A quarter” is…",
-          "options": ["[[رَابِع]]", "[[رُبُع]]", "[[أَرْبَعَة]]", "[[أَرْبَعِينَ]]"],
-          "a": 1,
-          "why": "[[فُعُل]] pattern."
-        },
-        {
-          "q": "“Half” is…",
-          "options": ["[[ثُنُث]]", "[[نِصْف]]", "[[ثَانٍ]]", "[[اثْنَانِ]]"],
-          "a": 1,
-          "why": "[[نِصْف]]."
+          "t": "examples",
+          "items": [
+            { "ar": "كَبُرَ مَقْتًا عِندَ اللَّهِ أَن تَقُولُوا مَا لَا تَفْعَلُونَ", "tr": "kabura", "en": "It is greatly hateful to Allah that you say what you do not do. (61:3)" }
+          ]
         }
       ],
       "practice": [
-        { "q": "What is [[ثَانِيَ]] in [[ثَانِيَ اثْنَيْنِ]]?", "a": "An ordinal on [[فَاعِل]] from [[ث ن ي]], muḍāf to [[اثْنَيْنِ]]: “the second of two”.", "surah": 9, "ayah": 40, "rich": true }
+        { "q": "Which clan is [[كَبُرَ]], and why does it have no majhūl?", "a": "The **كَرُمَ** clan; it is **always lāzim**.", "surah": 61, "ayah": 3, "rich": true },
+        { "q": "Which clan is [[وَرِثَ]]? Give its muḍāriʿ.", "a": "The **حَسِبَ** clan; muḍāriʿ [[يَرِثُ]], with the [[و]] dropped.", "surah": 27, "ayah": 16, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "Which clan is [[عَلِمَ يَعْلَمُ]]?",
+          "options": ["سَمِعَ", "حَسِبَ", "فَتَحَ", "كَرُمَ"],
+          "a": 0,
+          "why": "i then a."
+        },
+        {
+          "q": "Which clan is rare?",
+          "options": ["حَسِبَ", "نَصَرَ", "ضَرَبَ", "سَمِعَ"],
+          "a": 0,
+          "why": "i in both."
+        },
+        {
+          "q": "Why does the كَرُمَ clan have no majhūl?",
+          "options": ["It is always lāzim", "It has a weak letter", "Its maṣdar is irregular", "It is mazīd fīh"],
+          "a": 0,
+          "why": "Nothing to promote."
+        },
+        {
+          "q": "What does the كَرُمَ clan use instead of an ism fāʿil?",
+          "options": ["The ism ṣifah", "The ism mafʿūl", "The ism āla", "The maṣdar"],
+          "a": 0,
+          "why": "As [[كَرِيم]]."
+        },
+        {
+          "q": "What is the muḍāriʿ of [[كَبُرَ]]?",
+          "options": ["يَكْبُرُ", "يَكْبَرُ", "يَكْبِرُ", "يُكَبِّرُ"],
+          "a": 0,
+          "why": "ḍammah in both."
+        }
       ]
     },
-    "n18-shuru": {
+    "s3-8-clans": {
+      "drills": ["form1"],
       "blocks": [
-        { "t": "p", "x": "**Afʿāl al-shurūʿ** [[أَفْعَال الشُّرُوع]], “afʿāl of beginning”, come directly before an ordinary fiʿl to say that the action **began**. This is another case of two afʿāl back to back." },
-        { "t": "h", "x": "18.2 In the Quran" },
-        { "t": "p", "x": "Only one is used in the Quran: [[طَفِقَ يَطْفَقُ]]. It means to begin **immediately** or **suddenly**." },
+        { "t": "h", "x": "Finding the clan" },
+        { "t": "p", "x": "The surest way to know a fiʿl’s clan is a **dictionary**, which gives the māḍī and the muḍāriʿ together. Without one, make an **educated guess** from how common the clans are." },
+        {
+          "t": "table",
+          "head": ["If it could be …", "Guess …", "Because"],
+          "rows": [
+            ["[[سَمِعَ]] or [[حَسِبَ]]", "[[سَمِعَ]]", "حَسِبَ is rare"],
+            ["[[ضَرَبَ]] or [[حَسِبَ]]", "[[ضَرَبَ]]", "حَسِبَ is rare"],
+            ["[[نَصَرَ]] or [[كَرُمَ]]", "[[نَصَرَ]]", "كَرُمَ is only for permanent qualities"]
+          ]
+        },
+        { "t": "h", "x": "Why it matters" },
+        { "t": "p", "x": "**Telling isms from afʿāl.** Many mujarrad words share letters. Knowing the clan tells you whether a shape can be a fiʿl at all." },
+        { "t": "p", "x": "**Constructing words.** To build the muḍāriʿ, amr or nahy you need the vowel of the clan: [[اُكْتُبْ]] but [[اِعْلَمْ]]." },
         {
           "t": "examples",
           "items": [
-            { "ar": "وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِنْ وَرَقِ الْجَنَّةِ", "en": "and they began at once to cover themselves with leaves of the Garden" }
+            { "ar": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ", "tr": "iqraʾ", "en": "Read in the name of your Lord who created. (96:1)" }
+          ]
+        },
+        { "t": "note", "x": "[[قَرَأَ يَقْرَأُ]] is the فَتَحَ clan, with a throat letter as lām al-kalimah, so its amr is [[اِقْرَأْ]]." }
+      ],
+      "practice": [
+        { "q": "From the amr [[اقْرَأْ]], what is the vowel on the ʿayn in the muḍāriʿ, and which clan does that suggest?", "a": "A **fatḥah**: [[يَقْرَأُ]]. With a fatḥah in the māḍī too, it is the **فَتَحَ** clan.", "surah": 96, "ayah": 1, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the surest way to know a fiʿl’s clan?",
+          "options": ["A dictionary", "Its maṣdar", "Its ism fāʿil", "Its number of letters"],
+          "a": 0,
+          "why": "It gives the māḍī and muḍāriʿ together."
+        },
+        {
+          "q": "If a fiʿl could be سَمِعَ or حَسِبَ, which is the better guess?",
+          "options": ["سَمِعَ", "حَسِبَ", "Both are equal", "Neither"],
+          "a": 0,
+          "why": "حَسِبَ is rare."
+        },
+        {
+          "q": "If a fiʿl could be نَصَرَ or كَرُمَ, which is the better guess?",
+          "options": ["نَصَرَ", "كَرُمَ", "Both are equal", "Neither"],
+          "a": 0,
+          "why": "كَرُمَ is only for permanent qualities."
+        },
+        {
+          "q": "Why does knowing the clan help with the amr?",
+          "options": ["It gives the vowel of the muḍāriʿ", "It gives the maṣdar", "It gives the ism fāʿil", "It gives the root"],
+          "a": 0,
+          "why": "The amr is built from the muḍāriʿ."
+        },
+        {
+          "q": "What is the amr of [[عَلِمَ يَعْلَمُ]]?",
+          "options": ["اِعْلَمْ", "اُعْلُمْ", "اِعْلِمْ", "عَلِّمْ"],
+          "a": 0,
+          "why": "Fatḥah on the ʿayn."
+        }
+      ]
+    },
+    "s3-9-other": {
+      "drills": ["tafdil", "adjectives"],
+      "blocks": [
+        { "t": "p", "x": "The six fixed ṣiyagh are the ones recited in the ṣarf ṣaghīr. Mujarrad clans also produce other ṣiyagh that are **not** recited, and these too look the same in every clan." },
+        {
+          "t": "table",
+          "head": ["Ṣīghah", "Pattern", "Implication", "Example"],
+          "rows": [
+            ["**Ism tafḍīl**", "[[أَفْعَلُ]]", "Comparison", "[[أَعْلَمُ]] more knowing"],
+            ["**Ism ṣifah**", "[[فَعِيل]]", "A permanent trait", "[[عَلِيم]] all-knowing"],
+            ["**Ism ṣifah**", "[[فَعِل]]", "A permanent trait", "[[حَذِر]] wary"],
+            ["**Ism mubālaghah**", "[[فَعَّال]]", "Repetition, a trade", "[[غَفَّار]] forgiving again and again"],
+            ["**Ism mubālaghah**", "[[فَعْلَان]]", "Hyperbole, at the moment", "[[غَضْبَان]] full of anger"],
+            ["**Ism mubālaghah**", "[[فَعُول]]", "Excess", "[[شَكُور]] most thankful"],
+            ["**Ism mubālaghah**", "[[فِعِّيل]]", "Constancy, permanence", "[[صِدِّيق]] always truthful"],
+            ["**Ism mubālaghah**", "[[فُعُّول]]", "Hyperbole", "[[قُدُّوس]] utterly holy"]
+          ]
+        },
+        { "t": "note", "x": "There are **five** patterns of ism mubālaghah. All express hyperbole, each with its own shade." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَرَجَعَ مُوسَىٰ إِلَىٰ قَوْمِهِ غَضْبَانَ أَسِفًا", "tr": "ghaḍbāna asifā", "en": "And Mūsā returned to his people, angry and grieved. (7:150)" },
+            { "ar": "اللَّهُ أَعْلَمُ حَيْثُ يَجْعَلُ رِسَالَتَهُ", "tr": "aʿlamu", "en": "Allah knows best where to place His message. (6:124)" }
+          ]
+        },
+        { "t": "note", "x": "In 7:150 [[غَضْبَانَ]] is the momentary pattern: anger that filled him then. [[أَسِفًا]] is on [[فَعِل]]." }
+      ],
+      "practice": [
+        { "q": "Which ṣīghah and pattern is [[غَضْبَانَ]], and what does the pattern imply?", "a": "**Ism mubālaghah** on [[فَعْلَان]]: hyperbole **at that moment**.", "surah": 7, "ayah": 150, "rich": true },
+        { "q": "Which ṣīghah is [[أَعْلَمُ]]?", "a": "**Ism tafḍīl** on [[أَفْعَلُ]]: “knows best”.", "surah": 6, "ayah": 124, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the pattern of the ism tafḍīl?",
+          "options": ["أَفْعَلُ", "فَعِيل", "فَعَّال", "مَفْعَل"],
+          "a": 0,
+          "why": "For comparison."
+        },
+        {
+          "q": "How many patterns of ism mubālaghah are there?",
+          "options": ["Five", "Three", "Two", "Six"],
+          "a": 0,
+          "why": "All for hyperbole."
+        },
+        {
+          "q": "Which pattern suggests repetition or a trade?",
+          "options": ["فَعَّال", "فَعْلَان", "فُعُّول", "فَعِل"],
+          "a": 0,
+          "why": "As [[غَفَّار]]."
+        },
+        {
+          "q": "Which ṣīghah is [[عَلِيم]]?",
+          "options": ["Ism ṣifah", "Ism mubālaghah", "Ism tafḍīl", "Ism fāʿil"],
+          "a": 0,
+          "why": "On [[فَعِيل]]: a permanent trait."
+        },
+        {
+          "q": "Which pattern implies constancy and permanence?",
+          "options": ["فِعِّيل", "فَعْلَان", "أَفْعَلُ", "فَاعِل"],
+          "a": 0,
+          "why": "As [[صِدِّيق]]."
+        }
+      ]
+    },
+    "s4-irregular": {
+      "blocks": [
+        { "t": "p", "x": "The families so far used **regular** roots. Some roots contain letters that change the normal patterns. The book groups them in three kinds." },
+        {
+          "t": "table",
+          "head": ["Kind", "Root", "Subtypes", "Example"],
+          "rows": [
+            ["**Mahmūz**", "A **hamzah** among the root letters", "mahmūz al-fāʾ, al-ʿayn, al-lām", "[[أ ك ل]], [[س أ ل]], [[ق ر أ]]"],
+            ["**Muḍāʿaf**", "The **ʿayn and lām are the same**", "—", "[[م د د]]"],
+            ["**Muʿtall**", "A **[[و]] or [[ي]]** among the root letters", "mithāl, ajwaf, nāqiṣ, lafīf", "[[و ع د]], [[ق و ل]], [[د ع و]], [[و ق ي]]"]
           ]
         },
         {
           "t": "table",
-          "head": ["", "Rule"],
+          "head": ["Muʿtall", "Weak letter at", "Chapter"],
           "rows": [
-            ["1", "The fiʿl of beginning and the ordinary fiʿl have the **same inside pronoun**: [[طَفِقَا]] and [[يَخْصِفَانِ]] are both “they two”."],
-            ["2", "The ordinary fiʿl is a **muḍāriʿ**."]
+            ["**Mithāl**", "fāʾ al-kalimah", "6"],
+            ["**Ajwaf**", "ʿayn al-kalimah", "8"],
+            ["**Nāqiṣ**", "lām al-kalimah", "9"],
+            ["**Lafīf**", "Two of the three", "10"]
           ]
         },
-        { "t": "h", "x": "18.3 In other literature" },
-        { "t": "p", "x": "Outside the Quran the most common are [[بَدَأَ]], [[جَعَلَ]] and [[أَخَذَ]]. [[بَدَأَ]] always means “to begin”; [[جَعَلَ]] and [[أَخَذَ]] mean “to begin” only when directly before another fiʿl." },
-        { "t": "note", "x": "An outside fāʿil can come between the two afʿāl: [[أَخَذَ النَّاسُ يَسْأَلُونَ]] “the people began asking”. Then the fiʿl of beginning follows the outside-fāʿil rules, and the second fiʿl matches the fāʿil." }
-      ],
-      "quiz": [
+        { "t": "p", "x": "A root is **wāwī** if its weak letter is [[و]] and **yāʾī** if it is [[ي]]." },
+        { "t": "note", "x": "The irregular families follow the same families and clans you already know. Only the letters around the irregular root letter change, and they change in consistent ways." },
         {
-          "q": "What do afʿāl al-shurūʿ express?",
-          "options": ["Ending an action", "Beginning an action", "Negation", "Amazement"],
-          "a": 1,
-          "why": "Beginning."
-        },
-        {
-          "q": "Which fiʿl of beginning is in the Quran?",
-          "options": ["[[بَدَأَ]]", "[[طَفِقَ]]", "[[أَخَذَ]]", "[[جَعَلَ]]"],
-          "a": 1,
-          "why": "Only [[طَفِقَ]]."
-        },
-        {
-          "q": "What extra sense does [[طَفِقَ]] carry?",
-          "options": ["Slowly", "Immediately, suddenly", "Again", "Never"],
-          "a": 1,
-          "why": "Immediacy."
-        },
-        {
-          "q": "The two afʿāl share…",
-          "options": ["the same tense", "the same inside pronoun", "the same root", "nothing"],
-          "a": 1,
-          "why": "Same doer."
-        },
-        {
-          "q": "[[جَعَلَ]] means “to begin” when…",
-          "options": ["always", "it is directly before another fiʿl", "it is passive", "it is a command"],
-          "a": 1,
-          "why": "Otherwise it has its own meaning."
+          "t": "examples",
+          "items": [
+            { "ar": "قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي", "tr": "qāla … wahana", "en": "He said: My Lord, my bones have weakened. (19:4)" }
+          ]
         }
       ],
       "practice": [
-        { "q": "Show that [[طَفِقَا يَخْصِفَانِ]] follows the rule of afʿāl al-shurūʿ.", "a": "Both afʿāl have the same inside pronoun, “they two” ([[ـَا]] and [[ـَانِ]]); the second is a muḍāriʿ.", "surah": 7, "ayah": 22, "rich": true }
-      ]
-    },
-    "n19-1-nima": {
-      "blocks": [
-        { "t": "p", "x": "**Taʿajjub** [[التَّعَجُّب]] means amazement, good or bad. The Arabs have set expressions for it." },
-        { "t": "h", "x": "19.2 نِعْمَ and بِئْسَ" },
-        { "t": "p", "x": "[[نِعْمَ]] expresses positive amazement: “how excellent is…!”. [[بِئْسَ]] expresses negative amazement: “how terrible is…!”. Both are **afʿāl** that are **lāzim** and never take a mafʿūl, so they are followed by a **marfūʿ fāʿil**. In the Quran they never change form." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ", "en": "excellent is the Protector, and excellent is the Helper" },
-            { "ar": "بِئْسَ الشَّرَابُ", "en": "how terrible the drink!" }
-          ]
-        },
-        { "t": "p", "x": "[[مَا]] often serves as the fāʿil and is written joined: [[بِئْسَمَا]], [[نِعِمَّا]] “how terrible / how excellent is that which…”." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "بِئْسَمَا يَأْمُرُكُمْ بِهِ إِيمَانُكُمْ", "en": "how terrible is what your faith commands you" },
-            { "ar": "إِنَّ اللَّهَ نِعِمَّا يَعِظُكُمْ بِهِ", "en": "how excellent is what Allah instructs you with" }
-          ]
-        },
-        { "t": "h", "x": "19.3 حَسُنَ and سَاءَ" },
-        { "t": "p", "x": "A sister pair: [[حَسُنَ]] “how beautiful!” and [[سَاءَ]] “how terrible!”. They always have a fāʿil and often a **tamyīz**, translated “as”." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "حَسُنَتْ مُسْتَقَرًّا وَمُقَامًا", "en": "how beautiful it is as a resting place and residence" },
-            { "ar": "وَسَاءَتْ مُرْتَفَقًا", "en": "and how terrible it is as a place of rest" }
-          ]
-        }
+        { "q": "Name the kind of irregular root in [[قَالَ]] and in [[وَهَنَ]].", "a": "[[قَالَ]] is **ajwaf** wāwī ([[ق و ل]]); [[وَهَنَ]] is **mithāl** wāwī ([[و ه ن]]).", "surah": 19, "ayah": 4, "rich": true }
       ],
       "quiz": [
         {
-          "q": "[[نِعْمَ]] expresses…",
-          "options": ["negative amazement", "positive amazement", "a question", "a command"],
-          "a": 1,
-          "why": "“How excellent!”."
-        },
-        {
-          "q": "What follows [[نِعْمَ]] or [[بِئْسَ]]?",
-          "options": ["A mafʿūl bihi", "A marfūʿ fāʿil", "A majrūr", "A muḍāriʿ"],
-          "a": 1,
-          "why": "They are lāzim."
-        },
-        {
-          "q": "In [[بِئْسَمَا]], what is [[مَا]]?",
-          "options": ["A negation", "The fāʿil", "A question", "A ḥarf of jarr"],
-          "a": 1,
-          "why": "“That which”."
-        },
-        {
-          "q": "In [[سَاءَتْ مُرْتَفَقًا]], [[مُرْتَفَقًا]] is…",
-          "options": ["fāʿil", "tamyīz", "ḥāl", "mafʿūl bihi"],
-          "a": 1,
-          "why": "Translated “as”."
-        },
-        {
-          "q": "Do نِعْمَ and بِئْسَ conjugate in the Quran?",
-          "options": ["Yes", "No: always the هُوَ form", "Only in the plural", "Only with مَا"],
-          "a": 1,
-          "why": "They never change."
-        }
-      ],
-      "practice": [
-        { "q": "Label [[نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ]].", "a": "[[نِعْمَ]] fiʿl of praise; [[الْمَوْلَى]] its fāʿil (in the place of rafʿ). The second [[نِعْمَ]] likewise with fāʿil [[النَّصِيرُ]].", "surah": 8, "ayah": 40, "rich": true },
-        { "q": "Find the taʿajjub expressions in [[بِئْسَ الشَّرَابُ وَسَاءَتْ مُرْتَفَقًا]].", "a": "[[بِئْسَ]] with fāʿil [[الشَّرَابُ]]; [[سَاءَتْ]] with an inside fāʿil (the Fire) and tamyīz [[مُرْتَفَقًا]].", "surah": 18, "ayah": 29, "rich": true }
-      ]
-    },
-    "n19-4-ma-afala": {
-      "blocks": [
-        { "t": "h", "x": "19.4 مَا أَفْعَلَهُ" },
-        { "t": "p", "x": "“How … he is!” This form appears only **twice** in the Quran. It has three parts:" },
-        {
-          "t": "table",
-          "head": ["Part", "Role"],
-          "rows": [
-            ["[[مَا]]", "mā al-taʿajjubiyyah, the amazement"],
-            ["[[أَفْعَلَ]]", "the trait that amazes, always on the pattern [[أَفْعَلَ]]"],
-            ["a pronoun or ism (manṣūb)", "who has the trait"]
-          ]
-        },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "قُتِلَ الْإِنْسَانُ مَا أَكْفَرَهُ", "en": "cursed is man; how ungrateful he is!" },
-            { "ar": "فَمَا أَصْبَرَهُمْ عَلَى النَّارِ", "en": "how patient they are for the Fire!" }
-          ]
-        },
-        { "t": "h", "x": "19.5 أَفْعِلْ بِهِ" },
-        { "t": "p", "x": "Also “How … he is!”, also only **twice** in the Quran. Two parts: a word on [[أَفْعِلْ]] for the trait, then [[بِـ]] with a majrūr for who has it." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "أَبْصِرْ بِهِ وَأَسْمِعْ", "en": "how seeing He is, and how hearing!" },
-            { "ar": "أَسْمِعْ بِهِمْ وَأَبْصِرْ", "en": "how well they will hear and see!" }
-          ]
-        },
-        { "t": "note", "x": "[[أَفْعِلْ]] looks like a command, but here it expresses amazement." }
-      ],
-      "quiz": [
-        {
-          "q": "How many times does [[مَا أَفْعَلَهُ]] appear in the Quran?",
-          "options": ["Once", "Twice", "Ten times", "Often"],
-          "a": 1,
-          "why": "Twice."
-        },
-        {
-          "q": "In [[مَا أَكْفَرَهُ]], what is [[مَا]]?",
-          "options": ["Negation", "Mā al-taʿajjubiyyah", "Relative ism", "A question"],
-          "a": 1,
-          "why": "Amazement."
-        },
-        {
-          "q": "The trait word in this form follows…",
-          "options": ["[[أَفْعَلَ]]", "[[فَاعِل]]", "[[مَفْعُول]]", "[[فَعِيل]]"],
+          "q": "What is a mahmūz root?",
+          "options": ["One with a hamzah among its letters", "One with the same ʿayn and lām", "One with a و or ي", "One with four letters"],
           "a": 0,
-          "why": "[[أَفْعَلَ]]."
+          "why": "At the fāʾ, ʿayn or lām."
         },
         {
-          "q": "[[أَبْصِرْ بِهِ]] means…",
-          "options": ["look at him!", "how seeing He is!", "he saw", "do not see"],
-          "a": 1,
-          "why": "Amazement, not a command."
-        },
-        {
-          "q": "In [[أَفْعِلْ بِهِ]], who has the trait?",
-          "options": ["The majrūr after [[بِـ]]", "The speaker", "The fāʿil of a command", "No one"],
+          "q": "What is a muḍāʿaf root?",
+          "options": ["Its ʿayn and lām are the same", "It has a hamzah", "It has a weak letter", "It has four letters"],
           "a": 0,
-          "why": "The word after [[بِـ]]."
-        }
-      ],
-      "practice": [
-        { "q": "Label [[مَا أَكْفَرَهُ]].", "a": "[[مَا]]: mā al-taʿajjubiyyah. [[أَكْفَرَ]]: fiʿl of amazement on [[أَفْعَلَ]]. [[ـهُ]]: who has the trait, in the place of naṣb.", "surah": 80, "ayah": 17, "rich": true }
-      ]
-    },
-    "n20-badal": {
-      "blocks": [
-        { "t": "p", "x": "**Badal** [[الْبَدَل]] means “swap” or “replacement”. It is an ism + ism fragment where the second ism **clarifies and gives more detail** about the first. Between them you can imagine “that is to say”." },
-        { "t": "p", "x": "It is called badal because either ism could be swapped for the other and the meaning would stay; together they are more detailed." },
-        { "t": "h", "x": "The rule" },
-        { "t": "p", "x": "The two isms of a badal **match in status**." },
-        { "t": "h", "x": "20.2 Badal in the Quran" },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "لِإِيلَافِ قُرَيْشٍ إِيلَافِهِمْ", "en": "for the familiarity of Quraysh, [that is to say] their familiarity: both jarr" },
-            { "ar": "بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ", "en": "by the forelock, [that is to say] a lying forelock" },
-            { "ar": "إِلَى صِرَاطِ الْعَزِيزِ الْحَمِيدِ اللَّهِ", "en": "to the path of the Almighty, the Praiseworthy, [that is to say] Allah" },
-            { "ar": "وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ", "en": "pilgrimage is due to Allah from the people, [that is to say] whoever is able" }
-          ]
-        },
-        { "t": "note", "x": "Unlike a ṣifah, a badal need not match in type or gender: a common ism can clarify a proper one and the reverse." }
-      ],
-      "quiz": [
-        {
-          "q": "What does a badal do?",
-          "options": ["Describes a state", "Clarifies the ism before it", "Gives a reason", "Negates"],
-          "a": 1,
-          "why": "“That is to say…”."
+          "why": "As [[م د د]]."
         },
         {
-          "q": "A badal must match the first ism in…",
-          "options": ["all four properties", "status", "gender only", "nothing"],
-          "a": 1,
-          "why": "Status."
-        },
-        {
-          "q": "In [[لِإِيلَافِ قُرَيْشٍ إِيلَافِهِمْ]], [[إِيلَافِهِمْ]] is…",
-          "options": ["ṣifah", "badal", "tamyīz", "ḥāl"],
-          "a": 1,
-          "why": "It repeats and clarifies."
-        },
-        {
-          "q": "In [[مَنِ اسْتَطَاعَ]] (3:97), the badal clarifies…",
-          "options": ["[[الْبَيْتِ]]", "[[النَّاسِ]]", "[[اللَّهِ]]", "[[حِجُّ]]"],
-          "a": 1,
-          "why": "Which people."
-        },
-        {
-          "q": "Why is it called badal?",
-          "options": ["Either ism could replace the other", "It is always plural", "It changes status", "It comes first"],
+          "q": "Where is the weak letter in an ajwaf root?",
+          "options": ["ʿayn al-kalimah", "fāʾ al-kalimah", "lām al-kalimah", "Two places"],
           "a": 0,
-          "why": "Swap."
+          "why": "The middle."
+        },
+        {
+          "q": "Which kind is [[د ع و]]?",
+          "options": ["Nāqiṣ", "Mithāl", "Ajwaf", "Lafīf"],
+          "a": 0,
+          "why": "Weak last letter."
+        },
+        {
+          "q": "What makes a root yāʾī?",
+          "options": ["Its weak letter is ي", "It begins with ي", "It has two ي", "It ends in ى"],
+          "a": 0,
+          "why": "Wāwī if the weak letter is و."
         }
-      ],
-      "practice": [
-        { "q": "What status is [[نَاصِيَةٍ]] in [[نَاصِيَةٍ كَاذِبَةٍ]], and why?", "a": "Jarr: it is a badal of [[بِالنَّاصِيَةِ]] in the ayah before, and a badal matches in status.", "surah": 96, "ayah": 16, "rich": true },
-        { "q": "Find the badal at the end of 14:1 and the start of 14:2.", "a": "[[اللَّهِ]] is a badal of [[الْعَزِيزِ الْحَمِيدِ]], clarifying who is meant; both are jarr.", "surah": 14, "ayah": 1, "rich": true }
       ]
     }
   }

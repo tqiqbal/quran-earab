@@ -1,0 +1,296 @@
+{
+  "lessons": {
+    "b9-jinas": {
+      "blocks": [
+        { "t": "p", "x": "With chapter 9 the book turns to devices that **beautify speech**, making it appealing to the ear and the heart. **Al-jinās** is using words that sound alike." },
+        {
+          "t": "table",
+          "head": ["Kind", "Meaning"],
+          "rows": [
+            ["**al-jinās at-tāmm**", "The **same word** used twice in one sentence with **different meanings**"],
+            ["**al-jinās ghayr at-tāmm**", "**Similar-sounding** words used together"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَيَوْمَ تَقُومُ السَّاعَةُ يُقْسِمُ الْمُجْرِمُونَ مَا لَبِثُوا غَيْرَ سَاعَةٍ", "tr": "as-sāʿah … sāʿah", "en": "The Day the Hour comes, the criminals will swear they stayed but an hour. (30:55)" }
+          ]
+        },
+        { "t": "note", "x": "The first [[السَّاعَة]] is the Day of Judgement; the second, a short stretch of time: jinās tāmm." },
+        { "t": "h", "x": "Ways words can be alike" },
+        {
+          "t": "table",
+          "head": ["Difference", "Example"],
+          "rows": [
+            ["Different letters, same pattern", "[[هُمَزَةٍ لُّمَزَةٍ]] (104:1)"],
+            ["Different number of letters", "[[السَّاقُ بِالسَّاقِ … الْمَسَاقُ]] (75:29–30)"],
+            ["Different order of letters", "[[بَيْنَ بَنِي إِسْرَائِيلَ]] (20:94)"],
+            ["Different dots", "[[يَحْسَبُونَ أَنَّهُمْ يُحْسِنُونَ صُنْعًا]] (18:104)"],
+            ["Different ḥarakāt", "[[الْمُنذِرِينَ … الْمُنذَرِينَ]] (37:72–73)"]
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Find the jinās and say how the two words differ.", "a": "[[يَحْسَبُونَ]] and [[يُحْسِنُونَ]]: **jinās ghayr tāmm**, differing in the **dots** (and vowels).", "surah": 18, "ayah": 104, "rich": true },
+        { "q": "Which kind of jinās is [[السَّاعَةُ … سَاعَةٍ]]?", "a": "**Al-jinās at-tāmm**: the same word with two meanings, the Hour and an hour.", "surah": 30, "ayah": 55, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is al-jinās at-tāmm?",
+          "options": ["The same word twice with different meanings", "Opposites side by side", "Rhymed endings", "A repeated phrase"],
+          "a": 0,
+          "why": "As السَّاعَة in 30:55."
+        },
+        {
+          "q": "What is al-jinās ghayr at-tāmm?",
+          "options": ["Similar-sounding words", "The same word, same meaning", "A reversed simile", "A question"],
+          "a": 0,
+          "why": "Differing in a letter, dot or vowel."
+        },
+        {
+          "q": "How do هُمَزَة and لُمَزَة differ?",
+          "options": ["Different letters, same pattern", "Different dots", "Different order", "Different ḥarakāt"],
+          "a": 0,
+          "why": "Both on فُعَلَة."
+        },
+        {
+          "q": "How do الْمُنذِرِينَ and الْمُنذَرِينَ differ?",
+          "options": ["Different ḥarakāt", "Different letters", "Different dots", "Different number of letters"],
+          "a": 0,
+          "why": "Warners and the warned."
+        },
+        {
+          "q": "What is the purpose of devices like jinās?",
+          "options": ["To beautify speech for the ear and heart", "To hide meaning", "To shorten speech", "To make a command"],
+          "a": 0,
+          "why": "Chapters 9–13."
+        }
+      ]
+    },
+    "b10-saj": {
+      "blocks": [
+        { "t": "p", "x": "**As-sajʿ** is rhymed prose. The end of an ayah is a **fāṣilah**, from the root [[ف ص ل]] “to split”. In much human rhymed prose, meaning was sacrificed for rhyme, which is why some scholars disliked the term for the Quran; in the Quran the rhyme serves the meaning." },
+        { "t": "h", "x": "Changes in rhyme scheme" },
+        { "t": "p", "x": "When the rhyme scheme changes within a sūrah, the **topic often changes** with it." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ذَٰلِكَ عِيسَى ابْنُ مَرْيَمَ ۚ قَوْلَ الْحَقِّ الَّذِي فِيهِ يَمْتَرُونَ", "tr": "yamtarūn", "en": "That is ʿĪsā son of Maryam, the word of truth about which they dispute. (19:34)" }
+          ]
+        },
+        { "t": "note", "x": "Sūrat Maryam tells its stories with endings in [[ـِيًّا]]. At 19:34 the ending turns to [[ـُونَ]] as the sūrah stops narrating and starts refuting what people claim about ʿĪsā." },
+        { "t": "h", "x": "Word order and rhyme" },
+        { "t": "p", "x": "Sometimes the word order differs, keeping the ayah in rhyme with its neighbours. Scholars differ: some say order can shift **only for the rhyme**; others that every shift **also carries meaning**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "قَالُوا آمَنَّا بِرَبِّ هَارُونَ وَمُوسَىٰ", "tr": "Hārūna wa-Mūsā", "en": "They said: We believe in the Lord of Hārūn and Mūsā. (20:70)" },
+            { "ar": "رَبِّ مُوسَىٰ وَهَارُونَ", "tr": "Mūsā wa-Hārūn", "en": "The Lord of Mūsā and Hārūn. (7:122)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Why might Hārūn come before Mūsā here, when 7:122 has the reverse?", "a": "Sūrat Ṭā Hā’s endings rhyme in [[ـَى]], so [[مُوسَىٰ]] closes the ayah. Scholars differ on whether this is **rhyme only** or also meaning.", "surah": 20, "ayah": 70, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is as-sajʿ?",
+          "options": ["Rhymed prose", "Comparison", "Irony", "Omission"],
+          "a": 0,
+          "why": "Chapter 10."
+        },
+        {
+          "q": "What is the end of an ayah called?",
+          "options": ["fāṣilah", "qāfiyah", "jinās", "fāʾidah"],
+          "a": 0,
+          "why": "From ف ص ل."
+        },
+        {
+          "q": "A change in rhyme scheme often signals …",
+          "options": ["a change in topic", "a mistake", "a question", "a command"],
+          "a": 0,
+          "why": "As at 19:34."
+        },
+        {
+          "q": "On word order and rhyme, scholars …",
+          "options": ["differ", "all agree it is only rhyme", "all agree it never happens", "do not discuss it"],
+          "a": 0,
+          "why": "Two views."
+        },
+        {
+          "q": "Which ayah has Hārūn before Mūsā?",
+          "options": ["20:70", "7:122", "19:34", "1:5"],
+          "a": 0,
+          "why": "Ending in ـَى."
+        }
+      ]
+    },
+    "b11-tibaq": {
+      "blocks": [
+        { "t": "p", "x": "Things become clearer beside their opposites. **Aṭ-ṭibāq** places **two** contrasting ideas side by side; **al-muqābalah** places **a series** of them." },
+        {
+          "t": "table",
+          "head": ["Kind", "Meaning", "Example"],
+          "rows": [
+            ["**ṭibāq al-ījāb**", "Two opposite words, not grammatically negated", "[[وَأَنَّهُ هُوَ أَمَاتَ وَأَحْيَا]] (53:44)"],
+            ["**ṭibāq as-salb**", "A word and its own negation", "[[هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ]] (39:9)"]
+          ]
+        },
+        { "t": "note", "x": "[[ط ب ق]] in Family III means to match or contrast; [[و ج ب]] in Family IV, to be positive; [[س ل ب]], to be negative." },
+        { "t": "h", "x": "Al-muqābalah" },
+        { "t": "p", "x": "A **series** faces another series, term by term. [[ق ب ل]] in Family III means to face one another." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا", "tr": "laugh ↔ weep, little ↔ much", "en": "Let them laugh a little and weep much. (9:82)" },
+            { "ar": "فَأَمَّا مَنْ أَعْطَىٰ وَاتَّقَىٰ وَصَدَّقَ بِالْحُسْنَىٰ … وَأَمَّا مَن بَخِلَ وَاسْتَغْنَىٰ وَكَذَّبَ بِالْحُسْنَىٰ", "tr": "muqābalah", "en": "As for one who gives, is mindful and affirms the best … and as for one who withholds, thinks himself free of need and denies the best … (92:5–9)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Is this ṭibāq or muqābalah? List the pairs.", "a": "**Muqābalah**: laugh ↔ weep, and a little ↔ much.", "surah": 9, "ayah": 82, "rich": true },
+        { "q": "Which kind of ṭibāq is this?", "a": "**Ṭibāq as-salb**: [[يَعْلَمُونَ]] against its own negation [[لَا يَعْلَمُونَ]].", "surah": 39, "ayah": 9, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is aṭ-ṭibāq?",
+          "options": ["Two contrasting ideas side by side", "A series of contrasts", "Similar sounds", "Rhyme"],
+          "a": 0,
+          "why": "Al-muqābalah is a series."
+        },
+        {
+          "q": "What is ṭibāq as-salb?",
+          "options": ["A word and its negation", "Two different opposites", "A repeated word", "Two synonyms"],
+          "a": 0,
+          "why": "As يَعْلَمُونَ / لَا يَعْلَمُونَ."
+        },
+        {
+          "q": "[[أَمَاتَ وَأَحْيَا]] is …",
+          "options": ["ṭibāq al-ījāb", "ṭibāq as-salb", "muqābalah", "jinās"],
+          "a": 0,
+          "why": "Two opposites, no negation."
+        },
+        {
+          "q": "What is al-muqābalah?",
+          "options": ["A series of contrasts facing each other", "One pair of opposites", "Rhyme change", "Irony"],
+          "a": 0,
+          "why": "Term by term."
+        },
+        {
+          "q": "Why place opposites together?",
+          "options": ["Each is clearer beside the other", "For rhyme only", "To hide meaning", "To shorten speech"],
+          "a": 0,
+          "why": "Contrast sharpens."
+        }
+      ]
+    },
+    "b12-hakim": {
+      "blocks": [
+        { "t": "p", "x": "**Uslūb al-ḥakīm**, “the style of the wise”, is **declining the premise of a question** and answering in an unexpected way that redirects the questioner to what matters more. It gives a real sense of perspective." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "يَسْأَلُونَكَ عَنِ الْأَهِلَّةِ ۖ قُلْ هِيَ مَوَاقِيتُ لِلنَّاسِ وَالْحَجِّ", "tr": "about the moon’s phases → their use", "en": "They ask you about the new moons. Say: They are measures of time for people and for Ḥajj. (2:189)" }
+          ]
+        },
+        { "t": "note", "x": "The question could be about why the moon waxes and wanes. The answer turns to what is useful: what the moons are for." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "يَسْأَلُونَكَ مَاذَا يُنفِقُونَ ۖ قُلْ مَا أَنفَقْتُم مِّنْ خَيْرٍ فَلِلْوَالِدَيْنِ وَالْأَقْرَبِينَ", "tr": "what → for whom", "en": "They ask you what they should spend. Say: Whatever good you spend is for parents and relatives … (2:215)" }
+          ]
+        },
+        { "t": "note", "x": "They ask **what** to spend; the answer is about **who** should receive it, and that Allah knows any good, however small." }
+      ],
+      "practice": [
+        { "q": "What did they ask, and how does the answer redirect them?", "a": "About the new moons; the answer turns to their **purpose**, measuring time for people and Ḥajj: **uslūb al-ḥakīm**.", "surah": 2, "ayah": 189, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is uslūb al-ḥakīm?",
+          "options": ["Answering a question in an unexpected, wiser way", "Asking a question back", "Repeating the question", "Refusing to answer"],
+          "a": 0,
+          "why": "It redirects the questioner."
+        },
+        {
+          "q": "What does [[أُسْلُوب]] mean?",
+          "options": ["Literary style", "Question", "Wisdom", "Answer"],
+          "a": 0,
+          "why": "“The style of the wise”."
+        },
+        {
+          "q": "In 2:215, what did they ask, and what does the answer stress?",
+          "options": ["What to spend; who receives it", "Who receives; how much", "When; where", "Why; how"],
+          "a": 0,
+          "why": "Focus shifts to recipients."
+        },
+        {
+          "q": "What does uslūb al-ḥakīm give the questioner?",
+          "options": ["A sense of perspective", "A riddle", "A rhyme", "A threat"],
+          "a": 0,
+          "why": "What really matters."
+        },
+        {
+          "q": "In 2:189 the answer is about the moons’ …",
+          "options": ["use", "size", "colour", "distance"],
+          "a": 0,
+          "why": "Measures of time."
+        }
+      ]
+    },
+    "b13-tahakkum": {
+      "blocks": [
+        { "t": "p", "x": "**At-tahakkum** is sarcastic irony: language that sharply contrasts with what is expected or real. It can express displeasure, insult or rebuke. The book looks at five places it appears." },
+        {
+          "t": "table",
+          "head": ["Where", "Example"],
+          "rows": [
+            ["**A fiʿl** used ironically", "[[فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ]] “give them good news of a painful punishment” (3:21)"],
+            ["**An ism** used ironically", "[[فَنُزُلٌ مِّنْ حَمِيمٍ]] “then a hospitality of scalding water” (56:93)"],
+            ["**A question**", "[[فَقَالَ أَلَا تَأْكُلُونَ]] “and he said: Will you not eat?” (37:91), Ibrāhīm to the idols"],
+            ["**Amr and nahy**", "[[كُلُوا وَتَمَتَّعُوا قَلِيلًا]] “eat and enjoy yourselves a little” (77:46)"],
+            ["**Praise**", "[[ذُقْ إِنَّكَ أَنتَ الْعَزِيزُ الْكَرِيمُ]] “taste! You are the mighty, the noble!” (44:49)"]
+          ]
+        },
+        { "t": "note", "x": "[[بَشِّرْ]] is for good news and [[نُزُل]] is the meal offered to a guest. Used for punishment, they mock the expectations of those who rejected real good news and real hospitality." }
+      ],
+      "practice": [
+        { "q": "Where is the irony in this ayah?", "a": "In the **praise**: [[الْعَزِيزُ الْكَرِيمُ]] is said to someone being punished, mocking the status he claimed.", "surah": 44, "ayah": 49, "rich": true },
+        { "q": "Why is Ibrāhīm’s question ironic?", "a": "Idols cannot eat; asking them shows their helplessness: **irony in a question**.", "surah": 37, "ayah": 91, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is at-tahakkum?",
+          "options": ["Sarcastic irony", "Rhymed prose", "A simile", "An allusion"],
+          "a": 0,
+          "why": "Language against expectation."
+        },
+        {
+          "q": "Why is بَشِّرْ ironic in 3:21?",
+          "options": ["It is for good news but announces punishment", "It is majhūl", "It is a question", "It is a duʿāʾ"],
+          "a": 0,
+          "why": "Irony in a fiʿl."
+        },
+        {
+          "q": "Which is irony in praise?",
+          "options": ["ذُقْ إِنَّكَ أَنتَ الْعَزِيزُ الْكَرِيمُ", "أَلَا تَأْكُلُونَ", "فَنُزُلٌ مِّنْ حَمِيمٍ", "كُلُوا وَتَمَتَّعُوا قَلِيلًا"],
+          "a": 0,
+          "why": "44:49."
+        },
+        {
+          "q": "What is نُزُل normally?",
+          "options": ["The meal offered to a guest", "A punishment", "A house", "A prayer"],
+          "a": 0,
+          "why": "Irony in an ism."
+        },
+        {
+          "q": "How many places of irony does the book list?",
+          "options": ["Five", "Three", "Seven", "Two"],
+          "a": 0,
+          "why": "Fiʿl, ism, question, amr and nahy, praise."
+        }
+      ]
+    }
+  }
+}

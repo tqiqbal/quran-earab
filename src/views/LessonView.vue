@@ -6,7 +6,7 @@ import {
     NIcon, NTabs, NTabPane, NAlert, NProgress, useMessage
 } from 'naive-ui';
 import { ArrowBack, ArrowForward, CheckmarkCircle, EllipseOutline, OpenOutline } from '@vicons/ionicons5';
-import { loadCurriculum, findLesson, loadLessonContent, loadDrills, rich, label } from '../lib/course.js';
+import { loadCurriculum, findLesson, loadLessonContent, loadDrills, rich, label, levelName, trackOf } from '../lib/course.js';
 import { progress, recordQuiz, setLessonDone, PASS_MARK } from '../store/progress.js';
 import LessonBlocks from '../components/LessonBlocks.vue';
 import QuizRunner from '../components/QuizRunner.vue';
@@ -56,7 +56,7 @@ const nextLesson = ref(null);
 watch(lesson, value => {
     if (!value) return;
     loadCurriculum().then(curriculum => {
-        const flat = curriculum.levels.flatMap(level => level.lessons);
+        const flat = curriculum.levels.filter(level => level.track === value.level.track).flatMap(level => level.lessons);
         const index = flat.findIndex(item => item.id === value.id);
         previousLesson.value = flat[index - 1] || null;
         nextLesson.value = flat[index + 1] || null;
@@ -102,8 +102,8 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
     <div v-else class="lesson-layout">
         <div class="lesson-main">
             <n-breadcrumb class="crumbs">
-                <n-breadcrumb-item><router-link to="/learn">Course</router-link></n-breadcrumb-item>
-                <n-breadcrumb-item><router-link :to="`/learn?level=${lesson.level.id}`">Level {{ lesson.level.id }}: {{ lesson.level.title }}</router-link></n-breadcrumb-item>
+                <n-breadcrumb-item><router-link :to="`/learn?track=${trackOf(lesson.level)?.id || ''}`">{{ lesson.level.track }}</router-link></n-breadcrumb-item>
+                <n-breadcrumb-item><router-link :to="`/learn?level=${lesson.level.id}`">Level {{ lesson.level.number ?? lesson.level.id }}: {{ lesson.level.title }}</router-link></n-breadcrumb-item>
             </n-breadcrumb>
 
             <header class="page-head">
@@ -195,7 +195,7 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
         </div>
 
         <aside class="lesson-aside">
-            <n-card size="small" :title="`Level ${lesson.level.id}`">
+            <n-card size="small" :title="levelName(lesson.level)">
                 <ol class="aside-list">
                     <li v-for="item in siblings" :key="item.id">
                         <router-link :to="`/learn/${item.id}`" :class="{ current: item.id === lesson.id }">

@@ -1,0 +1,580 @@
+{
+  "lessons": {
+    "b5-khabar": {
+      "blocks": [
+        { "t": "h", "x": "Khabar and inshāʾ" },
+        { "t": "p", "x": "Nahw sorts sentences into ismiyyah and fiʿliyyah. Balāghah sorts them by the **message**: a **jumlah khabariyyah** is a statement of fact that can be called true or false; a **jumlah inshāʾiyyah** cannot." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "الشَّمْسُ طَالِعَةٌ", "en": "khabar: true or false" },
+            { "ar": "اجْلِسْ", "en": "inshāʾ: neither" }
+          ],
+          "compact": true
+        },
+        { "t": "h", "x": "Three kinds of khabar" },
+        {
+          "t": "table",
+          "head": ["Kind", "Listener", "Emphasis"],
+          "rows": [
+            ["**khabar ibtidāʾī**", "Has no view, or the fact is well known", "None"],
+            ["**khabar ṭalabī**", "Has doubt", "Mild: about one tool"],
+            ["**khabar inkārī**", "Denies it", "Strong: two tools or more"]
+          ]
+        },
+        { "t": "p", "x": "The tools of emphasis include [[إِنَّ]], the lām on the khabar, [[قَدْ]], the nūn of emphasis, an oath, and ḍamīr al-faṣl." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كُلُّ مَنْ عَلَيْهَا فَانٍ", "tr": "ibtidāʾī: no emphasis", "en": "Everyone on it will perish. (55:26)" },
+            { "ar": "فَقَالُوا إِنَّا إِلَيْكُم مُّرْسَلُونَ", "tr": "ṭalabī: إِنَّ", "en": "They said: We are messengers to you. (36:14)" },
+            { "ar": "قَالُوا رَبُّنَا يَعْلَمُ إِنَّا إِلَيْكُمْ لَمُرْسَلُونَ", "tr": "inkārī: إِنَّ, lām and an oath-like appeal", "en": "They said: Our Lord knows that we are messengers to you. (36:16)" }
+          ]
+        },
+        { "t": "note", "x": "In Sūrat Yā Sīn the messengers add emphasis as the town’s denial grows: first [[إِنَّا … مُرْسَلُونَ]], then [[إِنَّا … لَمُرْسَلُونَ]]." },
+        { "t": "h", "x": "Breaking the rules" },
+        { "t": "p", "x": "The scale can be broken on purpose. Someone who knows may be addressed **as if they denied**, because they act as though they do; or deniers may be addressed **with no emphasis**, because the point is too obvious to argue." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ثُمَّ إِنَّكُم بَعْدَ ذَٰلِكَ لَمَيِّتُونَ", "tr": "heavy emphasis for a known fact", "en": "Then after that you will surely die. (23:15)" },
+            { "ar": "وَإِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ", "tr": "no emphasis to deniers", "en": "And your God is one God. (2:163)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Which kind of khabar is this, and what tools of emphasis does it use?", "a": "**Khabar inkārī**: [[إِنَّ]] and the lām on [[لَمُرْسَلُونَ]], after [[رَبُّنَا يَعْلَمُ]].", "surah": 36, "ayah": 16, "rich": true },
+        { "q": "Why is a fact no one denies so heavily emphasised?", "a": "People **behave as if** they deny death, so they are addressed like deniers: the scale is broken on purpose.", "surah": 23, "ayah": 15, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is a jumlah khabariyyah?",
+          "options": ["A statement that can be called true or false", "A command", "A question", "A wish"],
+          "a": 0,
+          "why": "A statement of fact."
+        },
+        {
+          "q": "Which khabar suits a listener with doubt?",
+          "options": ["ṭalabī", "ibtidāʾī", "inkārī", "inshāʾī"],
+          "a": 0,
+          "why": "Mild emphasis."
+        },
+        {
+          "q": "Which khabar suits a listener who denies?",
+          "options": ["inkārī", "ṭalabī", "ibtidāʾī", "None"],
+          "a": 0,
+          "why": "Strong emphasis."
+        },
+        {
+          "q": "Which is a tool of emphasis?",
+          "options": ["إِنَّ", "لَمْ", "هَلْ", "لَيْتَ"],
+          "a": 0,
+          "why": "Also lām, قَدْ, an oath."
+        },
+        {
+          "q": "Why might deniers get no emphasis at all?",
+          "options": ["The point is too obvious to argue", "They agree", "The speaker is unsure", "It is a question"],
+          "a": 0,
+          "why": "As in 2:163."
+        }
+      ]
+    },
+    "b5-insha": {
+      "blocks": [
+        { "t": "h", "x": "Two kinds of inshāʾ" },
+        {
+          "t": "table",
+          "head": ["Kind", "Meaning", "Includes"],
+          "rows": [
+            ["**inshāʾ ṭalabī**", "Demands something of the listener", "Command and prohibition, questions, wishing and hoping"],
+            ["**inshāʾ ghayr ṭalabī**", "Demands nothing", "Expressions of amazement and similar"]
+          ]
+        },
+        { "t": "p", "x": "**Tamannī** is a wish that cannot be fulfilled ([[لَيْتَ]], [[لَوْ]]); **tarajjī** is a hope that can be ([[لَعَلَّ]], [[عَسَى]], [[هَلْ]]). The ṭalabī kinds are the ones used in non-standard ways." },
+        { "t": "h", "x": "Command and prohibition" },
+        {
+          "t": "table",
+          "head": ["Non-standard use", "Example"],
+          "rows": [
+            ["Guidance", "[[وَأَشْهِدُوا إِذَا تَبَايَعْتُمْ]] (2:282)"],
+            ["Duʿāʾ", "[[رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً]] (2:201)"],
+            ["Challenge", "[[فَأْتُوا بِسُورَةٍ مِّن مِّثْلِهِ]] (2:23)"],
+            ["Threat", "[[اعْمَلُوا مَا شِئْتُمْ]] (41:40)"]
+          ]
+        },
+        { "t": "h", "x": "Questions" },
+        {
+          "t": "table",
+          "head": ["Non-standard use", "Example"],
+          "rows": [
+            ["Denial and disdain", "[[هَلْ مِنْ خَالِقٍ غَيْرُ اللَّهِ]] (35:3)"],
+            ["Affirmation", "[[أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ]] (94:1)"],
+            ["Piquing interest", "[[هَلْ أَدُلُّكُمْ عَلَىٰ تِجَارَةٍ]] (61:10)"],
+            ["Expressing a wish", "[[فَهَل لَّنَا مِن شُفَعَاءَ]] (7:53)"],
+            ["Command", "[[فَهَلْ أَنتُم مُّنتَهُونَ]] (5:91)"]
+          ]
+        },
+        { "t": "note", "x": "These lists are not exhaustive, and one question can carry more than one meaning." },
+        { "t": "h", "x": "Wishing and hoping swapped" },
+        { "t": "p", "x": "A word of tarajjī used for the impossible shows **desperation or lingering hope**; a word of tamannī used for the possible shows the speaker **thinks it unlikely**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَهَلْ إِلَىٰ خُرُوجٍ مِّن سَبِيلٍ", "tr": "hal for the impossible", "en": "So is there any way out? (40:11)" },
+            { "ar": "عَسَى اللَّهُ أَن يَأْتِيَنِي بِهِمْ جَمِيعًا", "tr": "hope against appearances", "en": "Perhaps Allah will bring them all to me. (12:83)" }
+          ]
+        },
+        { "t": "h", "x": "Khabar with the meaning of inshāʾ" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَالْمُطَلَّقَاتُ يَتَرَبَّصْنَ بِأَنفُسِهِنَّ ثَلَاثَةَ قُرُوءٍ", "tr": "a statement that is a command", "en": "Divorced women wait by themselves for three cycles. (2:228)" }
+          ]
+        },
+        { "t": "note", "x": "It looks like a report, but it is an instruction: they must wait." }
+      ],
+      "practice": [
+        { "q": "Is this question standard? What is it used for?", "a": "Non-standard: **affirmation**. “Did We not expand your chest?” means “We did.”", "surah": 94, "ayah": 1, "rich": true },
+        { "q": "Is this a khabar or an inshāʾ in meaning?", "a": "Khabar in form, **inshāʾ** in meaning: a command to wait.", "surah": 2, "ayah": 228, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is inshāʾ?",
+          "options": ["Speech that cannot be called true or false", "A statement of fact", "A rhyme", "An oath only"],
+          "a": 0,
+          "why": "Command, question, wish …"
+        },
+        {
+          "q": "Which word is for tamannī?",
+          "options": ["لَيْتَ", "لَعَلَّ", "عَسَى", "هَلْ"],
+          "a": 0,
+          "why": "A wish that cannot be fulfilled."
+        },
+        {
+          "q": "[[فَأْتُوا بِسُورَةٍ مِّن مِّثْلِهِ]] is a command used for …",
+          "options": ["challenge", "duʿāʾ", "guidance", "threat"],
+          "a": 0,
+          "why": "They cannot do it."
+        },
+        {
+          "q": "[[فَهَلْ أَنتُم مُّنتَهُونَ]] is a question used as …",
+          "options": ["a command", "denial", "a wish", "piquing interest"],
+          "a": 0,
+          "why": "“So stop!”"
+        },
+        {
+          "q": "What does هَلْ in [[فَهَلْ إِلَىٰ خُرُوجٍ]] show?",
+          "options": ["Desperation or lingering hope", "Certainty", "A threat", "Sarcasm"],
+          "a": 0,
+          "why": "A word of hope for the impossible."
+        }
+      ]
+    },
+    "b6-ijaz": {
+      "blocks": [
+        { "t": "h", "x": "Musāwāh, ījāz and iṭnāb" },
+        {
+          "t": "table",
+          "head": ["Term", "Meaning"],
+          "rows": [
+            ["**al-musāwāh**", "The expected number of words: remove one and the meaning suffers; add one and it is redundant."],
+            ["**al-ījāz**", "Succinct: few words carry a lot of meaning, sometimes with a word omitted because it is understood."],
+            ["**al-iṭnāb**", "Extending speech for a specific purpose."]
+          ]
+        },
+        { "t": "p", "x": "Musāwāh is the default. Ījāz and iṭnāb are chosen for specific purposes in specific contexts." },
+        { "t": "h", "x": "Two kinds of ījāz" },
+        {
+          "t": "table",
+          "head": ["Kind", "Meaning"],
+          "rows": [
+            ["**ījāz al-qaṣr**", "Speech kept short, with **nothing omitted**: few words, much meaning. The root [[ق ص ر]] means to be short."],
+            ["**ījāz al-ḥadhf**", "Something normally essential is **omitted** for a rhetorical reason. [[ح ذ ف]] means to omit."]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ", "tr": "ījāz al-qaṣr", "en": "And there is life for you in legal retribution. (2:179)" }
+          ]
+        },
+        { "t": "note", "x": "Four words hold a whole argument: justice in retaliation deters killing, protects the community, and so preserves life. The Arabs held that the best speech is little and to the point." }
+      ],
+      "practice": [
+        { "q": "Is this ījāz al-qaṣr or ījāz al-ḥadhf? Why?", "a": "**Ījāz al-qaṣr**: nothing is missing, yet the few words carry a whole argument.", "surah": 2, "ayah": 179, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is al-musāwāh?",
+          "options": ["The expected number of words", "Very short speech", "Extended speech", "Rhymed speech"],
+          "a": 0,
+          "why": "Nothing to add or remove."
+        },
+        {
+          "q": "What is al-iṭnāb?",
+          "options": ["Extending speech for a purpose", "Omitting a word", "Changing word order", "Repeating a sound"],
+          "a": 0,
+          "why": "Chapter 7."
+        },
+        {
+          "q": "In ījāz al-qaṣr, is anything omitted?",
+          "options": ["No", "Yes, always", "Only a ḥarf", "Only the fiʿl"],
+          "a": 0,
+          "why": "It is short but complete."
+        },
+        {
+          "q": "What is omitted in ījāz al-ḥadhf?",
+          "options": ["Something normally essential", "Nothing", "Only vowels", "Only names"],
+          "a": 0,
+          "why": "For a rhetorical reason."
+        },
+        {
+          "q": "Which is the default?",
+          "options": ["al-musāwāh", "al-ījāz", "al-iṭnāb", "as-sajʿ"],
+          "a": 0,
+          "why": "The others are chosen for a purpose."
+        }
+      ]
+    },
+    "b6-hadhf": {
+      "blocks": [
+        { "t": "p", "x": "Ījāz al-ḥadhf can happen in a fragment or in a sentence. What is dropped, and where, decides the effect." },
+        {
+          "t": "table",
+          "head": ["Dropped", "Effect", "Example"],
+          "rows": [
+            ["A **ḥarf** after a fiʿl", "The meaning of the fiʿl widens", "[[اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ]] (1:6): no [[إِلَى]], so guide us to it, in it and along it"],
+            ["A **muḍāf**", "The speech becomes figurative and stronger", "[[وَأُشْرِبُوا فِي قُلُوبِهِمُ الْعِجْلَ]] (2:93): the love of the calf"],
+            ["A **mawṣūf**", "The ṣifah, the quality, comes to the fore", "[[وَعِندَهُمْ قَاصِرَاتُ الطَّرْفِ]] (37:48): women of restrained glance"],
+            ["A **ṣifah**", "Understood from context", "[[يَأْخُذُ كُلَّ سَفِينَةٍ غَصْبًا]] (18:79): every sound ship"],
+            ["A **mubtadaʾ**", "Exclamation, a stronger outburst", "[[وَقَالَتْ عَجُوزٌ عَقِيمٌ]] (51:29): [I am] a barren old woman!"],
+            ["A **khabar**", "Left open to every possibility", "[[أَمَّنْ هُوَ قَانِتٌ آنَاءَ اللَّيْلِ]] (39:9): [is he like one who is not?]"],
+            ["A **fiʿl**", "A manṣūb ism is left behind: warning or a mafʿūl muṭlaq", "[[نَاقَةَ اللَّهِ وَسُقْيَاهَا]] (91:13): [beware of harming] the she-camel"],
+            ["A **mafʿūl bihi**", "The action itself is highlighted", "[[رَبِّيَ الَّذِي يُحْيِي وَيُمِيتُ]] (2:258)"],
+            ["A **jawāb ash-sharṭ**", "Room for the imagination: too terrible or too great to say", "[[وَلَوْ تَرَىٰ إِذْ وُقِفُوا عَلَى النَّارِ]] (6:27)"]
+          ]
+        },
+        { "t": "note", "x": "In 2:258 what Allah gives life to is not mentioned, because His power to give life and death is the point. In 6:27 the “you would see …” is never completed." }
+      ],
+      "practice": [
+        { "q": "What is omitted, and what does the omission do?", "a": "The **jawāb ash-sharṭ** of [[لَوْ]]: the scene is left to the imagination, more terrible than any description.", "surah": 6, "ayah": 27, "rich": true },
+        { "q": "Why is [[نَاقَةَ]] manṣūb?", "a": "A **fiʿl** of warning is omitted; the manṣūb ism it acted on is left behind.", "surah": 91, "ayah": 13, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What happens when the ḥarf after a fiʿl is dropped?",
+          "options": ["The meaning of the fiʿl widens", "It becomes majhūl", "It becomes a question", "Nothing"],
+          "a": 0,
+          "why": "As in 1:6."
+        },
+        {
+          "q": "What shows that a fiʿl was omitted?",
+          "options": ["A manṣūb ism with no other reason", "A majrūr ism", "A jumla ismiyya", "A rhyme"],
+          "a": 0,
+          "why": "As نَاقَةَ in 91:13."
+        },
+        {
+          "q": "Why omit the mafʿūl bihi in يُحْيِي وَيُمِيتُ?",
+          "options": ["To highlight the action itself", "For rhyme", "Because it is unknown", "To make a question"],
+          "a": 0,
+          "why": "His power is the point."
+        },
+        {
+          "q": "Why omit the jawāb ash-sharṭ?",
+          "options": ["To leave room for the imagination", "To shorten the rhyme", "Because there is no condition", "For politeness"],
+          "a": 0,
+          "why": "As in 6:27."
+        },
+        {
+          "q": "In [[قَاصِرَاتُ الطَّرْفِ]], what is omitted?",
+          "options": ["The mawṣūf", "The ṣifah", "The fiʿl", "The khabar"],
+          "a": 0,
+          "why": "The quality comes to the fore."
+        }
+      ]
+    },
+    "b6-letters": {
+      "blocks": [
+        { "t": "p", "x": "Single letters can also be dropped. In general, a shortened word points to something **less**: less time, less effort, fewer people, or a smaller matter." },
+        { "t": "h", "x": "The ن of يَكُنْ" },
+        { "t": "p", "x": "In the lightest form, [[يَكُنْ]] can lose its nūn: [[لَمْ يَكُ]]. It shortens the word where the thing denied is slight or the context is brief." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَمْ أَكُ بَغِيًّا", "tr": "lam aku", "en": "And I have not been unchaste. (19:20)" }
+          ]
+        },
+        { "t": "h", "x": "The ت of تَتَفَعَّلُ" },
+        { "t": "p", "x": "A muḍāriʿ of Family V or VI can lose one of its two tāʾs. The shorter form can point to a shorter time, less effort, or fewer people." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ذَٰلِكَ تَأْوِيلُ مَا لَمْ تَسْطِع عَّلَيْهِ صَبْرًا", "tr": "tasṭiʿ", "en": "That is the meaning of what you could not bear patiently. (18:82)" },
+            { "ar": "سَأُنَبِّئُكَ بِتَأْوِيلِ مَا لَمْ تَسْتَطِع عَّلَيْهِ صَبْرًا", "tr": "tastaṭiʿ", "en": "I will tell you the meaning of what you could not bear patiently. (18:78)" }
+          ]
+        },
+        { "t": "note", "x": "Before the explanation, patience was hard: the full [[تَسْتَطِع]]. After it, the burden is lighter: [[تَسْطِع]]." },
+        { "t": "h", "x": "The ي: al-ijtizāʾ" },
+        { "t": "p", "x": "Dropping a final [[ي]] and keeping the kasrah is called **al-ijtizāʾ**, “making do”. It happens on the yāʾ of the speaker ([[عِبَادِ]] for [[عِبَادِي]]) and on the weak last letter of a nāqiṣ word ([[الدَّاعِ]] for [[الدَّاعِي]]). It is common in brief contexts and can point to smaller numbers." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ", "tr": "ad-dāʿi … daʿāni", "en": "I answer the call of the caller when he calls Me. (2:186)" }
+          ]
+        },
+        { "t": "h", "x": "Al-ibdāl" },
+        { "t": "p", "x": "**Al-ibdāl** is not omission but the **merging** of letters, as the ت of Family V merging into the letter after it: [[يَتَذَكَّرُ]] → [[يَذَّكَّرُ]]. It shares some of the implications of ḥadhf and often adds emphasis." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَوْ يَذَّكَّرُ فَتَنفَعَهُ الذِّكْرَىٰ", "tr": "yadhdhakkaru", "en": "Or be reminded, and the reminder benefit him. (80:4)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Compare [[تَسْطِع]] here with [[تَسْتَطِع]] in 18:78. What does the shorter form suggest?", "a": "A dropped [[ت]]: after the explanation the matter is **easier**, so the word is lighter.", "surah": 18, "ayah": 82, "rich": true },
+        { "q": "Which letters are dropped in [[الدَّاعِ]] and [[دَعَانِ]], and what is this called?", "a": "The final [[ي]] in both, with the kasrah kept: **al-ijtizāʾ**.", "surah": 2, "ayah": 186, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "In general, what does a dropped letter point to?",
+          "options": ["Something less", "Something more", "A question", "A plural"],
+          "a": 0,
+          "why": "Less time, effort or number."
+        },
+        {
+          "q": "What is dropped in لَمْ أَكُ?",
+          "options": ["The ن", "The ك", "The hamzah", "Nothing"],
+          "a": 0,
+          "why": "From لَمْ أَكُنْ."
+        },
+        {
+          "q": "What is al-ijtizāʾ?",
+          "options": ["Dropping a final ي and keeping the kasrah", "Merging two letters", "Dropping a ت", "Adding a nūn"],
+          "a": 0,
+          "why": "“Making do”."
+        },
+        {
+          "q": "What is al-ibdāl?",
+          "options": ["Merging letters", "Dropping a word", "Changing order", "Repeating a word"],
+          "a": 0,
+          "why": "يَتَذَكَّرُ → يَذَّكَّرُ."
+        },
+        {
+          "q": "Why تَسْطِع in 18:82 but تَسْتَطِع in 18:78?",
+          "options": ["After the explanation the matter is lighter", "For rhyme only", "Different meanings", "Different speakers"],
+          "a": 0,
+          "why": "Less effort, shorter word."
+        }
+      ]
+    },
+    "b7-itnab-1": {
+      "blocks": [
+        { "t": "p", "x": "**Al-iṭnāb** extends speech for a purpose. The book lists seven ways; here are the first three." },
+        { "t": "h", "x": "Al-īḍāḥ baʿd al-ibhām: clarifying after ambiguity" },
+        { "t": "p", "x": "Something is first mentioned vaguely, then explained. The listener waits for the detail: this **builds suspense** and makes the explanation land." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَقَضَيْنَا إِلَيْهِ ذَٰلِكَ الْأَمْرَ أَنَّ دَابِرَ هَٰؤُلَاءِ مَقْطُوعٌ مُّصْبِحِينَ", "tr": "dhālika l-amr … anna", "en": "And We conveyed to him that matter: that these people would be cut off by morning. (15:66)" }
+          ]
+        },
+        { "t": "h", "x": "At-takrār: repetition" },
+        { "t": "p", "x": "Repeating words or phrases for **emphasis and reminder**. It happens within an ayah and across a sūrah." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كَلَّا سَوْفَ تَعْلَمُونَ ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ", "tr": "takrār", "en": "No! You are going to know. Then no! You are going to know. (102:3–4)" }
+          ]
+        },
+        { "t": "h", "x": "Al-iḥtirās: precaution" },
+        { "t": "p", "x": "Adding words that **guard against a misunderstanding** the listener might otherwise form." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَأَدْخِلْ يَدَكَ فِي جَيْبِكَ تَخْرُجْ بَيْضَاءَ مِنْ غَيْرِ سُوءٍ", "tr": "min ghayri sūʾ", "en": "Put your hand into your garment; it will come out white, without harm. (27:12)" }
+          ]
+        },
+        { "t": "note", "x": "[[مِنْ غَيْرِ سُوءٍ]] rules out the thought that the whiteness was a disease." }
+      ],
+      "practice": [
+        { "q": "Which phrase is iḥtirās, and what misunderstanding does it prevent?", "a": "[[مِنْ غَيْرِ سُوءٍ]]: it prevents thinking the white hand was **diseased**.", "surah": 27, "ayah": 12, "rich": true },
+        { "q": "Which way of iṭnāb is used, and what is its effect?", "a": "**Al-īḍāḥ baʿd al-ibhām**: [[ذَٰلِكَ الْأَمْرَ]] is vague, then explained, **building suspense**.", "surah": 15, "ayah": 66, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the purpose of al-īḍāḥ baʿd al-ibhām?",
+          "options": ["Building suspense", "Precaution", "Rhyme", "Sarcasm"],
+          "a": 0,
+          "why": "Vague first, then clear."
+        },
+        {
+          "q": "What is at-takrār for?",
+          "options": ["Emphasis and reminder", "Shortening", "Hiding meaning", "Changing order"],
+          "a": 0,
+          "why": "As in 102:3–4."
+        },
+        {
+          "q": "What does al-iḥtirās do?",
+          "options": ["Guards against a misunderstanding", "Repeats a word", "Adds a rhyme", "Asks a question"],
+          "a": 0,
+          "why": "As مِنْ غَيْرِ سُوءٍ."
+        },
+        {
+          "q": "Is iṭnāb the same as wordiness?",
+          "options": ["No, it extends speech for a purpose", "Yes", "Only in poetry", "Only in questions"],
+          "a": 0,
+          "why": "Each extension has a purpose."
+        },
+        {
+          "q": "How many ways of iṭnāb does the book list?",
+          "options": ["Seven", "Three", "Five", "Ten"],
+          "a": 0,
+          "why": "Three in this lesson, four in the next."
+        }
+      ]
+    },
+    "b7-itnab-2": {
+      "blocks": [
+        { "t": "h", "x": "Al-iʿtirāḍ: interjection" },
+        { "t": "p", "x": "A phrase **inserted** between two connected parts, such as an oath and what it swears to, **highlighting the importance** of what is said." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَلَا أُقْسِمُ بِمَوَاقِعِ النُّجُومِ وَإِنَّهُ لَقَسَمٌ لَّوْ تَعْلَمُونَ عَظِيمٌ إِنَّهُ لَقُرْآنٌ كَرِيمٌ", "tr": "iʿtirāḍ", "en": "I swear by the positions of the stars, and it is a great oath, if you only knew, that this is a noble Quran. (56:75–77)" }
+          ]
+        },
+        { "t": "note", "x": "[[وَإِنَّهُ لَقَسَمٌ لَّوْ تَعْلَمُونَ عَظِيمٌ]] comes between the oath and its answer; inside it, [[لَّوْ تَعْلَمُونَ]] interrupts once more." },
+        { "t": "h", "x": "At-tadhyīl: appending" },
+        { "t": "p", "x": "A sentence **added at the end** that restates the meaning as a general truth, **emphasising it and adding** to it." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَقُلْ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ ۚ إِنَّ الْبَاطِلَ كَانَ زَهُوقًا", "tr": "tadhyīl", "en": "Say: The truth has come and falsehood has vanished. Falsehood is bound to vanish. (17:81)" }
+          ]
+        },
+        { "t": "h", "x": "Dhikr al-khāṣṣ baʿd al-ʿāmm" },
+        { "t": "p", "x": "Mentioning **something specific after the general** that already includes it, to give it **special importance**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الْوُسْطَىٰ", "tr": "khāṣṣ after ʿāmm", "en": "Guard the prayers, and the middle prayer. (2:238)" }
+          ]
+        },
+        { "t": "h", "x": "Dhikr al-ʿāmm baʿd al-khāṣṣ" },
+        { "t": "p", "x": "Mentioning **the general after something specific**, which keeps the focus on the specific while widening the scope." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "رَّبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ", "tr": "ʿāmm after khāṣṣ", "en": "My Lord, forgive me and my parents and whoever enters my house a believer, and the believing men and women. (71:28)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Which part is the tadhyīl, and what does it add?", "a": "[[إِنَّ الْبَاطِلَ كَانَ زَهُوقًا]]: a general truth that **emphasises** and widens what came before.", "surah": 17, "ayah": 81, "rich": true },
+        { "q": "Which way of iṭnāb is this?", "a": "**Dhikr al-khāṣṣ baʿd al-ʿāmm**: the middle prayer is named after all prayers, for special importance.", "surah": 2, "ayah": 238, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is al-iʿtirāḍ?",
+          "options": ["A phrase inserted between connected parts", "A sentence added at the end", "Repetition", "A precaution"],
+          "a": 0,
+          "why": "As in 56:76."
+        },
+        {
+          "q": "What is at-tadhyīl?",
+          "options": ["A general statement appended to emphasise and add", "A question", "An interruption", "Omitting a word"],
+          "a": 0,
+          "why": "As in 17:81."
+        },
+        {
+          "q": "Naming the middle prayer after “the prayers” is …",
+          "options": ["dhikr al-khāṣṣ baʿd al-ʿāmm", "dhikr al-ʿāmm baʿd al-khāṣṣ", "tadhyīl", "takrār"],
+          "a": 0,
+          "why": "Special importance."
+        },
+        {
+          "q": "In 71:28, which comes last?",
+          "options": ["The general: all believers", "The specific: his parents", "An oath", "A question"],
+          "a": 0,
+          "why": "ʿĀmm after khāṣṣ."
+        },
+        {
+          "q": "What does al-iʿtirāḍ highlight?",
+          "options": ["The importance of the statement", "A rhyme", "A doubt", "A condition"],
+          "a": 0,
+          "why": "It interrupts for weight."
+        }
+      ]
+    },
+    "b8-taqdim": {
+      "blocks": [
+        { "t": "h", "x": "The standard order" },
+        {
+          "t": "table",
+          "head": ["Sentence", "Standard order"],
+          "rows": [
+            ["Jumla ismiyya", "Mubtadaʾ, khabar, mutaʿalliq bil-khabar"],
+            ["Jumla fiʿliyya", "Fiʿl, fāʿil, mafʿūl or mutaʿalliq bil-fiʿl"]
+          ]
+        },
+        { "t": "p", "x": "Any change to this order is **at-taqdīm wat-taʾkhīr**, bringing forward and putting back." },
+        { "t": "h", "x": "The ʿāmil" },
+        { "t": "p", "x": "An **ʿāmil** is anything that changes status. In a jumla ismiyya the mubtadaʾ is the ʿāmil of the khabar; in a jumla fiʿliyya the fiʿl is the ʿāmil of the fāʿil and mafʿūl." },
+        {
+          "t": "table",
+          "head": ["Type", "What happens", "Usual effect"],
+          "rows": [
+            ["**taqdīm al-lafẓ ʿalā ʿāmilihi**", "A word is brought **before its ʿāmil**", "Mostly **exclusivity**; sometimes **ihtimām**, special attention"],
+            ["**taqdīm al-lafẓ ʿalā ghayr ʿāmilihi**", "The order changes, but **nothing passes its ʿāmil**", "Mostly **ihtimām**; sometimes exclusivity"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ", "tr": "before the ʿāmil: exclusivity", "en": "You alone we worship, and You alone we ask for help. (1:5)" },
+            { "ar": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ", "tr": "khabar before its ʿāmil: exclusivity", "en": "For you is your religion, and for me is mine. (109:6)" },
+            { "ar": "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ", "tr": "mafʿūl before fāʿil: ihtimām", "en": "Only those of His servants who have knowledge fear Allah. (35:28)" }
+          ]
+        },
+        { "t": "note", "x": "In 35:28 the fiʿl still comes first, so nothing passes its ʿāmil; bringing [[اللَّهَ]] forward fixes attention on whom they fear." }
+      ],
+      "practice": [
+        { "q": "What is brought forward, past which ʿāmil, and with what effect?", "a": "[[إِيَّاكَ]], the mafʿūl, before its ʿāmil [[نَعْبُدُ]]: **exclusivity**, You alone.", "surah": 1, "ayah": 5, "rich": true },
+        { "q": "In [[وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ]], what kind of taqdīm is it?", "a": "The mafʿūl [[إِبْرَاهِيمَ]] comes before the fāʿil but after the fiʿl: **taqdīm ʿalā ghayr ʿāmilihi**, giving ihtimām.", "surah": 2, "ayah": 124, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is the ʿāmil of the khabar?",
+          "options": ["The mubtadaʾ", "The fiʿl", "The ḥarf jarr", "Nothing"],
+          "a": 0,
+          "why": "It makes the khabar marfūʿ."
+        },
+        {
+          "q": "A word brought before its ʿāmil mostly gives …",
+          "options": ["exclusivity", "doubt", "a question", "rhyme"],
+          "a": 0,
+          "why": "Sometimes ihtimām."
+        },
+        {
+          "q": "Order changed, nothing before the ʿāmil, mostly gives …",
+          "options": ["ihtimām", "exclusivity", "negation", "a wish"],
+          "a": 0,
+          "why": "Special attention."
+        },
+        {
+          "q": "In [[إِيَّاكَ نَعْبُدُ]], what is brought forward?",
+          "options": ["The mafʿūl", "The fāʿil", "The fiʿl", "A ḥarf"],
+          "a": 0,
+          "why": "Before its ʿāmil."
+        },
+        {
+          "q": "What is the standard order of a jumla fiʿliyya?",
+          "options": ["Fiʿl, fāʿil, mafʿūl", "Fāʿil, fiʿl, mafʿūl", "Mafʿūl, fiʿl, fāʿil", "Fiʿl, mafʿūl, fāʿil"],
+          "a": 0,
+          "why": "Then the mutaʿalliq bil-fiʿl."
+        }
+      ]
+    }
+  }
+}

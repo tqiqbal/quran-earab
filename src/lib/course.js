@@ -28,6 +28,10 @@ export const allLessons = () => (curriculum.value?.levels || [])
 
 export const findLesson = id => allLessons().find(lesson => lesson.id === id);
 
+// Each study (Reading, Nahw, Sarf, Balāghah, Iʿrab) numbers its levels on its own.
+export const levelName = level => `${level.track} level ${level.number ?? level.id}`;
+export const trackOf = level => curriculum.value?.tracks?.find(track => track.name === level?.track);
+
 export async function loadLessonContent(lesson) {
     const file = await getJSON(lesson.level.file);
     return file.lessons[lesson.id];
