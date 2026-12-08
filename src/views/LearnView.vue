@@ -1,0 +1,123 @@
+<script setup>
+import { computed, ref, watch } from 'vue';
+import { RouterLink, useRoute } from 'vue-router';
+import { NCollapse, NCollapseItem, NProgress, NIcon, NTag, NButton, NResult, NSkeleton, NSpace } from 'naive-ui';
+import { CheckmarkCircle, EllipseOutline, PlayCircleOutline } from '@vicons/ionicons5';
+import { useCourse } from '../lib/useCourse.js';
+
+const route = useRoute();
+const { levels, lessons, doneCount, next, error, reload, loaded } = useCourse();
+const expanded = ref([]);
+
+const tracks = { 1: 'Reading', 2: 'Nahw', 3: 'Nahw', 4: 'Nahw', 5: 'Sarf', 6: 'Nahw', 7: 'Iʿrab' };
+
+watch([loaded, () => route.query.level], () => {
+    if (!loaded.value) return;
+    const wanted = Number(route.query.level);
+    const open = wanted || next.value?.level.id || 1;
+    expanded.value = [open];
+    if (wanted) setTimeout(() => document.getElementById(`level-${wanted}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+}, { immediate: true });
+
+const percent = computed(() => lessons.value.length ? Math.round(doneCount.value / lessons.value.length * 100) : 0);
+</script>
+
+<template>
+    <div>
+        <header class="page-head course-head">
+            <div>
+                <p class="kicker">Course</p>
+                <h1>From the alphabet to Iʿrab</h1>
+                <p>Seven levels, each made of short lessons. Every lesson ends with a five-question check; score 80% to complete it. Sarf lessons add writing drills, and the Iʿrab level is completed by studying each ayah of a passage.</p>
+            </div>
+            <div class="course-ring">
+                <n-progress type="circle" :percentage="percent" :stroke-width="9" style="width: 110px" />
+                <span class="muted">{{ doneCount }} of {{ lessons.length }} lessons</span>
+            </div>
+        </header>
+
+        <n-result v-if="error" status="warning" title="The course could not load" description="Check your connection and try again.">
+            <template #footer><n-button @click="reload">Retry</n-button></template>
+        </n-result>
+        <div v-else-if="!loaded"><n-skeleton v-for="i in 4" :key="i" height="88px" style="margin-bottom: 12px" :sharp="false" /></div>
+
+        <n-collapse v-else v-model:expanded-names="expanded" display-directive="show" class="levels">
+            <n-collapse-item v-for="level in levels" :id="`level-${level.id}`" :key="level.id" :name="level.id" class="level">
+                <template #header>
+                    <div class="level-header">
+                        <span class="level-num">{{ level.id }}</span>
+                        <div>
+                            <div class="level-title">
+                                {{ level.title }}
+                                <n-tag size="small" round :bordered="false" :type="level.id === 5 ? 'warning' : level.id === 7 ? 'info' : 'success'">{{ tracks[level.id] }}</n-tag>
+                            </div>
+                            <n-progress type="line" :percentage="level.percent" :height="5" :show-indicator="false" class="level-bar" />
+                        </div>
+                    </div>
+                </template>
+                <template #header-extra>
+                    <span class="level-ar" lang="ar" dir="rtl">{{ level.arabic }}</span>
+                    <span class="muted level-count">{{ level.done }}/{{ level.total }}</span>
+                </template>
+                <p class="level-summary">{{ level.summary }}</p>
+                <ol class="lesson-list">
+                    <li v-for="(lesson, index) in level.lessons" :key="lesson.id">
+                        <router-link :to="`/learn/${lesson.id}`" class="lesson-row" :class="{ done: lesson.done, next: next?.id === lesson.id }">
+                            <n-icon size="24" class="status">
+                                <checkmark-circle v-if="lesson.done" />
+                                <play-circle-outline v-else-if="next?.id === lesson.id" />
+                                <ellipse-outline v-else />
+                            </n-icon>
+                            <span class="lesson-main">
+                                <span class="lesson-title">{{ index + 1 }}. {{ lesson.title }}</span>
+                                <span class="lesson-summary">{{ lesson.summary }}</span>
+                            </span>
+                            <span class="lesson-meta">
+                                <template v-if="lesson.best !== undefined">Best {{ Math.round(lesson.best * 100) }}%</template>
+                                <n-tag v-else-if="next?.id === lesson.id" type="primary" size="small" round>Up next</n-tag>
+                            </span>
+                        </router-link>
+                    </li>
+                </ol>
+            </n-collapse-item>
+        </n-collapse>
+    </div>
+</template>
+
+<style scoped>
+.course-head { display: flex; justify-content: space-between; gap: 2rem; align-items: center; }
+.course-ring { display: grid; justify-items: center; gap: .4rem; font-size: .85rem; flex: none; }
+.levels :deep(.n-collapse-item) { margin: 0 0 .85rem !important; padding: .9rem 1.1rem; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.levels :deep(.n-collapse-item__header) { padding-top: 0 !important; }
+.level-header { display: flex; align-items: center; gap: .9rem; min-width: 0; }
+.level-num { display: grid; place-items: center; flex: none; width: 2.3rem; height: 2.3rem; border-radius: 50%; background: var(--brand-soft); color: var(--brand); font-weight: 700; }
+.level-title { display: flex; align-items: center; gap: .5rem; font: 500 1.2rem var(--font-display); color: var(--ink); }
+.level-bar { width: min(14rem, 40vw); margin-top: .35rem; }
+.level-ar { color: var(--accent); font: 1.3rem var(--font-ar); margin-inline-end: .8rem; }
+.level-count { font-size: .85rem; white-space: nowrap; }
+.level-summary { color: var(--ink-2); margin: .25rem 0 .75rem; max-width: 48rem; line-height: 1.6; }
+.lesson-list { list-style: none; margin: 0; padding: 0; }
+.lesson-row {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    padding: .7rem .6rem;
+    border-radius: 10px;
+    color: inherit;
+    text-decoration: none;
+}
+.lesson-row:hover { background: var(--surface-2); }
+.lesson-row.next { background: var(--brand-soft); }
+.status { color: var(--ink-3); flex: none; }
+.done .status { color: var(--right); }
+.next .status { color: var(--brand); }
+.lesson-main { display: grid; flex: 1; min-width: 0; }
+.lesson-title { font-weight: 600; color: var(--ink); }
+.lesson-summary { color: var(--ink-3); font-size: .875rem; }
+.lesson-meta { flex: none; color: var(--ink-3); font-size: .85rem; }
+@media (max-width: 800px) {
+    .course-head { flex-direction: column; align-items: flex-start; }
+    .course-ring { display: none; }
+    .level-ar { display: none; }
+}
+</style>

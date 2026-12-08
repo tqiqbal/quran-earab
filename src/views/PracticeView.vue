@@ -1,0 +1,162 @@
+<script setup>
+import { computed, onMounted, ref, watch } from 'vue';
+import { RouterLink } from 'vue-router';
+import { NCard, NTabs, NTabPane, NButton, NSpace, NResult, NSelect, NEmpty, NSkeleton, NRadioGroup, NRadioButton, NTag } from 'naive-ui';
+import { loadAllContent, loadDrills, shuffle, curriculum } from '../lib/course.js';
+import { progress, recordReview } from '../store/progress.js';
+import QuizRunner from '../components/QuizRunner.vue';
+import DrillRunner from '../components/DrillRunner.vue';
+
+const content = ref(null);
+const drillData = ref(null);
+const failed = ref(false);
+const tab = ref('review');
+
+async function load() {
+    failed.value = false;
+    try {
+        [content.value, drillData.value] = await Promise.all([loadAllContent(), loadDrills()]);
+    } catch {
+        failed.value = true;
+    }
+}
+onMounted(load);
+
+const titles = computed(() => Object.fromEntries((curriculum.value?.levels || []).flatMap(level => level.lessons.map(lesson => [lesson.id, lesson.title]))));
+const levelOf = computed(() => Object.fromEntries((curriculum.value?.levels || []).flatMap(level => level.lessons.map(lesson => [lesson.id, level.id]))));
+
+const question = key => {
+    const [lesson, index] = key.split('#');
+    const item = content.value?.[lesson]?.quiz?.[Number(index)];
+    return item && { ...item, ref: key, lesson };
+};
+
+/* ---------- review mistakes ---------- */
+const reviewSet = ref([]);
+const reviewRound = ref(0);
+const missedKeys = computed(() => Object.keys(progress.missed));
+function startReview() {
+    reviewSet.value = shuffle(missedKeys.value.map(question).filter(Boolean)).slice(0, 10);
+    reviewRound.value += 1;
+}
+watch(content, value => { if (value) startReview(); });
+
+/* ---------- mixed quiz ---------- */
+const scope = ref('done');
+const mixedLevel = ref(null);
+const mixedSet = ref([]);
+const levelOptions = computed(() => (curriculum.value?.levels || []).filter(level => level.id !== 7).map(level => ({ label: `Level ${level.id}: ${level.title}`, value: level.id })));
+const mixedPool = computed(() => {
+    if (!content.value) return [];
+    return Object.entries(content.value).filter(([id, lesson]) => {
+        if (!lesson.quiz) return false;
+        if (scope.value === 'done') return progress.lessons[id]?.done;
+        if (scope.value === 'level') return levelOf.value[id] === mixedLevel.value;
+        return true;
+    }).flatMap(([id, lesson]) => lesson.quiz.map((_, index) => `${id}#${index}`));
+});
+function startMixed() {
+    mixedSet.value = shuffle(mixedPool.value).slice(0, 10).map(question);
+}
+
+/* ---------- drills ---------- */
+const drillTopic = ref('all');
+const topicOptions = computed(() => [
+    { label: 'All topics', value: 'all' },
+    { label: 'Weak verbs only', value: 'weak' },
+    ...Object.entries(drillData.value?.topics || {}).map(([value, label]) => ({ label, value }))
+]);
+const drillItems = computed(() => {
+    const all = drillData.value?.drills || [];
+    if (drillTopic.value === 'all') return all;
+    if (drillTopic.value === 'weak') return all.filter(drill => ['initial', 'hollow', 'final', 'double'].includes(drill.topic));
+    return all.filter(drill => drill.topic === drillTopic.value);
+});
+const drillStats = computed(() => {
+    const entries = Object.values(progress.drills);
+    return { tried: entries.length, mastered: entries.filter(entry => entry.last).length };
+});
+
+const missedFor = key => progress.missed[key];
+</script>
+
+<template>
+    <div>
+        <header class="page-head">
+            <p class="kicker">Practice</p>
+            <h1>Practise and review</h1>
+            <p>Questions you miss in lesson checks come back here until you answer them correctly. Mix questions from across the course, or write Sarf forms by hand.</p>
+        </header>
+
+        <n-result v-if="failed" status="warning" title="Practice could not load">
+            <template #footer><n-button @click="load">Retry</n-button></template>
+        </n-result>
+        <n-skeleton v-else-if="!content" height="320px" :sharp="false" />
+
+        <n-card v-else>
+            <n-tabs v-model:value="tab" type="line" animated>
+                <n-tab-pane name="review">
+                    <template #tab>Review mistakes <n-tag v-if="missedKeys.length" size="small" round type="warning" :bordered="false" style="margin-inline-start: .4rem">{{ missedKeys.length }}</n-tag></template>
+                    <n-empty v-if="!reviewSet.length" description="Nothing to review. Questions you miss in a lesson check will collect here." style="padding: 2rem 0">
+                        <template #extra><router-link to="/learn"><n-button>Go to the course</n-button></router-link></template>
+                    </n-empty>
+                    <template v-else>
+                        <p class="muted hint">A correct answer removes the question from your review list.</p>
+                        <quiz-runner :key="reviewRound" :questions="reviewSet" @answer="answer => recordReview(answer.ref, answer.right)">
+                            <template #result="{ answers }">
+                                <n-result status="success" :title="`${answers.filter(a => a.right).length} of ${answers.length} correct`"
+                                    :description="missedKeys.length ? `${missedKeys.length} questions still to review.` : 'Your review list is clear.'">
+                                    <template #footer>
+                                        <n-button v-if="missedKeys.length" type="primary" @click="startReview">Review more</n-button>
+                                    </template>
+                                </n-result>
+                            </template>
+                        </quiz-runner>
+                    </template>
+                </n-tab-pane>
+
+                <n-tab-pane name="mixed" tab="Mixed quiz">
+                    <template v-if="!mixedSet.length">
+                        <p class="muted hint">Ten questions drawn at random.</p>
+                        <n-space vertical>
+                            <n-radio-group v-model:value="scope">
+                                <n-radio-button value="done">Completed lessons</n-radio-button>
+                                <n-radio-button value="level">One level</n-radio-button>
+                                <n-radio-button value="all">Whole course</n-radio-button>
+                            </n-radio-group>
+                            <n-select v-if="scope === 'level'" v-model:value="mixedLevel" :options="levelOptions" placeholder="Choose a level" style="max-width: 22rem" />
+                            <p class="muted">{{ mixedPool.length }} questions available</p>
+                            <n-button type="primary" :disabled="!mixedPool.length" @click="startMixed">Start quiz</n-button>
+                        </n-space>
+                    </template>
+                    <quiz-runner v-else :questions="mixedSet" @answer="answer => !answer.right && recordReview(answer.ref, false)">
+                        <template #result="{ answers }">
+                            <n-result :status="answers.filter(a => a.right).length >= 8 ? 'success' : 'info'" :title="`${answers.filter(a => a.right).length} of ${answers.length} correct`"
+                                description="Questions you missed were added to your review list.">
+                                <template #footer>
+                                    <n-space justify="center">
+                                        <n-button type="primary" @click="startMixed">Another round</n-button>
+                                        <n-button @click="mixedSet = []">Change scope</n-button>
+                                    </n-space>
+                                </template>
+                            </n-result>
+                        </template>
+                    </quiz-runner>
+                </n-tab-pane>
+
+                <n-tab-pane name="drills" tab="Sarf drills">
+                    <n-space align="center" justify="space-between" class="drill-bar">
+                        <n-select v-model:value="drillTopic" :options="topicOptions" style="width: 16rem" />
+                        <span class="muted">{{ drillStats.mastered }} of {{ drillData.drills.length }} forms answered correctly last time</span>
+                    </n-space>
+                    <drill-runner :key="drillTopic" :drills="drillItems" :topics="drillData.topics" />
+                </n-tab-pane>
+            </n-tabs>
+        </n-card>
+    </div>
+</template>
+
+<style scoped>
+.hint { margin: .25rem 0 1rem; font-size: .9rem; }
+.drill-bar { margin-bottom: 1rem; }
+</style>

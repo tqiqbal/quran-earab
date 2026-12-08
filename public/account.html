@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bayān</title>
+<script>
+// This page moved into the Bayān app. Keep old links and bookmarks working.
+(function () {
+    var page = location.pathname.split('/').pop();
+    var p = new URLSearchParams(location.search);
+    var hash = location.hash.replace(/^#/, '').split('/');
+    var to = '#/';
+    if (page === 'nahw.html') {
+        to = p.has('surah') ? '#/ayah/' + p.get('surah') + '/' + (p.get('ayah') || 1) + (p.get('word') ? '?word=' + p.get('word') : '') : '#/ayah';
+    } else if (page === 'sarf-learn.html' || page === 'sarf.html') {
+        var lessons = ['roots', 'families', 'members', 'weak-verbs', 'hamza-doubling', 'quadriliterals', 'derived-nouns', 'plurals'];
+        var id = lessons.indexOf(hash[1]) >= 0 ? hash[1] : hash[0];
+        to = hash[0] === 'drills' ? '#/practice' : lessons.indexOf(id) >= 0 ? '#/learn/sarf-' + id : '#/learn?level=5';
+    } else if (page === 'learn.html') {
+        to = hash[0] === 'lesson' && hash[1] ? '#/learn/' + hash[1] : '#/learn';
+    } else if (page === 'about.html') {
+        to = '#/about';
+    } else if (page === 'account.html') {
+        to = '#/account';
+    }
+    location.replace('./' + to);
+})();
+</script>
+</head>
+<body><p><a href="./">Continue to Bayān</a></p></body>
+</html>

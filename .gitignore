@@ -20,3 +20,13 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Reference textbooks (copyrighted; not for publication)
+*.pdf
+
+# Local Claude Code settings
+.claude/settings.local.json
+node_modules/
+dist/
+.env
+.env.local

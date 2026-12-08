@@ -1,0 +1,207 @@
+{
+  "lessons": {
+    "r-alphabet": {
+      "blocks": [
+        { "t": "p", "x": "Arabic is written and read from **right to left**. It has 28 letters. All of them are consonants, and three of them ([[ا]], [[و]] and [[ي]]) also lengthen vowels, as you will see in a later lesson." },
+        { "t": "p", "x": "Read each letter aloud with its name. The sound is usually the first sound of the name." },
+        { "t": "examples", "compact": true, "items": [
+          { "ar": "ا", "tr": "alif", "en": "carries a vowel" },
+          { "ar": "ب", "tr": "bāʾ", "en": "b" },
+          { "ar": "ت", "tr": "tāʾ", "en": "t" },
+          { "ar": "ث", "tr": "thāʾ", "en": "th in “think”" },
+          { "ar": "ج", "tr": "jīm", "en": "j" },
+          { "ar": "ح", "tr": "ḥāʾ", "en": "breathy h from the throat" },
+          { "ar": "خ", "tr": "khāʾ", "en": "ch in “loch”" },
+          { "ar": "د", "tr": "dāl", "en": "d" },
+          { "ar": "ذ", "tr": "dhāl", "en": "th in “this”" },
+          { "ar": "ر", "tr": "rāʾ", "en": "rolled r" },
+          { "ar": "ز", "tr": "zāy", "en": "z" },
+          { "ar": "س", "tr": "sīn", "en": "s" },
+          { "ar": "ش", "tr": "shīn", "en": "sh" },
+          { "ar": "ص", "tr": "ṣād", "en": "heavy s" },
+          { "ar": "ض", "tr": "ḍād", "en": "heavy d" },
+          { "ar": "ط", "tr": "ṭāʾ", "en": "heavy t" },
+          { "ar": "ظ", "tr": "ẓāʾ", "en": "heavy dh" },
+          { "ar": "ع", "tr": "ʿayn", "en": "squeezed in the throat" },
+          { "ar": "غ", "tr": "ghayn", "en": "gargled gh" },
+          { "ar": "ف", "tr": "fāʾ", "en": "f" },
+          { "ar": "ق", "tr": "qāf", "en": "deep k from the back of the mouth" },
+          { "ar": "ك", "tr": "kāf", "en": "k" },
+          { "ar": "ل", "tr": "lām", "en": "l" },
+          { "ar": "م", "tr": "mīm", "en": "m" },
+          { "ar": "ن", "tr": "nūn", "en": "n" },
+          { "ar": "ه", "tr": "hāʾ", "en": "h" },
+          { "ar": "و", "tr": "wāw", "en": "w" },
+          { "ar": "ي", "tr": "yāʾ", "en": "y" }
+        ] },
+        { "t": "h", "x": "Letters that share a shape" },
+        { "t": "p", "x": "Many letters have the same outline and differ only in their dots. Learn them as groups: [[ب ت ث]], then [[ج ح خ]], [[د ذ]], [[ر ز]], [[س ش]], [[ص ض]], [[ط ظ]], [[ع غ]] and [[ف ق]]." },
+        { "t": "note", "x": "The “heavy” letters [[ص ض ط ظ]] are said with the back of the tongue raised, which gives the vowel after them a fuller sound. Listening to a reciter is the best way to learn them." }
+      ],
+      "quiz": [
+        { "q": "In which direction is Arabic read?", "options": ["Right to left", "Left to right", "Top to bottom", "Either direction"], "a": 0, "why": "Arabic lines begin at the right margin and run to the left." },
+        { "q": "What is the name of the letter [[ث]]?", "options": ["bāʾ", "tāʾ", "thāʾ", "nūn"], "a": 2, "why": "Three dots above this shape make it thāʾ. One dot below is bāʾ and two dots above is tāʾ." },
+        { "q": "Which letter makes the “sh” sound?", "options": ["[[س]]", "[[ش]]", "[[ص]]", "[[ث]]"], "a": 1, "why": "Shīn [[ش]] is sīn [[س]] with three dots added." },
+        { "q": "What separates [[ج]], [[ح]] and [[خ]] from one another?", "options": ["Their dots", "Their size", "Their direction", "Nothing; they are one letter"], "a": 0, "why": "Jīm has a dot below, ḥāʾ has none, and khāʾ has a dot above." },
+        { "q": "Which of these is ʿayn?", "options": ["[[غ]]", "[[ح]]", "[[ه]]", "[[ع]]"], "a": 3, "why": "ʿAyn [[ع]] has no dot. With a dot it becomes ghayn [[غ]]." }
+      ]
+    },
+    "r-joining": {
+      "blocks": [
+        { "t": "p", "x": "Arabic has no separate printed and handwritten styles. Letters inside a word join to each other, and a letter’s shape shifts a little depending on whether it stands alone, begins a word, sits in the middle, or ends it." },
+        { "t": "table", "head": ["Letter", "Alone", "Start", "Middle", "End"], "rows": [
+          ["bāʾ", "[[ب]]", "[[بـ]]", "[[ـبـ]]", "[[ـب]]"],
+          ["ʿayn", "[[ع]]", "[[عـ]]", "[[ـعـ]]", "[[ـع]]"],
+          ["kāf", "[[ك]]", "[[كـ]]", "[[ـكـ]]", "[[ـك]]"],
+          ["mīm", "[[م]]", "[[مـ]]", "[[ـمـ]]", "[[ـم]]"],
+          ["hāʾ", "[[ه]]", "[[هـ]]", "[[ـهـ]]", "[[ـه]]"],
+          ["yāʾ", "[[ي]]", "[[يـ]]", "[[ـيـ]]", "[[ـي]]"]
+        ] },
+        { "t": "p", "x": "The core of the letter and its dots stay the same. What changes is the tail, which is kept only when nothing follows." },
+        { "t": "h", "x": "Six letters that do not join forward" },
+        { "t": "p", "x": "[[ا]], [[د]], [[ذ]], [[ر]], [[ز]] and [[و]] join to the letter before them but never to the letter after. The next letter starts afresh." },
+        { "t": "examples", "items": [
+          { "ar": "كتب", "en": "[[ك]] + [[ت]] + [[ب]], all joined" },
+          { "ar": "باب", "en": "[[ا]] does not join forward, so the last [[ب]] stands alone" },
+          { "ar": "ورد", "en": "[[و]] + [[ر]] + [[د]], none of them join forward" }
+        ] },
+        { "t": "h", "x": "Four extra shapes" },
+        { "t": "p", "x": "**Tāʾ marbūṭah** [[ة]] is a tāʾ that appears only at the end of a word and is often a sign of a feminine word. **Alif maqṣūrah** [[ى]] is a yāʾ shape without dots, read as a long “ā” at the end of a word. **Hamzah** [[ء]] is a catch in the throat and often sits on a seat: [[أ]], [[إ]], [[ؤ]] or [[ئ]]. When lām meets alif they are written together as [[لا]]." }
+      ],
+      "quiz": [
+        { "q": "Which of these letters never joins to the letter after it?", "options": ["[[ب]]", "[[د]]", "[[س]]", "[[م]]"], "a": 1, "why": "Dāl is one of the six letters that do not join forward: [[ا د ذ ر ز و]]." },
+        { "q": "In [[باب]], why is the final [[ب]] written on its own?", "options": ["It is a different letter", "Final letters never join", "The alif before it does not join forward", "It is a spelling mistake"], "a": 2, "why": "Alif joins only to the letter before it, so whatever follows starts afresh." },
+        { "q": "Which is the form of ʿayn at the start of a word?", "options": ["[[ـع]]", "[[ـعـ]]", "[[ع]]", "[[عـ]]"], "a": 3, "why": "At the start, ʿayn joins only on its left side and loses its tail." },
+        { "q": "Where can [[ة]] appear?", "options": ["Only at the end of a word", "Only at the start of a word", "Anywhere", "Only after alif"], "a": 0, "why": "Tāʾ marbūṭah is always the last letter of its word." },
+        { "q": "Which letters make up [[كتب]]?", "options": ["[[ك ب ت]]", "[[ل ت ب]]", "[[ك ت ب]]", "[[ك ث ب]]"], "a": 2, "why": "Reading from the right: kāf, tāʾ, bāʾ." }
+      ]
+    },
+    "r-short-vowels": {
+      "blocks": [
+        { "t": "p", "x": "The letters are consonants. The short vowel that follows each consonant is shown by a small mark written above or below it. There are three." },
+        { "t": "table", "head": ["Mark", "Name", "Sound", "On bāʾ"], "rows": [
+          ["A stroke above", "fatḥah", "a", "[[بَ]] ba"],
+          ["A stroke below", "kasrah", "i", "[[بِ]] bi"],
+          ["A small wāw above", "ḍammah", "u", "[[بُ]] bu"]
+        ] },
+        { "t": "p", "x": "Read each word slowly, one letter and its vowel at a time." },
+        { "t": "examples", "items": [
+          { "ar": "كَتَبَ", "tr": "ka-ta-ba", "en": "he wrote" },
+          { "ar": "خَلَقَ", "tr": "kha-la-qa", "en": "he created" },
+          { "ar": "عَلِمَ", "tr": "ʿa-li-ma", "en": "he knew" },
+          { "ar": "حَسُنَ", "tr": "ḥa-su-na", "en": "it was good" },
+          { "ar": "كُتِبَ", "tr": "ku-ti-ba", "en": "it was written" },
+          { "ar": "ذُكِرَ", "tr": "dhu-ki-ra", "en": "it was mentioned" }
+        ] },
+        { "t": "note", "x": "Compare [[كَتَبَ]] and [[كُتِبَ]]. The letters are identical and only the vowels differ, yet the meaning moves from “he wrote” to “it was written”. This is why the vowel marks matter so much. Everyday Arabic is usually printed without them, but the Quran is always fully marked." }
+      ],
+      "quiz": [
+        { "q": "How is [[بِ]] read?", "options": ["ba", "bi", "bu", "b"], "a": 1, "why": "The stroke below the letter is kasrah, the “i” sound." },
+        { "q": "Which vowel mark is written below its letter?", "options": ["fatḥah", "ḍammah", "kasrah", "All three"], "a": 2, "why": "Fatḥah and ḍammah sit above the letter. Kasrah sits below." },
+        { "q": "How is [[كَتَبَ]] read?", "options": ["kutiba", "kitaba", "katabu", "kataba"], "a": 3, "why": "Each of the three letters carries a fatḥah: ka-ta-ba." },
+        { "q": "How is [[عَلِمَ]] read?", "options": ["ʿalima", "ʿalama", "ʿulima", "ʿilma"], "a": 0, "why": "Fatḥah on ʿayn, kasrah on lām, fatḥah on mīm." },
+        { "q": "What sound does ḍammah give?", "options": ["a", "i", "u", "No vowel"], "a": 2, "why": "Ḍammah is the small wāw shape above the letter and gives “u”." }
+      ]
+    },
+    "r-long-vowels": {
+      "blocks": [
+        { "t": "p", "x": "Each short vowel can be stretched to about twice its length. A short vowel becomes long when it is followed by its matching letter." },
+        { "t": "table", "head": ["Short vowel", "Followed by", "Long sound", "Example"], "rows": [
+          ["fatḥah", "[[ا]]", "ā", "[[قَالَ]] qāla, he said"],
+          ["kasrah", "[[ي]]", "ī", "[[قِيلَ]] qīla, it was said"],
+          ["ḍammah", "[[و]]", "ū", "[[يَقُولُ]] yaqūlu, he says"]
+        ] },
+        { "t": "p", "x": "In the Quran a long “ā” is sometimes written with a small upright alif above the letter instead of a full alif, as in [[هَٰذَا]] (hādhā, “this”)." },
+        { "t": "h", "x": "Sukūn: no vowel" },
+        { "t": "p", "x": "A small circle above a letter is a **sukūn**. It tells you the letter has no vowel, so you close the syllable on it." },
+        { "t": "examples", "items": [
+          { "ar": "قُلْ", "tr": "qul", "en": "say!" },
+          { "ar": "مِنْ", "tr": "min", "en": "from" },
+          { "ar": "لَمْ", "tr": "lam", "en": "did not" },
+          { "ar": "يَعْلَمُ", "tr": "yaʿ-la-mu", "en": "he knows" }
+        ] },
+        { "t": "h", "x": "Two gliding sounds" },
+        { "t": "p", "x": "When fatḥah is followed by [[و]] or [[ي]] carrying a sukūn, the two blend into a glide: “aw” or “ay”." },
+        { "t": "examples", "items": [
+          { "ar": "يَوْم", "tr": "yawm", "en": "day" },
+          { "ar": "قَوْل", "tr": "qawl", "en": "speech" },
+          { "ar": "بَيْت", "tr": "bayt", "en": "house" },
+          { "ar": "خَيْر", "tr": "khayr", "en": "good" }
+        ] }
+      ],
+      "quiz": [
+        { "q": "How is [[قَالَ]] read?", "options": ["qala", "qāla", "qīla", "qūla"], "a": 1, "why": "Fatḥah followed by alif gives a long “ā”." },
+        { "q": "What does a sukūn tell you?", "options": ["The letter is doubled", "The vowel is long", "The letter is silent", "The letter has no vowel after it"], "a": 3, "why": "You still pronounce the consonant; you simply do not add a vowel after it." },
+        { "q": "How is [[يَوْم]] read?", "options": ["yawm", "yūm", "yawam", "yom"], "a": 0, "why": "Fatḥah followed by wāw with sukūn is the glide “aw”." },
+        { "q": "Which word contains a long “ī”?", "options": ["[[قَالَ]]", "[[قُلْ]]", "[[قِيلَ]]", "[[يَقُولُ]]"], "a": 2, "why": "In [[قِيلَ]] the kasrah on qāf is followed by yāʾ." },
+        { "q": "How is [[مِنْ]] read?", "options": ["mina", "man", "mīn", "min"], "a": 3, "why": "Kasrah on mīm, then nūn with sukūn." }
+      ]
+    },
+    "r-shaddah-tanwin": {
+      "blocks": [
+        { "t": "h", "x": "Shaddah: a doubled letter" },
+        { "t": "p", "x": "A small “w” shape above a letter is a **shaddah**. Pronounce the letter twice: once to close a syllable and once to open the next. Its vowel is written with the shaddah." },
+        { "t": "examples", "items": [
+          { "ar": "رَبّ", "tr": "rabb", "en": "Lord" },
+          { "ar": "عَلَّمَ", "tr": "ʿal-la-ma", "en": "he taught" },
+          { "ar": "إِنَّ", "tr": "in-na", "en": "indeed" },
+          { "ar": "جَنَّة", "tr": "jan-nah", "en": "garden" }
+        ] },
+        { "t": "h", "x": "Tanwīn: the “n” ending" },
+        { "t": "p", "x": "When a vowel mark is written double at the end of a word, add an “n” sound after the vowel. This is **tanwīn**. The fatḥah form is usually written with an extra alif that is not pronounced." },
+        { "t": "examples", "items": [
+          { "ar": "كِتَابٌ", "tr": "kitābun", "en": "a book" },
+          { "ar": "كِتَابًا", "tr": "kitāban", "en": "a book" },
+          { "ar": "كِتَابٍ", "tr": "kitābin", "en": "a book" }
+        ] },
+        { "t": "p", "x": "All three mean “a book”. Why the vowel changes is the subject of Level 2." },
+        { "t": "h", "x": "الـ: “the”" },
+        { "t": "p", "x": "The prefix [[الـ]] means “the”. A word never carries both [[الـ]] and tanwīn: it is [[كِتَابٌ]] or [[الْكِتَابُ]]." },
+        { "t": "p", "x": "Before half of the letters, called **moon letters**, the lām is pronounced. Before the other half, called **sun letters**, the lām is silent and the next letter is doubled instead. The marks tell you which: a sukūn on the lām means pronounce it, a shaddah on the next letter means skip it." },
+        { "t": "examples", "items": [
+          { "ar": "الْقَمَرُ", "tr": "al-qamaru", "en": "the moon" },
+          { "ar": "الْكِتَابُ", "tr": "al-kitābu", "en": "the book" },
+          { "ar": "الشَّمْسُ", "tr": "ash-shamsu", "en": "the sun" },
+          { "ar": "النَّاسُ", "tr": "an-nāsu", "en": "the people" }
+        ] }
+      ],
+      "quiz": [
+        { "q": "What does a shaddah do?", "options": ["Doubles the letter", "Lengthens the vowel", "Removes the vowel", "Adds an “n” sound"], "a": 0, "why": "The letter is pronounced twice, closing one syllable and opening the next." },
+        { "q": "How is [[كِتَابٌ]] read?", "options": ["kitābu", "kitāban", "kitābun", "kitābin"], "a": 2, "why": "A double ḍammah is “un”." },
+        { "q": "How is [[الشَّمْسُ]] read?", "options": ["al-shamsu", "ash-shamsu", "a-shamsu", "al-shamsun"], "a": 1, "why": "Shīn is a sun letter. The lām is silent and the shīn is doubled, as its shaddah shows." },
+        { "q": "Which of these cannot be a correct word?", "options": ["[[كِتَابٌ]]", "[[الْكِتَابُ]]", "[[كِتَابًا]]", "[[الْكِتَابٌ]]"], "a": 3, "why": "A word never has both [[الـ]] and tanwīn." },
+        { "q": "How is [[عَلَّمَ]] read?", "options": ["ʿalama", "ʿālama", "ʿallama", "ʿalima"], "a": 2, "why": "The shaddah on lām doubles it: ʿal-la-ma." }
+      ]
+    },
+    "r-first-words": {
+      "blocks": [
+        { "t": "p", "x": "You now know every mark needed to sound out the Quran. Read the opening of Al-Fātiḥah one word at a time." },
+        { "t": "examples", "items": [
+          { "ar": "بِسْمِ", "tr": "bismi", "en": "in the name" },
+          { "ar": "اللَّهِ", "tr": "Allāhi", "en": "of Allah" },
+          { "ar": "الرَّحْمَٰنِ", "tr": "ar-raḥmāni", "en": "the Most Merciful" },
+          { "ar": "الرَّحِيمِ", "tr": "ar-raḥīmi", "en": "the Ever Merciful" },
+          { "ar": "الْحَمْدُ", "tr": "al-ḥamdu", "en": "all praise" },
+          { "ar": "لِلَّهِ", "tr": "lillāhi", "en": "is for Allah" },
+          { "ar": "رَبِّ", "tr": "rabbi", "en": "Lord" },
+          { "ar": "الْعَالَمِينَ", "tr": "al-ʿālamīna", "en": "of the worlds" },
+          { "ar": "مَالِكِ", "tr": "māliki", "en": "Master" },
+          { "ar": "يَوْمِ", "tr": "yawmi", "en": "of the Day" },
+          { "ar": "الدِّينِ", "tr": "ad-dīni", "en": "of Judgment" }
+        ] },
+        { "t": "h", "x": "Joining words as you read" },
+        { "t": "p", "x": "The alif of [[الـ]] is only pronounced when you begin with it. When another word comes before it, you pass straight from that word’s last vowel to the lām, or to the doubled sun letter. So [[بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ]] is read bismi-llāhi-r-raḥmāni-r-raḥīm." },
+        { "t": "h", "x": "Stopping" },
+        { "t": "p", "x": "When you pause at the end of an ayah, drop the final short vowel: ar-raḥīm, not ar-raḥīmi, and al-ʿālamīn, not al-ʿālamīna." },
+        { "t": "note", "x": "Next step: open Al-Fātiḥah in Ayah Study from the Nahw menu and read each ayah aloud before looking at the word meanings." }
+      ],
+      "quiz": [
+        { "q": "How is [[الْحَمْدُ]] read?", "options": ["al-ḥamdu", "aḥ-ḥamdu", "al-ḥamdi", "al-ḥamada"], "a": 0, "why": "The sukūn on lām shows it is pronounced, and the word ends in ḍammah." },
+        { "q": "How is [[رَبِّ]] read?", "options": ["rabi", "rabbu", "rabbi", "rābi"], "a": 2, "why": "Bāʾ carries a shaddah with kasrah: rab-bi." },
+        { "q": "In [[الدِّينِ]], what happens to the lām?", "options": ["It is pronounced normally", "It is silent and the dāl is doubled", "It is doubled", "It becomes a nūn"], "a": 1, "why": "Dāl is a sun letter, shown by the shaddah on it: ad-dīni." },
+        { "q": "How is [[يَوْمِ]] read?", "options": ["yūmi", "yawmu", "yawami", "yawmi"], "a": 3, "why": "Fatḥah then wāw with sukūn is “aw”, and mīm carries kasrah." },
+        { "q": "Reading on from [[بِسْمِ]] into [[اللَّهِ]], what happens to the first alif of [[اللَّهِ]]?", "options": ["It is not pronounced", "It is lengthened", "It becomes a hamzah", "It is read as “a”"], "a": 0, "why": "This alif is only sounded when you start on it. Here you read bismi-llāhi." }
+      ]
+    }
+  }
+}

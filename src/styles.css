@@ -1,0 +1,245 @@
+:root {
+    --ink: #273c33;
+    --ink-2: #4e5e54;
+    --ink-3: #5d6b62;
+    --line: #dcddd2;
+    --surface: #fdfcf8;
+    --surface-2: #eeefe7;
+    --brand: #254c3e;
+    --brand-soft: #e3ece5;
+    --accent: #8a6337;
+    --right: #2f7a52;
+    --right-bg: #e4f1e8;
+    --wrong: #a33b30;
+    --wrong-bg: #fbeae6;
+    --font-display: 'Lora', Georgia, serif;
+    --font-ar: 'Amiri', 'Traditional Arabic', serif;
+    --font-quran: 'Amiri Quran', 'Amiri', serif;
+}
+
+:root[data-theme="dark"] {
+    --ink: #f2eee5;
+    --ink-2: #cbd4c9;
+    --ink-3: #a9b6ab;
+    --line: #34443a;
+    --surface: #1b2621;
+    --surface-2: #22302a;
+    --brand: #8fc7a4;
+    --brand-soft: #24392f;
+    --accent: #dbba91;
+    --right: #8fc7a4;
+    --right-bg: #20372b;
+    --wrong: #f0a39a;
+    --wrong-bg: #3a2522;
+}
+
+html, body { margin: 0; }
+body { -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4, p { margin: 0; }
+h1, h2 { font-family: var(--font-display); font-weight: 500; letter-spacing: -.01em; }
+a { color: var(--brand); }
+
+/* ---------- shell ---------- */
+.shell { min-height: 100vh; overflow: visible !important; }
+.shell > .n-layout-scroll-container { overflow: visible !important; }
+.shell-sider { position: sticky !important; top: 0; height: 100vh; align-self: flex-start; }
+.shell-main, .shell-main > .n-layout-scroll-container { overflow: visible !important; }
+.sider-brand {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    height: 64px;
+    padding: 0 1.25rem;
+    color: var(--ink);
+    font: 600 1.35rem/1 var(--font-display);
+    text-decoration: none;
+    white-space: nowrap;
+}
+.brand-mark { display: inline-grid; place-items: center; color: var(--brand); }
+.brand-mark svg { width: 1.6rem; height: 1.6rem; }
+
+.shell-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    height: 64px;
+    padding: 0 clamp(1rem, 3vw, 2rem);
+}
+.header-title { font: 500 1.1rem var(--font-display); color: var(--ink-2); }
+.header-brand { display: flex; gap: .45rem; align-items: center; color: var(--ink); text-decoration: none; font: 600 1.25rem var(--font-display); }
+.header-actions { margin-left: auto; display: flex; align-items: center; gap: .5rem; }
+.header-actions a { text-decoration: none; }
+.streak-tag { font-weight: 700; }
+
+.shell-content-inner {
+    max-width: 76rem;
+    margin: 0 auto;
+    padding: clamp(1rem, 3vw, 2.25rem) clamp(1rem, 3vw, 2rem) 2rem;
+}
+.shell-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: .5rem 1rem;
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+    color: var(--ink-3);
+    font-size: .875rem;
+}
+.shell-footer nav { display: flex; gap: 1rem; }
+
+.bottom-nav {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 20;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding-bottom: env(safe-area-inset-bottom);
+    background: var(--surface);
+    border-top: 1px solid var(--line);
+}
+.bottom-nav a {
+    display: grid;
+    justify-items: center;
+    gap: .1rem;
+    padding: .45rem 0 .5rem;
+    color: var(--ink-3);
+    font-size: .7rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+.bottom-nav a.active { color: var(--brand); }
+
+.mobile-only { display: none !important; }
+
+@media (max-width: 800px) {
+    .shell-sider, .desktop-only { display: none !important; }
+    .mobile-only { display: flex !important; }
+    .bottom-nav.mobile-only { display: grid !important; }
+    .shell-content-inner { padding-bottom: 6rem; }
+}
+
+/* ---------- page furniture ---------- */
+.page-head { margin-bottom: 1.5rem; }
+.page-head h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; }
+.page-head p { margin-top: .5rem; color: var(--ink-2); max-width: 46rem; font-size: 1.05rem; line-height: 1.65; }
+.kicker { color: var(--accent); font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.muted { color: var(--ink-3); }
+.stack > * + * { margin-top: 1rem; }
+.grid-auto { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
+.section-title { font-size: 1.35rem; margin: 2rem 0 .85rem; }
+.card-link { text-decoration: none; color: inherit; display: block; height: 100%; }
+.card-link .n-card { height: 100%; transition: border-color .15s, transform .15s; }
+.card-link:hover .n-card { border-color: var(--brand); transform: translateY(-1px); }
+
+/* ---------- Arabic ---------- */
+.ar { font-family: var(--font-ar); font-size: 1.3em; line-height: 1.4; color: var(--ink); }
+.ar-big { font: 2rem/1.7 var(--font-ar); }
+.quran { font: 2rem/2.2 var(--font-quran); direction: rtl; text-align: right; color: var(--ink); }
+[lang="ar"] { font-family: var(--font-ar); }
+
+/* ---------- lesson content ---------- */
+.lesson-content { max-width: 48rem; font-size: 1.05rem; line-height: 1.8; color: var(--ink-2); }
+.lesson-content > * + * { margin-top: 1rem; }
+.lesson-content h2 { margin-top: 2rem; font-size: 1.4rem; color: var(--ink); }
+.lesson-content strong { color: var(--ink); }
+.lesson-content ul { padding-inline-start: 1.3rem; }
+.lesson-content li + li { margin-top: .5rem; }
+.lesson-content bdi[lang="ar"], .lesson-content .arabic-text, .lesson-content .arabic-term { font-family: var(--font-ar); font-size: 1.3em; color: var(--ink); }
+.lesson-content .arabic-term { color: var(--accent); }
+.lesson-note {
+    padding: .85rem 1.1rem;
+    border-inline-start: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    background: var(--surface-2);
+}
+.table-scroll { overflow-x: auto; }
+.lesson-content table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.lesson-content th, .lesson-content td { padding: .55rem .6rem; border-bottom: 1px solid var(--line); text-align: start; vertical-align: middle; }
+.lesson-content thead th { color: var(--ink-3); font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+.lesson-content td[lang="ar"] { font-size: 1.45rem; }
+.lesson-content details { border: 1px solid var(--line); border-radius: 10px; padding: .6rem 1rem; }
+.lesson-content summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.lesson-content dl.lesson-examples { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: .65rem; }
+.lesson-content dl.lesson-examples > div { border: 1px solid var(--line); border-radius: 10px; padding: .6rem; text-align: center; }
+.lesson-content dl.lesson-examples dt { font: 1.8rem/1.6 var(--font-ar); color: var(--ink); }
+.lesson-content dl.lesson-examples dd { margin: 0; font-size: .9rem; }
+
+.example-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: .65rem; padding: 0; list-style: none; }
+.example-grid.compact { grid-template-columns: repeat(auto-fill, minmax(5.8rem, 1fr)); }
+.example-grid li {
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    gap: .1rem;
+    margin: 0 !important;
+    padding: .7rem .5rem;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+    text-align: center;
+    line-height: 1.4;
+}
+.example-ar { font: 1.9rem/1.7 var(--font-ar); color: var(--ink); }
+.example-tr { color: var(--accent); font-size: .85rem; font-style: italic; }
+.example-en { color: var(--ink-2); font-size: .85rem; }
+
+/* ---------- quiz ---------- */
+.quiz-prompt { font-size: 1.15rem; line-height: 1.55; font-weight: 600; color: var(--ink); }
+.quiz-option {
+    display: block;
+    width: 100%;
+    min-height: 3rem;
+    padding: .6rem 1rem;
+    border: 1.5px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+    transition: border-color .12s, background .12s;
+}
+.quiz-option + .quiz-option { margin-top: .6rem; }
+.quiz-option:hover:not(:disabled) { border-color: var(--brand); background: var(--brand-soft); }
+.quiz-option:disabled { cursor: default; opacity: .75; }
+.quiz-option.right { border-color: var(--right); background: var(--right-bg); opacity: 1; font-weight: 600; }
+.quiz-option.wrong { border-color: var(--wrong); background: var(--wrong-bg); color: var(--wrong); opacity: 1; }
+.quiz-option .key { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; margin-inline-end: .6rem; border: 1px solid var(--line); border-radius: 6px; font-size: .75rem; color: var(--ink-3); }
+.quiz-option .ar, .quiz-prompt .ar, .quiz-why .ar { font-size: 1.35em; }
+
+/* ---------- Ayah Study ---------- */
+.word-grid { display: flex; flex-wrap: wrap; direction: rtl; gap: .6rem; padding: 0; margin: 0; list-style: none; }
+.word-tile {
+    display: grid;
+    justify-items: center;
+    gap: .15rem;
+    min-width: 5.5rem;
+    padding: .55rem .75rem .6rem;
+    border: 1.5px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    cursor: pointer;
+}
+.word-tile:hover, .word-tile.active { border-color: var(--brand); background: var(--brand-soft); }
+.word-tile .w-ar { font: 1.7rem/1.6 var(--font-quran); }
+.word-tile .w-en { direction: ltr; font-size: .8rem; color: var(--ink-2); max-width: 9rem; text-align: center; line-height: 1.3; }
+
+.irab {
+    direction: rtl;
+    text-align: right;
+    font: 1.25rem/2.1 var(--font-ar);
+    color: var(--ink);
+}
+.irab h2 { font: 700 1.35rem/1.6 var(--font-ar); margin-bottom: .75rem; color: var(--brand); }
+.irab p { margin: 0 0 1rem; }
+.irab .irab-term { color: var(--accent); font-weight: 700; }
+.irab a { color: var(--ink-3); font-size: .9em; }
+.urdu { direction: rtl; text-align: right; font: 1.2rem/2 'Noto Nastaliq Urdu', var(--font-ar); }
+.lesson-html > * + * { margin-top: 1rem; }
