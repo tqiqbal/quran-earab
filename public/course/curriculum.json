@@ -205,32 +205,79 @@
     },
     {
       "id": 13,
-      "title": "Chapters 12–20: advanced Nahw",
-      "arabic": "نَحْو مُتَقَدِّم",
+      "title": "Chapters 12–13: relative ism and compound ṣifah",
+      "arabic": "الْمَوْصُول وَالصِّفَة",
       "track": "Nahw",
-      "summary": "Relative isms, compound ṣifah, conditional sentences, ḥāl and tamyīz, numbers, afʿāl al-shurūʿ, taʿajjub and badal, then exception, the munādā and special isms.",
+      "summary": "The ism mawṣūl and its ṣilah, the ʿāʾid, and sentences and fragments used as a ṣifah.",
       "file": "course/level-13.json",
       "lessons": [
-        { "id": "a-relative", "title": "Relative clauses", "summary": "الَّذِي, مَنْ and مَا." },
-        { "id": "a-sentence-sifah", "title": "Sentences that describe", "summary": "A sentence or jarr phrase as an adjective." },
-        { "id": "a-conditional", "title": "Conditional sentences", "summary": "“If… then…”" },
-        { "id": "a-hal-tamyiz", "title": "Ḥāl and tamyīz", "summary": "Describing how and specifying what." },
-        { "id": "a-numbers", "title": "Numbers in the Quran", "summary": "Counting rules, ordinals and fractions." },
-        { "id": "a-shuru", "title": "Verbs of nearness and beginning", "summary": "كَادَ, عَسَى and طَفِقَ." },
-        { "id": "a-taajjub", "title": "Amazement, praise and blame", "summary": "مَا أَفْعَلَهُ, نِعْمَ and بِئْسَ." },
-        { "id": "a-badal", "title": "Badal: the substitute", "summary": "Whole for whole, part for whole, aspect for whole." },
+        { "id": "n12-1-intro", "title": "12.1 al-Ism al-mawṣūl wa-ṣilatuhu", "summary": "The two parts of the compound ism, and the relative isms." },
+        { "id": "n12-2-usage", "title": "12.2 Usage", "summary": "The roles an ism mawṣūl and its ṣilah can play." },
+        { "id": "n12-3-role", "title": "12.3–12.4 Role and status", "summary": "Hints for finding its role, and labeling it fī maḥall." },
+        { "id": "n12-5-aid", "title": "12.5–12.6 The ʿāʾid", "summary": "Recognising and constructing the pronoun that refers back." },
+        { "id": "n13-1-types", "title": "13.1 Types of ṣifah", "summary": "Single ism, ism mawṣūl, sentences and fragments as ṣifah." },
+        { "id": "n13-2-jumla", "title": "13.2–13.3 Ṣifah as a sentence", "summary": "Jumla ismiyya and jumla fiʿliyya describing a common ism." },
+        { "id": "n13-4-idafah-jarr", "title": "13.4–13.5 Ṣifah as iḍāfah or jārr-majrūr", "summary": "[[غَيْر]], [[ذُو]], [[مِثْل]], and a jārr-majrūr as ṣifah." }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Chapters 14–16: sharṭ, ḥāl and tamyīz",
+      "arabic": "الشَّرْط وَالْحَال وَالتَّمْيِيز",
+      "track": "Nahw",
+      "summary": "Conditional sentences and amr with its jawāb; the ḥāl in its three forms; and the tamyīz after isms and afʿāl.",
+      "file": "course/level-14.json",
+      "lessons": [
+        { "id": "n14-1-intro", "title": "14.1 al-Jumlah al-sharṭiyyah", "summary": "Sharṭ, jawāb al-sharṭ and the two groups of tools." },
+        { "id": "n14-2-jazimah", "title": "14.2 Adawāt jāzimah", "summary": "[[إِنْ]], [[مَنْ]], [[مَا]], [[أَيْنَمَا]]: rules, the [[فَـ]] on the jawāb, and min al-bayāniyyah." },
+        { "id": "n14-3-ghayr", "title": "14.3 Adawāt ghayr jāzimah", "summary": "[[لَوْ]] and [[إِذَا]]." },
+        { "id": "n14-6-amr", "title": "14.6 al-Amr wa-jawāb al-amr", "summary": "A command and its majzūm result." },
+        { "id": "n15-1-intro", "title": "15.1 al-Ḥāl", "summary": "Ḥāl and ṣāḥib al-ḥāl, rules, and the three forms." },
+        { "id": "n15-2-ism", "title": "15.2 Ḥāl as an ism", "summary": "Ism fāʿil, ism mafʿūl and maṣdar as ḥāl." },
+        { "id": "n15-3-jumla", "title": "15.3–15.4 Ḥāl as a sentence", "summary": "Muḍāriʿ, [[وَقَدْ]] + māḍī, and the wāw al-ḥāliyyah." },
+        { "id": "n15-5-construct", "title": "15.5–15.6 Constructing a ḥāl", "summary": "Four ways to build a ḥāl, and ḥāl in a jumla ismiyya." },
+        { "id": "n16-1-tamyiz", "title": "16.1–16.2 al-Tamyīz with isms", "summary": "Tamyīz after the ism tafḍīl and after numbers from eleven." },
+        { "id": "n16-3-afal", "title": "16.3 al-Tamyīz with afʿāl", "summary": "Afʿāl that need a tamyīz: [[زَادَ]], [[كَفَى]] and others." }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Chapters 17–20: numbers, shurūʿ, taʿajjub and badal",
+      "arabic": "الْعَدَد وَالتَّعَجُّب وَالْبَدَل",
+      "track": "Nahw",
+      "summary": "Numbers in the Quran from one to a hundred thousand, ordinals and fractions; afʿāl al-shurūʿ; expressions of amazement; and the badal.",
+      "file": "course/level-15.json",
+      "lessons": [
+        { "id": "n17-1-small", "title": "17.1–17.3 Numbers 1–10", "summary": "ʿAdad and maʿdūd; 1–2 as ṣifah; 3–10 with opposite gender." },
+        { "id": "n17-4-middle", "title": "17.4–17.7 Numbers 11–99", "summary": "Compound numbers, the tens, and the maʿdūd as tamyīz." },
+        { "id": "n17-8-large", "title": "17.8–17.13 Hundreds and thousands", "summary": "[[مِائَة]] and [[أَلْف]] in the Quran." },
+        { "id": "n17-14-ordinal", "title": "17.14–17.15 Ordinals and fractions", "summary": "[[فَاعِل]] ordinals and [[فُعُل]] fractions." },
+        { "id": "n18-shuru", "title": "18 Afʿāl al-shurūʿ", "summary": "[[طَفِقَ]] in the Quran, and afʿāl of beginning elsewhere." },
+        { "id": "n19-1-nima", "title": "19.1–19.3 Niʿma, biʾsa, ḥasuna, sāʾa", "summary": "Set expressions of praise and blame." },
+        { "id": "n19-4-ma-afala", "title": "19.4–19.5 Mā afʿalahu and afʿil bihi", "summary": "The two forms of “How … he is!”." },
+        { "id": "n20-badal", "title": "20 al-Badal", "summary": "A second ism that clarifies the first and matches its status." }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Beyond the book: exception, munādā, special isms",
+      "arabic": "زِيَادَات",
+      "track": "Nahw",
+      "summary": "Three topics the Nahw book does not give chapters of their own: exception with [[إِلَّا]], the one being called, and special isms. Kept from the earlier course.",
+      "file": "course/level-16.json",
+      "lessons": [
         { "id": "a-exception", "title": "Exception with إِلَّا", "summary": "“None… except…”" },
         { "id": "a-munada", "title": "Calling: the vocative", "summary": "يَا, أَيُّهَا, رَبَّنَا and اللَّهُمَّ." },
         { "id": "a-special-isms", "title": "Partly flexible words", "summary": "Isms that resist the usual endings." }
       ]
     },
     {
-      "id": 14,
+      "id": 17,
       "title": "Quranic style",
       "arabic": "أَسَالِيبُ الْقُرْآن",
       "track": "Nahw",
       "summary": "Features of Quranic grammar that change the meaning of an ayah: verbs with their particles, the many uses of مَا, special pronouns, tense shifts, oaths and more.",
-      "file": "course/level-14.json",
+      "file": "course/level-17.json",
       "lessons": [
         { "id": "x-prepositions", "title": "Verbs and their particles", "summary": "How the ḥarf after a verb changes its meaning." },
         { "id": "x-ma", "title": "The many uses of مَا", "summary": "Eight jobs and the clues for each." },
@@ -245,12 +292,12 @@
       ]
     },
     {
-      "id": 15,
+      "id": 18,
       "title": "Quran Iʿrab",
       "arabic": "إِعْرَابُ الْقُرْآن",
       "track": "Iʿrab",
       "summary": "Put everything together on real ayahs. Study every ayah of a passage in Ayah Study, with word meanings, roots, roles and the full Iʿrab, to complete it.",
-      "file": "course/level-15.json",
+      "file": "course/level-18.json",
       "lessons": [
         { "id": "q-fatihah", "title": "Al-Fātiḥah", "summary": "1:1–7. Every phrase type in seven ayahs." },
         { "id": "q-ikhlas", "title": "Al-Ikhlāṣ", "summary": "112:1–4. Nominal and verbal sentences." },

@@ -1,0 +1,199 @@
+{
+  "lessons": {
+    "a-exception": {
+      "blocks": [
+        { "t": "p", "x": "An exception [[الِاسْتِثْنَاء]] removes one thing from a larger group, usually with [[إِلَّا]] (“except”). What happens to the word after [[إِلَّا]] depends on the sentence before it." },
+        { "t": "h", "x": "1. A positive sentence" },
+        { "t": "p", "x": "When the sentence is positive and the larger group is mentioned, the excepted word is in **naṣb**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَسَجَدُوا إِلَّا إِبْلِيسَ", "tr": "fa-sajadū illā Iblīsa", "en": "So they prostrated, except Iblīs (2:34)" },
+            { "ar": "فَشَرِبُوا مِنْهُ إِلَّا قَلِيلًا مِنْهُمْ", "tr": "fa-sharibū minhu illā qalīlan minhum", "en": "They drank from it, except a few of them (2:249)" }
+          ]
+        },
+        { "t": "h", "x": "2. A negative sentence that names the group" },
+        { "t": "p", "x": "The excepted word may be naṣb, or it may copy the status of the group it is taken from: [[مَا فَعَلُوهُ إِلَّا قَلِيلٌ مِنْهُمْ]], “they would not have done it, except a few of them” (4:66). Here [[قَلِيلٌ]] is rafʿ, matching the “they” who are the doers." },
+        { "t": "h", "x": "3. A negative sentence with no group named" },
+        { "t": "p", "x": "This is the most common pattern in the Quran. The negative and [[إِلَّا]] together mean **“only”** or “nothing but”. The word after [[إِلَّا]] takes whatever status the sentence would give it if the negative and [[إِلَّا]] were removed." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ", "tr": "wa-mā Muḥammadun illā rasūlun", "en": "Muḥammad is only a messenger (3:144). [[رَسُولٌ]] is the predicate, in rafʿ." },
+            { "ar": "لَا إِلَٰهَ إِلَّا اللَّهُ", "tr": "lā ilāha illa llāhu", "en": "There is no god except Allah" },
+            { "ar": "إِنْ هُوَ إِلَّا ذِكْرٌ لِلْعَالَمِينَ", "tr": "in huwa illā dhikrun lil-ʿālamīna", "en": "It is nothing but a reminder to the worlds (81:27)" }
+          ]
+        },
+        { "t": "note", "x": "In the last example [[إِنْ]] does not mean “if”. When [[إِنْ]] is followed by [[إِلَّا]], it means “not”." },
+        { "t": "h", "x": "غَيْر" },
+        { "t": "p", "x": "[[غَيْر]] means “other than”. It is the first word of an iḍāfah, so the word after it is in jarr: [[غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ]], “not of those who earned anger” (1:7)." }
+      ],
+      "quiz": [
+        {
+          "q": "Why is [[إِبْلِيسَ]] in naṣb in [[فَسَجَدُوا إِلَّا إِبْلِيسَ]]?",
+          "options": ["It is the object of the verb", "It is excepted from a positive sentence", "It follows a ḥarf of jarr", "It is a ḥāl"],
+          "a": 1,
+          "why": "After [[إِلَّا]] in a positive sentence that names the group, the excepted word is naṣb."
+        },
+        {
+          "q": "What does [[وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ]] mean?",
+          "options": ["Muḥammad is not a messenger", "Whatever Muḥammad is, he is a messenger", "Muḥammad is only a messenger", "Except Muḥammad the messenger"],
+          "a": 2,
+          "why": "A negative followed by [[إِلَّا]] restricts: “nothing but”, “only”."
+        },
+        {
+          "q": "What does a negative word followed by [[إِلَّا]] express when no group is named?",
+          "options": ["Restriction: “only”", "A condition", "A question", "A wish"],
+          "a": 0,
+          "why": "The two together limit the statement to one thing."
+        },
+        {
+          "q": "In [[إِنْ هُوَ إِلَّا ذِكْرٌ]], what does [[إِنْ]] mean?",
+          "options": ["if", "indeed", "that", "not"],
+          "a": 3,
+          "why": "[[إِنْ]] followed by [[إِلَّا]] is a negative."
+        },
+        {
+          "q": "What status does the word after [[غَيْر]] take?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "The same as [[غَيْر]]"],
+          "a": 2,
+          "why": "[[غَيْر]] forms an iḍāfah, and the second word of an iḍāfah is always jarr."
+        }
+      ]
+    },
+    "a-munada": {
+      "blocks": [
+        { "t": "p", "x": "The **munādā** is the person called, usually after [[يَا]]. Its ending depends on what kind of noun it is." },
+        {
+          "t": "table",
+          "head": ["Kind", "Ending", "Example"],
+          "rows": [
+            ["Single name or a specific person", "ḍammah, no tanwīn", "[[يَا نُوحُ]], [[يَا آدَمُ]]"],
+            ["Muḍāf", "naṣb", "[[يَا أَهْلَ الْكِتَابِ]]"],
+            ["Indefinite, not a specific person", "naṣb with tanwīn", "[[يَا حَسْرَةً عَلَى الْعِبَادِ]] (36:30)"]
+          ]
+        },
+        { "t": "h", "x": "Nouns with الـ" },
+        { "t": "p", "x": "[[يَا]] cannot come directly before [[الـ]]. [[أَيُّهَا]] (or [[أَيَّتُهَا]] for feminine) is placed between them." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا", "en": "O you who believe." },
+            { "ar": "يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ", "en": "O reassured soul (89:27). [[النَّفْسُ]] is rafʿ, following [[أَيَّتُهَا]]." }
+          ]
+        },
+        { "t": "h", "x": "Dropped words" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "رَبَّنَا", "en": "Our Lord. [[يَا]] is dropped; [[رَبَّ]] is a muḍāf in naṣb." },
+            { "ar": "يَا قَوْمِ", "en": "O my people. The [[ي]] of “my” is dropped; the kasrah remains." },
+            { "ar": "يَا أَبَتِ", "en": "O my father (12:4). A tender form in which [[تِ]] replaces “my”." },
+            { "ar": "اللَّهُمَّ", "en": "O Allah. The final [[مَّ]] replaces [[يَا]]." }
+          ]
+        },
+        { "t": "note", "x": "[[يَا أَيُّهَا النَّاسُ]]: [[أَيُّ]] is the munādā, [[هَا]] is for attention, and [[النَّاسُ]] describes or explains [[أَيُّ]]." }
+      ],
+      "practice": [
+        { "q": "Al-Baqarah 2:21 · Why is [[النَّاسُ]] in rafʿ after [[يَا أَيُّهَا]]?", "a": "It follows [[أَيُّ]], the munādā, which is built on a ḍammah. [[النَّاسُ]] copies that ḍammah as its description.", "surah": 2, "ayah": 21, "rich": true },
+        { "q": "Al-Baqarah 2:201 · What is the iʿrab of [[رَبَّنَا]]?", "a": "A munādā with [[يَا]] dropped. [[رَبَّ]] is muḍāf, so it is naṣb, and [[نَا]] is the muḍāf ilayh.", "surah": 2, "ayah": 201, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What ending does [[نُوحُ]] take in [[يَا نُوحُ]]?",
+          "options": ["Ḍammah without tanwīn", "Fatḥah with tanwīn", "Kasrah", "Ḍammah with tanwīn"],
+          "a": 0,
+          "why": "A single proper name is built on a ḍammah."
+        },
+        {
+          "q": "Why is [[أَهْلَ]] naṣb in [[يَا أَهْلَ الْكِتَابِ]]?",
+          "options": ["It is an object", "It is a muḍāf munādā", "It is a ḥāl", "It follows [[الـ]]"],
+          "a": 1,
+          "why": "A muḍāf munādā is in naṣb."
+        },
+        {
+          "q": "What is placed between [[يَا]] and a noun with [[الـ]]?",
+          "options": ["[[هَٰذَا]]", "[[إِنَّ]]", "[[أَيُّهَا]] or [[أَيَّتُهَا]]", "Nothing"],
+          "a": 2,
+          "why": "[[يَا أَيُّهَا الَّذِينَ آمَنُوا]]."
+        },
+        {
+          "q": "What does the final [[مَّ]] of [[اللَّهُمَّ]] replace?",
+          "options": ["[[نَا]]", "[[الـ]]", "[[أَيُّهَا]]", "[[يَا]]"],
+          "a": 3,
+          "why": "It stands for the call."
+        },
+        {
+          "q": "In [[يَا قَوْمِ]], what has been dropped?",
+          "options": ["The [[ي]] of “my”", "The [[الـ]]", "The [[يَا]]", "Nothing"],
+          "a": 0,
+          "why": "The kasrah shows the missing [[ي]]."
+        }
+      ]
+    },
+    "a-special-isms": {
+      "blocks": [
+        { "t": "p", "x": "So far, status has shown itself as ḍammah, fatḥah or kasrah. Three groups of isms do not follow that pattern fully. Recognising them prevents most mistakes in reading iʿrāb." },
+        { "t": "h", "x": "1. Partly flexible words" },
+        { "t": "p", "x": "A **partly flexible** ism [[الْمَمْنُوعُ مِنَ الصَّرْفِ]] never takes tanwīn, and it shows jarr with a **fatḥah** instead of a kasrah." },
+        {
+          "t": "table",
+          "head": ["Kind", "Examples", "In jarr"],
+          "rows": [
+            ["Names that are non-Arabic or feminine", "[[إِبْرَاهِيمُ]], [[مَرْيَمُ]], [[مَكَّةُ]]", "[[إِلَىٰ إِبْرَاهِيمَ]]"],
+            ["Comparatives and colours on the pattern [[أَفْعَل]]", "[[أَكْبَرُ]], [[أَحْسَنُ]]", "[[بِأَحْسَنَ مِنْهَا]] (4:86)"],
+            ["Plurals shaped like [[مَفَاعِل]] or [[مَفَاعِيل]]", "[[مَسَاجِدُ]], [[مَصَابِيحُ]]", "[[بِمَصَابِيحَ]] (67:5)"]
+          ]
+        },
+        { "t": "p", "x": "The restriction is lifted when the word carries [[الـ]] or is the first word of an iḍāfah. Then it takes kasrah as usual: [[فِي الْمَسَاجِدِ]] (2:187) and [[فِي أَحْسَنِ تَقْوِيمٍ]] (95:4)." },
+        { "t": "h", "x": "2. Words whose ending never changes" },
+        { "t": "p", "x": "Pronouns, pointing words and relative isms are **fixed** [[مَبْنِيّ]]. [[هَٰذَا]], [[الَّذِينَ]] and [[مَنْ]] look the same in every status. Words that end in a long alif, such as [[مُوسَىٰ]] and [[الْهُدَىٰ]], cannot display a vowel on it either. In both cases you work out the status from the word’s position in the sentence." },
+        { "t": "h", "x": "3. The five isms" },
+        { "t": "p", "x": "A handful of words, including [[أَبٌ]] (father), [[أَخٌ]] (brother) and [[ذُو]] (possessor of), show their status with a **letter** when they are the first word of an iḍāfah." },
+        {
+          "t": "table",
+          "head": ["Status", "Sign", "Father", "Possessor of"],
+          "rows": [
+            ["Rafʿ", "[[و]]", "[[أَبُوكَ]]", "[[ذُو]]"],
+            ["Naṣb", "[[ا]]", "[[أَبَاكَ]]", "[[ذَا]]"],
+            ["Jarr", "[[ي]]", "[[أَبِيكَ]]", "[[ذِي]]"]
+          ]
+        },
+        { "t": "p", "x": "For example, [[وَاللَّهُ ذُو الْفَضْلِ الْعَظِيمِ]], “Allah is the possessor of great bounty” (2:105), where [[ذُو]] is the predicate, in rafʿ." },
+        { "t": "note", "x": "You have now covered the grammar needed to follow a full iʿrāb. Level 7 applies it to complete ayahs." }
+      ],
+      "quiz": [
+        {
+          "q": "How does a partly flexible ism show jarr?",
+          "options": ["With a fatḥah", "With a kasrah", "With tanwīn", "With a ḍammah"],
+          "a": 0,
+          "why": "It takes fatḥah in place of kasrah and never takes tanwīn."
+        },
+        {
+          "q": "Which of these is correct?",
+          "options": ["[[إِلَىٰ إِبْرَاهِيمِ]]", "[[إِلَىٰ إِبْرَاهِيمٍ]]", "[[إِلَىٰ إِبْرَاهِيمَ]]", "[[إِلَىٰ إِبْرَاهِيمُ]]"],
+          "a": 2,
+          "why": "A non-Arabic name is partly flexible, so its jarr is shown with fatḥah."
+        },
+        {
+          "q": "Why does [[فِي الْمَسَاجِدِ]] end in kasrah although [[مَسَاجِد]] is partly flexible?",
+          "options": ["It is singular", "It carries [[الـ]]", "It is in naṣb", "It is a mistake"],
+          "a": 1,
+          "why": "With [[الـ]], or as the first word of an iḍāfah, the word takes kasrah normally."
+        },
+        {
+          "q": "How do you know the status of [[مُوسَىٰ]] in a sentence?",
+          "options": ["From its last vowel", "It is always rafʿ", "It has no status", "From its position in the sentence"],
+          "a": 3,
+          "why": "The final alif cannot carry a vowel, so the ending looks the same in all three statuses."
+        },
+        {
+          "q": "What is the status of [[أَبَاكَ]]?",
+          "options": ["Rafʿ", "Jarr", "Naṣb", "It cannot be known"],
+          "a": 2,
+          "why": "The five isms show naṣb with alif."
+        }
+      ]
+    }
+  }
+}

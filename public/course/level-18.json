@@ -1,0 +1,135 @@
+{
+  "lessons": {
+    "q-fatihah": {
+      "passage": [1, 1, 7],
+      "blocks": [
+        { "t": "p", "x": "Al-Fātiḥah uses almost every fragment and both kinds of sentence. Label each ayah on the sentence level first, then the fragment level (5.3)." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "1:2: [[الْحَمْدُ]] is the mubtadaʾ and [[لِلَّهِ]] the mutaʿalliq bil-khabar. [[رَبِّ الْعَالَمِينَ]] is an iḍāfah describing [[اللَّهِ]], so it is jarr (2.9)." },
+        { "t": "p", "x": "1:4: follow the iḍāfah chain [[مَالِكِ يَوْمِ الدِّينِ]]: each muḍāf is light with no [[ال]], each muḍāf ilayh is jarr." },
+        { "t": "p", "x": "1:5: [[إِيَّاكَ]] is the mafʿūl bihi muqaddam, carried by [[إِيَّا]] (7.6); the fronting gives exclusivity. [[نَعْبُدُ]] and [[نَسْتَعِينُ]] have the inside fāʿil “we”." },
+        { "t": "p", "x": "1:6: [[اهْدِنَا]] is a fiʿl amr with the mafʿūl bihi [[نَا]]; [[الصِّرَاطَ الْمُسْتَقِيمَ]] is a mawṣūf and ṣifah, a second mafʿūl bihi." },
+        { "t": "p", "x": "1:7: [[صِرَاطَ الَّذِينَ]] is a badal of [[الصِّرَاطَ]] (20). [[الَّذِينَ]] is muḍāf ilayh, its ṣilah [[أَنْعَمْتَ عَلَيْهِمْ]] with the ʿāʾid [[ـهِمْ]] (12.5). [[الضَّالِّينَ]] is maʿṭūf through [[وَلَا]]." }
+      ]
+    },
+    "q-ikhlas": {
+      "passage": [112, 1, 4],
+      "blocks": [
+        { "t": "p", "x": "Four ayahs: a command with a quote, two jumla ismiyya, a negated jumla fiʿliyya, and an abnormal kāna sentence." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "112:1: [[قُلْ]] is a fiʿl amr; what follows is the quote (6.7). In it, [[هُوَ]] is the mubtadaʾ (a break after an independent pronoun, 5.2), [[اللَّهُ]] the khabar, [[أَحَدٌ]] a second khabar." },
+        { "t": "p", "x": "112:2: mubtadaʾ [[اللَّهُ]], khabar [[الصَّمَدُ]]." },
+        { "t": "p", "x": "112:3: [[لَمْ]] makes [[يَلِدْ]] and [[يُولَدْ]] lightest (7.3); [[يُولَدْ]] is passive (8.2)." },
+        { "t": "p", "x": "112:4: [[يَكُنْ … أَحَدٌ]] is the mubtadaʾ muʾakhkhar (fiʿl nāqiṣ + ism kāna); [[لَهُ]] is mutaʿalliq bil-khabar muqaddam and [[كُفُوًا]] khabar kāna muqaddam, manṣūb (10.3)." }
+      ]
+    },
+    "q-asr": {
+      "passage": [103, 1, 3],
+      "blocks": [
+        { "t": "p", "x": "An oath, a jumla ismiyya opened by a ḥarf of naṣb, and an exception." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "103:1: [[وَ]] is the ḥarf of jarr of oath; [[الْعَصْرِ]] is majrūr (2.7)." },
+        { "t": "p", "x": "103:2: the mubtadaʾ is [[إِنَّ الْإِنْسَانَ]] (ḥarf naṣb and its ism). [[لَـ]] is lām al-tawkīd and [[فِي خُسْرٍ]] the mutaʿalliq bil-khabar (5.3)." },
+        { "t": "p", "x": "103:3: [[إِلَّا]] excepts [[الَّذِينَ]], whose ṣilah is [[آمَنُوا]]; the afʿāl after it are joined by [[وَ]] (4.3). [[بِالْحَقِّ]] and [[بِالصَّبْرِ]] are mutaʿalliq bil-fiʿl." }
+      ]
+    },
+    "q-kawthar": {
+      "passage": [108, 1, 3],
+      "blocks": [
+        { "t": "p", "x": "Three ayahs: a jumla ismiyya with a complex khabar, two commands, and a referee pronoun." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "108:1: the mubtadaʾ is [[إِنَّا]] (ḥarf naṣb + its ism [[نَا]]). The khabar is the jumla fiʿliyya [[أَعْطَيْنَاكَ الْكَوْثَرَ]] (5.6), with two mafʿūl bihi: [[ـكَ]] and [[الْكَوْثَرَ]]." },
+        { "t": "p", "x": "108:2: two afʿāl amr joined by [[وَ]]; [[لِرَبِّكَ]] is mutaʿalliq bil-fiʿl." },
+        { "t": "p", "x": "108:3: mubtadaʾ [[إِنَّ شَانِئَكَ]]; [[هُوَ]] is the referee pronoun (5.6); khabar [[الْأَبْتَرُ]]." }
+      ]
+    },
+    "q-nas": {
+      "passage": [114, 1, 6],
+      "blocks": [
+        { "t": "p", "x": "A command, a chain of badals built on [[النَّاسِ]], and a relative ism with its ṣilah." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "114:1: [[قُلْ]] fiʿl amr; the quote [[أَعُوذُ بِرَبِّ النَّاسِ]]: fiʿl with inside fāʿil “I”, mutaʿalliq bil-fiʿl [[بِرَبِّ]], muḍāf ilayh [[النَّاسِ]]." },
+        { "t": "p", "x": "114:2–3: [[مَلِكِ النَّاسِ]] and [[إِلَٰهِ النَّاسِ]] each clarify [[رَبِّ النَّاسِ]] and match its jarr (20)." },
+        { "t": "p", "x": "114:4: [[مِنْ شَرِّ الْوَسْوَاسِ]] is a second mutaʿalliq bil-fiʿl of [[أَعُوذُ]]; [[الْخَنَّاسِ]] is a ṣifah." },
+        { "t": "p", "x": "114:5: [[الَّذِي]] is a ṣifah, in the place of jarr; its ṣilah [[يُوَسْوِسُ فِي صُدُورِ النَّاسِ]] has the inside ʿāʾid “he” (12.5)." },
+        { "t": "p", "x": "114:6: [[مِنَ الْجِنَّةِ وَالنَّاسِ]] clarifies who the whisperer is." }
+      ]
+    },
+    "q-falaq": {
+      "passage": [113, 1, 5],
+      "blocks": [
+        { "t": "p", "x": "A command followed by a series of mutaʿalliq bil-fiʿl, each joined by [[وَ]]." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "113:1: [[قُلْ]] fiʿl amr; [[أَعُوذُ]] fiʿl with inside fāʿil “I”; [[بِرَبِّ الْفَلَقِ]] mutaʿalliq bil-fiʿl." },
+        { "t": "p", "x": "113:2: [[مِنْ شَرِّ مَا خَلَقَ]]: [[مَا]] is an ism mawṣūl, muḍāf ilayh; its ʿāʾid (an attached mafʿūl bihi) is implied (12.5)." },
+        { "t": "p", "x": "113:3–5: each [[وَمِنْ شَرِّ]] is maʿṭūf on the first mutaʿalliq. [[إِذَا وَقَبَ]] and [[إِذَا حَسَدَ]] are ẓurūf followed by a sentence as compound muḍāf ilayh (11.3). [[غَاسِقٍ]] and [[حَاسِدٍ]] are ism fāʿil." }
+      ]
+    },
+    "q-nasr": {
+      "passage": [110, 1, 3],
+      "blocks": [
+        { "t": "p", "x": "A conditional sentence with [[إِذَا]] (14.3), whose jawāb is two commands." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "110:1: [[إِذَا]] is a tool of sharṭ with no effect. The sharṭ [[جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ]]: fiʿl, outside fāʿil [[نَصْرُ]] (6.3), and [[الْفَتْحُ]] maʿṭūf on [[نَصْرُ]]. The māḍī translates as future." },
+        { "t": "p", "x": "110:2: [[رَأَيْتَ]] fiʿl and fāʿil; [[النَّاسَ]] mafʿūl bihi; [[يَدْخُلُونَ]] a jumla fiʿliyya ḥāl (15.3); [[أَفْوَاجًا]] an ism ḥāl." },
+        { "t": "p", "x": "110:3: the jawāb begins with [[فَـ]]: [[سَبِّحْ]] and [[اسْتَغْفِرْهُ]] are afʿāl amr. Then mubtadaʾ [[إِنَّهُ]] and khabar [[كَانَ تَوَّابًا]], a kāna sentence (10.2)." }
+      ]
+    },
+    "q-kafirun": {
+      "passage": [109, 1, 6],
+      "blocks": [
+        { "t": "p", "x": "Negation of both kinds of sentence, relative [[مَا]], and an abnormal jumla ismiyya to close." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "109:1: [[قُلْ]] fiʿl amr, then the quote. [[يَا أَيُّهَا الْكَافِرُونَ]] calls those addressed." },
+        { "t": "p", "x": "109:2: [[لَا]] al-nāfiya with [[أَعْبُدُ]] (no effect, 9.2); [[مَا]] is an ism mawṣūl, mafʿūl bihi, with an implied ʿāʾid." },
+        { "t": "p", "x": "109:3–5: [[وَلَا أَنْتُمْ عَابِدُونَ]]: a negated jumla ismiyya, mubtadaʾ [[أَنْتُمْ]], khabar [[عَابِدُونَ]]; [[مَا]] after it is its mafʿūl." },
+        { "t": "p", "x": "109:6: [[لَكُمْ]] mutaʿalliq bil-khabar muqaddam, [[دِينُكُمْ]] mubtadaʾ muʾakhkhar, for exclusivity (5.4). The final [[دِينِ]] has lost the [[ي]] of “my”." }
+      ]
+    },
+    "q-quraysh": {
+      "passage": [106, 1, 4],
+      "blocks": [
+        { "t": "p", "x": "A surah that opens with a jārr-majrūr and its badal, then a command to the absent." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "106:1: [[لِإِيلَافِ قُرَيْشٍ]] is a jārr-majrūr whose attachment the scholars discuss; [[قُرَيْشٍ]] is muḍāf ilayh." },
+        { "t": "p", "x": "106:2: [[إِيلَافِهِمْ]] is a badal of [[إِيلَافِ]], jarr like it (20); [[رِحْلَةَ]] is its mafʿūl." },
+        { "t": "p", "x": "106:3: [[فَلْيَعْبُدُوا]]: [[لِـ]] + lightest, commanding someone absent (7.4); [[رَبَّ هَٰذَا الْبَيْتِ]] is the mafʿūl bihi, with the pointer and [[الْبَيْتِ]] as a fragment (4.2)." },
+        { "t": "p", "x": "106:4: [[الَّذِي]] is a ṣifah of [[رَبَّ]], in the place of naṣb. Its ṣilah has two afʿāl joined by [[وَ]], each with an ʿāʾid inside the fiʿl and a mutaʿalliq with [[مِنْ]]." }
+      ]
+    },
+    "q-maun": {
+      "passage": [107, 1, 7],
+      "blocks": [
+        { "t": "p", "x": "A question, a jumla ismiyya with a complex khabar, and a chain of relative isms." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "107:1: [[أَ]] asks a question (6.8); [[رَأَيْتَ]] fiʿl and fāʿil; [[الَّذِي يُكَذِّبُ بِالدِّينِ]] is its mafʿūl bihi, an ism mawṣūl with its ṣilah." },
+        { "t": "p", "x": "107:2: [[فَذَٰلِكَ]] is the mubtadaʾ and [[الَّذِي يَدُعُّ الْيَتِيمَ]] the khabar (12.2)." },
+        { "t": "p", "x": "107:4: [[فَوَيْلٌ]] is the mubtadaʾ and [[لِلْمُصَلِّينَ]] the mutaʿalliq bil-khabar." },
+        { "t": "p", "x": "107:5–7: each [[الَّذِينَ]] is a ṣifah of [[الْمُصَلِّينَ]], in the place of jarr. [[عَنْ صَلَاتِهِمْ]] is mutaʿalliq bil-khabar muqaddam before [[سَاهُونَ]]; [[الْمَاعُونَ]] is the mafʿūl bihi of [[يَمْنَعُونَ]]." }
+      ]
+    },
+    "q-baqarah-opening": {
+      "passage": [2, 1, 5],
+      "blocks": [
+        { "t": "p", "x": "The opening of Al-Baqarah describes the Book and the people of taqwā." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "2:2: [[ذَٰلِكَ الْكِتَابُ]] is a fragment: the pointer is followed by a word with [[ال]] (4.2). [[لَا رَيْبَ فِيهِ]]: mubtadaʾ [[لَا رَيْبَ]] with lā al-nāfiya lil-jins, mutaʿalliq bil-khabar [[فِيهِ]] (9.3). [[هُدًى لِلْمُتَّقِينَ]] is another sentence." },
+        { "t": "p", "x": "2:3: [[الَّذِينَ]] is a ṣifah of [[الْمُتَّقِينَ]], in the place of jarr. Its ṣilah [[يُؤْمِنُونَ بِالْغَيْبِ]] has the inside ʿāʾid; the next afʿāl are joined by [[وَ]]. In [[وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ]], the mutaʿalliq bil-fiʿl comes first (6.6)." },
+        { "t": "p", "x": "2:4: [[هُمْ]] is the mubtadaʾ and [[يُوقِنُونَ]] its khabar, a jumla fiʿliyya (5.6). [[بِالْآخِرَةِ]] belongs to [[يُوقِنُونَ]] and is brought forward to the very front, for exclusivity." },
+        { "t": "p", "x": "2:5: [[أُولَٰئِكَ]] is the mubtadaʾ and [[عَلَى هُدًى]] the mutaʿalliq bil-khabar. In the second sentence, [[هُمُ]] is the referee pronoun between [[أُولَٰئِكَ]] and [[الْمُفْلِحُونَ]] (5.6)." }
+      ]
+    },
+    "q-kursi": {
+      "passage": [2, 255, 255],
+      "blocks": [
+        { "t": "p", "x": "One long ayah built from many short sentences. Find each break and label one sentence at a time." },
+        { "t": "h", "x": "What to look for" },
+        { "t": "p", "x": "[[اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ]]: mubtadaʾ [[اللَّهُ]]; its khabar is the negated sentence [[لَا إِلَٰهَ إِلَّا هُوَ]] with lā al-nāfiya lil-jins (9.3). [[الْحَيُّ الْقَيُّومُ]] follow as more khabars." },
+        { "t": "p", "x": "[[لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ]]: [[لَا]] al-nāfiya with a muḍāriʿ (9.2); [[ـهُ]] the mafʿūl bihi before the outside fāʿil [[سِنَةٌ]] (normal order, 6.6)." },
+        { "t": "p", "x": "[[لَهُ مَا فِي السَّمَاوَاتِ]]: mutaʿalliq bil-khabar muqaddam and mubtadaʾ muʾakhkhar, a “He has” sentence (5.5). [[مَا]] is an ism mawṣūl with an implied ʿāʾid (12.5)." },
+        { "t": "p", "x": "[[مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ]]: a question with [[مَنْ]]; [[الَّذِي]] and its ṣilah; [[عِنْدَهُ]] is a special muḍāf of place (2.9)." },
+        { "t": "p", "x": "[[وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ]]: [[مِنْ عِلْمِهِ]] is a jārr-majrūr ṣifah of the common [[شَيْءٍ]] (13.5)." }
+      ]
+    }
+  }
+}

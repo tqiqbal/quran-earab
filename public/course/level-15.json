@@ -1,100 +1,520 @@
 {
   "lessons": {
-    "q-fatihah": {
-      "passage": [1, 1, 7],
+    "n17-1-small": {
       "blocks": [
-        { "t": "p", "x": "Al-Fātiḥah brings together most of what you have learned: jārr and majrūr, iḍāfah, noun and adjective, and both kinds of sentence." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 1:2, find the subject in rafʿ and the jārr and majrūr that serves as its predicate. Follow the chain of iḍāfah in [[رَبِّ الْعَالَمِينَ]] and [[مَالِكِ يَوْمِ الدِّينِ]]." },
-        { "t": "p", "x": "In 1:5, notice that the object [[إِيَّاكَ]] comes before its verb for emphasis. In 1:7, find the relative ism [[الَّذِينَ]] and the pronoun that points back to it." }
+        { "t": "p", "x": "Every number phrase has two parts: the **ʿadad** [[الْعَدَد]], the number, and the **maʿdūd** [[الْمَعْدُود]], the thing counted. The grammar of the two changes with the range of the number. This chapter studies the numbers that occur in the Quran." },
+        { "t": "note", "x": "The status of the number always comes from the role it plays in the sentence." },
+        { "t": "h", "x": "17.2 Numbers 1–2" },
+        { "t": "p", "x": "The singular already means “one” and the pair already means “two”. [[وَاحِد]] and [[اثْنَانِ]] are added only for **emphasis or clarity**. Then the number is a **ṣifah** of the maʿdūd." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَإِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ", "en": "and your god is one God: [[وَاحِدٌ]] is ṣifah" },
+            { "ar": "لَا تَتَّخِذُوا إِلَٰهَيْنِ اثْنَيْنِ", "en": "do not take two gods: [[اثْنَيْنِ]] is ṣifah" }
+          ]
+        },
+        { "t": "h", "x": "17.3 Numbers 3–10" },
+        {
+          "t": "table",
+          "head": ["", "Rule"],
+          "rows": [
+            ["1", "The number and the maʿdūd form an **iḍāfah**: the number is muḍāf, the maʿdūd muḍāf ilayh (plural, jarr)."],
+            ["2", "The number takes the **opposite gender** of the **singular** of the maʿdūd."]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَصِيَامُ ثَلَاثَةِ أَيَّامٍ", "en": "fasting three days: [[يَوْم]] is masculine, so [[ثَلَاثَة]] is feminine" },
+            { "ar": "سَبْعَ سَمَاوَاتٍ", "en": "seven heavens: [[سَمَاء]] is feminine, so [[سَبْع]] is masculine" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The thing counted is called…",
+          "options": ["ʿadad", "maʿdūd", "tamyīz", "muḍāf"],
+          "a": 1,
+          "why": "Maʿdūd."
+        },
+        {
+          "q": "In [[إِلَٰهٌ وَاحِدٌ]], [[وَاحِدٌ]] is…",
+          "options": ["muḍāf", "ṣifah", "tamyīz", "khabar"],
+          "a": 1,
+          "why": "Numbers 1–2 act as ṣifah."
+        },
+        {
+          "q": "For 3–10, the number takes which gender?",
+          "options": ["The same as the maʿdūd", "The opposite of the maʿdūd’s singular", "Always masculine", "Always feminine"],
+          "a": 1,
+          "why": "Opposite gender."
+        },
+        {
+          "q": "Why is it [[ثَلَاثَةِ أَيَّامٍ]] with ة?",
+          "options": ["[[يَوْم]] is masculine", "أَيَّام is feminine", "It is jarr", "It is plural"],
+          "a": 0,
+          "why": "Opposite of the singular."
+        },
+        {
+          "q": "For 3–10, the maʿdūd is…",
+          "options": ["tamyīz, singular", "muḍāf ilayh, plural and jarr", "ṣifah", "mubtadaʾ"],
+          "a": 1,
+          "why": "Iḍāfah."
+        }
+      ],
+      "practice": [
+        { "q": "Why is it [[سَبْعَ سَمَاوَاتٍ]] and not [[سَبْعَةَ سَمَاوَاتٍ]]?", "a": "The singular [[سَمَاء]] is feminine, so the number takes the opposite gender: masculine [[سَبْع]].", "surah": 2, "ayah": 29, "rich": true }
       ]
     },
-    "q-ikhlas": {
-      "passage": [112, 1, 4],
+    "n17-4-middle": {
       "blocks": [
-        { "t": "p", "x": "Four short ayahs that alternate between nominal and verbal sentences." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 112:1, decide which words are the subject and predicate after the command [[قُلْ]]. In 112:3, see how [[لَمْ]] puts both verbs into jazm. In 112:4, look for the predicate of [[يَكُنْ]] in naṣb." }
+        { "t": "h", "x": "17.4 Numbers 11–12" },
+        { "t": "p", "x": "Compound numbers: a one or two, then a ten. **Both parts match** the maʿdūd in gender. The maʿdūd is a **tamyīz**: singular, common, manṣūb. [[أَحَدَ عَشَرَ]] is non-flexible; [[اثْنَا / اثْنَيْ]] changes like a pair." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "اثْنَيْ عَشَرَ نَقِيبًا", "en": "twelve leaders" },
+            { "ar": "اثْنَا عَشَرَ شَهْرًا", "en": "twelve months" }
+          ]
+        },
+        { "t": "note", "x": "The feminine of [[أَحَد]] is [[إِحْدَى]], and [[عَشَرَ]] becomes [[عَشْرَةَ]]." },
+        { "t": "h", "x": "17.5 Numbers 13–19" },
+        { "t": "p", "x": "The first digit takes the **opposite** gender of the maʿdūd; the [[عَشَرَ]] **matches** it. In other words, the word closest to the maʿdūd matches it. The maʿdūd is a tamyīz." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "عَلَيْهَا تِسْعَةَ عَشَرَ", "en": "over it are nineteen: the maʿdūd (angels, masculine) is left out" }
+          ]
+        },
+        { "t": "h", "x": "17.6 Numbers 20–90" },
+        { "t": "p", "x": "The tens have **no gender** and take the masculine plural endings of the Muslim chart: [[عِشْرُونَ / عِشْرِينَ]]. The maʿdūd is a tamyīz." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَوَاعَدْنَا مُوسَى ثَلَاثِينَ لَيْلَةً", "en": "and We appointed for Musa thirty nights" }
+          ]
+        },
+        { "t": "h", "x": "17.7 Number 99" },
+        { "t": "p", "x": "Arabic says “nine and ninety”. The units digit takes the opposite gender of the maʿdūd: [[تِسْعٌ وَتِسْعُونَ نَعْجَةً]] “ninety-nine ewes”." }
+      ],
+      "quiz": [
+        {
+          "q": "For 11–12, both parts…",
+          "options": ["take the opposite gender", "match the maʿdūd", "are always masculine", "have no gender"],
+          "a": 1,
+          "why": "Both match."
+        },
+        {
+          "q": "For 13–19, which part matches the maʿdūd?",
+          "options": ["The units digit", "The ten", "Both", "Neither"],
+          "a": 1,
+          "why": "The word closest to the maʿdūd."
+        },
+        {
+          "q": "After 11–99, the maʿdūd is…",
+          "options": ["plural, jarr", "singular, common, manṣūb tamyīz", "ṣifah", "muḍāf ilayh"],
+          "a": 1,
+          "why": "Tamyīz."
+        },
+        {
+          "q": "The tens 20–90…",
+          "options": ["have no gender", "take opposite gender", "are partly flexible", "are always jarr"],
+          "a": 0,
+          "why": "Genderless, Muslim chart endings."
+        },
+        {
+          "q": "In [[تِسْعٌ وَتِسْعُونَ نَعْجَةً]], why is [[تِسْعٌ]] without ة?",
+          "options": ["[[نَعْجَة]] is feminine, so the unit is masculine", "It is a pair", "It is jarr", "It is a ṣifah"],
+          "a": 0,
+          "why": "Opposite gender."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[ثَلَاثِينَ لَيْلَةً]].", "a": "[[ثَلَاثِينَ]]: the ʿadad, manṣūb (Muslim chart ending) as mafʿūl bihi of [[وَاعَدْنَا]]. [[لَيْلَةً]]: tamyīz, singular, common, manṣūb.", "surah": 7, "ayah": 142, "rich": true }
       ]
     },
-    "q-asr": {
-      "passage": [103, 1, 3],
+    "n17-8-large": {
       "blocks": [
-        { "t": "p", "x": "An oath, a sentence opened by [[إِنَّ]], and an exception with [[إِلَّا]]." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 103:2, find the ism of [[إِنَّ]] in naṣb and the [[لَـ]] that adds emphasis to its predicate. In 103:3, identify what [[إِلَّا]] excepts and the relative clause that describes them." }
+        { "t": "h", "x": "17.8–17.9 Hundreds" },
+        { "t": "p", "x": "[[مِائَة]] and [[مِائَتَانِ]] form an **iḍāfah** with a **singular** maʿdūd in jarr. Hundreds from 300 up put the units digit before [[مِائَة]], which stays singular: [[ثَلَاثَ مِائَةٍ]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَأَمَاتَهُ اللَّهُ مِائَةَ عَامٍ", "en": "so Allah caused him to die for a hundred years" },
+            { "ar": "يَغْلِبُوا مِائَتَيْنِ", "en": "they will overcome two hundred" }
+          ]
+        },
+        { "t": "h", "x": "17.10–17.13 Thousands" },
+        { "t": "p", "x": "[[أَلْف]] also takes a singular maʿdūd as muḍāf ilayh. With 3–10 thousand, [[أَلْف]] is itself a maʿdūd, so it becomes plural [[آلَاف]] and follows the 3–10 rules. With larger numbers, the number before it takes [[أَلْف]] as a tamyīz or muḍāf ilayh." },
+        {
+          "t": "table",
+          "head": ["Number", "Quran", "Meaning"],
+          "rows": [
+            ["1,000", "[[أَلْفَ سَنَةٍ]]", "a thousand years"],
+            ["2,000", "[[أَلْفَيْنِ]]", "two thousand"],
+            ["3,000", "[[بِثَلَاثَةِ آلَافٍ]]", "three thousand"],
+            ["50,000", "[[خَمْسِينَ أَلْفَ سَنَةٍ]]", "fifty thousand years"],
+            ["100,000", "[[مِائَةِ أَلْفٍ]]", "a hundred thousand"]
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "After [[مِائَة]], the maʿdūd is…",
+          "options": ["plural, jarr", "singular, jarr (muḍāf ilayh)", "singular, naṣb", "ṣifah"],
+          "a": 1,
+          "why": "Iḍāfah with a singular."
+        },
+        {
+          "q": "“Three thousand” is…",
+          "options": ["[[ثَلَاثُ أَلْفٍ]]", "[[ثَلَاثَةُ آلَافٍ]]", "[[ثَلَاثَةُ أَلْفٍ]]", "[[ثَلَاثُ آلَافٍ]]"],
+          "a": 1,
+          "why": "[[أَلْف]] is masculine, plural after 3–10."
+        },
+        {
+          "q": "In [[خَمْسِينَ أَلْفَ سَنَةٍ]], [[أَلْفَ]] is…",
+          "options": ["tamyīz of [[خَمْسِينَ]]", "muḍāf ilayh", "ṣifah", "mubtadaʾ"],
+          "a": 0,
+          "why": "After 20–90, a tamyīz."
+        },
+        {
+          "q": "In [[ثَلَاثَ مِائَةٍ]], [[مِائَة]] is…",
+          "options": ["plural", "singular", "a pair", "feminine plural"],
+          "a": 1,
+          "why": "It stays singular."
+        },
+        {
+          "q": "[[أَلْفَيْنِ]] is…",
+          "options": ["a pair: two thousand", "a plural", "a tamyīz", "a ṣifah"],
+          "a": 0,
+          "why": "The pair of [[أَلْف]]."
+        }
+      ],
+      "practice": [
+        { "q": "Break down [[خَمْسِينَ أَلْفَ سَنَةٍ]].", "a": "[[خَمْسِينَ]] (50, genderless, Muslim chart); [[أَلْفَ]] its tamyīz, and also muḍāf; [[سَنَةٍ]] muḍāf ilayh, singular and jarr.", "surah": 70, "ayah": 4, "rich": true }
       ]
     },
-    "q-kawthar": {
-      "passage": [108, 1, 3],
+    "n17-14-ordinal": {
       "blocks": [
-        { "t": "p", "x": "The shortest surah, with [[إِنَّ]], a command, and a nominal sentence." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 108:1, notice the attached pronoun on [[إِنَّا]] and the object of [[أَعْطَيْنَا]]. In 108:2, find the two commands joined by [[وَ]]." }
+        { "t": "h", "x": "17.14 Ordinal numbers" },
+        { "t": "p", "x": "Ordinals (“second”, “third”) are built on the pattern [[فَاعِل]] from the number’s root, and they **match** what they describe in gender. “First” is [[أَوَّل]] / [[أُولَى]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ثَانٍ / ثَانِيَة", "en": "second" },
+            { "ar": "ثَالِث / ثَالِثَة", "en": "third" },
+            { "ar": "رَابِع / رَابِعَة", "en": "fourth" },
+            { "ar": "خَامِس / خَامِسَة", "en": "fifth" },
+            { "ar": "سَادِس / سَادِسَة", "en": "sixth" }
+          ],
+          "compact": true
+        },
+        { "t": "p", "x": "In the Quran an ordinal often appears as a muḍāf: “one of”, “the ___ of them”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ثَانِيَ اثْنَيْنِ", "en": "the second of two" },
+            { "ar": "ثَالِثُ ثَلَاثَةٍ", "en": "the third of three" },
+            { "ar": "رَابِعُهُمْ كَلْبُهُمْ", "en": "the fourth of them was their dog" }
+          ]
+        },
+        { "t": "h", "x": "17.15 Fractions" },
+        { "t": "p", "x": "Fractions are built on [[فُعُل]] or [[فُعْل]] from the number’s root; “half” is [[نِصْف]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "نِصْف", "en": "half" },
+            { "ar": "ثُلُث", "en": "a third" },
+            { "ar": "رُبُع", "en": "a quarter" },
+            { "ar": "خُمُس", "en": "a fifth" },
+            { "ar": "سُدُس", "en": "a sixth" },
+            { "ar": "ثُمُن", "en": "an eighth" }
+          ],
+          "compact": true
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Ordinals follow which pattern?",
+          "options": ["[[فَاعِل]]", "[[مَفْعُول]]", "[[فُعُل]]", "[[أَفْعَل]]"],
+          "a": 0,
+          "why": "[[ثَالِث]], [[رَابِع]]."
+        },
+        {
+          "q": "Do ordinals match what they describe in gender?",
+          "options": ["Yes", "No: opposite", "Only in the plural", "They have no gender"],
+          "a": 0,
+          "why": "They match."
+        },
+        {
+          "q": "[[ثَالِثُ ثَلَاثَةٍ]] means…",
+          "options": ["three thirds", "the third of three", "three times", "thirty"],
+          "a": 1,
+          "why": "An ordinal as muḍāf."
+        },
+        {
+          "q": "“A quarter” is…",
+          "options": ["[[رَابِع]]", "[[رُبُع]]", "[[أَرْبَعَة]]", "[[أَرْبَعِينَ]]"],
+          "a": 1,
+          "why": "[[فُعُل]] pattern."
+        },
+        {
+          "q": "“Half” is…",
+          "options": ["[[ثُنُث]]", "[[نِصْف]]", "[[ثَانٍ]]", "[[اثْنَانِ]]"],
+          "a": 1,
+          "why": "[[نِصْف]]."
+        }
+      ],
+      "practice": [
+        { "q": "What is [[ثَانِيَ]] in [[ثَانِيَ اثْنَيْنِ]]?", "a": "An ordinal on [[فَاعِل]] from [[ث ن ي]], muḍāf to [[اثْنَيْنِ]]: “the second of two”.", "surah": 9, "ayah": 40, "rich": true }
       ]
     },
-    "q-nas": {
-      "passage": [114, 1, 6],
+    "n18-shuru": {
       "blocks": [
-        { "t": "p", "x": "A chain of iḍāfah phrases and a relative clause." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 114:1–3, follow the three phrases built on [[النَّاسِ]] as the second word of an iḍāfah. In 114:5, find the relative ism and its clause." }
+        { "t": "p", "x": "**Afʿāl al-shurūʿ** [[أَفْعَال الشُّرُوع]], “afʿāl of beginning”, come directly before an ordinary fiʿl to say that the action **began**. This is another case of two afʿāl back to back." },
+        { "t": "h", "x": "18.2 In the Quran" },
+        { "t": "p", "x": "Only one is used in the Quran: [[طَفِقَ يَطْفَقُ]]. It means to begin **immediately** or **suddenly**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَطَفِقَا يَخْصِفَانِ عَلَيْهِمَا مِنْ وَرَقِ الْجَنَّةِ", "en": "and they began at once to cover themselves with leaves of the Garden" }
+          ]
+        },
+        {
+          "t": "table",
+          "head": ["", "Rule"],
+          "rows": [
+            ["1", "The fiʿl of beginning and the ordinary fiʿl have the **same inside pronoun**: [[طَفِقَا]] and [[يَخْصِفَانِ]] are both “they two”."],
+            ["2", "The ordinary fiʿl is a **muḍāriʿ**."]
+          ]
+        },
+        { "t": "h", "x": "18.3 In other literature" },
+        { "t": "p", "x": "Outside the Quran the most common are [[بَدَأَ]], [[جَعَلَ]] and [[أَخَذَ]]. [[بَدَأَ]] always means “to begin”; [[جَعَلَ]] and [[أَخَذَ]] mean “to begin” only when directly before another fiʿl." },
+        { "t": "note", "x": "An outside fāʿil can come between the two afʿāl: [[أَخَذَ النَّاسُ يَسْأَلُونَ]] “the people began asking”. Then the fiʿl of beginning follows the outside-fāʿil rules, and the second fiʿl matches the fāʿil." }
+      ],
+      "quiz": [
+        {
+          "q": "What do afʿāl al-shurūʿ express?",
+          "options": ["Ending an action", "Beginning an action", "Negation", "Amazement"],
+          "a": 1,
+          "why": "Beginning."
+        },
+        {
+          "q": "Which fiʿl of beginning is in the Quran?",
+          "options": ["[[بَدَأَ]]", "[[طَفِقَ]]", "[[أَخَذَ]]", "[[جَعَلَ]]"],
+          "a": 1,
+          "why": "Only [[طَفِقَ]]."
+        },
+        {
+          "q": "What extra sense does [[طَفِقَ]] carry?",
+          "options": ["Slowly", "Immediately, suddenly", "Again", "Never"],
+          "a": 1,
+          "why": "Immediacy."
+        },
+        {
+          "q": "The two afʿāl share…",
+          "options": ["the same tense", "the same inside pronoun", "the same root", "nothing"],
+          "a": 1,
+          "why": "Same doer."
+        },
+        {
+          "q": "[[جَعَلَ]] means “to begin” when…",
+          "options": ["always", "it is directly before another fiʿl", "it is passive", "it is a command"],
+          "a": 1,
+          "why": "Otherwise it has its own meaning."
+        }
+      ],
+      "practice": [
+        { "q": "Show that [[طَفِقَا يَخْصِفَانِ]] follows the rule of afʿāl al-shurūʿ.", "a": "Both afʿāl have the same inside pronoun, “they two” ([[ـَا]] and [[ـَانِ]]); the second is a muḍāriʿ.", "surah": 7, "ayah": 22, "rich": true }
       ]
     },
-    "q-falaq": {
-      "passage": [113, 1, 5],
+    "n19-1-nima": {
       "blocks": [
-        { "t": "p", "x": "A command followed by a chain of jarr phrases, each joined by [[وَ]]." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 113:1, [[قُلْ]] is a hollow-verb command and [[أَعُوذُ]] is a hollow present. In 113:2, [[مِنْ شَرِّ مَا خَلَقَ]]: [[مَا]] is relative. In 113:3–5, each [[وَمِنْ شَرِّ]] repeats the jarr phrase; find the [[إِذَا]] clauses that limit each evil to a time, and the doer nouns [[غَاسِقٍ]], [[حَاسِدٍ]] and the intensive [[النَّفَّاثَاتِ]]." }
+        { "t": "p", "x": "**Taʿajjub** [[التَّعَجُّب]] means amazement, good or bad. The Arabs have set expressions for it." },
+        { "t": "h", "x": "19.2 نِعْمَ and بِئْسَ" },
+        { "t": "p", "x": "[[نِعْمَ]] expresses positive amazement: “how excellent is…!”. [[بِئْسَ]] expresses negative amazement: “how terrible is…!”. Both are **afʿāl** that are **lāzim** and never take a mafʿūl, so they are followed by a **marfūʿ fāʿil**. In the Quran they never change form." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ", "en": "excellent is the Protector, and excellent is the Helper" },
+            { "ar": "بِئْسَ الشَّرَابُ", "en": "how terrible the drink!" }
+          ]
+        },
+        { "t": "p", "x": "[[مَا]] often serves as the fāʿil and is written joined: [[بِئْسَمَا]], [[نِعِمَّا]] “how terrible / how excellent is that which…”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "بِئْسَمَا يَأْمُرُكُمْ بِهِ إِيمَانُكُمْ", "en": "how terrible is what your faith commands you" },
+            { "ar": "إِنَّ اللَّهَ نِعِمَّا يَعِظُكُمْ بِهِ", "en": "how excellent is what Allah instructs you with" }
+          ]
+        },
+        { "t": "h", "x": "19.3 حَسُنَ and سَاءَ" },
+        { "t": "p", "x": "A sister pair: [[حَسُنَ]] “how beautiful!” and [[سَاءَ]] “how terrible!”. They always have a fāʿil and often a **tamyīz**, translated “as”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "حَسُنَتْ مُسْتَقَرًّا وَمُقَامًا", "en": "how beautiful it is as a resting place and residence" },
+            { "ar": "وَسَاءَتْ مُرْتَفَقًا", "en": "and how terrible it is as a place of rest" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "[[نِعْمَ]] expresses…",
+          "options": ["negative amazement", "positive amazement", "a question", "a command"],
+          "a": 1,
+          "why": "“How excellent!”."
+        },
+        {
+          "q": "What follows [[نِعْمَ]] or [[بِئْسَ]]?",
+          "options": ["A mafʿūl bihi", "A marfūʿ fāʿil", "A majrūr", "A muḍāriʿ"],
+          "a": 1,
+          "why": "They are lāzim."
+        },
+        {
+          "q": "In [[بِئْسَمَا]], what is [[مَا]]?",
+          "options": ["A negation", "The fāʿil", "A question", "A ḥarf of jarr"],
+          "a": 1,
+          "why": "“That which”."
+        },
+        {
+          "q": "In [[سَاءَتْ مُرْتَفَقًا]], [[مُرْتَفَقًا]] is…",
+          "options": ["fāʿil", "tamyīz", "ḥāl", "mafʿūl bihi"],
+          "a": 1,
+          "why": "Translated “as”."
+        },
+        {
+          "q": "Do نِعْمَ and بِئْسَ conjugate in the Quran?",
+          "options": ["Yes", "No: always the هُوَ form", "Only in the plural", "Only with مَا"],
+          "a": 1,
+          "why": "They never change."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ]].", "a": "[[نِعْمَ]] fiʿl of praise; [[الْمَوْلَى]] its fāʿil (in the place of rafʿ). The second [[نِعْمَ]] likewise with fāʿil [[النَّصِيرُ]].", "surah": 8, "ayah": 40, "rich": true },
+        { "q": "Find the taʿajjub expressions in [[بِئْسَ الشَّرَابُ وَسَاءَتْ مُرْتَفَقًا]].", "a": "[[بِئْسَ]] with fāʿil [[الشَّرَابُ]]; [[سَاءَتْ]] with an inside fāʿil (the Fire) and tamyīz [[مُرْتَفَقًا]].", "surah": 18, "ayah": 29, "rich": true }
       ]
     },
-    "q-nasr": {
-      "passage": [110, 1, 3],
+    "n19-4-ma-afala": {
       "blocks": [
-        { "t": "p", "x": "A short surah built on a condition with [[إِذَا]], answered by commands." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 110:1, [[جَاءَ]] is past in form but refers to the future after [[إِذَا]]; [[وَالْفَتْحُ]] is joined to [[نَصْرُ]]. In 110:2, find the ḥāl [[يَدْخُلُونَ]] and the word [[أَفْوَاجًا]] describing how they enter. In 110:3, the answer to [[إِذَا]] begins with [[فَـ]]: two commands, then [[إِنَّهُ كَانَ تَوَّابًا]] with an intensive doer pattern." }
+        { "t": "h", "x": "19.4 مَا أَفْعَلَهُ" },
+        { "t": "p", "x": "“How … he is!” This form appears only **twice** in the Quran. It has three parts:" },
+        {
+          "t": "table",
+          "head": ["Part", "Role"],
+          "rows": [
+            ["[[مَا]]", "mā al-taʿajjubiyyah, the amazement"],
+            ["[[أَفْعَلَ]]", "the trait that amazes, always on the pattern [[أَفْعَلَ]]"],
+            ["a pronoun or ism (manṣūb)", "who has the trait"]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "قُتِلَ الْإِنْسَانُ مَا أَكْفَرَهُ", "en": "cursed is man; how ungrateful he is!" },
+            { "ar": "فَمَا أَصْبَرَهُمْ عَلَى النَّارِ", "en": "how patient they are for the Fire!" }
+          ]
+        },
+        { "t": "h", "x": "19.5 أَفْعِلْ بِهِ" },
+        { "t": "p", "x": "Also “How … he is!”, also only **twice** in the Quran. Two parts: a word on [[أَفْعِلْ]] for the trait, then [[بِـ]] with a majrūr for who has it." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَبْصِرْ بِهِ وَأَسْمِعْ", "en": "how seeing He is, and how hearing!" },
+            { "ar": "أَسْمِعْ بِهِمْ وَأَبْصِرْ", "en": "how well they will hear and see!" }
+          ]
+        },
+        { "t": "note", "x": "[[أَفْعِلْ]] looks like a command, but here it expresses amazement." }
+      ],
+      "quiz": [
+        {
+          "q": "How many times does [[مَا أَفْعَلَهُ]] appear in the Quran?",
+          "options": ["Once", "Twice", "Ten times", "Often"],
+          "a": 1,
+          "why": "Twice."
+        },
+        {
+          "q": "In [[مَا أَكْفَرَهُ]], what is [[مَا]]?",
+          "options": ["Negation", "Mā al-taʿajjubiyyah", "Relative ism", "A question"],
+          "a": 1,
+          "why": "Amazement."
+        },
+        {
+          "q": "The trait word in this form follows…",
+          "options": ["[[أَفْعَلَ]]", "[[فَاعِل]]", "[[مَفْعُول]]", "[[فَعِيل]]"],
+          "a": 0,
+          "why": "[[أَفْعَلَ]]."
+        },
+        {
+          "q": "[[أَبْصِرْ بِهِ]] means…",
+          "options": ["look at him!", "how seeing He is!", "he saw", "do not see"],
+          "a": 1,
+          "why": "Amazement, not a command."
+        },
+        {
+          "q": "In [[أَفْعِلْ بِهِ]], who has the trait?",
+          "options": ["The majrūr after [[بِـ]]", "The speaker", "The fāʿil of a command", "No one"],
+          "a": 0,
+          "why": "The word after [[بِـ]]."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[مَا أَكْفَرَهُ]].", "a": "[[مَا]]: mā al-taʿajjubiyyah. [[أَكْفَرَ]]: fiʿl of amazement on [[أَفْعَلَ]]. [[ـهُ]]: who has the trait, in the place of naṣb.", "surah": 80, "ayah": 17, "rich": true }
       ]
     },
-    "q-kafirun": {
-      "passage": [109, 1, 6],
+    "n20-badal": {
       "blocks": [
-        { "t": "p", "x": "A surah of clear contrasts: negation, relative [[مَا]], and a reversed nominal sentence at the end." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 109:1, [[يَا أَيُّهَا]] calls those addressed. In 109:2–5, notice how [[لَا]] negates present verbs and [[مَا]] negates nominal sentences, and decide which [[مَا]] is relative (“what”). In 109:6, [[لَكُمْ دِينُكُمْ]] puts the khabar first for restriction; the final [[دِينِ]] has lost the [[ي]] of “my”." }
-      ]
-    },
-    "q-quraysh": {
-      "passage": [106, 1, 4],
-      "blocks": [
-        { "t": "p", "x": "A surah that opens with a jarr phrase whose attachment the grammarians discuss." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 106:1, [[لِإِيلَافِ]] is a Form IV maṣdar after [[لِـ]]; the surah does not say at once what it attaches to. In 106:2, [[إِيلَافِهِمْ]] is a badal of the first. In 106:3, [[فَلْيَعْبُدُوا]] is a command made with [[لِـ]] and a jussive verb. In 106:4, [[الَّذِي]] and two verbs describe [[رَبَّ]], each followed by [[مِنْ]], “against”: fed them against hunger, made them safe from fear." }
-      ]
-    },
-    "q-maun": {
-      "passage": [107, 1, 7],
-      "blocks": [
-        { "t": "p", "x": "A question that opens a description, then a chain of relative clauses." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 107:1, [[أَرَأَيْتَ]] is a question built on [[رَأَىٰ]]. In 107:2, [[فَذَٰلِكَ]] begins the answer and [[يَدُعُّ]] is a doubled verb. In 107:4, [[فَوَيْلٌ]] is an indefinite mubtadaʾ used for a warning. In 107:5–7, follow [[الَّذِينَ]] and the joined clauses that describe the same people, to the final object [[الْمَاعُونَ]], small kindnesses." }
-      ]
-    },
-    "q-baqarah-opening": {
-      "passage": [2, 1, 5],
-      "blocks": [
-        { "t": "p", "x": "The opening of Al-Baqarah describes the Book and those who are guided by it." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "In 2:2, find the pointing word with [[الْكِتَابُ]] and the [[لَا]] that denies a whole category. In 2:3–4, follow the relative clauses that describe the people of taqwā. In 2:5, see [[أُولَٰئِكَ]] used as a subject." }
-      ]
-    },
-    "q-kursi": {
-      "passage": [2, 255, 255],
-      "blocks": [
-        { "t": "p", "x": "One long ayah built from many short sentences. Take it one sentence at a time." },
-        { "t": "h", "x": "What to look for" },
-        { "t": "p", "x": "Find the [[لَا]] of denial with [[إِلَٰهَ]] followed by an exception. Look for predicates placed before their subjects, such as [[لَهُ مَا فِي السَّمَاوَاتِ]], and the question [[مَنْ ذَا الَّذِي]]." }
+        { "t": "p", "x": "**Badal** [[الْبَدَل]] means “swap” or “replacement”. It is an ism + ism fragment where the second ism **clarifies and gives more detail** about the first. Between them you can imagine “that is to say”." },
+        { "t": "p", "x": "It is called badal because either ism could be swapped for the other and the meaning would stay; together they are more detailed." },
+        { "t": "h", "x": "The rule" },
+        { "t": "p", "x": "The two isms of a badal **match in status**." },
+        { "t": "h", "x": "20.2 Badal in the Quran" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لِإِيلَافِ قُرَيْشٍ إِيلَافِهِمْ", "en": "for the familiarity of Quraysh, [that is to say] their familiarity: both jarr" },
+            { "ar": "بِالنَّاصِيَةِ نَاصِيَةٍ كَاذِبَةٍ", "en": "by the forelock, [that is to say] a lying forelock" },
+            { "ar": "إِلَى صِرَاطِ الْعَزِيزِ الْحَمِيدِ اللَّهِ", "en": "to the path of the Almighty, the Praiseworthy, [that is to say] Allah" },
+            { "ar": "وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ", "en": "pilgrimage is due to Allah from the people, [that is to say] whoever is able" }
+          ]
+        },
+        { "t": "note", "x": "Unlike a ṣifah, a badal need not match in type or gender: a common ism can clarify a proper one and the reverse." }
+      ],
+      "quiz": [
+        {
+          "q": "What does a badal do?",
+          "options": ["Describes a state", "Clarifies the ism before it", "Gives a reason", "Negates"],
+          "a": 1,
+          "why": "“That is to say…”."
+        },
+        {
+          "q": "A badal must match the first ism in…",
+          "options": ["all four properties", "status", "gender only", "nothing"],
+          "a": 1,
+          "why": "Status."
+        },
+        {
+          "q": "In [[لِإِيلَافِ قُرَيْشٍ إِيلَافِهِمْ]], [[إِيلَافِهِمْ]] is…",
+          "options": ["ṣifah", "badal", "tamyīz", "ḥāl"],
+          "a": 1,
+          "why": "It repeats and clarifies."
+        },
+        {
+          "q": "In [[مَنِ اسْتَطَاعَ]] (3:97), the badal clarifies…",
+          "options": ["[[الْبَيْتِ]]", "[[النَّاسِ]]", "[[اللَّهِ]]", "[[حِجُّ]]"],
+          "a": 1,
+          "why": "Which people."
+        },
+        {
+          "q": "Why is it called badal?",
+          "options": ["Either ism could replace the other", "It is always plural", "It changes status", "It comes first"],
+          "a": 0,
+          "why": "Swap."
+        }
+      ],
+      "practice": [
+        { "q": "What status is [[نَاصِيَةٍ]] in [[نَاصِيَةٍ كَاذِبَةٍ]], and why?", "a": "Jarr: it is a badal of [[بِالنَّاصِيَةِ]] in the ayah before, and a badal matches in status.", "surah": 96, "ayah": 16, "rich": true },
+        { "q": "Find the badal at the end of 14:1 and the start of 14:2.", "a": "[[اللَّهِ]] is a badal of [[الْعَزِيزِ الْحَمِيدِ]], clarifying who is meant; both are jarr.", "surah": 14, "ayah": 1, "rich": true }
       ]
     }
   }

@@ -1,689 +1,589 @@
 {
   "lessons": {
-    "x-prepositions": {
+    "n14-1-intro": {
       "blocks": [
-        { "t": "p", "x": "Many verbs reach their object through a ḥarf of jarr. The ḥarf is not decoration: **changing it can change the meaning**, sometimes to its opposite." },
+        { "t": "p", "x": "A **jumla sharṭiyyah** [[الْجُمْلَة الشَّرْطِيَّة]] is a conditional sentence: two statements, where the second only comes true if the first does." },
         {
           "t": "table",
-          "head": ["Verb + ḥarf", "Meaning", "Example"],
+          "head": ["Part", "Name"],
           "rows": [
-            ["[[رَغِبَ فِي]]", "desire", "—"],
-            ["[[رَغِبَ عَنْ]]", "turn away from", "[[وَمَنْ يَرْغَبُ عَنْ مِلَّةِ إِبْرَاهِيمَ]] (2:130)"],
-            ["[[تَابَ إِلَىٰ]]", "turn in repentance to", "[[تُوبُوا إِلَى اللَّهِ]] (66:8)"],
-            ["[[تَابَ عَلَىٰ]]", "accept repentance (said of Allah)", "[[فَتَابَ عَلَيْهِ]] (2:37)"],
-            ["[[آمَنَ بِـ]]", "believe in", "[[آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ]] (2:285)"],
-            ["[[آمَنَ لِـ]]", "believe, trust someone", "[[فَمَا آمَنَ لِمُوسَىٰ إِلَّا ذُرِّيَّةٌ]] (10:83)"],
-            ["[[جَاءَ بِـ]]", "bring", "[[مَنْ جَاءَ بِالْحَسَنَةِ]] (6:160)"],
-            ["[[ذَهَبَ بِـ]]", "take away", "[[ذَهَبَ اللَّهُ بِنُورِهِمْ]] (2:17)"]
+            ["the condition: “if you help…”", "al-sharṭ [[الشَّرْط]]"],
+            ["the result: “…He will help you”", "jawāb al-sharṭ [[جَوَاب الشَّرْط]]"],
+            ["the word that starts it", "adāt al-sharṭ [[أَدَاة الشَّرْط]]"]
           ]
         },
-        { "t": "h", "x": "A verb carrying a second meaning" },
-        { "t": "p", "x": "Sometimes a verb is used with a ḥarf that belongs to a different verb. The verb then carries both meanings (called **taḍmīn**)." },
+        { "t": "p", "x": "The tools of sharṭ fall into two groups:" },
         {
-          "t": "examples",
-          "items": [
-            { "ar": "عَيْنًا يَشْرَبُ بِهَا عِبَادُ اللَّهِ", "en": "A spring from which the servants of Allah drink (76:6). [[شَرِبَ]] normally takes [[مِنْ]]; with [[بِـ]] it also suggests “drink and be refreshed by it”." }
+          "t": "table",
+          "head": ["Group", "Effect", "Tools"],
+          "rows": [
+            ["Adawāt jāzimah [[أَدَوَات جَازِمَة]]", "make both the sharṭ and the jawāb **lightest** (majzūm)", "[[إِنْ]], [[مَنْ]], [[مَا]], [[أَيْنَمَا]] …"],
+            ["Adawāt ghayr jāzimah [[أَدَوَات غَيْر جَازِمَة]]", "**no** grammatical effect", "[[لَوْ]], [[إِذَا]]"]
           ]
-        },
-        { "t": "h", "x": "When the ḥarf is left out" },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَتَرْغَبُونَ أَنْ تَنْكِحُوهُنَّ", "en": "And you desire, or turn away from, marrying them (4:127). With no ḥarf, both readings are possible, and the tafsīr literature discusses both." }
-          ]
-        },
-        { "t": "note", "x": "When a verb has a ḥarf after it, look the pair up together. The dictionary entry for the verb alone may give the wrong meaning." }
-      ],
-      "practice": [
-        { "q": "Al-Baqarah 2:37 · Who is doing the action in [[فَتَابَ عَلَيْهِ]]?", "a": "Allah. [[تَابَ عَلَىٰ]] means to accept someone’s repentance; [[تَابَ إِلَىٰ]] is the servant turning to Allah.", "surah": 2, "ayah": 37, "rich": true },
-        { "q": "Yūnus 10:83 · Why [[آمَنَ لِمُوسَىٰ]] and not [[بِمُوسَىٰ]]?", "a": "With [[لِـ]] it means they trusted and followed Moses; [[آمَنَ بِـ]] is belief in something.", "surah": 10, "ayah": 83, "rich": true }
+        }
       ],
       "quiz": [
         {
-          "q": "What does [[رَغِبَ عَنْ]] mean?",
-          "options": ["Desire", "Turn away from", "Hope for", "Ask about"],
+          "q": "The first part of a conditional sentence is…",
+          "options": ["jawāb al-sharṭ", "al-sharṭ", "adāt al-sharṭ", "khabar"],
           "a": 1,
-          "why": "The ḥarf [[عَنْ]] gives “away from”."
+          "why": "The condition."
         },
         {
-          "q": "What does [[تَابَ عَلَيْهِ]] say about Allah?",
-          "options": ["He repented", "He turned away", "He accepted his repentance", "He asked him to repent"],
+          "q": "Jawāb al-sharṭ is…",
+          "options": ["the condition", "the result", "the tool", "the fāʿil"],
+          "a": 1,
+          "why": "The answer to the condition."
+        },
+        {
+          "q": "Adawāt jāzimah make…",
+          "options": ["only the sharṭ lightest", "both parts lightest", "both parts light", "nothing change"],
+          "a": 1,
+          "why": "Both are majzūm."
+        },
+        {
+          "q": "Which tool has no grammatical effect?",
+          "options": ["[[إِنْ]]", "[[مَنْ]]", "[[لَوْ]]", "[[أَيْنَمَا]]"],
           "a": 2,
-          "why": "[[تَابَ عَلَىٰ]] is said of Allah."
+          "why": "[[لَوْ]] is ghayr jāzimah."
         },
         {
-          "q": "What does [[جَاءَ بِـ]] mean?",
-          "options": ["Bring", "Come with difficulty", "Go", "Come back"],
+          "q": "[[إِنْ]] means…",
+          "options": ["if", "when", "had", "whoever"],
           "a": 0,
-          "why": "The ḥarf [[بِـ]] makes it transitive."
-        },
-        {
-          "q": "What is taḍmīn?",
-          "options": ["Dropping a ḥarf", "A verb in the passive", "Repeating a verb", "A verb taking on another verb’s meaning through its ḥarf"],
-          "a": 3,
-          "why": "As in [[يَشْرَبُ بِهَا]]."
-        },
-        {
-          "q": "Why is [[وَتَرْغَبُونَ أَنْ تَنْكِحُوهُنَّ]] read two ways?",
-          "options": ["The ḥarf after [[تَرْغَبُونَ]] is not stated", "The verb is passive", "It has two subjects", "It is a question"],
-          "a": 0,
-          "why": "Without [[فِي]] or [[عَنْ]], both meanings remain possible."
+          "why": "“If”."
         }
       ]
     },
-    "x-ma": {
+    "n14-2-jazimah": {
       "blocks": [
-        { "t": "p", "x": "[[مَا]] is one of the busiest words in the Quran. It has at least eight jobs. The words around it tell you which." },
+        { "t": "p", "x": "All the adawāt jāzimah share the same rules:" },
         {
           "t": "table",
-          "head": ["Kind", "Meaning", "Example"],
+          "head": ["", "Rule"],
           "rows": [
-            ["Question", "what?", "[[وَمَا تِلْكَ بِيَمِينِكَ يَا مُوسَىٰ]] (20:17)"],
-            ["Negation", "not", "[[مَا هَٰذَا بَشَرًا]] (12:31)"],
-            ["Relative", "what, that which", "[[مَا عِنْدَكُمْ يَنْفَدُ]] (16:96)"],
-            ["Condition", "whatever", "[[وَمَا تَفْعَلُوا مِنْ خَيْرٍ يَعْلَمْهُ اللَّهُ]] (2:197)"],
-            ["Maṣdar", "that, the fact that", "[[بِمَا نَسُوا يَوْمَ الْحِسَابِ]] (38:26)"],
-            ["Time", "as long as", "[[مَا دُمْتُ حَيًّا]] (19:31)"],
-            ["Amazement", "how …!", "[[فَمَا أَصْبَرَهُمْ]] (2:175)"],
-            ["Extra, for emphasis", "—", "[[فَبِمَا رَحْمَةٍ مِنَ اللَّهِ لِنْتَ لَهُمْ]] (3:159)"]
+            ["1", "They make both the sharṭ and the jawāb **lightest** when both are muḍāriʿ."],
+            ["2", "They always translate in the **present**, even when a māḍī is used. A māḍī stays unaffected."],
+            ["3", "A [[فَـ]] often comes on the jawāb, usually when the two parts differ: a jumla ismiyya as jawāb, a command, or a change of tense."]
           ]
         },
-        { "t": "h", "x": "Clues" },
         {
           "t": "examples",
           "items": [
-            { "ar": "Jussive verbs after it", "en": "It is a condition: [[يَعْلَمْهُ]] in 2:197 has a sukūn." },
-            { "ar": "It can be replaced by [[الَّذِي]]", "en": "It is relative: what is with you = that which is with you." },
-            { "ar": "It can be replaced by a maṣdar", "en": "It is a maṣdar [[مَا]]: [[بِمَا نَسُوا]] = because of their forgetting." },
-            { "ar": "[[أَفْعَلَ]] with a pronoun after it", "en": "It is amazement." },
-            { "ar": "It sits between a ḥarf and its majrūr", "en": "It is extra: [[بِمَا رَحْمَةٍ]] still means “by mercy”, with emphasis." }
+            { "ar": "إِنْ", "en": "if" },
+            { "ar": "مَنْ", "en": "whoever" },
+            { "ar": "مَا", "en": "whatever" },
+            { "ar": "أَيْنَمَا", "en": "wherever" },
+            { "ar": "مَتَى", "en": "whenever" },
+            { "ar": "أَيّ", "en": "whichever" }
+          ],
+          "compact": true
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ", "en": "Whoever does an atom’s weight of good will see it: [[يَعْمَلْ]] and [[يَرَ]] are both majzūm." },
+            { "ar": "وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ", "en": "Whoever relies on Allah, He is enough for him: the jawāb is a jumla ismiyya, so it takes [[فَـ]]." },
+            { "ar": "مَنْ جَاءَ بِالْحَسَنَةِ فَلَهُ عَشْرُ أَمْثَالِهَا", "en": "Whoever comes with a good deed will have ten like it: [[جَاءَ]] is māḍī but translates in the present." }
           ]
         },
-        { "t": "note", "x": "[[إِنَّمَا]] is [[إِنَّ]] + an extra [[مَا]] that stops [[إِنَّ]] working. It means “only”: [[إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ]] (49:10), where [[الْمُؤْمِنُونَ]] is rafʿ." }
-      ],
-      "practice": [
-        { "q": "An-Naḥl 16:96 · What kind of [[مَا]] is in [[مَا عِنْدَكُمْ يَنْفَدُ]]?", "a": "Relative: “what is with you runs out”. It can be replaced by [[الَّذِي]]; the whole phrase is the mubtadaʾ.", "surah": 16, "ayah": 96, "rich": true },
-        { "q": "Āl ʿImrān 3:159 · What does [[مَا]] add in [[فَبِمَا رَحْمَةٍ]]?", "a": "Emphasis only. It is extra: [[رَحْمَةٍ]] is still jarr after [[بِـ]]. It was by mercy from Allah that you were gentle with them.", "surah": 3, "ayah": 159, "rich": true }
+        { "t": "note", "x": "[[مَنْ]] and [[مَا]] of sharṭ are tools, not the relative isms of chapter 12." },
+        { "t": "h", "x": "مِنْ al-bayāniyyah" },
+        { "t": "p", "x": "[[مَا]] is vague, so it is often followed by **[[مِنْ]] al-bayāniyyah**, which clarifies what is meant: [[وَمَا تُقَدِّمُوا لِأَنْفُسِكُمْ مِنْ خَيْرٍ تَجِدُوهُ عِنْدَ اللَّهِ]] “whatever **good** you put forward for yourselves, you will find it with Allah”." }
       ],
       "quiz": [
         {
-          "q": "In [[وَمَا تَفْعَلُوا مِنْ خَيْرٍ يَعْلَمْهُ اللَّهُ]], what kind of [[مَا]] is it?",
-          "options": ["Question", "Condition", "Negation", "Relative"],
+          "q": "In [[فَمَنْ يَعْمَلْ … يَرَهُ]], why is it [[يَرَهُ]] and not [[يَرَاهُ]]?",
+          "options": ["It is the jawāb, made lightest by [[مَنْ]]", "It is past", "It is a command", "A spelling variant"],
+          "a": 0,
+          "why": "Lightest: the long vowel is shortened."
+        },
+        {
+          "q": "How do these sentences translate when the fiʿl is māḍī?",
+          "options": ["In the past", "In the present", "As a command", "As a question"],
           "a": 1,
-          "why": "The jussive verbs show a condition."
+          "why": "Always present."
         },
         {
-          "q": "What does [[مَا]] mean in [[مَا دُمْتُ حَيًّا]]?",
-          "options": ["As long as", "Not", "What?", "Whatever"],
+          "q": "Why does [[فَهُوَ حَسْبُهُ]] take فَـ?",
+          "options": ["The jawāb is a jumla ismiyya", "It is past", "It is a question", "It is majzūm"],
           "a": 0,
-          "why": "The time [[مَا]], with [[دَامَ]]."
+          "why": "The parts differ."
         },
         {
-          "q": "What does [[إِنَّمَا]] mean?",
-          "options": ["Indeed what", "If not", "Only", "Whatever"],
+          "q": "What does مِنْ al-bayāniyyah do?",
+          "options": ["Means “from”", "Clarifies what a vague word refers to", "Makes the fiʿl lightest", "Negates"],
+          "a": 1,
+          "why": "It explains the vague [[مَا]]."
+        },
+        {
+          "q": "Is [[مَنْ]] of sharṭ the same as the relative [[مَنْ]]?",
+          "options": ["Yes", "No: it is a tool of sharṭ", "Only in the past", "Only with مِنْ"],
+          "a": 1,
+          "why": "A different word."
+        }
+      ],
+      "practice": [
+        { "q": "Label the conditional sentence [[فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ]].", "a": "[[مَنْ]]: adāt sharṭ jāzimah. Sharṭ: [[يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا]] (majzūm). Jawāb: [[يَرَهُ]] (majzūm, long vowel dropped).", "surah": 99, "ayah": 7, "rich": true },
+        { "q": "What is [[مِنْ خَيْرٍ]] doing after [[مَا]]?", "a": "It is [[مِنْ]] al-bayāniyyah: it explains the vague [[مَا]] (“whatever **good**”).", "surah": 2, "ayah": 110, "rich": true }
+      ]
+    },
+    "n14-3-ghayr": {
+      "blocks": [
+        { "t": "p", "x": "Two tools of sharṭ have **no grammatical effect**: [[لَوْ]] and [[إِذَا]]." },
+        { "t": "h", "x": "لَوْ" },
+        { "t": "p", "x": "[[لَوْ]] is for conditions that are **hypothetical** or very unlikely: “had it been that…”. It is the only sharṭ that translates in the **past**. The jawāb usually begins with a [[لَـ]], which is sometimes dropped." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَوْ شَاءَ اللَّهُ لَجَعَلَكُمْ أُمَّةً وَاحِدَةً", "en": "Had Allah willed, He would have made you one nation." },
+            { "ar": "لَوْ نَشَاءُ جَعَلْنَاهُ أُجَاجًا", "en": "Had We willed, We would have made it salty: the [[لَـ]] is dropped." }
+          ]
+        },
+        { "t": "h", "x": "إِذَا" },
+        { "t": "p", "x": "[[إِذَا]] (“when”) is for conditions that are **highly likely**. It translates in the present or future. With a muḍāriʿ it shows something that happens **again and again**; with a māḍī, a single event. The jawāb sometimes takes [[فَـ]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ … فَسَبِّحْ", "en": "When the help of Allah comes … then glorify: a single event, jawāb with [[فَـ]]" },
+            { "ar": "وَإِذَا يُتْلَى عَلَيْهِمْ قَالُوا آمَنَّا بِهِ", "en": "whenever it is recited to them, they say, “We believe in it”: repeated" }
+          ]
+        },
+        { "t": "note", "x": "With a jumla ismiyya, [[إِذَا]] is the [[إِذَا]] of surprise (11.3), not a tool of sharṭ." }
+      ],
+      "quiz": [
+        {
+          "q": "[[لَوْ]] is used for conditions that are…",
+          "options": ["very likely", "hypothetical", "past facts", "commands"],
+          "a": 1,
+          "why": "Unlikely or hypothetical."
+        },
+        {
+          "q": "Which sharṭ translates in the past?",
+          "options": ["[[إِذَا]]", "[[إِنْ]]", "[[لَوْ]]", "[[مَنْ]]"],
           "a": 2,
-          "why": "The extra [[مَا]] gives a restricting meaning."
+          "why": "Only [[لَوْ]]."
         },
         {
-          "q": "Which test identifies a relative [[مَا]]?",
-          "options": ["It is followed by a jussive verb", "It sits between a ḥarf and its majrūr", "It is followed by [[أَفْعَلَ]]", "It can be replaced by [[الَّذِي]]"],
-          "a": 3,
-          "why": "Relative [[مَا]] means “that which”."
+          "q": "What often begins the jawāb of لَوْ?",
+          "options": ["[[فَـ]]", "[[لَـ]]", "[[قَدْ]]", "[[إِنَّ]]"],
+          "a": 1,
+          "why": "A [[لَـ]], sometimes dropped."
         },
         {
-          "q": "What kind of [[مَا]] is in [[مَا هَٰذَا بَشَرًا]]?",
-          "options": ["Negation", "Question", "Amazement", "Maṣdar"],
+          "q": "[[إِذَا]] + muḍāriʿ shows…",
+          "options": ["a single event", "something repeated", "the past", "a hypothesis"],
+          "a": 1,
+          "why": "Repeated action."
+        },
+        {
+          "q": "Do لَوْ and إِذَا make the fiʿl majzūm?",
+          "options": ["Yes", "No", "Only إِذَا", "Only لَوْ"],
+          "a": 1,
+          "why": "Ghayr jāzimah."
+        }
+      ],
+      "practice": [
+        { "q": "Label the sharṭ and jawāb in [[وَلَوْ شَاءَ اللَّهُ لَجَعَلَكُمْ أُمَّةً وَاحِدَةً]].", "a": "[[لَوْ]]: adāt sharṭ ghayr jāzimah. Sharṭ: [[شَاءَ اللَّهُ]]. Jawāb: [[لَجَعَلَكُمْ أُمَّةً وَاحِدَةً]], beginning with [[لَـ]].", "surah": 5, "ayah": 48, "rich": true }
+      ]
+    },
+    "n14-6-amr": {
+      "blocks": [
+        { "t": "p", "x": "**Amr wa-jawāb al-amr** [[الْأَمْر وَجَوَاب الْأَمْر]] is a two-part structure like a conditional. The first part is a **command**; the second, the **jawāb al-amr**, tells what will happen if the command is followed." },
+        { "t": "p", "x": "The jawāb al-amr is always **majzūm**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ادْعُونِي أَسْتَجِبْ لَكُمْ", "en": "Call on Me; I will answer you: [[أَسْتَجِبْ]] is majzūm." },
+            { "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ", "en": "So remember Me; I will remember you: [[أَذْكُرْ]] is majzūm." }
+          ]
+        },
+        { "t": "note", "x": "Not every command has a jawāb. A muḍāriʿ after a command is only the jawāb if it is majzūm. If it keeps its normal ending, it is something else (often a ḥāl), and it does not say what results from the command." }
+      ],
+      "quiz": [
+        {
+          "q": "The jawāb al-amr is always…",
+          "options": ["marfūʿ", "manṣūb", "majzūm", "māḍī"],
+          "a": 2,
+          "why": "Majzūm."
+        },
+        {
+          "q": "In [[ادْعُونِي أَسْتَجِبْ لَكُمْ]], the jawāb is…",
+          "options": ["[[ادْعُونِي]]", "[[أَسْتَجِبْ لَكُمْ]]", "[[لَكُمْ]] only", "none"],
+          "a": 1,
+          "why": "What results from calling."
+        },
+        {
+          "q": "How can you tell a muḍāriʿ after a command is not its jawāb?",
+          "options": ["It is not majzūm", "It is plural", "It has a prefix", "It is passive"],
           "a": 0,
-          "why": "“This is not a human being.”"
+          "why": "Only a majzūm muḍāriʿ is the jawāb."
+        },
+        {
+          "q": "[[أَذْكُرْكُمْ]] comes from…",
+          "options": ["[[أَذْكُرُكُمْ]], made lightest", "[[ذَكَرَ]] in the past", "a command", "a maṣdar"],
+          "a": 0,
+          "why": "Sukūn replaces the ḍammah."
+        },
+        {
+          "q": "Does every command have a jawāb?",
+          "options": ["Yes", "No", "Only in duʿāʾ", "Only with فَـ"],
+          "a": 1,
+          "why": "Not always."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[ادْعُونِي أَسْتَجِبْ لَكُمْ]].", "a": "Amr: [[ادْعُونِي]] (fiʿl amr, fāʿil [[ـوا]], mafʿūl bihi [[ـنِي]]). Jawāb al-amr: [[أَسْتَجِبْ]] (majzūm), with [[لَكُمْ]] mutaʿalliq bil-fiʿl.", "surah": 40, "ayah": 60, "rich": true }
+      ]
+    },
+    "n15-1-intro": {
+      "blocks": [
+        { "t": "p", "x": "**Ḥāl** [[الْحَال]] means “state”. It describes the state of someone or something **when an action is carried out**. The one in that state is the **ṣāḥib al-ḥāl** [[صَاحِب الْحَال]]." },
+        { "t": "p", "x": "A ḥāl is usually translated with “-ly”, an “-ing” word, or “while / as”." },
+        {
+          "t": "table",
+          "head": ["", "Rule"],
+          "rows": [
+            ["1", "A ḥāl only appears in a **complete sentence**: remove it and the sentence is still complete."],
+            ["2", "The ṣāḥib al-ḥāl is almost always **proper**."],
+            ["3", "To find the ṣāḥib al-ḥāl, ask: who is in this state?"]
+          ]
+        },
+        { "t": "h", "x": "The three forms of ḥāl" },
+        {
+          "t": "table",
+          "head": ["Form", "Example"],
+          "rows": [
+            ["An ism (manṣūb)", "[[فَخَرَجَ مِنْهَا خَائِفًا]] he left it, afraid"],
+            ["A jumla fiʿliyya", "[[خَائِفًا يَتَرَقَّبُ]] … watching out"],
+            ["A jumla ismiyya beginning with [[وَ]]", "[[وَهُمْ رَاكِعُونَ]] while they bow"]
+          ]
+        },
+        { "t": "note", "x": "Compare the ṣifah: after a **common** word a sentence is usually a ṣifah; after a **proper** word, a ḥāl." }
+      ],
+      "quiz": [
+        {
+          "q": "What does a ḥāl describe?",
+          "options": ["The reason for an action", "The state at the time of the action", "The place", "The number of times"],
+          "a": 1,
+          "why": "The state."
+        },
+        {
+          "q": "The ṣāḥib al-ḥāl is almost always…",
+          "options": ["common", "proper", "a fiʿl", "a ḥarf"],
+          "a": 1,
+          "why": "Proper."
+        },
+        {
+          "q": "If you remove the ḥāl, the sentence…",
+          "options": ["falls apart", "is still complete", "becomes a question", "becomes ismiyya"],
+          "a": 1,
+          "why": "The ḥāl is extra."
+        },
+        {
+          "q": "Which form does a jumla ismiyya ḥāl take?",
+          "options": ["It begins with [[وَ]]", "It begins with [[قَدْ]]", "It begins with [[أَنْ]]", "It has no special sign"],
+          "a": 0,
+          "why": "The wāw ḥāliyyah."
+        },
+        {
+          "q": "How is a ḥāl often translated?",
+          "options": ["“of”", "“-ly”, “-ing” or “while”", "“that”", "“if”"],
+          "a": 1,
+          "why": "As a state."
         }
       ]
     },
-    "x-in-an": {
+    "n15-2-ism": {
       "blocks": [
-        { "t": "p", "x": "Four short words look almost the same: [[إِنْ]], [[أَنْ]], [[إِنَّ]], [[أَنَّ]]. Each has more than one job. Telling them apart is essential for Iʿrab." },
-        { "t": "h", "x": "إِنْ with a kasrah and sukūn" },
+        { "t": "p", "x": "When the ḥāl is an **ism**, it is often an **ism fāʿil** or **ism mafʿūl**, but it can be a ṣifah of another pattern or a maṣdar." },
         {
           "t": "table",
-          "head": ["Job", "Clue", "Example"],
+          "head": ["", "Rule"],
           "rows": [
-            ["Condition: if", "jussive verbs follow", "[[إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ]] (47:7)"],
-            ["Negation: not", "often followed by [[إِلَّا]]", "[[إِنِ الْكَافِرُونَ إِلَّا فِي غُرُورٍ]] (67:20)"],
-            ["Lightened [[إِنَّ]]", "a [[لَـ]] follows in the khabar", "[[وَإِنْ كَانُوا مِنْ قَبْلُ لَفِي ضَلَالٍ مُبِينٍ]] (62:2)"]
+            ["1", "It matches the ṣāḥib al-ḥāl in **number and gender**."],
+            ["2", "It is always **manṣūb**."],
+            ["3", "Look for it only after you have found the core of the sentence (at least the fiʿl and fāʿil)."]
           ]
         },
-        { "t": "h", "x": "أَنْ with a fatḥah and sukūn" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَادْخُلُوا الْبَابَ سُجَّدًا", "en": "and enter the gate prostrating: [[سُجَّدًا]] plural, matching the [[ـُوا]]" },
+            { "ar": "وَخُلِقَ الْإِنْسَانُ ضَعِيفًا", "en": "and man was created weak: ṣāḥib al-ḥāl [[الْإِنْسَانُ]]" }
+          ]
+        },
+        { "t": "h", "x": "A maṣdar as ḥāl" },
+        { "t": "p", "x": "A maṣdar has no feminine or plural, so it does **not** need to match: [[يُنْفِقُونَ أَمْوَالَهُمْ … سِرًّا وَعَلَانِيَةً]] “they spend their wealth … secretly and openly”." }
+      ],
+      "quiz": [
+        {
+          "q": "An ism ḥāl is always…",
+          "options": ["marfūʿ", "manṣūb", "majrūr", "proper"],
+          "a": 1,
+          "why": "Manṣūb."
+        },
+        {
+          "q": "An ism ḥāl matches its ṣāḥib in…",
+          "options": ["status", "number and gender", "type", "nothing"],
+          "a": 1,
+          "why": "Number and gender."
+        },
+        {
+          "q": "Why doesn’t [[سِرًّا]] need to match [[ـُونَ]]?",
+          "options": ["It is a maṣdar", "It is a ṣifah", "It is majrūr", "It is singular by mistake"],
+          "a": 0,
+          "why": "A maṣdar stays singular."
+        },
+        {
+          "q": "In [[ادْخُلُوا الْبَابَ سُجَّدًا]], who is in the state?",
+          "options": ["[[الْبَابَ]]", "the [[ـُوا]] of [[ادْخُلُوا]]", "nobody", "Allah"],
+          "a": 1,
+          "why": "Those entering."
+        },
+        {
+          "q": "Which patterns does an ism ḥāl often take?",
+          "options": ["Ism fāʿil and ism mafʿūl", "Ism tafḍīl only", "Pointers", "Pronouns"],
+          "a": 0,
+          "why": "Doer and done-to patterns."
+        }
+      ],
+      "practice": [
+        { "q": "Find the ḥāl and the ṣāḥib al-ḥāl in [[وَادْخُلُوا الْبَابَ سُجَّدًا]].", "a": "Ḥāl: [[سُجَّدًا]] (manṣūb, plural masculine). Ṣāḥib al-ḥāl: the inside fāʿil [[ـُوا]] of [[ادْخُلُوا]].", "surah": 2, "ayah": 58, "rich": true }
+      ]
+    },
+    "n15-3-jumla": {
+      "blocks": [
+        { "t": "h", "x": "15.3 Jumla fiʿliyya as ḥāl" },
+        { "t": "p", "x": "With a **muḍāriʿ**, the ḥāl is one of the few places where two afʿāl appear back to back. Something such as a mutaʿalliq can come between them." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَجَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ", "en": "and they came to their father at night, weeping: ṣāḥib al-ḥāl the [[ـُوا]] of [[جَاءُوا]]" },
+            { "ar": "فَخَرَجَ مِنْهَا خَائِفًا يَتَرَقَّبُ", "en": "so he left it, afraid, watching out: an ism ḥāl, then a fiʿl ḥāl" }
+          ]
+        },
+        { "t": "p", "x": "With a **māḍī**, the ḥāl must start with [[وَقَدْ]], and it translates as “while … has” or “when … already”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَقَدْ أُخْرِجْنَا مِنْ دِيَارِنَا", "en": "when we have already been driven out of our homes" }
+          ]
+        },
+        { "t": "h", "x": "15.4 Jumla ismiyya as ḥāl" },
+        { "t": "p", "x": "A jumla ismiyya ḥāl must start with a [[وَ]] called the **wāw al-ḥāliyyah** [[وَاو الْحَالِيَّة]]. The sentence most often starts with a pronoun." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى", "en": "do not go near prayer while you are intoxicated" },
+            { "ar": "وَيُؤْتُونَ الزَّكَاةَ وَهُمْ رَاكِعُونَ", "en": "and they give zakah while they bow" }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A māḍī ḥāl must begin with…",
+          "options": ["[[وَقَدْ]]", "[[لَمْ]]", "[[أَنْ]]", "nothing"],
+          "a": 0,
+          "why": "[[وَقَدْ]]."
+        },
+        {
+          "q": "A jumla ismiyya ḥāl begins with…",
+          "options": ["the wāw al-ḥāliyyah", "[[فَـ]]", "[[إِنَّ]]", "[[لَـ]]"],
+          "a": 0,
+          "why": "The [[وَ]] of state."
+        },
+        {
+          "q": "In [[جَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ]], the ḥāl is…",
+          "options": ["[[عِشَاءً]]", "[[يَبْكُونَ]]", "[[أَبَاهُمْ]]", "none"],
+          "a": 1,
+          "why": "[[عِشَاءً]] is a mafʿūl fīh."
+        },
+        {
+          "q": "[[وَأَنْتُمْ سُكَارَى]] translates as…",
+          "options": ["and you are drunk", "while you are intoxicated", "you will be drunk", "and they are drunk"],
+          "a": 1,
+          "why": "A ḥāl: “while”."
+        },
+        {
+          "q": "Where do two afʿāl often appear back to back?",
+          "options": ["In a ḥāl with a muḍāriʿ", "In an iḍāfah", "After إِنَّ", "Never"],
+          "a": 0,
+          "why": "The second is the ḥāl."
+        }
+      ],
+      "practice": [
+        { "q": "What kind of ḥāl is [[وَأَنْتُمْ سُكَارَى]], and who is its ṣāḥib?", "a": "A jumla ismiyya ḥāl with wāw al-ḥāliyyah; the ṣāḥib al-ḥāl is the [[ـُوا]] of [[تَقْرَبُوا]].", "surah": 4, "ayah": 43, "rich": true },
+        { "q": "Label [[يَبْكُونَ]] in [[وَجَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ]].", "a": "A jumla fiʿliyya acting as ḥāl (in the place of naṣb); its ṣāḥib is the [[ـُوا]] of [[جَاءُوا]].", "surah": 12, "ayah": 16, "rich": true }
+      ]
+    },
+    "n15-5-construct": {
+      "blocks": [
+        { "t": "h", "x": "15.5 Four ways to construct a ḥāl" },
+        { "t": "p", "x": "To build a ḥāl yourself: label the sentence; pick the ṣāḥib al-ḥāl; make the ḥāl match it in number and gender; then choose one of four forms." },
         {
           "t": "table",
-          "head": ["Job", "Clue", "Example"],
+          "head": ["Form", "“They entered, weeping”"],
           "rows": [
-            ["Maṣdar: that", "a present verb in naṣb follows", "[[وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ]] (2:184)"],
-            ["Explaining: namely", "after a word with the sense of speaking, but not [[قَالَ]] itself", "[[فَأَوْحَيْنَا إِلَيْهِ أَنِ اصْنَعِ الْفُلْكَ]] (23:27)"],
-            ["Lightened [[أَنَّ]]", "after verbs of knowing, often with [[سَـ]], [[قَدْ]] or [[لَا]]", "[[عَلِمَ أَنْ سَيَكُونُ مِنْكُمْ مَرْضَىٰ]] (73:20)"]
+            ["1 An ism", "[[دَخَلُوا بَاكِينَ]]"],
+            ["2 A muḍāriʿ", "[[دَخَلُوا يَبْكُونَ]]"],
+            ["3 [[وَقَدْ]] + māḍī", "[[دَخَلُوا وَقَدْ بَكَوْا]] (when they had wept)"],
+            ["4 Wāw al-ḥāliyyah + jumla ismiyya", "[[دَخَلُوا وَهُمْ يَبْكُونَ]]"]
           ]
         },
-        { "t": "h", "x": "إِنَّ and أَنَّ with a shaddah" },
-        { "t": "p", "x": "Both put the ism into naṣb. [[إِنَّ]] starts a sentence or follows [[قَالَ]]; [[أَنَّ]] makes a clause that fills a noun slot inside a sentence." },
+        { "t": "h", "x": "15.6 A ḥāl in a jumla ismiyya" },
+        { "t": "p", "x": "A ḥāl usually goes with an action, but it can also appear in a jumla ismiyya, often after a pointer." },
         {
           "t": "examples",
           "items": [
-            { "ar": "قَالَ إِنِّي أَعْلَمُ مَا لَا تَعْلَمُونَ", "en": "He said: Indeed I know what you do not know (2:30). After [[قَالَ]], [[إِنَّ]]." },
-            { "ar": "اعْلَمُوا أَنَّ اللَّهَ غَفُورٌ رَحِيمٌ", "en": "Know that Allah is Forgiving, Merciful (5:98). An object clause: [[أَنَّ]]." }
+            { "ar": "وَهَٰذَا بَعْلِي شَيْخًا", "en": "and this is my husband, an old man: [[شَيْخًا]] is a ḥāl" }
           ]
         },
-        { "t": "note", "x": "For [[إِنْ]] followed by [[إِلَّا]], try reading it as “not … except”. If that makes sense, it is a negation." }
-      ],
-      "practice": [
-        { "q": "Al-Mulk 67:20 · What does [[إِنِ]] mean in [[إِنِ الْكَافِرُونَ إِلَّا فِي غُرُورٍ]]?", "a": "“Not”. With [[إِلَّا]] it restricts: the disbelievers are in nothing but delusion.", "surah": 67, "ayah": 20, "rich": true },
-        { "q": "Al-Muʾminūn 23:27 · What kind of [[أَنْ]] is [[أَنِ اصْنَعِ الْفُلْكَ]]?", "a": "Explanatory. It spells out what was revealed: “build the ship”. It is followed by a command, not a present verb in naṣb.", "surah": 23, "ayah": 27, "rich": true }
+        { "t": "note", "x": "Without the ḥāl, [[هَٰذَا بَعْلِي]] is still complete: the test for a ḥāl still works." }
       ],
       "quiz": [
         {
-          "q": "What kind of [[إِنْ]] is followed by [[إِلَّا]] and means “not”?",
-          "options": ["Conditional", "Negating", "Lightened [[إِنَّ]]", "Maṣdar"],
-          "a": 1,
-          "why": "[[إِنِ الْكَافِرُونَ إِلَّا فِي غُرُورٍ]]."
-        },
-        {
-          "q": "Which word follows [[قَالَ]]?",
-          "options": ["[[إِنَّ]]", "[[أَنَّ]]", "[[أَنْ]]", "[[إِنْ]]"],
-          "a": 0,
-          "why": "Speech is quoted with [[إِنَّ]]."
-        },
-        {
-          "q": "What marks the lightened [[إِنَّ]]?",
-          "options": ["A jussive verb", "A command after it", "A [[لَـ]] in the khabar", "A naṣb verb"],
+          "q": "How many ways to construct a ḥāl does the lesson list?",
+          "options": ["Two", "Three", "Four", "Six"],
           "a": 2,
-          "why": "[[لَفِي ضَلَالٍ]]."
+          "why": "Four forms."
         },
         {
-          "q": "What follows an explanatory [[أَنْ]] in 23:27?",
-          "options": ["A present verb in naṣb", "A noun in rafʿ", "Nothing", "A command"],
-          "a": 3,
-          "why": "[[أَنِ اصْنَعِ]]."
+          "q": "[[دَخَلُوا وَهُمْ يَبْكُونَ]] uses…",
+          "options": ["an ism ḥāl", "wāw al-ḥāliyyah + jumla ismiyya", "qad + māḍī", "a ṣifah"],
+          "a": 1,
+          "why": "Form 4."
         },
         {
-          "q": "In [[إِنْ تَنْصُرُوا اللَّهَ يَنْصُرْكُمْ]], what kind of [[إِنْ]] is it?",
-          "options": ["Condition", "Negation", "Explanation", "Maṣdar"],
-          "a": 0,
-          "why": "Both verbs are jussive."
+          "q": "Can a ḥāl appear in a jumla ismiyya?",
+          "options": ["No", "Yes", "Only with kāna", "Only after إِنَّ"],
+          "a": 1,
+          "why": "For example after a pointer."
+        },
+        {
+          "q": "In [[وَهَٰذَا بَعْلِي شَيْخًا]], [[شَيْخًا]] is…",
+          "options": ["khabar", "ḥāl", "tamyīz", "mafʿūl bihi"],
+          "a": 1,
+          "why": "The state he is in."
+        },
+        {
+          "q": "What must the ḥāl match?",
+          "options": ["The fiʿl", "The ṣāḥib al-ḥāl in number and gender", "The mafʿūl fīh", "Nothing"],
+          "a": 1,
+          "why": "Number and gender."
         }
+      ],
+      "practice": [
+        { "q": "Label [[وَهَٰذَا بَعْلِي شَيْخًا]].", "a": "Mubtadaʾ [[هَٰذَا]]; khabar [[بَعْلِي]]; ḥāl [[شَيْخًا]] (manṣūb), describing [[بَعْلِي]].", "surah": 11, "ayah": 72, "rich": true }
       ]
     },
-    "x-fa": {
+    "n16-1-tamyiz": {
       "blocks": [
-        { "t": "p", "x": "[[فَـ]] has several jobs: joining with sequence, introducing the answer to a condition, and giving a cause. One special use changes the verb after it: the **fāʾ of cause** (fāʾ al-sababiyyah)." },
-        { "t": "h", "x": "The fāʾ of cause" },
-        { "t": "p", "x": "After a command, a prohibition, a question, a wish or a negation, [[فَـ]] + a present verb gives the result, and **the verb goes into naṣb**." },
+        { "t": "p", "x": "A **tamyīz** [[التَّمْيِيز]] specifies a word that is vague. It is usually translated “in terms of …”. It is **manṣūb**, and isms and afʿāl can both take one." },
+        { "t": "h", "x": "16.2 Isms that take a tamyīz" },
+        { "t": "p", "x": "**1. The ism tafḍīl.** “Better”, “more” or “greater” is vague until it says in what way:" },
         {
           "t": "examples",
           "items": [
-            { "ar": "وَلَا تَقْرَبَا هَٰذِهِ الشَّجَرَةَ فَتَكُونَا مِنَ الظَّالِمِينَ", "en": "And do not approach this tree, lest you be among the wrongdoers (2:35). [[تَكُونَا]] has lost its nūn: naṣb." },
-            { "ar": "يَا لَيْتَنِي كُنْتُ مَعَهُمْ فَأَفُوزَ فَوْزًا عَظِيمًا", "en": "Oh, I wish I had been with them so I could have attained a great attainment (4:73). After a wish." },
-            { "ar": "فَهَلْ لَنَا مِنْ شُفَعَاءَ فَيَشْفَعُوا لَنَا", "en": "So are there any intercessors to intercede for us? (7:53). After a question." }
+            { "ar": "وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً", "en": "and who is better than Allah in terms of colouring?" },
+            { "ar": "وَمَنْ أَحْسَنُ قَوْلًا مِمَّنْ دَعَا إِلَى اللَّهِ", "en": "and who is better in speech than one who calls to Allah?" }
           ]
         },
-        { "t": "h", "x": "Compare: no fāʾ" },
-        { "t": "p", "x": "Without [[فَـ]], the verb answering a command is jussive:" },
+        { "t": "p", "x": "**2. Numbers from eleven on** (except 100 and 1000). The thing counted is a tamyīz: **singular, common and manṣūb**." },
         {
           "t": "examples",
           "items": [
-            { "ar": "ادْعُونِي أَسْتَجِبْ لَكُمْ", "en": "Call on Me; I will respond to you (40:60). [[أَسْتَجِبْ]] has a sukūn." }
+            { "ar": "إِنَّ عِدَّةَ الشُّهُورِ عِنْدَ اللَّهِ اثْنَا عَشَرَ شَهْرًا", "en": "the number of months with Allah is twelve months: [[شَهْرًا]] is the tamyīz" }
           ]
         },
-        { "t": "h", "x": "Other fāʾs" },
+        { "t": "note", "x": "A tamyīz is not always translated with “in terms of”; use what reads naturally." }
+      ],
+      "quiz": [
+        {
+          "q": "A tamyīz is…",
+          "options": ["marfūʿ", "manṣūb", "majrūr", "light"],
+          "a": 1,
+          "why": "Manṣūb."
+        },
+        {
+          "q": "What does a tamyīz do?",
+          "options": ["Describes a state", "Specifies a vague word", "Gives a reason", "Negates"],
+          "a": 1,
+          "why": "“In terms of”."
+        },
+        {
+          "q": "In [[أَحْسَنُ قَوْلًا]], [[قَوْلًا]] is…",
+          "options": ["ḥāl", "tamyīz", "mafʿūl bihi", "khabar"],
+          "a": 1,
+          "why": "Better in terms of speech."
+        },
+        {
+          "q": "After [[اثْنَا عَشَرَ]], the counted word is…",
+          "options": ["plural and jarr", "singular, common and manṣūb", "plural and naṣb", "muḍāf ilayh"],
+          "a": 1,
+          "why": "Tamyīz rules."
+        },
+        {
+          "q": "Which isms take a tamyīz in this lesson?",
+          "options": ["Ism tafḍīl and numbers 11+", "Pronouns", "Pointers", "Relative isms"],
+          "a": 0,
+          "why": "Two kinds."
+        }
+      ],
+      "practice": [
+        { "q": "Find the tamyīz in [[اثْنَا عَشَرَ شَهْرًا]] and describe it.", "a": "[[شَهْرًا]]: singular, common, manṣūb, specifying what the twelve are.", "surah": 9, "ayah": 36, "rich": true }
+      ]
+    },
+    "n16-3-afal": {
+      "blocks": [
+        { "t": "p", "x": "Some **afʿāl** are vague until a tamyīz says in what respect. Common ones in the Quran:" },
         {
           "t": "table",
-          "head": ["Use", "Example"],
+          "head": ["Fiʿl", "Meaning", "Example"],
           "rows": [
-            ["Sequence", "[[فَصَلِّ لِرَبِّكَ]] (108:2)"],
-            ["Answer of a condition", "[[فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ]] (99:7)"],
-            ["Giving a reason", "[[فَإِنَّ مَعَ الْعُسْرِ يُسْرًا]] (94:5)"]
+            ["[[زَادَ]]", "to increase (someone)", "[[رَبِّ زِدْنِي عِلْمًا]] my Lord, increase me in knowledge"],
+            ["[[كَفَى]]", "to be sufficient", "[[وَكَفَى بِاللَّهِ شَهِيدًا]] Allah is sufficient as a witness"],
+            ["[[اشْتَعَلَ]]", "to blaze, spread", "[[وَاشْتَعَلَ الرَّأْسُ شَيْبًا]] the head has spread with grey"],
+            ["[[كَبُرَ]]", "to be grave", "[[كَبُرَتْ كَلِمَةً]] grave is the word"],
+            ["[[سَاءَ]]", "to be terrible", "[[سَاءَ مَثَلًا]] terrible as an example"]
           ]
         },
-        { "t": "note", "x": "If a present verb after [[فَـ]] has a fatḥah or has lost its nūn, look back for a command, prohibition, question, wish or negation." }
-      ],
-      "practice": [
-        { "q": "Al-Baqarah 2:35 · Why is it [[فَتَكُونَا]] and not [[فَتَكُونَانِ]]?", "a": "It follows a prohibition with the fāʾ of cause, so it is naṣb and the dual nūn drops.", "surah": 2, "ayah": 35, "rich": true },
-        { "q": "Ghāfir 40:60 · Why does [[أَسْتَجِبْ]] end in a sukūn?", "a": "It answers the command [[ادْعُونِي]] without a [[فَـ]], so it is jussive.", "surah": 40, "ayah": 60, "rich": true }
+        { "t": "p", "x": "Not all of these translate with “in terms of”. [[شَهِيدًا]] reads best as “as a witness”." }
       ],
       "quiz": [
         {
-          "q": "After which of these does the fāʾ of cause appear?",
-          "options": ["A plain statement", "A command, prohibition, question, wish or negation", "Only a past verb", "Only an oath"],
+          "q": "In [[رَبِّ زِدْنِي عِلْمًا]], [[عِلْمًا]] is…",
+          "options": ["mafʿūl bihi", "tamyīz", "ḥāl", "mafʿūl muṭlaq"],
           "a": 1,
-          "why": "These are the triggers for the fāʾ of cause."
+          "why": "Increase me in terms of knowledge."
         },
         {
-          "q": "What status is the present verb after the fāʾ of cause?",
-          "options": ["Naṣb", "Jazm", "Rafʿ", "It has no status"],
+          "q": "In [[وَكَفَى بِاللَّهِ شَهِيدًا]], [[شَهِيدًا]] is…",
+          "options": ["tamyīz", "fāʿil", "khabar", "majrūr"],
           "a": 0,
-          "why": "[[فَتَكُونَا]], [[فَأَفُوزَ]]."
+          "why": "Sufficient as a witness."
         },
         {
-          "q": "What status does the answer to a command take without [[فَـ]]?",
-          "options": ["Naṣb", "Rafʿ", "Jarr", "Jazm"],
-          "a": 3,
-          "why": "[[ادْعُونِي أَسْتَجِبْ]]."
+          "q": "What status is a tamyīz after a fiʿl?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "Majzūm"],
+          "a": 1,
+          "why": "Manṣūb."
         },
         {
-          "q": "What is the [[فَـ]] in [[فَإِنَّ مَعَ الْعُسْرِ يُسْرًا]]?",
-          "options": ["Cause with naṣb", "Answer of a condition", "Giving a reason", "An oath"],
-          "a": 2,
-          "why": "It explains: for indeed with hardship is ease."
+          "q": "[[وَاشْتَعَلَ الرَّأْسُ شَيْبًا]]: [[الرَّأْسُ]] is…",
+          "options": ["tamyīz", "fāʿil", "mafʿūl", "ḥāl"],
+          "a": 1,
+          "why": "The head is the doer."
         },
         {
-          "q": "In 4:73, what triggers the naṣb of [[فَأَفُوزَ]]?",
-          "options": ["The wish [[يَا لَيْتَنِي]]", "The verb [[كُنْتُ]]", "The word [[مَعَهُمْ]]", "Nothing"],
-          "a": 0,
-          "why": "A wish followed by the fāʾ of cause."
+          "q": "Must a tamyīz be translated with “in terms of”?",
+          "options": ["Always", "No, use what reads naturally", "Only after numbers", "Never"],
+          "a": 1,
+          "why": "Natural English."
         }
-      ]
-    },
-    "x-pronouns": {
-      "blocks": [
-        { "t": "p", "x": "Pronouns in the Quran do more than stand in for nouns. Three uses matter for Iʿrab." },
-        { "t": "h", "x": "The separating pronoun (ḍamīr al-faṣl)" },
-        { "t": "p", "x": "A detached pronoun between a definite mubtadaʾ and a definite khabar. It tells you that what follows is the khabar, not an adjective, and it restricts: “they, and only they”." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ", "en": "And it is those who are the successful (2:5)." },
-            { "ar": "إِنَّكَ أَنْتَ الْعَلِيمُ الْحَكِيمُ", "en": "Indeed, it is You who are the Knowing, the Wise (2:32)." }
-          ]
-        },
-        { "t": "p", "x": "Without [[هُمُ]], [[أُولَٰئِكَ الْمُفْلِحُونَ]] could be read as a phrase, “those successful ones”. The pronoun makes it a sentence and adds stress." },
-        { "t": "h", "x": "The pronoun of the matter (ḍamīr al-shaʾn)" },
-        { "t": "p", "x": "A pronoun that refers to no earlier noun but to the whole statement that follows: “the matter is this”." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "فَإِنَّهَا لَا تَعْمَى الْأَبْصَارُ", "en": "For indeed, it is not eyes that are blinded (22:46). [[ـهَا]] points ahead to the whole statement." },
-            { "ar": "قُلْ هُوَ اللَّهُ أَحَدٌ", "en": "Say: He is Allah, One (112:1). One explanation takes [[هُوَ]] as the pronoun of the matter." }
-          ]
-        },
-        { "t": "h", "x": "Finding what a pronoun refers to" },
-        { "t": "p", "x": "A pronoun usually points to the nearest suitable noun, but the Quran also refers to things not yet named when the listener already knows them." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ", "en": "Indeed We sent it down in the Night of Decree (97:1). [[ـهُ]] is the Quran, though it has not been named." }
-          ]
-        },
-        { "t": "note", "x": "Check gender and number first: a pronoun must match what it refers to, except non-human plurals, which take [[هِيَ]]." }
       ],
       "practice": [
-        { "q": "Al-Baqarah 2:5 · What does [[هُمُ]] do in [[وَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ]]?", "a": "It is a separating pronoun. It marks [[الْمُفْلِحُونَ]] as the khabar and restricts success to them.", "surah": 2, "ayah": 5, "rich": true },
-        { "q": "Al-Qadr 97:1 · What does [[ـهُ]] in [[أَنْزَلْنَاهُ]] refer to?", "a": "The Quran. It is not named, but the context makes the reference clear, which also honours it.", "surah": 97, "ayah": 1, "rich": true }
-      ],
-      "quiz": [
-        {
-          "q": "Where does a separating pronoun stand?",
-          "options": ["Before a verb", "Between a definite mubtadaʾ and a definite khabar", "After [[إِلَّا]]", "At the end of a sentence"],
-          "a": 1,
-          "why": "[[أُولَٰئِكَ هُمُ الْمُفْلِحُونَ]]."
-        },
-        {
-          "q": "What does the separating pronoun add?",
-          "options": ["A question", "Negation", "Restriction and emphasis", "Past tense"],
-          "a": 2,
-          "why": "“They, and only they”."
-        },
-        {
-          "q": "What does a pronoun of the matter refer to?",
-          "options": ["The statement that follows", "The nearest noun", "The speaker", "Allah only"],
-          "a": 0,
-          "why": "It points ahead to the whole matter."
-        },
-        {
-          "q": "In 97:1, what is unusual about [[ـهُ]]?",
-          "options": ["It is plural", "It is feminine", "It is a verb", "It refers to something not yet named"],
-          "a": 3,
-          "why": "The Quran is understood."
-        },
-        {
-          "q": "What should you check first to find what a pronoun refers to?",
-          "options": ["Its position only", "Gender and number", "Whether it is attached", "The verb tense"],
-          "a": 1,
-          "why": "A pronoun matches its referent."
-        }
-      ]
-    },
-    "x-al": {
-      "blocks": [
-        { "t": "p", "x": "[[الـ]] is usually translated “the”, but it often appears where English would not use “the”, and it can mean more than “the”. Its main uses:" },
-        {
-          "t": "table",
-          "head": ["Use", "Meaning", "Example"],
-          "rows": [
-            ["Already mentioned", "the one just named", "[[فَعَصَىٰ فِرْعَوْنُ الرَّسُولَ]] (73:16)"],
-            ["Present now", "this, the present", "[[الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ]] (5:3)"],
-            ["The whole kind", "all of a kind, every", "[[إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ]] (103:2)"],
-            ["All of something", "all, entire", "[[الْحَمْدُ لِلَّهِ]] (1:2)"],
-            ["The perfect example", "the one truly worthy of the name", "[[ذَٰلِكَ الْكِتَابُ]] (2:2)"],
-            ["Relative", "who, which", "[[الْمُؤْمِنُونَ]] ≈ [[الَّذِينَ يُؤْمِنُونَ]]"]
-          ]
-        },
-        { "t": "h", "x": "Already mentioned" },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "كَمَا أَرْسَلْنَا إِلَىٰ فِرْعَوْنَ رَسُولًا ۝ فَعَصَىٰ فِرْعَوْنُ الرَّسُولَ", "en": "Just as We sent to Pharaoh a messenger. But Pharaoh disobeyed the messenger (73:15–16). First [[رَسُولًا]], then [[الرَّسُولَ]]: the same one." }
-          ]
-        },
-        { "t": "h", "x": "The whole kind" },
-        { "t": "p", "x": "In 103:2, [[الْإِنْسَانَ]] means humankind, all people. The exception in 103:3, [[إِلَّا الَّذِينَ آمَنُوا]], confirms it: you can only make an exception from a whole group." },
-        { "t": "note", "x": "On an ism fāʿil or ism mafʿūl, [[الـ]] can work like [[الَّذِي]] and let the word keep acting like a verb: [[الْمُقِيمِي الصَّلَاةِ]] (22:35), those who establish prayer." }
-      ],
-      "practice": [
-        { "q": "Al-ʿAṣr 103:2 · How do you know [[الْإِنْسَانَ]] means all people here?", "a": "The next ayah makes an exception, [[إِلَّا الَّذِينَ آمَنُوا]]. An exception needs a whole group to take from.", "surah": 103, "ayah": 2, "rich": true },
-        { "q": "Al-Māʾidah 5:3 · Which use of [[الـ]] is in [[الْيَوْمَ]]?", "a": "Present now: “today, this day”, the day the ayah was revealed.", "surah": 5, "ayah": 3, "rich": true }
-      ],
-      "quiz": [
-        {
-          "q": "In 73:16, why is [[الرَّسُولَ]] definite?",
-          "options": ["It refers to the messenger just mentioned", "All messengers", "It is a name", "It is plural"],
-          "a": 0,
-          "why": "The first mention was [[رَسُولًا]]."
-        },
-        {
-          "q": "What does [[الـ]] in [[الْحَمْدُ]] add?",
-          "options": ["Only “the”", "Past time", "All praise", "A question"],
-          "a": 2,
-          "why": "All praise belongs to Allah."
-        },
-        {
-          "q": "Which use of [[الـ]] is in [[الْيَوْمَ أَكْمَلْتُ]]?",
-          "options": ["Already mentioned", "Relative", "Whole kind", "Present now"],
-          "a": 3,
-          "why": "“This day”."
-        },
-        {
-          "q": "What shows [[الْإِنْسَانَ]] in 103:2 is the whole kind?",
-          "options": ["The tanwīn", "The exception in the next ayah", "The verb", "Its position"],
-          "a": 1,
-          "why": "[[إِلَّا الَّذِينَ آمَنُوا]]."
-        },
-        {
-          "q": "On an ism fāʿil, [[الـ]] can work like:",
-          "options": ["[[الَّذِي]]", "[[إِنَّ]]", "[[لَمْ]]", "[[يَا]]"],
-          "a": 0,
-          "why": "[[الْمُؤْمِنُونَ]] ≈ those who believe."
-        }
-      ]
-    },
-    "x-ishtighal": {
-      "blocks": [
-        { "t": "p", "x": "Sometimes a noun comes first and the verb after it is “busy” with a pronoun that refers back to that noun. This is **ishtighāl** (being occupied)." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ", "en": "And the moon, We have determined for it phases (36:39)." },
-            { "ar": "وَالْأَرْضَ مَدَدْنَاهَا", "en": "And the earth, We spread it out (15:19)." },
-            { "ar": "وَالسَّمَاءَ رَفَعَهَا", "en": "And the heaven He raised (55:7)." }
-          ]
-        },
-        { "t": "h", "x": "Why naṣb?" },
-        { "t": "p", "x": "[[الْقَمَرَ]] cannot be the object of [[قَدَّرْنَا]], because that verb already has an object, [[ـهُ]]. Grammarians explain the naṣb with an unspoken verb of the same meaning: (We determined) the moon, We determined it." },
-        { "t": "h", "x": "Naṣb or rafʿ" },
-        { "t": "p", "x": "The same structure can also be read with the first noun in rafʿ, as a mubtadaʾ whose khabar is the verbal sentence. The Quranic reading in Ḥafṣ chooses one, and the choice can carry meaning: naṣb ties the noun to the action; rafʿ presents it as the topic." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَالشُّعَرَاءُ يَتَّبِعُهُمُ الْغَاوُونَ", "en": "And the poets: those who stray follow them (26:224). Here the first noun is rafʿ, a mubtadaʾ." }
-          ]
-        },
-        { "t": "note", "x": "Ishtighāl is one of several ways the Quran puts a word first for focus. Another is fronting the object itself: [[إِيَّاكَ نَعْبُدُ]], You alone we worship." }
-      ],
-      "practice": [
-        { "q": "Yā Sīn 36:39 · Why is [[الْقَمَرَ]] in naṣb when [[قَدَّرْنَاهُ]] already has an object?", "a": "Ishtighāl: the verb is busy with [[ـهُ]], so [[الْقَمَرَ]] is in naṣb by an understood verb that the following verb explains.", "surah": 36, "ayah": 39, "rich": true },
-        { "q": "Ar-Raḥmān 55:7 · Identify the ishtighāl in [[وَالسَّمَاءَ رَفَعَهَا]].", "a": "[[السَّمَاءَ]] is fronted in naṣb; [[رَفَعَهَا]] is busy with [[ـهَا]], which refers back to it.", "surah": 55, "ayah": 7, "rich": true }
-      ],
-      "quiz": [
-        {
-          "q": "What is ishtighāl?",
-          "options": ["A verb with two objects", "A fronted noun with a later verb busy with its pronoun", "A passive verb", "An oath"],
-          "a": 1,
-          "why": "The verb is occupied by a pronoun referring back."
-        },
-        {
-          "q": "In [[وَالْأَرْضَ مَدَدْنَاهَا]], what does [[ـهَا]] refer to?",
-          "options": ["[[الْأَرْضَ]]", "The speaker", "The heavens", "Nothing"],
-          "a": 0,
-          "why": "It points back to the fronted noun."
-        },
-        {
-          "q": "How is the naṣb of the fronted noun explained?",
-          "options": ["It follows [[وَ]]", "It is a ḥāl", "It is a badal", "By an understood verb"],
-          "a": 3,
-          "why": "An unspoken verb, explained by the one that follows."
-        },
-        {
-          "q": "In [[وَالشُّعَرَاءُ يَتَّبِعُهُمُ الْغَاوُونَ]], what is [[الشُّعَرَاءُ]]?",
-          "options": ["An object in naṣb", "A mubtadaʾ in rafʿ", "A doer", "A ḥāl"],
-          "a": 1,
-          "why": "Rafʿ: the topic of the sentence."
-        },
-        {
-          "q": "Which shows fronting the object directly, not ishtighāl?",
-          "options": ["[[وَالْقَمَرَ قَدَّرْنَاهُ]]", "[[وَالْأَرْضَ مَدَدْنَاهَا]]", "[[إِيَّاكَ نَعْبُدُ]]", "[[وَالسَّمَاءَ رَفَعَهَا]]"],
-          "a": 2,
-          "why": "No pronoun is left in the verb."
-        }
-      ]
-    },
-    "x-sababi": {
-      "blocks": [
-        { "t": "p", "x": "A normal adjective describes the noun before it. A **naʿt sababī** describes something connected to that noun, named right after it." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "رَبَّنَا أَخْرِجْنَا مِنْ هَٰذِهِ الْقَرْيَةِ الظَّالِمِ أَهْلُهَا", "en": "Our Lord, take us out of this town whose people are oppressors (4:75)." }
-          ]
-        },
-        { "t": "p", "x": "[[الظَّالِمِ]] does not say the town is an oppressor. It describes [[أَهْلُهَا]], its people." },
-        { "t": "h", "x": "How it agrees" },
-        {
-          "t": "table",
-          "head": ["Feature", "Agrees with", "In 4:75"],
-          "rows": [
-            ["Status", "the noun before", "jarr, like [[الْقَرْيَةِ]]"],
-            ["Definiteness", "the noun before", "[[الـ]], like [[الْقَرْيَةِ]]"],
-            ["Gender", "the noun after", "masculine, like [[أَهْل]]"],
-            ["Number", "always singular", "singular"]
-          ]
-        },
-        { "t": "p", "x": "The noun after it is its doer, in rafʿ, and carries a pronoun pointing back to the described noun: [[ـهَا]], the town." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "يَخْرُجُ مِنْ بُطُونِهَا شَرَابٌ مُخْتَلِفٌ أَلْوَانُهُ", "en": "From their bellies comes a drink, varying in colours (16:69). [[أَلْوَانُهُ]] is the doer of [[مُخْتَلِفٌ]]." },
-            { "ar": "فَأَخْرَجْنَا بِهِ ثَمَرَاتٍ مُخْتَلِفًا أَلْوَانُهَا", "en": "And We produce thereby fruits of varying colours (35:27). [[مُخْتَلِفًا]] is singular and masculine even though [[ثَمَرَاتٍ]] is a feminine plural." }
-          ]
-        },
-        { "t": "note", "x": "If an adjective seems not to agree with its noun in gender or number, check whether a noun with a pronoun follows it in rafʿ." }
-      ],
-      "practice": [
-        { "q": "An-Nisāʾ 4:75 · Why is [[الظَّالِمِ]] masculine after the feminine [[الْقَرْيَةِ]]?", "a": "It is a naʿt sababī. It describes [[أَهْلُهَا]], which is masculine, while copying the jarr and the [[الـ]] of [[الْقَرْيَةِ]].", "surah": 4, "ayah": 75, "rich": true },
-        { "q": "Fāṭir 35:27 · What is the doer of [[مُخْتَلِفًا]]?", "a": "[[أَلْوَانُهَا]], in rafʿ, with [[ـهَا]] pointing back to [[ثَمَرَاتٍ]].", "surah": 35, "ayah": 27, "rich": true }
-      ],
-      "quiz": [
-        {
-          "q": "What does a naʿt sababī describe?",
-          "options": ["The noun before it", "Something connected to that noun, named after it", "The verb", "The speaker"],
-          "a": 1,
-          "why": "In 4:75 it describes the people of the town."
-        },
-        {
-          "q": "Which feature does it take from the noun AFTER it?",
-          "options": ["Gender", "Status", "Definiteness", "Number"],
-          "a": 0,
-          "why": "Status and definiteness come from the noun before."
-        },
-        {
-          "q": "What number is a naʿt sababī?",
-          "options": ["It copies the noun before", "It copies the noun after", "Always plural", "Always singular"],
-          "a": 3,
-          "why": "[[مُخْتَلِفًا أَلْوَانُهَا]]."
-        },
-        {
-          "q": "What status is the noun after a naʿt sababī?",
-          "options": ["Jarr", "Naṣb", "Rafʿ, as its doer", "It varies"],
-          "a": 2,
-          "why": "[[أَهْلُهَا]], [[أَلْوَانُهُ]]."
-        },
-        {
-          "q": "What links the noun after it back to the described noun?",
-          "options": ["An attached pronoun", "The word [[الَّذِي]]", "A [[وَ]]", "Nothing"],
-          "a": 0,
-          "why": "The [[ـهَا]] of [[أَهْلُهَا]]."
-        }
-      ]
-    },
-    "x-tenses": {
-      "blocks": [
-        { "t": "p", "x": "In the Quran, the past and present verb forms do not always match past and present time. Recognising the shift is part of understanding the meaning." },
-        { "t": "h", "x": "Past form, future event" },
-        { "t": "p", "x": "Future events stated in the past tense are presented as certain, as good as done." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "أَتَىٰ أَمْرُ اللَّهِ فَلَا تَسْتَعْجِلُوهُ", "en": "The command of Allah has come, so do not be impatient for it (16:1)." },
-            { "ar": "وَنُفِخَ فِي الصُّورِ فَصَعِقَ مَنْ فِي السَّمَاوَاتِ", "en": "And the Horn will be blown, and whoever is in the heavens will fall dead (39:68)." }
-          ]
-        },
-        { "t": "h", "x": "After إِذَا and إِنْ" },
-        { "t": "p", "x": "A past verb after [[إِذَا]] or [[إِنْ]] usually refers to the future or to any time." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ", "en": "When the victory of Allah has come, and the conquest (110:1)." },
-            { "ar": "فَإِنِ انْتَهَوْا فَإِنَّ اللَّهَ غَفُورٌ رَحِيمٌ", "en": "And if they cease, then indeed Allah is Forgiving, Merciful (2:192)." }
-          ]
-        },
-        { "t": "h", "x": "Present form, past event" },
-        { "t": "p", "x": "A present verb can bring a past event to life, or describe what someone kept doing." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "فَلِمَ تَقْتُلُونَ أَنْبِيَاءَ اللَّهِ مِنْ قَبْلُ", "en": "Then why did you kill the prophets of Allah before? (2:91)." }
-          ]
-        },
-        { "t": "h", "x": "Particles that set the time" },
-        {
-          "t": "table",
-          "head": ["Particle", "Verb", "Time"],
-          "rows": [
-            ["[[لَمْ]]", "present, jussive", "did not (past)"],
-            ["[[لَنْ]]", "present, naṣb", "will never (future)"],
-            ["[[سَـ]], [[سَوْفَ]]", "present", "will (future)"],
-            ["[[كَانَ]] +", "present", "used to (past habit)"],
-            ["[[قَدْ]] +", "past", "has already (recent past)"]
-          ]
-        },
-        { "t": "note", "x": "A past verb can also be a prayer or curse: [[قُتِلَ الْإِنْسَانُ]] (80:17), “may man be destroyed”." }
-      ],
-      "practice": [
-        { "q": "An-Naḥl 16:1 · Why is [[أَتَىٰ]] past when the event is in the future?", "a": "To show certainty: the command is as sure as if it had already come, which is why the ayah adds “so do not be impatient for it”.", "surah": 16, "ayah": 1, "rich": true },
-        { "q": "An-Naṣr 110:1 · What time does [[جَاءَ]] refer to after [[إِذَا]]?", "a": "The future, at the time of the ayah: when the victory comes.", "surah": 110, "ayah": 1, "rich": true }
-      ],
-      "quiz": [
-        {
-          "q": "Why might a future event be told in the past tense?",
-          "options": ["A copying error", "To show it is certain", "To show it is unlikely", "Arabic has no future"],
-          "a": 1,
-          "why": "[[أَتَىٰ أَمْرُ اللَّهِ]]."
-        },
-        {
-          "q": "After [[إِذَا]], a past verb usually refers to:",
-          "options": ["The distant past", "Nothing", "The future or any time", "Only the present"],
-          "a": 2,
-          "why": "[[إِذَا جَاءَ نَصْرُ اللَّهِ]]."
-        },
-        {
-          "q": "What does [[لَمْ]] + jussive mean?",
-          "options": ["Did not", "Will not", "Does not", "Never will"],
-          "a": 0,
-          "why": "It negates the past."
-        },
-        {
-          "q": "In 2:91, [[تَقْتُلُونَ]] describes:",
-          "options": ["A future killing", "A present killing", "A command", "A past killing, made vivid"],
-          "a": 3,
-          "why": "[[مِنْ قَبْلُ]] shows it was in the past."
-        },
-        {
-          "q": "What does [[كَانَ]] + a present verb express?",
-          "options": ["Will", "A past habit: used to", "A command", "Never"],
-          "a": 1,
-          "why": "[[كَانُوا يَعْمَلُونَ]]."
-        }
-      ]
-    },
-    "x-qasam": {
-      "blocks": [
-        { "t": "p", "x": "Many surahs open with an oath. An oath has two parts: what is sworn by (**muqsam bihi**) and what is sworn to (**jawāb al-qasam**, the answer)." },
-        { "t": "h", "x": "The oath letters" },
-        {
-          "t": "table",
-          "head": ["Letter", "Use", "Example"],
-          "rows": [
-            ["[[وَ]]", "the most common; jarr follows", "[[وَالْعَصْرِ]] (103:1)"],
-            ["[[بِـ]]", "with the verb [[أُقْسِمُ]]", "[[لَا أُقْسِمُ بِيَوْمِ الْقِيَامَةِ]] (75:1)"],
-            ["[[تَـ]]", "only with [[اللَّه]]", "[[تَاللَّهِ لَأَكِيدَنَّ أَصْنَامَكُمْ]] (21:57)"]
-          ]
-        },
-        { "t": "p", "x": "The noun after the oath letter is jarr. Several oaths can be joined by [[وَ]]: [[وَالشَّمْسِ وَضُحَاهَا ۝ وَالْقَمَرِ إِذَا تَلَاهَا]] (91:1–2)." },
-        { "t": "h", "x": "The answer" },
-        { "t": "p", "x": "The answer is the statement the oath confirms. It usually has emphasis tools:" },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ", "en": "[[إِنَّ]] + [[لَـ]] (103:1–2)." },
-            { "ar": "وَالتِّينِ وَالزَّيْتُونِ … لَقَدْ خَلَقْنَا الْإِنْسَانَ", "en": "[[لَقَدْ]] + past (95:1–4)." },
-            { "ar": "قَدْ أَفْلَحَ مَنْ زَكَّاهَا", "en": "[[قَدْ]] + past, answering the oaths of 91:1–8 (91:9)." },
-            { "ar": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ", "en": "A negative answer with [[مَا]] (93:3)." },
-            { "ar": "تَاللَّهِ لَأَكِيدَنَّ", "en": "[[لَـ]] + a present verb with the nūn of emphasis (21:57)." }
-          ]
-        },
-        { "t": "h", "x": "لَا أُقْسِمُ" },
-        { "t": "p", "x": "[[لَا أُقْسِمُ]] literally reads “I do not swear”, but it is understood as a strong oath. One explanation takes [[لَا]] as a rejection of what deniers say, followed by the oath." },
-        { "t": "note", "x": "In Iʿrab, the oath letter and its majrūr attach to an understood verb, “I swear”. The answer has no status of its own." }
-      ],
-      "practice": [
-        { "q": "Ash-Shams 91:9 · What is the answer to the oaths of 91:1–8?", "a": "[[قَدْ أَفْلَحَ مَنْ زَكَّاهَا]]: the one who purifies it has certainly succeeded. Eight oaths lead to this statement.", "surah": 91, "ayah": 9, "rich": true },
-        { "q": "Aḍ-Ḍuḥā 93:3 · How is the oath of 93:1–2 answered?", "a": "With a negation: [[مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ]], your Lord has not abandoned you, nor has He detested you.", "surah": 93, "ayah": 3, "rich": true }
-      ],
-      "quiz": [
-        {
-          "q": "What status is the noun after an oath [[وَ]]?",
-          "options": ["Rafʿ", "Naṣb", "Jarr", "Jazm"],
-          "a": 2,
-          "why": "[[وَالْعَصْرِ]]."
-        },
-        {
-          "q": "Which oath letter is used only with [[اللَّه]]?",
-          "options": ["[[تَـ]]", "[[وَ]]", "[[بِـ]]", "[[لَـ]]"],
-          "a": 0,
-          "why": "[[تَاللَّهِ]]."
-        },
-        {
-          "q": "What is the jawāb al-qasam?",
-          "options": ["What is sworn by", "The oath letter", "The verb “I swear”", "The statement the oath confirms"],
-          "a": 3,
-          "why": "In 103:2, [[إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ]]."
-        },
-        {
-          "q": "Which surah answers its oath with a negation?",
-          "options": ["Al-ʿAṣr", "Aḍ-Ḍuḥā", "At-Tīn", "Ash-Shams"],
-          "a": 1,
-          "why": "[[مَا وَدَّعَكَ رَبُّكَ]] (93:3)."
-        },
-        {
-          "q": "How is [[لَا أُقْسِمُ]] understood?",
-          "options": ["As a strong oath", "As a refusal to swear", "As a question", "As a command"],
-          "a": 0,
-          "why": "It is an emphatic oath."
-        }
+        { "q": "Label [[وَاشْتَعَلَ الرَّأْسُ شَيْبًا]].", "a": "[[اشْتَعَلَ]] fiʿl; [[الرَّأْسُ]] fāʿil; [[شَيْبًا]] tamyīz (manṣūb): the head blazed in terms of grey hair.", "surah": 19, "ayah": 4, "rich": true }
       ]
     }
   }
