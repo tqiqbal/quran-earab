@@ -44,6 +44,7 @@ a { color: var(--brand); }
 .shell > .n-layout-scroll-container { overflow: visible !important; }
 .shell-sider { position: sticky !important; top: 0; height: 100vh; align-self: flex-start; }
 .shell-main, .shell-main > .n-layout-scroll-container { overflow: visible !important; }
+.shell-main { min-width: 0; }
 .sider-brand {
     display: flex;
     align-items: center;
