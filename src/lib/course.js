@@ -45,20 +45,28 @@ export async function loadAllContent() {
 
 export const loadDrills = () => getJSON('course/drills.json');
 
-// Balāghah "spot the device" drills, shown as quiz questions. The three wrong options come from the same branch.
-export const loadSpotDrills = () => getJSON('course/balaghah-drills.json');
-export const SPOT_PREFIX = 'spot:';
-export function spotQuestion(item, data) {
-    const device = data.devices[item.device];
-    const others = shuffle(Object.keys(data.devices).filter(key => key !== item.device && data.devices[key].branch === device.branch)).slice(0, 3);
+// Spot drills, shown as quiz questions: name the Nahw role of a marked word, or the Balāghah device in an ayah.
+// The three wrong options always come from the same branch. Answers are stored in progress.drills under `prefix + id`.
+export const SPOT_SETS = {
+    nahw: { track: 'Nahw', name: 'Nahw roles', file: 'course/nahw-drills.json', prefix: 'role:', tab: 'Spot the role' },
+    balaghah: { track: 'Balāghah', name: 'Balāghah devices', file: 'course/balaghah-drills.json', prefix: 'spot:', tab: 'Spot the device' }
+};
+export const loadSpotDrills = set => getJSON(SPOT_SETS[set].file);
+export const spotSetOf = track => Object.keys(SPOT_SETS).find(key => SPOT_SETS[key].track === track);
+export const drillKind = id => Object.keys(SPOT_SETS).find(key => id.startsWith(SPOT_SETS[key].prefix)) || 'sarf';
+export function spotQuestion(item, data, set) {
+    const label = data.labels[item.label];
+    const others = shuffle(Object.keys(data.labels).filter(key => key !== item.label && data.labels[key].branch === label.branch)).slice(0, 3);
     const span = item.to ? `${item.surah}:${item.ayah}–${item.to}` : `${item.surah}:${item.ayah}`;
+    const marked = item.mark === undefined ? null : item.ar.split(' ')[item.mark];
     return {
-        q: `Which device is at work in ${item.look}? (${span})`,
+        q: marked ? `What is the role of the marked word, [[${marked}]]? (${span})` : `Which device is at work in ${item.look}? (${span})`,
         ar: item.ar,
-        options: [item.device, ...others].map(key => data.devices[key].name),
+        mark: item.mark,
+        options: [item.label, ...others].map(key => data.labels[key].name),
         a: 0,
         why: item.why,
-        ref: SPOT_PREFIX + item.id
+        ref: SPOT_SETS[set].prefix + item.id
     };
 }
 

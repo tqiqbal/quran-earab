@@ -1,0 +1,681 @@
+{
+  "branches": {
+    "pillars": "Pillars of the sentence",
+    "mansub": "Manṣūb additions",
+    "followers": "Followers, jarr and the munādā"
+  },
+  "labels": {
+    "mubtada": {
+      "name": "Mubtadaʾ",
+      "arabic": "مُبْتَدَأ",
+      "branch": "pillars",
+      "lessons": [
+        "n5-1-intro",
+        "n5-3-labels"
+      ]
+    },
+    "khabar": {
+      "name": "Khabar",
+      "arabic": "خَبَر",
+      "branch": "pillars",
+      "lessons": [
+        "n5-2-is",
+        "n5-3-labels"
+      ]
+    },
+    "fail": {
+      "name": "Fāʿil",
+      "arabic": "فَاعِل",
+      "branch": "pillars",
+      "lessons": [
+        "n6-3-fail"
+      ]
+    },
+    "naib": {
+      "name": "Nāʾib al-fāʿil",
+      "arabic": "نَائِب الْفَاعِل",
+      "branch": "pillars",
+      "lessons": [
+        "n8-2-passive"
+      ]
+    },
+    "ismKana": {
+      "name": "Ism kāna",
+      "arabic": "اسْم كَانَ",
+      "branch": "pillars",
+      "lessons": [
+        "n10-2-structure"
+      ]
+    },
+    "khabarKana": {
+      "name": "Khabar kāna",
+      "arabic": "خَبَر كَانَ",
+      "branch": "pillars",
+      "lessons": [
+        "n10-2-structure"
+      ]
+    },
+    "ismInna": {
+      "name": "Ism of إِنَّ",
+      "arabic": "اسْم إِنَّ",
+      "branch": "pillars",
+      "lessons": [
+        "n2-8-nasb"
+      ]
+    },
+    "mafulBihi": {
+      "name": "Mafʿūl bihi",
+      "arabic": "مَفْعُول بِهِ",
+      "branch": "mansub",
+      "lessons": [
+        "n6-4-maful-1"
+      ]
+    },
+    "mafulFih": {
+      "name": "Mafʿūl fīh",
+      "arabic": "مَفْعُول فِيهِ",
+      "branch": "mansub",
+      "lessons": [
+        "n6-4-maful-1"
+      ]
+    },
+    "mafulLahu": {
+      "name": "Mafʿūl lahu",
+      "arabic": "مَفْعُول لَهُ",
+      "branch": "mansub",
+      "lessons": [
+        "n6-4-maful-1"
+      ]
+    },
+    "mafulMutlaq": {
+      "name": "Mafʿūl muṭlaq",
+      "arabic": "مَفْعُول مُطْلَق",
+      "branch": "mansub",
+      "lessons": [
+        "n6-4-maful-2"
+      ]
+    },
+    "hal": {
+      "name": "Ḥāl",
+      "arabic": "حَال",
+      "branch": "mansub",
+      "lessons": [
+        "n6-4-maful-2",
+        "n15-1-intro",
+        "n15-2-ism"
+      ]
+    },
+    "tamyiz": {
+      "name": "Tamyīz",
+      "arabic": "تَمْيِيز",
+      "branch": "mansub",
+      "lessons": [
+        "n16-1-tamyiz",
+        "n16-3-afal"
+      ]
+    },
+    "excepted": {
+      "name": "Excepted after إِلَّا",
+      "arabic": "مُسْتَثْنًى",
+      "branch": "mansub",
+      "lessons": [
+        "a-exception"
+      ]
+    },
+    "sifah": {
+      "name": "Ṣifah",
+      "arabic": "صِفَة",
+      "branch": "followers",
+      "lessons": [
+        "n4-1-sifah",
+        "n13-1-types"
+      ]
+    },
+    "badal": {
+      "name": "Badal",
+      "arabic": "بَدَل",
+      "branch": "followers",
+      "lessons": [
+        "n20-badal"
+      ]
+    },
+    "matuf": {
+      "name": "Maʿṭūf",
+      "arabic": "مَعْطُوف",
+      "branch": "followers",
+      "lessons": [
+        "n4-3-atf"
+      ]
+    },
+    "mudafIlayh": {
+      "name": "Muḍāf ilayh",
+      "arabic": "مُضَاف إِلَيْهِ",
+      "branch": "followers",
+      "lessons": [
+        "n2-9-idafah"
+      ]
+    },
+    "majrur": {
+      "name": "Majrūr by a ḥarf",
+      "arabic": "مَجْرُور بِحَرْف",
+      "branch": "followers",
+      "lessons": [
+        "n2-7-jarr"
+      ]
+    },
+    "munada": {
+      "name": "Munādā",
+      "arabic": "مُنَادًى",
+      "branch": "followers",
+      "lessons": [
+        "a-munada"
+      ]
+    }
+  },
+  "drills": [
+    {
+      "id": "hamd",
+      "label": "mubtada",
+      "surah": 1,
+      "ayah": 2,
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+      "mark": 0,
+      "why": "It opens the jumla ismiyya and is marfūʿ. لِلَّهِ is the mutaʿalliq bil-khabar."
+    },
+    {
+      "id": "allah-samad",
+      "label": "mubtada",
+      "surah": 112,
+      "ayah": 2,
+      "ar": "ٱللَّهُ ٱلصَّمَدُ",
+      "mark": 0,
+      "why": "A definite ism opening the sentence, marfūʿ: the mubtadaʾ. الصَّمَدُ tells us about it."
+    },
+    {
+      "id": "muhammad",
+      "label": "mubtada",
+      "surah": 48,
+      "ayah": 29,
+      "ar": "مُّحَمَّدٌ رَّسُولُ ٱللَّهِ",
+      "mark": 0,
+      "why": "The sentence begins with مُحَمَّدٌ, marfūʿ, and رَسُولُ ٱللَّهِ tells us who he is."
+    },
+    {
+      "id": "samad",
+      "label": "khabar",
+      "surah": 112,
+      "ayah": 2,
+      "ar": "ٱللَّهُ ٱلصَّمَدُ",
+      "mark": 1,
+      "why": "It completes the statement about ٱللَّهُ and is marfūʿ: the khabar, here definite."
+    },
+    {
+      "id": "rasul",
+      "label": "khabar",
+      "surah": 48,
+      "ayah": 29,
+      "ar": "مُّحَمَّدٌ رَّسُولُ ٱللَّهِ",
+      "mark": 1,
+      "why": "What is said about مُحَمَّدٌ: the khabar, marfūʿ and muḍāf to ٱللَّهِ."
+    },
+    {
+      "id": "ahad",
+      "label": "khabar",
+      "surah": 112,
+      "ayah": 1,
+      "ar": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "mark": 3,
+      "why": "After the mubtadaʾ هُوَ, the sentence is completed by ٱللَّهُ and أَحَدٌ. أَحَدٌ is marfūʿ, a khabar."
+    },
+    {
+      "id": "rabbuka",
+      "label": "fail",
+      "surah": 105,
+      "ayah": 1,
+      "ar": "كَيْفَ فَعَلَ رَبُّكَ",
+      "mark": 2,
+      "why": "It comes after the past verb فَعَلَ and does the action: the fāʿil, marfūʿ."
+    },
+    {
+      "id": "nasr",
+      "label": "fail",
+      "surah": 110,
+      "ayah": 1,
+      "ar": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+      "mark": 2,
+      "why": "The doer of جَاءَ, marfūʿ: the fāʿil. It is also muḍāf to ٱللَّهِ."
+    },
+    {
+      "id": "sinah",
+      "label": "fail",
+      "surah": 2,
+      "ayah": 255,
+      "ar": "لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ",
+      "mark": 2,
+      "why": "تَأْخُذُ has its mafʿūl bihi ـهُ attached, then its doer سِنَةٌ, marfūʿ: the fāʿil."
+    },
+    {
+      "id": "quran-read",
+      "label": "naib",
+      "surah": 7,
+      "ayah": 204,
+      "ar": "وَإِذَا قُرِئَ ٱلْقُرْءَانُ",
+      "mark": 2,
+      "why": "قُرِئَ is passive, so the word after it takes the fāʿil's place and status: nāʾib al-fāʿil, marfūʿ."
+    },
+    {
+      "id": "siyam",
+      "label": "naib",
+      "surah": 2,
+      "ayah": 183,
+      "ar": "كُتِبَ عَلَيْكُمُ ٱلصِّيَامُ",
+      "mark": 2,
+      "why": "كُتِبَ is passive; ٱلصِّيَامُ is what was prescribed, marfūʿ as nāʾib al-fāʿil."
+    },
+    {
+      "id": "nafkhah",
+      "label": "naib",
+      "surah": 69,
+      "ayah": 13,
+      "ar": "فَإِذَا نُفِخَ فِى ٱلصُّورِ نَفْخَةٌ وَٰحِدَةٌ",
+      "mark": 4,
+      "why": "نُفِخَ is passive and نَفْخَةٌ, marfūʿ, stands in for the doer: nāʾib al-fāʿil."
+    },
+    {
+      "id": "kana-insan",
+      "label": "ismKana",
+      "surah": 17,
+      "ayah": 11,
+      "ar": "وَكَانَ ٱلْإِنسَـٰنُ عَجُولًا",
+      "mark": 1,
+      "why": "The marfūʿ ism that كَانَ is about: ism kāna."
+    },
+    {
+      "id": "kana-rabbuka",
+      "label": "ismKana",
+      "surah": 25,
+      "ayah": 54,
+      "ar": "وَكَانَ رَبُّكَ قَدِيرًا",
+      "mark": 1,
+      "why": "Marfūʿ after كَانَ, the one being described: ism kāna."
+    },
+    {
+      "id": "ajula",
+      "label": "khabarKana",
+      "surah": 17,
+      "ayah": 11,
+      "ar": "وَكَانَ ٱلْإِنسَـٰنُ عَجُولًا",
+      "mark": 2,
+      "why": "What كَانَ says about ٱلْإِنسَـٰنُ, manṣūb: khabar kāna."
+    },
+    {
+      "id": "qadira",
+      "label": "khabarKana",
+      "surah": 25,
+      "ayah": 54,
+      "ar": "وَكَانَ رَبُّكَ قَدِيرًا",
+      "mark": 2,
+      "why": "Manṣūb, completing the kāna sentence: khabar kāna."
+    },
+    {
+      "id": "inna-allah",
+      "label": "ismInna",
+      "surah": 2,
+      "ayah": 153,
+      "ar": "إِنَّ ٱللَّهَ مَعَ ٱلصَّـٰبِرِينَ",
+      "mark": 1,
+      "why": "The ism right after إِنَّ, made manṣūb by it: the ism of إِنَّ."
+    },
+    {
+      "id": "inna-insan",
+      "label": "ismInna",
+      "surah": 103,
+      "ayah": 2,
+      "ar": "إِنَّ ٱلْإِنسَـٰنَ لَفِى خُسْرٍ",
+      "mark": 1,
+      "why": "Manṣūb by إِنَّ; لَفِى خُسْرٍ, with the lām of emphasis, is its khabar."
+    },
+    {
+      "id": "yusra",
+      "label": "ismInna",
+      "surah": 94,
+      "ayah": 6,
+      "ar": "إِنَّ مَعَ ٱلْعُسْرِ يُسْرًا",
+      "mark": 3,
+      "why": "The khabar مَعَ ٱلْعُسْرِ comes first, so the ism of إِنَّ, يُسْرًا, comes last, still manṣūb."
+    },
+    {
+      "id": "dhikr",
+      "label": "mafulBihi",
+      "surah": 15,
+      "ayah": 9,
+      "ar": "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ",
+      "mark": 3,
+      "why": "What was sent down, the one the action falls on, manṣūb: mafʿūl bihi."
+    },
+    {
+      "id": "yatim",
+      "label": "mafulBihi",
+      "surah": 93,
+      "ayah": 9,
+      "ar": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ",
+      "mark": 1,
+      "why": "The one not to be oppressed, brought before its verb, manṣūb: mafʿūl bihi muqaddam."
+    },
+    {
+      "id": "ibrahim-tested",
+      "label": "mafulBihi",
+      "surah": 2,
+      "ayah": 124,
+      "ar": "وَإِذِ ٱبْتَلَىٰٓ إِبْرَٰهِـۧمَ رَبُّهُۥ",
+      "mark": 2,
+      "why": "Ibrāhīm was tested, so he receives the action. He comes before the fāʿil رَبُّهُ: mafʿūl bihi."
+    },
+    {
+      "id": "laylan",
+      "label": "mafulFih",
+      "surah": 17,
+      "ayah": 1,
+      "ar": "سُبْحَـٰنَ ٱلَّذِىٓ أَسْرَىٰ بِعَبْدِهِۦ لَيْلًا",
+      "mark": 4,
+      "why": "It tells when the journey happened, manṣūb: mafʿūl fīh, of time."
+    },
+    {
+      "id": "yawma",
+      "label": "mafulFih",
+      "surah": 101,
+      "ayah": 4,
+      "ar": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ",
+      "mark": 0,
+      "why": "It tells when, manṣūb: mafʿūl fīh."
+    },
+    {
+      "id": "bukrah",
+      "label": "mafulFih",
+      "surah": 33,
+      "ayah": 42,
+      "ar": "وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا",
+      "mark": 1,
+      "why": "Morning, the time of the glorifying, manṣūb: mafʿūl fīh."
+    },
+    {
+      "id": "hadhar",
+      "label": "mafulLahu",
+      "surah": 2,
+      "ayah": 19,
+      "ar": "مِّنَ ٱلصَّوَٰعِقِ حَذَرَ ٱلْمَوْتِ",
+      "mark": 2,
+      "why": "A maṣdar telling why they plug their ears, out of fear of death, manṣūb: mafʿūl lahu."
+    },
+    {
+      "id": "ibtigha",
+      "label": "mafulLahu",
+      "surah": 2,
+      "ayah": 265,
+      "ar": "يُنفِقُونَ أَمْوَٰلَهُمُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ",
+      "mark": 2,
+      "why": "A maṣdar giving the reason for spending, seeking Allah's pleasure: mafʿūl lahu."
+    },
+    {
+      "id": "khashyah",
+      "label": "mafulLahu",
+      "surah": 17,
+      "ayah": 31,
+      "ar": "وَلَا تَقْتُلُوٓا۟ أَوْلَـٰدَكُمْ خَشْيَةَ إِمْلَـٰقٍ",
+      "mark": 3,
+      "why": "The reason behind the act, fear of poverty, a manṣūb maṣdar: mafʿūl lahu."
+    },
+    {
+      "id": "taklim",
+      "label": "mafulMutlaq",
+      "surah": 4,
+      "ayah": 164,
+      "ar": "وَكَلَّمَ ٱللَّهُ مُوسَىٰ تَكْلِيمًا",
+      "mark": 3,
+      "why": "The maṣdar of its own verb كَلَّمَ, adding emphasis: mafʿūl muṭlaq."
+    },
+    {
+      "id": "tartil",
+      "label": "mafulMutlaq",
+      "surah": 73,
+      "ayah": 4,
+      "ar": "وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا",
+      "mark": 2,
+      "why": "The maṣdar of رَتِّلْ, stressing the action: mafʿūl muṭlaq."
+    },
+    {
+      "id": "dakka",
+      "label": "mafulMutlaq",
+      "surah": 89,
+      "ayah": 21,
+      "ar": "إِذَا دُكَّتِ ٱلْأَرْضُ دَكًّا دَكًّا",
+      "mark": 3,
+      "why": "The maṣdar of دُكَّتِ, describing the crushing: mafʿūl muṭlaq."
+    },
+    {
+      "id": "sujjad",
+      "label": "hal",
+      "surah": 2,
+      "ayah": 58,
+      "ar": "وَٱدْخُلُوا۟ ٱلْبَابَ سُجَّدًا",
+      "mark": 2,
+      "why": "It describes their state as they enter the gate, manṣūb and indefinite: a ḥāl."
+    },
+    {
+      "id": "daif",
+      "label": "hal",
+      "surah": 4,
+      "ayah": 28,
+      "ar": "وَخُلِقَ ٱلْإِنسَـٰنُ ضَعِيفًا",
+      "mark": 2,
+      "why": "It describes the state of ٱلْإِنسَـٰنُ when created, manṣūb and indefinite: a ḥāl."
+    },
+    {
+      "id": "afwaj",
+      "label": "hal",
+      "surah": 110,
+      "ayah": 2,
+      "ar": "يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا",
+      "mark": 4,
+      "why": "It describes how they enter, in crowds, manṣūb and indefinite: a ḥāl."
+    },
+    {
+      "id": "shayb",
+      "label": "tamyiz",
+      "surah": 19,
+      "ayah": 4,
+      "ar": "وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا",
+      "mark": 2,
+      "why": "The head blazes, but with what? شَيْبًا removes the vagueness of the verb: tamyīz."
+    },
+    {
+      "id": "kawkab",
+      "label": "tamyiz",
+      "surah": 12,
+      "ayah": 4,
+      "ar": "إِنِّى رَأَيْتُ أَحَدَ عَشَرَ كَوْكَبًا",
+      "mark": 4,
+      "why": "After the number 11, it says what was counted, manṣūb and singular: tamyīz."
+    },
+    {
+      "id": "amala",
+      "label": "tamyiz",
+      "surah": 67,
+      "ayah": 2,
+      "ar": "أَيُّكُمْ أَحْسَنُ عَمَلًا",
+      "mark": 2,
+      "why": "Better in what? عَمَلًا specifies the comparison: tamyīz."
+    },
+    {
+      "id": "iblis",
+      "label": "excepted",
+      "surah": 2,
+      "ayah": 34,
+      "ar": "فَسَجَدُوٓا۟ إِلَّآ إِبْلِيسَ",
+      "mark": 2,
+      "why": "Taken out of those who prostrated by إِلَّا, manṣūb: excepted."
+    },
+    {
+      "id": "qalil",
+      "label": "excepted",
+      "surah": 2,
+      "ayah": 249,
+      "ar": "فَشَرِبُوا۟ مِنْهُ إِلَّا قَلِيلًا مِّنْهُمْ",
+      "mark": 3,
+      "why": "Taken out of those who drank, after a complete positive sentence, manṣūb: excepted."
+    },
+    {
+      "id": "mustaqim",
+      "label": "sifah",
+      "surah": 1,
+      "ayah": 6,
+      "ar": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "mark": 2,
+      "why": "It describes ٱلصِّرَٰطَ and matches it in status and definiteness: ṣifah."
+    },
+    {
+      "id": "rajim",
+      "label": "sifah",
+      "surah": 16,
+      "ayah": 98,
+      "ar": "فَٱسْتَعِذْ بِٱللَّهِ مِنَ ٱلشَّيْطَـٰنِ ٱلرَّجِيمِ",
+      "mark": 4,
+      "why": "It describes ٱلشَّيْطَـٰنِ and follows it in jarr: ṣifah."
+    },
+    {
+      "id": "mubarakah",
+      "label": "sifah",
+      "surah": 24,
+      "ayah": 35,
+      "ar": "مِن شَجَرَةٍ مُّبَـٰرَكَةٍ زَيْتُونَةٍ",
+      "mark": 2,
+      "why": "It describes شَجَرَةٍ and matches it, indefinite and majrūr: ṣifah."
+    },
+    {
+      "id": "sirat-alladhina",
+      "label": "badal",
+      "surah": 1,
+      "ayah": 7,
+      "ar": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+      "mark": 0,
+      "why": "It names again the path of 1:6, making it clearer, and follows it in naṣb: badal."
+    },
+    {
+      "id": "zaytunah",
+      "label": "badal",
+      "surah": 24,
+      "ayah": 35,
+      "ar": "مِن شَجَرَةٍ مُّبَـٰرَكَةٍ زَيْتُونَةٍ",
+      "mark": 3,
+      "why": "It says which tree, standing in for شَجَرَةٍ and following it in jarr: badal."
+    },
+    {
+      "id": "ibrahim-fathers",
+      "label": "badal",
+      "surah": 2,
+      "ayah": 133,
+      "ar": "وَإِلَـٰهَ ءَابَآئِكَ إِبْرَٰهِـۧمَ وَإِسْمَـٰعِيلَ وَإِسْحَـٰقَ",
+      "mark": 2,
+      "why": "It names who \"your fathers\" are, following ءَابَآئِكَ in jarr: badal."
+    },
+    {
+      "id": "nawm",
+      "label": "matuf",
+      "surah": 2,
+      "ayah": 255,
+      "ar": "لَا تَأْخُذُهُۥ سِنَةٌ وَلَا نَوْمٌ",
+      "mark": 4,
+      "why": "Joined to سِنَةٌ by وَ, sharing its status: maʿṭūf."
+    },
+    {
+      "id": "fath",
+      "label": "matuf",
+      "surah": 110,
+      "ayah": 1,
+      "ar": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+      "mark": 4,
+      "why": "Joined by وَ to نَصْرُ, so it is marfūʿ like it: maʿṭūf."
+    },
+    {
+      "id": "ard",
+      "label": "matuf",
+      "surah": 2,
+      "ayah": 255,
+      "ar": "وَسِعَ كُرْسِيُّهُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ",
+      "mark": 3,
+      "why": "Joined by وَ to ٱلسَّمَـٰوَٰتِ and manṣūb like it: maʿṭūf."
+    },
+    {
+      "id": "alamin",
+      "label": "mudafIlayh",
+      "surah": 1,
+      "ayah": 2,
+      "ar": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ",
+      "mark": 3,
+      "why": "The second part of the iḍāfah رَبِّ ٱلْعَـٰلَمِينَ, majrūr with yāʾ: muḍāf ilayh."
+    },
+    {
+      "id": "din",
+      "label": "mudafIlayh",
+      "surah": 1,
+      "ayah": 4,
+      "ar": "مَـٰلِكِ يَوْمِ ٱلدِّينِ",
+      "mark": 2,
+      "why": "The end of the chain مَـٰلِكِ يَوْمِ ٱلدِّينِ, majrūr: muḍāf ilayh."
+    },
+    {
+      "id": "fil",
+      "label": "mudafIlayh",
+      "surah": 105,
+      "ayah": 1,
+      "ar": "بِأَصْحَـٰبِ ٱلْفِيلِ",
+      "mark": 1,
+      "why": "أَصْحَـٰبِ is light, without ال or tanwīn, and ٱلْفِيلِ completes it in jarr: muḍāf ilayh."
+    },
+    {
+      "id": "bi-rabbi",
+      "label": "majrur",
+      "surah": 113,
+      "ayah": 1,
+      "ar": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "mark": 2,
+      "why": "رَبِّ is majrūr by the ḥarf بِـ attached to it."
+    },
+    {
+      "id": "lil-muttaqin",
+      "label": "majrur",
+      "surah": 2,
+      "ayah": 2,
+      "ar": "هُدًى لِّلْمُتَّقِينَ",
+      "mark": 1,
+      "why": "ٱلْمُتَّقِينَ is majrūr by the ḥarf لِـ, shown by its yāʾ."
+    },
+    {
+      "id": "bis-sabr",
+      "label": "majrur",
+      "surah": 103,
+      "ayah": 3,
+      "ar": "وَتَوَاصَوْا۟ بِٱلصَّبْرِ",
+      "mark": 1,
+      "why": "ٱلصَّبْرِ is majrūr by the ḥarf بِـ."
+    },
+    {
+      "id": "rabbana",
+      "label": "munada",
+      "surah": 2,
+      "ayah": 201,
+      "ar": "رَبَّنَآ ءَاتِنَا فِى ٱلدُّنْيَا حَسَنَةً",
+      "mark": 0,
+      "why": "The One being called, with يَا left out. It is muḍāf, so it is manṣūb: munādā."
+    },
+    {
+      "id": "ya-ard",
+      "label": "munada",
+      "surah": 11,
+      "ayah": 44,
+      "ar": "يَـٰٓأَرْضُ ٱبْلَعِى مَآءَكِ",
+      "mark": 0,
+      "why": "The earth is called with يَا, a single definite munādā, mabnī on ḍammah."
+    }
+  ]
+}

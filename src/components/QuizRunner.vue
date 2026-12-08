@@ -79,7 +79,10 @@ defineExpose({ restart: prepare });
                 <n-progress type="line" :percentage="percent" :show-indicator="false" :height="6" style="max-width: 12rem" />
             </div>
             <h3 ref="prompt" tabindex="-1" class="quiz-prompt" v-html="rich(current.q)" />
-            <p v-if="current.ar" class="quran" lang="ar" dir="rtl">{{ current.ar }}</p>
+            <p v-if="current.ar && current.mark === undefined" class="quran" lang="ar" dir="rtl">{{ current.ar }}</p>
+            <p v-else-if="current.ar" class="quran" lang="ar" dir="rtl">
+                <template v-for="(word, i) in current.ar.split(' ')" :key="i"><mark v-if="i === current.mark" class="marked">{{ word }}</mark><template v-else>{{ word }}</template>{{ ' ' }}</template>
+            </p>
             <div class="quiz-options" role="group" aria-label="Answers">
                 <button
                     v-for="(option, i) in options"
@@ -115,4 +118,5 @@ defineExpose({ restart: prepare });
 .quiz-feedback { margin-top: 1rem; }
 .quiz-hint { margin-top: .75rem; font-size: .8rem; }
 .quran { margin-bottom: 1rem; text-align: center; }
+.marked { background: var(--brand-soft); color: inherit; border-radius: 6px; padding: 0 .2em; box-shadow: inset 0 -2px 0 var(--brand); }
 </style>

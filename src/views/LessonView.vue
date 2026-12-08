@@ -6,7 +6,7 @@ import {
     NIcon, NTabs, NTabPane, NAlert, NProgress, useMessage
 } from 'naive-ui';
 import { ArrowBack, ArrowForward, CheckmarkCircle, EllipseOutline, OpenOutline } from '@vicons/ionicons5';
-import { loadCurriculum, findLesson, loadLessonContent, loadDrills, loadSpotDrills, spotQuestion, shuffle, rich, label, levelName, trackOf } from '../lib/course.js';
+import { loadCurriculum, findLesson, loadLessonContent, loadDrills, loadSpotDrills, spotQuestion, spotSetOf, SPOT_SETS, shuffle, rich, label, levelName, trackOf } from '../lib/course.js';
 import { progress, recordQuiz, recordDrill, setLessonDone, PASS_MARK } from '../store/progress.js';
 import LessonBlocks from '../components/LessonBlocks.vue';
 import QuizRunner from '../components/QuizRunner.vue';
@@ -22,6 +22,7 @@ const drills = ref(null);
 const spot = ref([]);
 const spotRound = ref(0);
 let spotData = null;
+const spotSet = ref(null);
 const failed = ref(false);
 const tab = ref('quiz');
 const result = ref(null);
@@ -45,8 +46,9 @@ async function load() {
             tab.value = 'quiz';
         }
         spot.value = [];
-        if (lesson.value.level.track === 'Balāghah') {
-            spotData = await loadSpotDrills();
+        spotSet.value = spotSetOf(lesson.value.level.track) || null;
+        if (spotSet.value) {
+            spotData = await loadSpotDrills(spotSet.value);
             newSpot();
         }
     } catch {
@@ -71,10 +73,10 @@ watch(lesson, value => {
     });
 });
 
-/* ---------- Balāghah: spot the device for this lesson's devices ---------- */
+/* ---------- spot drills for this lesson's Nahw roles or Balāghah devices ---------- */
 function newSpot() {
-    const items = spotData.drills.filter(item => spotData.devices[item.device].lessons.includes(lesson.value.id));
-    spot.value = shuffle(items).map(item => spotQuestion(item, spotData));
+    const items = spotData.drills.filter(item => spotData.labels[item.label].lessons.includes(lesson.value.id));
+    spot.value = shuffle(items).map(item => spotQuestion(item, spotData, spotSet.value));
     spotRound.value += 1;
 }
 
@@ -175,7 +177,7 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
                     <n-tab-pane v-if="drills?.items.length" name="drills" :tab="`Writing drills (${drills.items.length})`">
                         <drill-runner :drills="drills.items" :topics="drills.topics" />
                     </n-tab-pane>
-                    <n-tab-pane v-if="spot.length" name="spot" :tab="`Spot the device (${spot.length})`">
+                    <n-tab-pane v-if="spot.length" name="spot" :tab="`${SPOT_SETS[spotSet].tab} (${spot.length})`">
                         <quiz-runner :key="spotRound" :questions="spot" @answer="answer => recordDrill(answer.ref, answer.right)">
                             <template #result="{ answers }">
                                 <n-result :status="answers.every(a => a.right) ? 'success' : 'info'" :title="`${answers.filter(a => a.right).length} of ${answers.length} correct`"
@@ -183,7 +185,7 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
                                     <template #footer>
                                         <n-space justify="center">
                                             <n-button @click="newSpot">Try again</n-button>
-                                            <router-link to="/practice?tab=spot"><n-button type="primary" secondary>Practise all devices</n-button></router-link>
+                                            <router-link :to="`/practice?tab=spot&study=${spotSet}`"><n-button type="primary" secondary>Practise them all</n-button></router-link>
                                         </n-space>
                                     </template>
                                 </n-result>

@@ -50,33 +50,40 @@ for (const drill of drills.drills) {
 }
 for (const [id, topic] of drillTopics) if (!drills.drills.some(drill => drill.topic === topic)) problems.push(`${id}: no drills for topic ${topic}`);
 
-// Balāghah spot-the-device drills: known devices and lessons, and Arabic that matches the local ayah text exactly.
-const spot = read('course/balaghah-drills.json');
-const spotIds = new Set();
+// Spot drills (Nahw roles, Balāghah devices): known labels and lessons, and Arabic that matches the local ayah text exactly.
 const ayahText = {};
 const localAyah = (surah, ayah) => {
     ayahText[surah] ??= read(`data/surah-${surah}.json`).ayahs;
     return ayahText[surah].find(item => item.ayahNo === ayah)?.arabic || '';
 };
-for (const [key, device] of Object.entries(spot.devices)) {
-    if (!spot.branches[device.branch]) problems.push(`Device ${key} has unknown branch ${device.branch}`);
-    for (const lesson of device.lessons) if (!ids.has(lesson)) problems.push(`Device ${key} links to missing lesson ${lesson}`);
-    if (spot.drills.filter(item => item.device === key).length < 2) problems.push(`Device ${key} has fewer than two drills`);
-}
-for (const branch of Object.keys(spot.branches)) if (Object.values(spot.devices).filter(device => device.branch === branch).length < 4) problems.push(`Branch ${branch} needs four devices for the options`);
-for (const item of spot.drills) {
-    if (spotIds.has(item.id)) problems.push(`Duplicate spot drill ${item.id}`);
-    spotIds.add(item.id);
-    if (!spot.devices[item.device]) problems.push(`Spot drill ${item.id} has unknown device ${item.device}`);
-    for (const field of ['look', 'why', 'ar']) if (!item[field]) problems.push(`Spot drill ${item.id} has no ${field}`);
-    const parts = String(item.ar).split(/\s*﴿[٠-٩]+﴾\s*/);
-    const last = item.to || item.ayah;
-    if (parts.length !== last - item.ayah + 1) problems.push(`Spot drill ${item.id}: one excerpt per ayah`);
-    parts.forEach((part, i) => { if (!localAyah(item.surah, item.ayah + i).includes(part)) problems.push(`Spot drill ${item.id}: text not found in ${item.surah}:${item.ayah + i}`); });
+const spotCounts = {};
+for (const [name, file] of [['Nahw', 'course/nahw-drills.json'], ['Balāghah', 'course/balaghah-drills.json']]) {
+    const spot = read(file);
+    const spotIds = new Set();
+    spotCounts[name] = spot.drills.length;
+    for (const [key, label] of Object.entries(spot.labels)) {
+        if (!spot.branches[label.branch]) problems.push(`${name} label ${key} has unknown branch ${label.branch}`);
+        for (const lesson of label.lessons) if (!ids.has(lesson)) problems.push(`${name} label ${key} links to missing lesson ${lesson}`);
+        if (spot.drills.filter(item => item.label === key).length < 2) problems.push(`${name} label ${key} has fewer than two drills`);
+    }
+    for (const branch of Object.keys(spot.branches)) if (Object.values(spot.labels).filter(label => label.branch === branch).length < 4) problems.push(`${name} branch ${branch} needs four labels for the options`);
+    for (const item of spot.drills) {
+        const where = `${name} drill ${item.id}`;
+        if (spotIds.has(item.id)) problems.push(`Duplicate ${where}`);
+        spotIds.add(item.id);
+        if (!spot.labels[item.label]) problems.push(`${where} has unknown label ${item.label}`);
+        for (const field of ['why', 'ar']) if (!item[field]) problems.push(`${where} has no ${field}`);
+        if (item.mark === undefined && !item.look) problems.push(`${where} needs a mark or a look`);
+        if (item.mark !== undefined && !(Number.isInteger(item.mark) && item.mark >= 0 && item.mark < String(item.ar).split(' ').length)) problems.push(`${where}: mark out of range`);
+        const parts = String(item.ar).split(/\s*﴿[٠-٩]+﴾\s*/);
+        const last = item.to || item.ayah;
+        if (parts.length !== last - item.ayah + 1) problems.push(`${where}: one excerpt per ayah`);
+        parts.forEach((part, i) => { if (!localAyah(item.surah, item.ayah + i).includes(part)) problems.push(`${where}: text not found in ${item.surah}:${item.ayah + i}`); });
+    }
 }
 
 if (problems.length) {
     console.error(problems.join('\n'));
     process.exit(1);
 }
-console.log(`Course OK: ${curriculum.levels.length} levels, ${lessons} lessons, ${questions} quiz questions, ${drills.drills.length} Sarf drills, ${spot.drills.length} Balāghah drills, ${glossary.length} glossary terms.`);
+console.log(`Course OK: ${curriculum.levels.length} levels, ${lessons} lessons, ${questions} quiz questions, ${drills.drills.length} Sarf drills, ${spotCounts.Nahw} Nahw and ${spotCounts['Balāghah']} Balāghah spot drills, ${glossary.length} glossary terms.`);
