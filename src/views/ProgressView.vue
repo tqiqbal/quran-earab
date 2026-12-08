@@ -5,7 +5,7 @@ import { NCard, NGrid, NGi, NStatistic, NProgress, NHeatmap, NDataTable, NButton
 import { useCourse } from '../lib/useCourse.js';
 import { progress, streak, longestStreak, xp, resetProgress, auth } from '../store/progress.js';
 
-const { levels, lessons, doneCount } = useCourse();
+const { tracks, lessons, doneCount } = useCourse();
 const dialog = useDialog();
 const message = useMessage();
 
@@ -86,12 +86,15 @@ function confirmReset() {
         </n-card>
 
         <div class="two-col">
-            <n-card title="By level" class="section">
-                <div v-for="level in levels" :key="level.id" class="level-row">
-                    <router-link :to="`/learn?level=${level.id}`">Level {{ level.id }} · {{ level.title }}</router-link>
-                    <n-progress type="line" :percentage="level.percent" :height="10" indicator-placement="outside">
-                        {{ level.done }}/{{ level.total }}
-                    </n-progress>
+            <n-card title="By study" class="section">
+                <div v-for="track in tracks" :key="track.id" class="track-block">
+                    <router-link :to="`/learn?track=${track.id}`" class="track-name">{{ track.name }} · {{ track.done }}/{{ track.total }}</router-link>
+                    <div v-for="level in track.levels" :key="level.id" class="level-row">
+                        <router-link :to="`/learn?level=${level.id}`">Level {{ level.number }} · {{ level.title }}</router-link>
+                        <n-progress type="line" :percentage="level.percent" :height="10" indicator-placement="outside">
+                            {{ level.done }}/{{ level.total }}
+                        </n-progress>
+                    </div>
                 </div>
             </n-card>
 
@@ -119,11 +122,13 @@ function confirmReset() {
 </template>
 
 <style scoped>
+.track-block + .track-block { margin-top: 1.1rem; }
+.track-name { display: block; font: 500 1.05rem var(--font-display); margin-bottom: .35rem; }
 .section { margin-top: 1rem; }
 .small { font-size: .85rem; }
-.heatmap-scroll { overflow-x: auto; }
-.two-col { display: grid; grid-template-columns: 1.6fr 1fr; gap: 1rem; }
+.heatmap-scroll { overflow-x: auto; width: 0; min-width: 100%; }
+.two-col { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 1rem; }
 .level-row + .level-row { margin-top: .8rem; }
 .level-row a { display: block; margin-bottom: .2rem; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .9rem; }
-@media (max-width: 800px) { .two-col { grid-template-columns: 1fr; } }
+@media (max-width: 800px) { .two-col { grid-template-columns: minmax(0, 1fr); } }
 </style>

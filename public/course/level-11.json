@@ -1,521 +1,589 @@
 {
   "lessons": {
-    "s2-5-tafaul": {
-      "drills": ["forms"],
+    "n14-1-intro": {
       "blocks": [
-        { "t": "h", "x": "Family features" },
-        { "t": "p", "x": "Family V is **bāb tafaʿʿul**. It has a **tāʾ** before the fāʾ al-kalimah, a **shaddah** on the ʿayn, and a **fatḥah** on the muḍāriʿ prefix: a **tāʾ, shaddah and fatḥah family**." },
+        { "t": "p", "x": "A **jumla sharṭiyyah** [[الْجُمْلَة الشَّرْطِيَّة]] is a conditional sentence: two statements, where the second only comes true if the first does." },
         {
           "t": "table",
-          "head": ["Line", "Recitation"],
+          "head": ["Part", "Name"],
           "rows": [
-            ["Maʿlūm", "[[تَفَعَّلَ يَتَفَعَّلُ تَفَعُّلًا فَهُوَ مُتَفَعِّلٌ]]"],
-            ["Majhūl", "[[تُفُعِّلَ يُتَفَعَّلُ تَفَعُّلًا فَهُوَ مُتَفَعَّلٌ]]"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ تَفَعَّلْ وَالنَّهْيُ عَنْهُ لَا تَتَفَعَّلْ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُتَفَعَّلٌ]]"]
+            ["the condition: “if you help…”", "al-sharṭ [[الشَّرْط]]"],
+            ["the result: “…He will help you”", "jawāb al-sharṭ [[جَوَاب الشَّرْط]]"],
+            ["the word that starts it", "adāt al-sharṭ [[أَدَاة الشَّرْط]]"]
           ]
         },
-        { "t": "p", "x": "With the root [[ذ ك ر]]:" },
+        { "t": "p", "x": "The tools of sharṭ fall into two groups:" },
         {
           "t": "table",
-          "head": ["Line", "Recitation"],
+          "head": ["Group", "Effect", "Tools"],
           "rows": [
-            ["Maʿlūm", "[[تَذَكَّرَ يَتَذَكَّرُ تَذَكُّرًا فَهُوَ مُتَذَكِّرٌ]]"],
-            ["Majhūl", "[[تُذُكِّرَ يُتَذَكَّرُ تَذَكُّرًا فَهُوَ مُتَذَكَّرٌ]]"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ تَذَكَّرْ وَالنَّهْيُ عَنْهُ لَا تَتَذَكَّرْ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُتَذَكَّرٌ]]"]
+            ["Adawāt jāzimah [[أَدَوَات جَازِمَة]]", "make both the sharṭ and the jawāb **lightest** (majzūm)", "[[إِنْ]], [[مَنْ]], [[مَا]], [[أَيْنَمَا]] …"],
+            ["Adawāt ghayr jāzimah [[أَدَوَات غَيْر جَازِمَة]]", "**no** grammatical effect", "[[لَوْ]], [[إِذَا]]"]
           ]
-        },
-        { "t": "h", "x": "Meaning" },
-        { "t": "p", "x": "Family V is mostly **lāzim**, and often shows that the action **took effort**: to take heed, to reflect." },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "إِنَّمَا يَتَذَكَّرُ أُولُو الْأَلْبَابِ", "tr": "yatadhakkaru", "en": "Only those of understanding take heed. (13:19)" }
-          ]
-        },
-        { "t": "note", "x": "Do not confuse it with Family II. Family V has the extra [[تَـ]] and a fatḥah on the muḍāriʿ: [[يَتَذَكَّرُ]] is V, [[يُذَكِّرُ]] is II." }
-      ],
-      "practice": [
-        { "q": "Is [[يَتَذَكَّرُ]] Family II or Family V? How do you know?", "a": "**Family V**: the extra [[تَـ]] and the fatḥah on the muḍāriʿ prefix.", "surah": 13, "ayah": 19, "rich": true }
+        }
       ],
       "quiz": [
         {
-          "q": "What is Family V called?",
-          "options": ["bāb tafaʿʿul", "bāb tafāʿul", "bāb tafʿīl", "bāb iftiʿāl"],
-          "a": 0,
-          "why": "After its maṣdar تَفَعُّل."
+          "q": "The first part of a conditional sentence is…",
+          "options": ["jawāb al-sharṭ", "al-sharṭ", "adāt al-sharṭ", "khabar"],
+          "a": 1,
+          "why": "The condition."
         },
         {
-          "q": "Which prefix vowel does the muḍāriʿ of Family V take?",
-          "options": ["Fatḥah", "Ḍammah", "Kasrah", "Sukūn"],
-          "a": 0,
-          "why": "It is a fatḥah family."
+          "q": "Jawāb al-sharṭ is…",
+          "options": ["the condition", "the result", "the tool", "the fāʿil"],
+          "a": 1,
+          "why": "The answer to the condition."
         },
         {
-          "q": "What is the maṣdar pattern of Family V?",
-          "options": ["تَفَعُّل", "تَفْعِيل", "تَفَاعُل", "اِفْتِعَال"],
-          "a": 0,
-          "why": "With a ḍammah on the ʿayn."
+          "q": "Adawāt jāzimah make…",
+          "options": ["only the sharṭ lightest", "both parts lightest", "both parts light", "nothing change"],
+          "a": 1,
+          "why": "Both are majzūm."
         },
         {
-          "q": "Which is Family V, not Family II?",
-          "options": ["يَتَذَكَّرُ", "يُذَكِّرُ", "ذَكَّرَ", "تَذْكِيرًا"],
-          "a": 0,
-          "why": "The extra تَـ and the fatḥah."
+          "q": "Which tool has no grammatical effect?",
+          "options": ["[[إِنْ]]", "[[مَنْ]]", "[[لَوْ]]", "[[أَيْنَمَا]]"],
+          "a": 2,
+          "why": "[[لَوْ]] is ghayr jāzimah."
         },
         {
-          "q": "What meaning does Family V often give?",
-          "options": ["The action took effort", "Colours", "Action done completely", "Seeking"],
+          "q": "[[إِنْ]] means…",
+          "options": ["if", "when", "had", "whoever"],
           "a": 0,
-          "why": "It is mostly lāzim."
+          "why": "“If”."
         }
       ]
     },
-    "s2-6-tafaaul": {
-      "drills": ["forms"],
+    "n14-2-jazimah": {
       "blocks": [
-        { "t": "h", "x": "Family features" },
-        { "t": "p", "x": "Family VI is **bāb tafāʿul**. It has a **tāʾ** before the fāʾ al-kalimah, an **alif** after it, and a **fatḥah** on the muḍāriʿ prefix: a **tāʾ, alif and fatḥah family**." },
+        { "t": "p", "x": "All the adawāt jāzimah share the same rules:" },
         {
           "t": "table",
-          "head": ["Line", "Recitation"],
+          "head": ["", "Rule"],
           "rows": [
-            ["Maʿlūm", "[[تَفَاعَلَ يَتَفَاعَلُ تَفَاعُلًا فَهُوَ مُتَفَاعِلٌ]]"],
-            ["Majhūl", "[[تُفُوعِلَ يُتَفَاعَلُ تَفَاعُلًا فَهُوَ مُتَفَاعَلٌ]]"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ تَفَاعَلْ وَالنَّهْيُ عَنْهُ لَا تَتَفَاعَلْ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُتَفَاعَلٌ]]"]
+            ["1", "They make both the sharṭ and the jawāb **lightest** when both are muḍāriʿ."],
+            ["2", "They always translate in the **present**, even when a māḍī is used. A māḍī stays unaffected."],
+            ["3", "A [[فَـ]] often comes on the jawāb, usually when the two parts differ: a jumla ismiyya as jawāb, a command, or a change of tense."]
           ]
         },
-        { "t": "p", "x": "With the root [[ع ر ف]]:" },
-        {
-          "t": "table",
-          "head": ["Line", "Recitation"],
-          "rows": [
-            ["Maʿlūm", "[[تَعَارَفَ يَتَعَارَفُ تَعَارُفًا فَهُوَ مُتَعَارِفٌ]]"],
-            ["Majhūl", "[[تُعُورِفَ يُتَعَارَفُ تَعَارُفًا فَهُوَ مُتَعَارَفٌ]]"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ تَعَارَفْ وَالنَّهْيُ عَنْهُ لَا تَتَعَارَفْ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُتَعَارَفٌ]]"]
-          ]
-        },
-        { "t": "h", "x": "Meaning" },
-        { "t": "p", "x": "Family VI gives an action **between two parties**, each doing it to the other." },
         {
           "t": "examples",
           "items": [
-            { "ar": "وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا", "tr": "li-taʿārafū", "en": "And We made you peoples and tribes so that you may know one another. (49:13)" },
-            { "ar": "عَمَّ يَتَسَاءَلُونَ", "tr": "yatasāʾalūn", "en": "About what are they asking one another? (78:1)" }
+            { "ar": "إِنْ", "en": "if" },
+            { "ar": "مَنْ", "en": "whoever" },
+            { "ar": "مَا", "en": "whatever" },
+            { "ar": "أَيْنَمَا", "en": "wherever" },
+            { "ar": "مَتَى", "en": "whenever" },
+            { "ar": "أَيّ", "en": "whichever" }
+          ],
+          "compact": true
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ", "en": "Whoever does an atom’s weight of good will see it: [[يَعْمَلْ]] and [[يَرَ]] are both majzūm." },
+            { "ar": "وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ", "en": "Whoever relies on Allah, He is enough for him: the jawāb is a jumla ismiyya, so it takes [[فَـ]]." },
+            { "ar": "مَنْ جَاءَ بِالْحَسَنَةِ فَلَهُ عَشْرُ أَمْثَالِهَا", "en": "Whoever comes with a good deed will have ten like it: [[جَاءَ]] is māḍī but translates in the present." }
           ]
         },
-        { "t": "note", "x": "Do not confuse it with Family III. In III the action goes from one party towards another; in VI both sides share it." }
-      ],
-      "practice": [
-        { "q": "Which family is [[تَعَارَفُوا]], and what meaning does it add?", "a": "**Family VI**, bāb tafāʿul: an action between parties, “know **one another**”.", "surah": 49, "ayah": 13, "rich": true }
+        { "t": "note", "x": "[[مَنْ]] and [[مَا]] of sharṭ are tools, not the relative isms of chapter 12." },
+        { "t": "h", "x": "مِنْ al-bayāniyyah" },
+        { "t": "p", "x": "[[مَا]] is vague, so it is often followed by **[[مِنْ]] al-bayāniyyah**, which clarifies what is meant: [[وَمَا تُقَدِّمُوا لِأَنْفُسِكُمْ مِنْ خَيْرٍ تَجِدُوهُ عِنْدَ اللَّهِ]] “whatever **good** you put forward for yourselves, you will find it with Allah”." }
       ],
       "quiz": [
         {
-          "q": "What is Family VI called?",
-          "options": ["bāb tafāʿul", "bāb tafaʿʿul", "bāb mufāʿalah", "bāb ifʿāl"],
+          "q": "In [[فَمَنْ يَعْمَلْ … يَرَهُ]], why is it [[يَرَهُ]] and not [[يَرَاهُ]]?",
+          "options": ["It is the jawāb, made lightest by [[مَنْ]]", "It is past", "It is a command", "A spelling variant"],
           "a": 0,
-          "why": "After its maṣdar تَفَاعُل."
+          "why": "Lightest: the long vowel is shortened."
         },
         {
-          "q": "Which features classify Family VI?",
-          "options": ["Tāʾ, alif and fatḥah", "Tāʾ, shaddah and fatḥah", "Alif and ḍammah", "Hamzah and ḍammah"],
-          "a": 0,
-          "why": "Compare Family V, which has a shaddah."
+          "q": "How do these sentences translate when the fiʿl is māḍī?",
+          "options": ["In the past", "In the present", "As a command", "As a question"],
+          "a": 1,
+          "why": "Always present."
         },
         {
-          "q": "What meaning does Family VI give?",
-          "options": ["An action between two parties", "Seeking", "An action done completely", "Colours"],
+          "q": "Why does [[فَهُوَ حَسْبُهُ]] take فَـ?",
+          "options": ["The jawāb is a jumla ismiyya", "It is past", "It is a question", "It is majzūm"],
           "a": 0,
-          "why": "“One another”."
+          "why": "The parts differ."
         },
         {
-          "q": "How does Family VI differ in meaning from Family III?",
-          "options": ["VI is mutual; III goes from one side to the other", "They mean the same", "III is mutual; VI is one-sided", "VI is for colours"],
-          "a": 0,
-          "why": "Compare [[تَقَاتَلَ]] and [[قَاتَلَ]]."
+          "q": "What does مِنْ al-bayāniyyah do?",
+          "options": ["Means “from”", "Clarifies what a vague word refers to", "Makes the fiʿl lightest", "Negates"],
+          "a": 1,
+          "why": "It explains the vague [[مَا]]."
         },
         {
-          "q": "What is the muḍāriʿ of [[تَسَاءَلَ]]?",
-          "options": ["يَتَسَاءَلُ", "يُسَائِلُ", "يَسْأَلُ", "يَتَسَأَّلُ"],
+          "q": "Is [[مَنْ]] of sharṭ the same as the relative [[مَنْ]]?",
+          "options": ["Yes", "No: it is a tool of sharṭ", "Only in the past", "Only with مِنْ"],
+          "a": 1,
+          "why": "A different word."
+        }
+      ],
+      "practice": [
+        { "q": "Label the conditional sentence [[فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ]].", "a": "[[مَنْ]]: adāt sharṭ jāzimah. Sharṭ: [[يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا]] (majzūm). Jawāb: [[يَرَهُ]] (majzūm, long vowel dropped).", "surah": 99, "ayah": 7, "rich": true },
+        { "q": "What is [[مِنْ خَيْرٍ]] doing after [[مَا]]?", "a": "It is [[مِنْ]] al-bayāniyyah: it explains the vague [[مَا]] (“whatever **good**”).", "surah": 2, "ayah": 110, "rich": true }
+      ]
+    },
+    "n14-3-ghayr": {
+      "blocks": [
+        { "t": "p", "x": "Two tools of sharṭ have **no grammatical effect**: [[لَوْ]] and [[إِذَا]]." },
+        { "t": "h", "x": "لَوْ" },
+        { "t": "p", "x": "[[لَوْ]] is for conditions that are **hypothetical** or very unlikely: “had it been that…”. It is the only sharṭ that translates in the **past**. The jawāb usually begins with a [[لَـ]], which is sometimes dropped." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَوْ شَاءَ اللَّهُ لَجَعَلَكُمْ أُمَّةً وَاحِدَةً", "en": "Had Allah willed, He would have made you one nation." },
+            { "ar": "لَوْ نَشَاءُ جَعَلْنَاهُ أُجَاجًا", "en": "Had We willed, We would have made it salty: the [[لَـ]] is dropped." }
+          ]
+        },
+        { "t": "h", "x": "إِذَا" },
+        { "t": "p", "x": "[[إِذَا]] (“when”) is for conditions that are **highly likely**. It translates in the present or future. With a muḍāriʿ it shows something that happens **again and again**; with a māḍī, a single event. The jawāb sometimes takes [[فَـ]]." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ … فَسَبِّحْ", "en": "When the help of Allah comes … then glorify: a single event, jawāb with [[فَـ]]" },
+            { "ar": "وَإِذَا يُتْلَى عَلَيْهِمْ قَالُوا آمَنَّا بِهِ", "en": "whenever it is recited to them, they say, “We believe in it”: repeated" }
+          ]
+        },
+        { "t": "note", "x": "With a jumla ismiyya, [[إِذَا]] is the [[إِذَا]] of surprise (11.3), not a tool of sharṭ." }
+      ],
+      "quiz": [
+        {
+          "q": "[[لَوْ]] is used for conditions that are…",
+          "options": ["very likely", "hypothetical", "past facts", "commands"],
+          "a": 1,
+          "why": "Unlikely or hypothetical."
+        },
+        {
+          "q": "Which sharṭ translates in the past?",
+          "options": ["[[إِذَا]]", "[[إِنْ]]", "[[لَوْ]]", "[[مَنْ]]"],
+          "a": 2,
+          "why": "Only [[لَوْ]]."
+        },
+        {
+          "q": "What often begins the jawāb of لَوْ?",
+          "options": ["[[فَـ]]", "[[لَـ]]", "[[قَدْ]]", "[[إِنَّ]]"],
+          "a": 1,
+          "why": "A [[لَـ]], sometimes dropped."
+        },
+        {
+          "q": "[[إِذَا]] + muḍāriʿ shows…",
+          "options": ["a single event", "something repeated", "the past", "a hypothesis"],
+          "a": 1,
+          "why": "Repeated action."
+        },
+        {
+          "q": "Do لَوْ and إِذَا make the fiʿl majzūm?",
+          "options": ["Yes", "No", "Only إِذَا", "Only لَوْ"],
+          "a": 1,
+          "why": "Ghayr jāzimah."
+        }
+      ],
+      "practice": [
+        { "q": "Label the sharṭ and jawāb in [[وَلَوْ شَاءَ اللَّهُ لَجَعَلَكُمْ أُمَّةً وَاحِدَةً]].", "a": "[[لَوْ]]: adāt sharṭ ghayr jāzimah. Sharṭ: [[شَاءَ اللَّهُ]]. Jawāb: [[لَجَعَلَكُمْ أُمَّةً وَاحِدَةً]], beginning with [[لَـ]].", "surah": 5, "ayah": 48, "rich": true }
+      ]
+    },
+    "n14-6-amr": {
+      "blocks": [
+        { "t": "p", "x": "**Amr wa-jawāb al-amr** [[الْأَمْر وَجَوَاب الْأَمْر]] is a two-part structure like a conditional. The first part is a **command**; the second, the **jawāb al-amr**, tells what will happen if the command is followed." },
+        { "t": "p", "x": "The jawāb al-amr is always **majzūm**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "ادْعُونِي أَسْتَجِبْ لَكُمْ", "en": "Call on Me; I will answer you: [[أَسْتَجِبْ]] is majzūm." },
+            { "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ", "en": "So remember Me; I will remember you: [[أَذْكُرْ]] is majzūm." }
+          ]
+        },
+        { "t": "note", "x": "Not every command has a jawāb. A muḍāriʿ after a command is only the jawāb if it is majzūm. If it keeps its normal ending, it is something else (often a ḥāl), and it does not say what results from the command." }
+      ],
+      "quiz": [
+        {
+          "q": "The jawāb al-amr is always…",
+          "options": ["marfūʿ", "manṣūb", "majzūm", "māḍī"],
+          "a": 2,
+          "why": "Majzūm."
+        },
+        {
+          "q": "In [[ادْعُونِي أَسْتَجِبْ لَكُمْ]], the jawāb is…",
+          "options": ["[[ادْعُونِي]]", "[[أَسْتَجِبْ لَكُمْ]]", "[[لَكُمْ]] only", "none"],
+          "a": 1,
+          "why": "What results from calling."
+        },
+        {
+          "q": "How can you tell a muḍāriʿ after a command is not its jawāb?",
+          "options": ["It is not majzūm", "It is plural", "It has a prefix", "It is passive"],
           "a": 0,
-          "why": "Pattern [[يَتَفَاعَلُ]]."
+          "why": "Only a majzūm muḍāriʿ is the jawāb."
+        },
+        {
+          "q": "[[أَذْكُرْكُمْ]] comes from…",
+          "options": ["[[أَذْكُرُكُمْ]], made lightest", "[[ذَكَرَ]] in the past", "a command", "a maṣdar"],
+          "a": 0,
+          "why": "Sukūn replaces the ḍammah."
+        },
+        {
+          "q": "Does every command have a jawāb?",
+          "options": ["Yes", "No", "Only in duʿāʾ", "Only with فَـ"],
+          "a": 1,
+          "why": "Not always."
+        }
+      ],
+      "practice": [
+        { "q": "Label [[ادْعُونِي أَسْتَجِبْ لَكُمْ]].", "a": "Amr: [[ادْعُونِي]] (fiʿl amr, fāʿil [[ـوا]], mafʿūl bihi [[ـنِي]]). Jawāb al-amr: [[أَسْتَجِبْ]] (majzūm), with [[لَكُمْ]] mutaʿalliq bil-fiʿl.", "surah": 40, "ayah": 60, "rich": true }
+      ]
+    },
+    "n15-1-intro": {
+      "blocks": [
+        { "t": "p", "x": "**Ḥāl** [[الْحَال]] means “state”. It describes the state of someone or something **when an action is carried out**. The one in that state is the **ṣāḥib al-ḥāl** [[صَاحِب الْحَال]]." },
+        { "t": "p", "x": "A ḥāl is usually translated with “-ly”, an “-ing” word, or “while / as”." },
+        {
+          "t": "table",
+          "head": ["", "Rule"],
+          "rows": [
+            ["1", "A ḥāl only appears in a **complete sentence**: remove it and the sentence is still complete."],
+            ["2", "The ṣāḥib al-ḥāl is almost always **proper**."],
+            ["3", "To find the ṣāḥib al-ḥāl, ask: who is in this state?"]
+          ]
+        },
+        { "t": "h", "x": "The three forms of ḥāl" },
+        {
+          "t": "table",
+          "head": ["Form", "Example"],
+          "rows": [
+            ["An ism (manṣūb)", "[[فَخَرَجَ مِنْهَا خَائِفًا]] he left it, afraid"],
+            ["A jumla fiʿliyya", "[[خَائِفًا يَتَرَقَّبُ]] … watching out"],
+            ["A jumla ismiyya beginning with [[وَ]]", "[[وَهُمْ رَاكِعُونَ]] while they bow"]
+          ]
+        },
+        { "t": "note", "x": "Compare the ṣifah: after a **common** word a sentence is usually a ṣifah; after a **proper** word, a ḥāl." }
+      ],
+      "quiz": [
+        {
+          "q": "What does a ḥāl describe?",
+          "options": ["The reason for an action", "The state at the time of the action", "The place", "The number of times"],
+          "a": 1,
+          "why": "The state."
+        },
+        {
+          "q": "The ṣāḥib al-ḥāl is almost always…",
+          "options": ["common", "proper", "a fiʿl", "a ḥarf"],
+          "a": 1,
+          "why": "Proper."
+        },
+        {
+          "q": "If you remove the ḥāl, the sentence…",
+          "options": ["falls apart", "is still complete", "becomes a question", "becomes ismiyya"],
+          "a": 1,
+          "why": "The ḥāl is extra."
+        },
+        {
+          "q": "Which form does a jumla ismiyya ḥāl take?",
+          "options": ["It begins with [[وَ]]", "It begins with [[قَدْ]]", "It begins with [[أَنْ]]", "It has no special sign"],
+          "a": 0,
+          "why": "The wāw ḥāliyyah."
+        },
+        {
+          "q": "How is a ḥāl often translated?",
+          "options": ["“of”", "“-ly”, “-ing” or “while”", "“that”", "“if”"],
+          "a": 1,
+          "why": "As a state."
         }
       ]
     },
-    "s2-7-infial": {
-      "drills": ["forms"],
+    "n15-2-ism": {
       "blocks": [
-        { "t": "h", "x": "Family features" },
-        { "t": "p", "x": "Family VII is **bāb infiʿāl**. It adds [[اِنْـ]] before the root. The first alif is **hamzat al-waṣl**: pronounced at the start of speech and dropped when joined to a word before it." },
+        { "t": "p", "x": "When the ḥāl is an **ism**, it is often an **ism fāʿil** or **ism mafʿūl**, but it can be a ṣifah of another pattern or a maṣdar." },
         {
           "t": "table",
-          "head": ["Line", "Recitation"],
+          "head": ["", "Rule"],
           "rows": [
-            ["Maʿlūm", "[[اِنْفَعَلَ يَنْفَعِلُ اِنْفِعَالًا فَهُوَ مُنْفَعِلٌ]]"],
-            ["Majhūl", "None: this family has no majhūl"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِنْفَعِلْ وَالنَّهْيُ عَنْهُ لَا تَنْفَعِلْ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُنْفَعَلٌ]]"]
+            ["1", "It matches the ṣāḥib al-ḥāl in **number and gender**."],
+            ["2", "It is always **manṣūb**."],
+            ["3", "Look for it only after you have found the core of the sentence (at least the fiʿl and fāʿil)."]
           ]
         },
-        { "t": "p", "x": "With the root [[ق ل ب]]:" },
-        {
-          "t": "table",
-          "head": ["Line", "Recitation"],
-          "rows": [
-            ["Maʿlūm", "[[اِنْقَلَبَ يَنْقَلِبُ اِنْقِلَابًا فَهُوَ مُنْقَلِبٌ]]"],
-            ["Majhūl", "None: this family has no majhūl"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِنْقَلِبْ وَالنَّهْيُ عَنْهُ لَا تَنْقَلِبْ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُنْقَلَبٌ]]"]
-          ]
-        },
-        { "t": "h", "x": "Meaning" },
-        { "t": "p", "x": "Family VII is **always lāzim**, so it has **no majhūl** and no ism mafʿūl. It often describes something that happens to its subject." },
         {
           "t": "examples",
           "items": [
-            { "ar": "إِذَا السَّمَاءُ انفَطَرَتْ", "tr": "infaṭarat", "en": "When the sky breaks apart. (82:1)" },
-            { "ar": "وَسَيَعْلَمُ الَّذِينَ ظَلَمُوا أَيَّ مُنقَلَبٍ يَنقَلِبُونَ", "tr": "munqalabin yanqalibūn", "en": "And those who did wrong will come to know to what place of return they will return. (26:227)" }
+            { "ar": "وَادْخُلُوا الْبَابَ سُجَّدًا", "en": "and enter the gate prostrating: [[سُجَّدًا]] plural, matching the [[ـُوا]]" },
+            { "ar": "وَخُلِقَ الْإِنْسَانُ ضَعِيفًا", "en": "and man was created weak: ṣāḥib al-ḥāl [[الْإِنْسَانُ]]" }
           ]
         },
-        { "t": "note", "x": "In 26:227 [[مُنقَلَبٍ]] is the ism ẓarf: the place to which they return." }
-      ],
-      "practice": [
-        { "q": "Find the ism ẓarf and the muḍāriʿ of Family VII.", "a": "Ẓarf [[مُنقَلَبٍ]]; muḍāriʿ [[يَنقَلِبُونَ]].", "surah": 26, "ayah": 227, "rich": true }
+        { "t": "h", "x": "A maṣdar as ḥāl" },
+        { "t": "p", "x": "A maṣdar has no feminine or plural, so it does **not** need to match: [[يُنْفِقُونَ أَمْوَالَهُمْ … سِرًّا وَعَلَانِيَةً]] “they spend their wealth … secretly and openly”." }
       ],
       "quiz": [
         {
-          "q": "What is Family VII called?",
-          "options": ["bāb infiʿāl", "bāb iftiʿāl", "bāb ifʿāl", "bāb ifʿilāl"],
-          "a": 0,
-          "why": "After its maṣdar اِنْفِعَال."
+          "q": "An ism ḥāl is always…",
+          "options": ["marfūʿ", "manṣūb", "majrūr", "proper"],
+          "a": 1,
+          "why": "Manṣūb."
         },
         {
-          "q": "Why does Family VII have no majhūl?",
-          "options": ["It is always lāzim", "It has a hamzah", "It is a colour family", "Its maṣdar is irregular"],
-          "a": 0,
-          "why": "With no mafʿūl there is nothing to promote."
+          "q": "An ism ḥāl matches its ṣāḥib in…",
+          "options": ["status", "number and gender", "type", "nothing"],
+          "a": 1,
+          "why": "Number and gender."
         },
         {
-          "q": "What kind of hamzah begins اِنْفَعَلَ?",
-          "options": ["Hamzat al-waṣl", "Hamzat al-qaṭʿ", "A root hamzah", "Hamzat al-taswiyah"],
+          "q": "Why doesn’t [[سِرًّا]] need to match [[ـُونَ]]?",
+          "options": ["It is a maṣdar", "It is a ṣifah", "It is majrūr", "It is singular by mistake"],
           "a": 0,
-          "why": "It drops when joined to a word before it."
+          "why": "A maṣdar stays singular."
         },
         {
-          "q": "Which ṣīghah is [[مُنقَلَب]]?",
-          "options": ["Ism ẓarf", "Ism fāʿil", "Maṣdar", "Amr"],
-          "a": 0,
-          "why": "Fatḥah before the last letter; VII has no ism mafʿūl."
+          "q": "In [[ادْخُلُوا الْبَابَ سُجَّدًا]], who is in the state?",
+          "options": ["[[الْبَابَ]]", "the [[ـُوا]] of [[ادْخُلُوا]]", "nobody", "Allah"],
+          "a": 1,
+          "why": "Those entering."
         },
         {
-          "q": "What is the muḍāriʿ of [[اِنْفَطَرَ]]?",
-          "options": ["يَنْفَطِرُ", "يُنْفِطُرُ", "يَفْطُرُ", "يَتَفَطَّرُ"],
+          "q": "Which patterns does an ism ḥāl often take?",
+          "options": ["Ism fāʿil and ism mafʿūl", "Ism tafḍīl only", "Pointers", "Pronouns"],
           "a": 0,
-          "why": "Pattern [[يَنْفَعِلُ]]."
+          "why": "Doer and done-to patterns."
         }
+      ],
+      "practice": [
+        { "q": "Find the ḥāl and the ṣāḥib al-ḥāl in [[وَادْخُلُوا الْبَابَ سُجَّدًا]].", "a": "Ḥāl: [[سُجَّدًا]] (manṣūb, plural masculine). Ṣāḥib al-ḥāl: the inside fāʿil [[ـُوا]] of [[ادْخُلُوا]].", "surah": 2, "ayah": 58, "rich": true }
       ]
     },
-    "s2-8-iftial": {
-      "drills": ["forms"],
+    "n15-3-jumla": {
       "blocks": [
-        { "t": "h", "x": "Family features" },
-        { "t": "p", "x": "Family VIII is **bāb iftiʿāl**. It adds a hamzat al-waṣl before the root and a [[تَـ]] after the fāʾ al-kalimah." },
-        {
-          "t": "table",
-          "head": ["Line", "Recitation"],
-          "rows": [
-            ["Maʿlūm", "[[اِفْتَعَلَ يَفْتَعِلُ اِفْتِعَالًا فَهُوَ مُفْتَعِلٌ]]"],
-            ["Majhūl", "[[اُفْتُعِلَ يُفْتَعَلُ اِفْتِعَالًا فَهُوَ مُفْتَعَلٌ]]"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِفْتَعِلْ وَالنَّهْيُ عَنْهُ لَا تَفْتَعِلْ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُفْتَعَلٌ]]"]
-          ]
-        },
-        { "t": "p", "x": "With the root [[خ ل ف]]:" },
-        {
-          "t": "table",
-          "head": ["Line", "Recitation"],
-          "rows": [
-            ["Maʿlūm", "[[اِخْتَلَفَ يَخْتَلِفُ اِخْتِلَافًا فَهُوَ مُخْتَلِفٌ]]"],
-            ["Majhūl", "[[اُخْتُلِفَ يُخْتَلَفُ اِخْتِلَافًا فَهُوَ مُخْتَلَفٌ]]"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِخْتَلِفْ وَالنَّهْيُ عَنْهُ لَا تَخْتَلِفْ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُخْتَلَفٌ]]"]
-          ]
-        },
-        { "t": "h", "x": "Meaning" },
-        { "t": "p", "x": "Family VIII is **usually lāzim**. Sometimes it adds **hyperbole**: more effort than the mujarrad fiʿl." },
+        { "t": "h", "x": "15.3 Jumla fiʿliyya as ḥāl" },
+        { "t": "p", "x": "With a **muḍāriʿ**, the ḥāl is one of the few places where two afʿāl appear back to back. Something such as a mutaʿalliq can come between them." },
         {
           "t": "examples",
           "items": [
-            { "ar": "لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ", "tr": "kasabat … iktasabat", "en": "It will have what good it earned, and bear what evil it took upon itself. (2:286)" }
+            { "ar": "وَجَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ", "en": "and they came to their father at night, weeping: ṣāḥib al-ḥāl the [[ـُوا]] of [[جَاءُوا]]" },
+            { "ar": "فَخَرَجَ مِنْهَا خَائِفًا يَتَرَقَّبُ", "en": "so he left it, afraid, watching out: an ism ḥāl, then a fiʿl ḥāl" }
           ]
         },
-        { "t": "note", "x": "[[كَسَبَ]] is the mujarrad; [[اكْتَسَبَ]] adds effort and deliberateness." },
-        { "t": "h", "x": "ن and ت together" },
-        { "t": "p", "x": "A word with both [[ن]] and [[ت]] at the front could look like VII or VIII. **The ت wins**: if a ت follows the first root letter, it is Family VIII. [[اِنْتَقَمَ]] is VIII from [[ن ق م]], not VII." },
+        { "t": "p", "x": "With a **māḍī**, the ḥāl must start with [[وَقَدْ]], and it translates as “while … has” or “when … already”." },
         {
           "t": "examples",
           "items": [
-            { "ar": "فَانتَقَمْنَا مِنْهُمْ", "tr": "fa-ntaqamnā", "en": "So We took retribution from them. (7:136)" }
+            { "ar": "وَقَدْ أُخْرِجْنَا مِنْ دِيَارِنَا", "en": "when we have already been driven out of our homes" }
+          ]
+        },
+        { "t": "h", "x": "15.4 Jumla ismiyya as ḥāl" },
+        { "t": "p", "x": "A jumla ismiyya ḥāl must start with a [[وَ]] called the **wāw al-ḥāliyyah** [[وَاو الْحَالِيَّة]]. The sentence most often starts with a pronoun." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "لَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى", "en": "do not go near prayer while you are intoxicated" },
+            { "ar": "وَيُؤْتُونَ الزَّكَاةَ وَهُمْ رَاكِعُونَ", "en": "and they give zakah while they bow" }
           ]
         }
-      ],
-      "practice": [
-        { "q": "Which family is [[اكْتَسَبَتْ]], and how does its meaning differ from [[كَسَبَتْ]]?", "a": "**Family VIII**, bāb iftiʿāl; it adds effort: what it deliberately took on.", "surah": 2, "ayah": 286, "rich": true },
-        { "q": "Is [[انتَقَمْنَا]] Family VII or VIII? Give its jidhr.", "a": "**Family VIII**: the ت follows the first root letter. Jidhr [[ن ق م]].", "surah": 7, "ayah": 136, "rich": true }
       ],
       "quiz": [
         {
-          "q": "What is Family VIII called?",
-          "options": ["bāb iftiʿāl", "bāb infiʿāl", "bāb ifʿāl", "bāb istifʿāl"],
+          "q": "A māḍī ḥāl must begin with…",
+          "options": ["[[وَقَدْ]]", "[[لَمْ]]", "[[أَنْ]]", "nothing"],
           "a": 0,
-          "why": "After its maṣdar اِفْتِعَال."
+          "why": "[[وَقَدْ]]."
         },
         {
-          "q": "Where does the extra ت of Family VIII go?",
-          "options": ["After the fāʾ al-kalimah", "Before the root", "After the lām al-kalimah", "In place of the ʿayn"],
+          "q": "A jumla ismiyya ḥāl begins with…",
+          "options": ["the wāw al-ḥāliyyah", "[[فَـ]]", "[[إِنَّ]]", "[[لَـ]]"],
           "a": 0,
-          "why": "[[اِخْتَلَفَ]]: خ then ت."
+          "why": "The [[وَ]] of state."
         },
         {
-          "q": "Which family is [[اِنْتَقَمَ]]?",
-          "options": ["VIII", "VII", "X", "IV"],
-          "a": 0,
-          "why": "When ن and ت meet, the ت wins."
+          "q": "In [[جَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ]], the ḥāl is…",
+          "options": ["[[عِشَاءً]]", "[[يَبْكُونَ]]", "[[أَبَاهُمْ]]", "none"],
+          "a": 1,
+          "why": "[[عِشَاءً]] is a mafʿūl fīh."
         },
         {
-          "q": "What is the maṣdar of [[اِخْتَلَفَ]]?",
-          "options": ["اِخْتِلَاف", "تَخَالُف", "خِلَاف", "مُخَالَفَة"],
-          "a": 0,
-          "why": "Pattern [[اِفْتِعَال]]."
+          "q": "[[وَأَنْتُمْ سُكَارَى]] translates as…",
+          "options": ["and you are drunk", "while you are intoxicated", "you will be drunk", "and they are drunk"],
+          "a": 1,
+          "why": "A ḥāl: “while”."
         },
         {
-          "q": "What can Family VIII add to the mujarrad meaning?",
-          "options": ["Hyperbole or extra effort", "Colours", "Seeking", "Mutual action"],
+          "q": "Where do two afʿāl often appear back to back?",
+          "options": ["In a ḥāl with a muḍāriʿ", "In an iḍāfah", "After إِنَّ", "Never"],
           "a": 0,
-          "why": "As [[اكْتَسَبَ]] against [[كَسَبَ]]."
+          "why": "The second is the ḥāl."
         }
+      ],
+      "practice": [
+        { "q": "What kind of ḥāl is [[وَأَنْتُمْ سُكَارَى]], and who is its ṣāḥib?", "a": "A jumla ismiyya ḥāl with wāw al-ḥāliyyah; the ṣāḥib al-ḥāl is the [[ـُوا]] of [[تَقْرَبُوا]].", "surah": 4, "ayah": 43, "rich": true },
+        { "q": "Label [[يَبْكُونَ]] in [[وَجَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ]].", "a": "A jumla fiʿliyya acting as ḥāl (in the place of naṣb); its ṣāḥib is the [[ـُوا]] of [[جَاءُوا]].", "surah": 12, "ayah": 16, "rich": true }
       ]
     },
-    "s2-9-ifilal": {
-      "drills": ["forms"],
+    "n15-5-construct": {
       "blocks": [
-        { "t": "h", "x": "Family features" },
-        { "t": "p", "x": "Family IX is **bāb ifʿilāl**. It begins with hamzat al-waṣl and puts a **shaddah on the lām al-kalimah**." },
+        { "t": "h", "x": "15.5 Four ways to construct a ḥāl" },
+        { "t": "p", "x": "To build a ḥāl yourself: label the sentence; pick the ṣāḥib al-ḥāl; make the ḥāl match it in number and gender; then choose one of four forms." },
         {
           "t": "table",
-          "head": ["Line", "Recitation"],
+          "head": ["Form", "“They entered, weeping”"],
           "rows": [
-            ["Maʿlūm", "[[اِفْعَلَّ يَفْعَلُّ اِفْعِلَالًا فَهُوَ مُفْعَلٌّ]]"],
-            ["Majhūl", "None: this family has no majhūl"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِفْعَلَّ وَالنَّهْيُ عَنْهُ لَا تَفْعَلَّ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُفْعَلٌّ]]"]
+            ["1 An ism", "[[دَخَلُوا بَاكِينَ]]"],
+            ["2 A muḍāriʿ", "[[دَخَلُوا يَبْكُونَ]]"],
+            ["3 [[وَقَدْ]] + māḍī", "[[دَخَلُوا وَقَدْ بَكَوْا]] (when they had wept)"],
+            ["4 Wāw al-ḥāliyyah + jumla ismiyya", "[[دَخَلُوا وَهُمْ يَبْكُونَ]]"]
           ]
         },
-        { "t": "p", "x": "With the root [[ب ي ض]]:" },
-        {
-          "t": "table",
-          "head": ["Line", "Recitation"],
-          "rows": [
-            ["Maʿlūm", "[[اِبْيَضَّ يَبْيَضُّ اِبْيِضَاضًا فَهُوَ مُبْيَضٌّ]]"],
-            ["Majhūl", "None: this family has no majhūl"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِبْيَضَّ وَالنَّهْيُ عَنْهُ لَا تَبْيَضَّ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُبْيَضٌّ]]"]
-          ]
-        },
-        { "t": "h", "x": "Meaning" },
-        { "t": "p", "x": "Family IX is used for **colours** (and some physical marks). It is lāzim and has **no majhūl**. Its **ism fāʿil and ism ẓarf look the same**, because the shaddah hides the vowel that would separate them." },
+        { "t": "h", "x": "15.6 A ḥāl in a jumla ismiyya" },
+        { "t": "p", "x": "A ḥāl usually goes with an action, but it can also appear in a jumla ismiyya, often after a pointer." },
         {
           "t": "examples",
           "items": [
-            { "ar": "يَوْمَ تَبْيَضُّ وُجُوهٌ وَتَسْوَدُّ وُجُوهٌ", "tr": "tabyaḍḍu … taswaddu", "en": "On the Day some faces will turn white and some faces will turn black. (3:106)" }
+            { "ar": "وَهَٰذَا بَعْلِي شَيْخًا", "en": "and this is my husband, an old man: [[شَيْخًا]] is a ḥāl" }
           ]
-        }
-      ],
-      "practice": [
-        { "q": "Which family are [[تَبْيَضُّ]] and [[تَسْوَدُّ]], and what is their jidhr?", "a": "**Family IX**, bāb ifʿilāl, for colours; jidhr [[ب ي ض]] and [[س و د]].", "surah": 3, "ayah": 106, "rich": true }
+        },
+        { "t": "note", "x": "Without the ḥāl, [[هَٰذَا بَعْلِي]] is still complete: the test for a ḥāl still works." }
       ],
       "quiz": [
         {
-          "q": "What is Family IX used for?",
-          "options": ["Colours", "Seeking", "Mutual action", "Repetition"],
-          "a": 0,
-          "why": "And some physical marks."
+          "q": "How many ways to construct a ḥāl does the lesson list?",
+          "options": ["Two", "Three", "Four", "Six"],
+          "a": 2,
+          "why": "Four forms."
         },
         {
-          "q": "Where is the shaddah in Family IX?",
-          "options": ["On the lām al-kalimah", "On the ʿayn al-kalimah", "On the fāʾ al-kalimah", "On the prefix"],
-          "a": 0,
-          "why": "[[اِبْيَضَّ]]."
+          "q": "[[دَخَلُوا وَهُمْ يَبْكُونَ]] uses…",
+          "options": ["an ism ḥāl", "wāw al-ḥāliyyah + jumla ismiyya", "qad + māḍī", "a ṣifah"],
+          "a": 1,
+          "why": "Form 4."
         },
         {
-          "q": "Which two members look the same in Family IX?",
-          "options": ["Ism fāʿil and ism ẓarf", "Māḍī and muḍāriʿ", "Amr and maṣdar", "Nahy and maṣdar"],
-          "a": 0,
-          "why": "The shaddah hides the vowel."
+          "q": "Can a ḥāl appear in a jumla ismiyya?",
+          "options": ["No", "Yes", "Only with kāna", "Only after إِنَّ"],
+          "a": 1,
+          "why": "For example after a pointer."
         },
         {
-          "q": "Does Family IX have a majhūl?",
-          "options": ["No", "Yes, always", "Only in the māḍī", "Only in the muḍāriʿ"],
-          "a": 0,
-          "why": "It is lāzim."
+          "q": "In [[وَهَٰذَا بَعْلِي شَيْخًا]], [[شَيْخًا]] is…",
+          "options": ["khabar", "ḥāl", "tamyīz", "mafʿūl bihi"],
+          "a": 1,
+          "why": "The state he is in."
         },
         {
-          "q": "What is the muḍāriʿ of [[اِسْوَدَّ]]?",
-          "options": ["يَسْوَدُّ", "يُسَوِّدُ", "يَسْتَوِدُّ", "يَسْوَادُّ"],
-          "a": 0,
-          "why": "Pattern [[يَفْعَلُّ]]."
+          "q": "What must the ḥāl match?",
+          "options": ["The fiʿl", "The ṣāḥib al-ḥāl in number and gender", "The mafʿūl fīh", "Nothing"],
+          "a": 1,
+          "why": "Number and gender."
         }
+      ],
+      "practice": [
+        { "q": "Label [[وَهَٰذَا بَعْلِي شَيْخًا]].", "a": "Mubtadaʾ [[هَٰذَا]]; khabar [[بَعْلِي]]; ḥāl [[شَيْخًا]] (manṣūb), describing [[بَعْلِي]].", "surah": 11, "ayah": 72, "rich": true }
       ]
     },
-    "s2-10-istifal": {
-      "drills": ["forms"],
+    "n16-1-tamyiz": {
       "blocks": [
-        { "t": "h", "x": "Family features" },
-        { "t": "p", "x": "Family X is **bāb istifʿāl**. It adds [[اِسْتَـ]] before the root, beginning with hamzat al-waṣl." },
-        {
-          "t": "table",
-          "head": ["Line", "Recitation"],
-          "rows": [
-            ["Maʿlūm", "[[اِسْتَفْعَلَ يَسْتَفْعِلُ اِسْتِفْعَالًا فَهُوَ مُسْتَفْعِلٌ]]"],
-            ["Majhūl", "[[اُسْتُفْعِلَ يُسْتَفْعَلُ اِسْتِفْعَالًا فَهُوَ مُسْتَفْعَلٌ]]"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِسْتَفْعِلْ وَالنَّهْيُ عَنْهُ لَا تَسْتَفْعِلْ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُسْتَفْعَلٌ]]"]
-          ]
-        },
-        { "t": "p", "x": "With the root [[خ ر ج]]:" },
-        {
-          "t": "table",
-          "head": ["Line", "Recitation"],
-          "rows": [
-            ["Maʿlūm", "[[اِسْتَخْرَجَ يَسْتَخْرِجُ اِسْتِخْرَاجًا فَهُوَ مُسْتَخْرِجٌ]]"],
-            ["Majhūl", "[[اُسْتُخْرِجَ يُسْتَخْرَجُ اِسْتِخْرَاجًا فَهُوَ مُسْتَخْرَجٌ]]"],
-            ["Amr and nahy", "[[الْأَمْرُ مِنْهُ اِسْتَخْرِجْ وَالنَّهْيُ عَنْهُ لَا تَسْتَخْرِجْ]]"],
-            ["Ẓarf", "[[وَالظَّرْفُ مِنْهُ مُسْتَخْرَجٌ]]"]
-          ]
-        },
-        { "t": "h", "x": "Meaning" },
-        { "t": "p", "x": "Family X often means **wanting, seeking or trying** to get the meaning of the root." },
+        { "t": "p", "x": "A **tamyīz** [[التَّمْيِيز]] specifies a word that is vague. It is usually translated “in terms of …”. It is **manṣūb**, and isms and afʿāl can both take one." },
+        { "t": "h", "x": "16.2 Isms that take a tamyīz" },
+        { "t": "p", "x": "**1. The ism tafḍīl.** “Better”, “more” or “greater” is vague until it says in what way:" },
         {
           "t": "examples",
           "items": [
-            { "ar": "وَإِذِ اسْتَسْقَىٰ مُوسَىٰ لِقَوْمِهِ", "tr": "istasqā", "en": "And when Mūsā asked for water for his people. (2:60)" },
-            { "ar": "وَيَسْتَخْرِجَا كَنزَهُمَا", "tr": "yastakhrijā", "en": "And extract their treasure. (18:82)" }
+            { "ar": "وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً", "en": "and who is better than Allah in terms of colouring?" },
+            { "ar": "وَمَنْ أَحْسَنُ قَوْلًا مِمَّنْ دَعَا إِلَى اللَّهِ", "en": "and who is better in speech than one who calls to Allah?" }
           ]
-        }
-      ],
-      "practice": [
-        { "q": "Which family is [[اسْتَسْقَىٰ]], and what meaning does it add to [[سَقَى]] “to give water”?", "a": "**Family X**, bāb istifʿāl: **seeking** water.", "surah": 2, "ayah": 60, "rich": true }
+        },
+        { "t": "p", "x": "**2. Numbers from eleven on** (except 100 and 1000). The thing counted is a tamyīz: **singular, common and manṣūb**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّ عِدَّةَ الشُّهُورِ عِنْدَ اللَّهِ اثْنَا عَشَرَ شَهْرًا", "en": "the number of months with Allah is twelve months: [[شَهْرًا]] is the tamyīz" }
+          ]
+        },
+        { "t": "note", "x": "A tamyīz is not always translated with “in terms of”; use what reads naturally." }
       ],
       "quiz": [
         {
-          "q": "What is Family X called?",
-          "options": ["bāb istifʿāl", "bāb iftiʿāl", "bāb ifʿāl", "bāb tafaʿʿul"],
-          "a": 0,
-          "why": "After its maṣdar اِسْتِفْعَال."
+          "q": "A tamyīz is…",
+          "options": ["marfūʿ", "manṣūb", "majrūr", "light"],
+          "a": 1,
+          "why": "Manṣūb."
         },
         {
-          "q": "What meaning does Family X often give?",
-          "options": ["Wanting, seeking or trying", "Colours", "Mutual action", "Repetition"],
-          "a": 0,
-          "why": "As in [[اسْتَسْقَى]]."
+          "q": "What does a tamyīz do?",
+          "options": ["Describes a state", "Specifies a vague word", "Gives a reason", "Negates"],
+          "a": 1,
+          "why": "“In terms of”."
         },
         {
-          "q": "What is the ism fāʿil of Family X?",
-          "options": ["مُسْتَفْعِل", "مُسْتَفْعَل", "مُتَفَعِّل", "مُفْتَعِل"],
-          "a": 0,
-          "why": "Kasrah before the last letter."
+          "q": "In [[أَحْسَنُ قَوْلًا]], [[قَوْلًا]] is…",
+          "options": ["ḥāl", "tamyīz", "mafʿūl bihi", "khabar"],
+          "a": 1,
+          "why": "Better in terms of speech."
         },
         {
-          "q": "What does [[اِسْتَغْفَرَ]] mean?",
-          "options": ["He sought forgiveness", "He forgave", "He was forgiven", "He forgave many times"],
-          "a": 0,
-          "why": "Seeking."
+          "q": "After [[اثْنَا عَشَرَ]], the counted word is…",
+          "options": ["plural and jarr", "singular, common and manṣūb", "plural and naṣb", "muḍāf ilayh"],
+          "a": 1,
+          "why": "Tamyīz rules."
         },
         {
-          "q": "What is the maṣdar of [[اِسْتَخْرَجَ]]?",
-          "options": ["اِسْتِخْرَاج", "إِخْرَاج", "تَخَرُّج", "مُسْتَخْرَج"],
+          "q": "Which isms take a tamyīz in this lesson?",
+          "options": ["Ism tafḍīl and numbers 11+", "Pronouns", "Pointers", "Relative isms"],
           "a": 0,
-          "why": "Pattern [[اِسْتِفْعَال]]."
+          "why": "Two kinds."
         }
+      ],
+      "practice": [
+        { "q": "Find the tamyīz in [[اثْنَا عَشَرَ شَهْرًا]] and describe it.", "a": "[[شَهْرًا]]: singular, common, manṣūb, specifying what the twelve are.", "surah": 9, "ayah": 36, "rich": true }
       ]
     },
-    "s2-11-summary": {
-      "drills": ["forms"],
+    "n16-3-afal": {
       "blocks": [
-        { "t": "h", "x": "The nine families" },
+        { "t": "p", "x": "Some **afʿāl** are vague until a tamyīz says in what respect. Common ones in the Quran:" },
         {
           "t": "table",
-          "head": ["Family", "Bāb", "Māḍī", "Muḍāriʿ", "Maṣdar", "Ism fāʿil", "Ism mafʿūl"],
+          "head": ["Fiʿl", "Meaning", "Example"],
           "rows": [
-            ["II", "tafʿīl", "[[فَعَّلَ]]", "[[يُفَعِّلُ]]", "[[تَفْعِيل]]", "[[مُفَعِّل]]", "[[مُفَعَّل]]"],
-            ["III", "mufāʿalah", "[[فَاعَلَ]]", "[[يُفَاعِلُ]]", "[[مُفَاعَلَة]], [[فِعَال]]", "[[مُفَاعِل]]", "[[مُفَاعَل]]"],
-            ["IV", "ifʿāl", "[[أَفْعَلَ]]", "[[يُفْعِلُ]]", "[[إِفْعَال]]", "[[مُفْعِل]]", "[[مُفْعَل]]"],
-            ["V", "tafaʿʿul", "[[تَفَعَّلَ]]", "[[يَتَفَعَّلُ]]", "[[تَفَعُّل]]", "[[مُتَفَعِّل]]", "[[مُتَفَعَّل]]"],
-            ["VI", "tafāʿul", "[[تَفَاعَلَ]]", "[[يَتَفَاعَلُ]]", "[[تَفَاعُل]]", "[[مُتَفَاعِل]]", "[[مُتَفَاعَل]]"],
-            ["VII", "infiʿāl", "[[اِنْفَعَلَ]]", "[[يَنْفَعِلُ]]", "[[اِنْفِعَال]]", "[[مُنْفَعِل]]", "—"],
-            ["VIII", "iftiʿāl", "[[اِفْتَعَلَ]]", "[[يَفْتَعِلُ]]", "[[اِفْتِعَال]]", "[[مُفْتَعِل]]", "[[مُفْتَعَل]]"],
-            ["IX", "ifʿilāl", "[[اِفْعَلَّ]]", "[[يَفْعَلُّ]]", "[[اِفْعِلَال]]", "[[مُفْعَلّ]]", "—"],
-            ["X", "istifʿāl", "[[اِسْتَفْعَلَ]]", "[[يَسْتَفْعِلُ]]", "[[اِسْتِفْعَال]]", "[[مُسْتَفْعِل]]", "[[مُسْتَفْعَل]]"]
+            ["[[زَادَ]]", "to increase (someone)", "[[رَبِّ زِدْنِي عِلْمًا]] my Lord, increase me in knowledge"],
+            ["[[كَفَى]]", "to be sufficient", "[[وَكَفَى بِاللَّهِ شَهِيدًا]] Allah is sufficient as a witness"],
+            ["[[اشْتَعَلَ]]", "to blaze, spread", "[[وَاشْتَعَلَ الرَّأْسُ شَيْبًا]] the head has spread with grey"],
+            ["[[كَبُرَ]]", "to be grave", "[[كَبُرَتْ كَلِمَةً]] grave is the word"],
+            ["[[سَاءَ]]", "to be terrible", "[[سَاءَ مَثَلًا]] terrible as an example"]
           ]
         },
-        { "t": "h", "x": "Recognising a word" },
-        {
-          "t": "table",
-          "head": ["Step", "What to do"],
-          "rows": [
-            ["1", "Take the word back to its **singular** and strip any pronoun or ال."],
-            ["2", "Find the family’s **constants**: the extra letters and the prefix vowel."],
-            ["3", "[[مُـ]] with a **kasrah** on the second-to-last letter: **ism fāʿil**."],
-            ["4", "[[مُـ]] with a **fatḥah** on the second-to-last letter: **ism mafʿūl or ẓarf**."],
-            ["5", "What is left is the **jidhr**."]
-          ]
-        },
-        {
-          "t": "examples",
-          "items": [
-            { "ar": "وَالْمُسْتَغْفِرِينَ بِالْأَسْحَارِ", "tr": "al-mustaghfirīn", "en": "And those who seek forgiveness before dawn. (3:17)" }
-          ]
-        },
-        { "t": "note", "x": "[[الْمُسْتَغْفِرِينَ]]: drop ال and the plural ending to get [[مُسْتَغْفِر]]; [[مُسْتَـ]] marks Family X; kasrah before the last letter makes it the ism fāʿil; the jidhr is [[غ ف ر]]." }
-      ],
-      "practice": [
-        { "q": "Give the family, ṣīghah and jidhr of [[الْمُسْتَغْفِرِينَ]].", "a": "**Family X**, **ism fāʿil** (plural), jidhr [[غ ف ر]].", "surah": 3, "ayah": 17, "rich": true },
-        { "q": "Give the family and ṣīghah of [[مُطَهَّرَةٌ]] in [[أَزْوَاجٌ مُّطَهَّرَةٌ]].", "a": "**Family II**, **ism mafʿūl** (feminine): fatḥah before the last letter. Jidhr [[ط ه ر]].", "surah": 2, "ayah": 25, "rich": true }
+        { "t": "p", "x": "Not all of these translate with “in terms of”. [[شَهِيدًا]] reads best as “as a witness”." }
       ],
       "quiz": [
         {
-          "q": "A word starts with مُـ and has a kasrah on the second-to-last letter. What is it?",
-          "options": ["Ism fāʿil", "Ism mafʿūl", "Maṣdar", "Amr"],
-          "a": 0,
-          "why": "Fatḥah there would be ism mafʿūl or ẓarf."
+          "q": "In [[رَبِّ زِدْنِي عِلْمًا]], [[عِلْمًا]] is…",
+          "options": ["mafʿūl bihi", "tamyīz", "ḥāl", "mafʿūl muṭlaq"],
+          "a": 1,
+          "why": "Increase me in terms of knowledge."
         },
         {
-          "q": "What is the first step in analysing a word?",
-          "options": ["Take it back to its singular", "Find the iʿrāb", "Translate it", "Find the ḥarf jarr"],
+          "q": "In [[وَكَفَى بِاللَّهِ شَهِيدًا]], [[شَهِيدًا]] is…",
+          "options": ["tamyīz", "fāʿil", "khabar", "majrūr"],
           "a": 0,
-          "why": "Then find the constants."
+          "why": "Sufficient as a witness."
         },
         {
-          "q": "Which family is [[مُتَفَاعِل]]?",
-          "options": ["VI", "V", "III", "VIII"],
-          "a": 0,
-          "why": "تَـ plus alif."
+          "q": "What status is a tamyīz after a fiʿl?",
+          "options": ["Rafʿ", "Naṣb", "Jarr", "Majzūm"],
+          "a": 1,
+          "why": "Manṣūb."
         },
         {
-          "q": "Which families have no ism mafʿūl in the table?",
-          "options": ["VII and IX", "II and V", "IV and X", "III and VI"],
-          "a": 0,
-          "why": "Both are lāzim."
+          "q": "[[وَاشْتَعَلَ الرَّأْسُ شَيْبًا]]: [[الرَّأْسُ]] is…",
+          "options": ["tamyīz", "fāʿil", "mafʿūl", "ḥāl"],
+          "a": 1,
+          "why": "The head is the doer."
         },
         {
-          "q": "Give the family of [[مُنْفَعِل]].",
-          "options": ["VII", "VIII", "IV", "X"],
-          "a": 0,
-          "why": "مُنْـ marks Family VII."
+          "q": "Must a tamyīz be translated with “in terms of”?",
+          "options": ["Always", "No, use what reads naturally", "Only after numbers", "Never"],
+          "a": 1,
+          "why": "Natural English."
         }
+      ],
+      "practice": [
+        { "q": "Label [[وَاشْتَعَلَ الرَّأْسُ شَيْبًا]].", "a": "[[اشْتَعَلَ]] fiʿl; [[الرَّأْسُ]] fāʿil; [[شَيْبًا]] tamyīz (manṣūb): the head blazed in terms of grey hair.", "surah": 19, "ayah": 4, "rich": true }
       ]
     }
   }

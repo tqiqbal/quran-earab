@@ -1,25 +1,33 @@
 <script setup>
 import { computed, ref, watch } from 'vue';
-import { RouterLink, useRoute } from 'vue-router';
-import { NCollapse, NCollapseItem, NProgress, NIcon, NTag, NButton, NResult, NSkeleton, NSpace } from 'naive-ui';
+import { RouterLink, useRoute, useRouter } from 'vue-router';
+import { NCollapse, NCollapseItem, NProgress, NIcon, NTag, NButton, NResult, NSkeleton, NTabs, NTabPane } from 'naive-ui';
 import { CheckmarkCircle, EllipseOutline, PlayCircleOutline } from '@vicons/ionicons5';
 import { useCourse } from '../lib/useCourse.js';
 import { label } from '../lib/course.js';
 
 const route = useRoute();
-const { levels, lessons, doneCount, next, error, reload, loaded } = useCourse();
+const router = useRouter();
+const { tracks, levels, lessons, doneCount, next, error, reload, loaded } = useCourse();
 const expanded = ref([]);
+const active = ref('reading');
 
-const trackType = { Reading: 'default', Nahw: 'success', Sarf: 'warning', 'Iʿrab': 'info' };
-
-watch([loaded, () => route.query.level], () => {
+// The tab comes from ?track=, else from ?level=, else from where the learner is up to.
+watch([loaded, () => route.query.track, () => route.query.level], () => {
     if (!loaded.value) return;
     const wanted = Number(route.query.level);
-    const open = wanted || next.value?.level.id || 1;
+    const level = levels.value.find(item => item.id === wanted);
+    const fromQuery = tracks.value.find(track => track.id === route.query.track);
+    const track = fromQuery || tracks.value.find(item => item.name === level?.track)
+        || tracks.value.find(item => item.name === next.value?.level.track) || tracks.value[0];
+    if (!track) return;
+    active.value = track.id;
+    const open = level && level.track === track.name ? level.id : track.next?.level.id || track.levels[0]?.id;
     expanded.value = [open];
-    if (wanted) setTimeout(() => document.getElementById(`level-${wanted}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+    if (level) setTimeout(() => document.getElementById(`level-${wanted}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
 }, { immediate: true });
 
+const choose = id => router.replace({ query: { track: id } });
 const percent = computed(() => lessons.value.length ? Math.round(doneCount.value / lessons.value.length * 100) : 0);
 </script>
 
@@ -29,7 +37,7 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
             <div>
                 <p class="kicker">Course</p>
                 <h1>From the alphabet to Iʿrab</h1>
-                <p>{{ levels.length || 'Twenty' }} levels of short lessons covering reading, Nahw, Sarf and Quranic style. Every lesson ends with a five-question check; score 80% to complete it. Many lessons add Quranic practice questions, Sarf lessons add writing drills, and the Iʿrab level is completed by studying each ayah of a passage.</p>
+                <p>Five separate studies: Reading, then Nahw, Sarf and Balāghah, each following its own book chapter by chapter, and Iʿrab to put them together. Every lesson ends with a five-question check; score 80% to complete it. Many lessons add Quranic practice questions, Sarf lessons add writing drills, and Iʿrab passages are completed by studying each ayah.</p>
             </div>
             <div class="course-ring">
                 <n-progress type="circle" :percentage="percent" :stroke-width="9" style="width: 110px" />
@@ -42,50 +50,68 @@ const percent = computed(() => lessons.value.length ? Math.round(doneCount.value
         </n-result>
         <div v-else-if="!loaded"><n-skeleton v-for="i in 4" :key="i" height="88px" style="margin-bottom: 12px" :sharp="false" /></div>
 
-        <n-collapse v-else v-model:expanded-names="expanded" display-directive="show" class="levels">
-            <n-collapse-item v-for="level in levels" :id="`level-${level.id}`" :key="level.id" :name="level.id" class="level">
-                <template #header>
-                    <div class="level-header">
-                        <span class="level-num">{{ level.id }}</span>
-                        <div>
-                            <div class="level-title">
-                                {{ level.title }}
-                                <n-tag size="small" round :bordered="false" :type="trackType[level.track] || 'success'">{{ level.track }}</n-tag>
-                            </div>
-                            <n-progress type="line" :percentage="level.percent" :height="5" :show-indicator="false" class="level-bar" />
-                        </div>
+        <n-tabs v-else :value="active" type="line" size="large" animated class="tracks" @update:value="choose">
+            <n-tab-pane v-for="track in tracks" :key="track.id" :name="track.id" :tab="track.name" display-directive="show">
+                <div class="track-head">
+                    <div>
+                        <h2>{{ track.name }} <span class="track-ar" lang="ar" dir="rtl">{{ track.arabic }}</span></h2>
+                        <p class="level-summary">{{ track.summary }}</p>
                     </div>
-                </template>
-                <template #header-extra>
-                    <span class="level-ar" lang="ar" dir="rtl">{{ level.arabic }}</span>
-                    <span class="muted level-count">{{ level.done }}/{{ level.total }}</span>
-                </template>
-                <p class="level-summary" v-html="label(level.summary)" />
-                <ol class="lesson-list">
-                    <li v-for="(lesson, index) in level.lessons" :key="lesson.id">
-                        <router-link :to="`/learn/${lesson.id}`" class="lesson-row" :class="{ done: lesson.done, next: next?.id === lesson.id }">
-                            <n-icon size="24" class="status">
-                                <checkmark-circle v-if="lesson.done" />
-                                <play-circle-outline v-else-if="next?.id === lesson.id" />
-                                <ellipse-outline v-else />
-                            </n-icon>
-                            <span class="lesson-main">
-                                <span class="lesson-title" v-html="`${index + 1}. ${label(lesson.title)}`" />
-                                <span class="lesson-summary" v-html="label(lesson.summary)" />
-                            </span>
-                            <span class="lesson-meta">
-                                <template v-if="lesson.best !== undefined">Best {{ Math.round(lesson.best * 100) }}%</template>
-                                <n-tag v-else-if="next?.id === lesson.id" type="primary" size="small" round>Up next</n-tag>
-                            </span>
-                        </router-link>
-                    </li>
-                </ol>
-            </n-collapse-item>
-        </n-collapse>
+                    <div class="track-meta">
+                        <span class="muted">{{ track.levels.length }} level{{ track.levels.length === 1 ? '' : 's' }} · {{ track.done }}/{{ track.total }} lessons</span>
+                        <n-progress type="line" :percentage="track.percent" :height="6" :show-indicator="false" />
+                    </div>
+                </div>
+
+                <n-collapse v-model:expanded-names="expanded" display-directive="show" class="levels">
+                    <n-collapse-item v-for="level in track.levels" :id="`level-${level.id}`" :key="level.id" :name="level.id" class="level">
+                        <template #header>
+                            <div class="level-header">
+                                <span class="level-num">{{ level.number }}</span>
+                                <div>
+                                    <div class="level-title">{{ level.title }}</div>
+                                    <n-progress type="line" :percentage="level.percent" :height="5" :show-indicator="false" class="level-bar" />
+                                </div>
+                            </div>
+                        </template>
+                        <template #header-extra>
+                            <span class="level-ar" lang="ar" dir="rtl">{{ level.arabic }}</span>
+                            <span class="muted level-count">{{ level.done }}/{{ level.total }}</span>
+                        </template>
+                        <p class="level-summary" v-html="label(level.summary)" />
+                        <ol class="lesson-list">
+                            <li v-for="(lesson, index) in level.lessons" :key="lesson.id">
+                                <router-link :to="`/learn/${lesson.id}`" class="lesson-row" :class="{ done: lesson.done, next: track.next?.id === lesson.id }">
+                                    <n-icon size="24" class="status">
+                                        <checkmark-circle v-if="lesson.done" />
+                                        <play-circle-outline v-else-if="track.next?.id === lesson.id" />
+                                        <ellipse-outline v-else />
+                                    </n-icon>
+                                    <span class="lesson-main">
+                                        <span class="lesson-title" v-html="`${index + 1}. ${label(lesson.title)}`" />
+                                        <span class="lesson-summary" v-html="label(lesson.summary)" />
+                                    </span>
+                                    <span class="lesson-meta">
+                                        <template v-if="lesson.best !== undefined">Best {{ Math.round(lesson.best * 100) }}%</template>
+                                        <n-tag v-else-if="track.next?.id === lesson.id" type="primary" size="small" round>Up next</n-tag>
+                                    </span>
+                                </router-link>
+                            </li>
+                        </ol>
+                    </n-collapse-item>
+                </n-collapse>
+            </n-tab-pane>
+        </n-tabs>
     </div>
 </template>
 
 <style scoped>
+.tracks :deep(.n-tabs-nav) { margin-bottom: 1rem; }
+.track-head { display: flex; justify-content: space-between; gap: 1.5rem; align-items: flex-end; margin-bottom: 1rem; }
+.track-head h2 { font: 500 1.5rem var(--font-display); margin: 0; display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; }
+.track-ar { font-family: var(--font-ar); font-size: 1.3rem; color: var(--ink-2); }
+.track-meta { display: grid; gap: .35rem; min-width: 12rem; font-size: .85rem; }
+@media (max-width: 800px) { .track-head { flex-direction: column; align-items: stretch; } .track-meta { min-width: 0; } }
 .course-head { display: flex; justify-content: space-between; gap: 2rem; align-items: center; }
 .course-ring { display: grid; justify-items: center; gap: .4rem; font-size: .85rem; flex: none; }
 .levels :deep(.n-collapse-item) { margin: 0 0 .85rem !important; padding: .9rem 1.1rem; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }

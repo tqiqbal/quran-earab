@@ -1,0 +1,291 @@
+{
+  "lessons": {
+    "b3-majaz": {
+      "blocks": [
+        { "t": "h", "x": "Literal and figurative" },
+        { "t": "p", "x": "**Al-ḥaqīqah** is speech used in its real, original sense. **Al-majāz** is figurative speech: the word has “passed beyond” its original boundaries. [[مَجَاز]] is a ẓarf of [[جَازَ يَجُوزُ]] “to pass”." },
+        { "t": "h", "x": "The map of majāz" },
+        {
+          "t": "table",
+          "head": ["Category", "Includes"],
+          "rows": [
+            ["**majāz ʿalāqatuhu al-mushābahah**: the link is comparison", "Tashbīh balīgh, and istiʿārah: makniyyah, taṣrīḥiyyah and tamthīliyyah"],
+            ["**majāz ʿalāqatuhu ghayr al-mushābahah**: the link is not comparison", "**al-majāz al-mursal** and **al-majāz al-ʿaqlī**"]
+          ]
+        },
+        { "t": "p", "x": "The first category was the subject of the last two chapters. This chapter covers the second." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَأَحْيَا بِهِ الْأَرْضَ بَعْدَ مَوْتِهَا", "tr": "aḥyā … mawtihā", "en": "And He gave life to the earth by it after its death. (2:164)" }
+          ]
+        },
+        { "t": "note", "x": "The earth does not literally live and die. Its greening is likened to life and its barrenness to death: majāz whose link is comparison, an istiʿārah." }
+      ],
+      "quiz": [
+        {
+          "q": "What is al-ḥaqīqah?",
+          "options": ["Speech used in its real sense", "Figurative speech", "Rhymed speech", "Indirect speech"],
+          "a": 0,
+          "why": "From ḥaqq, reality."
+        },
+        {
+          "q": "Why is figurative speech called majāz?",
+          "options": ["The word passes beyond its original bounds", "It is short", "It is a ẓarf of time", "It is permitted"],
+          "a": 0,
+          "why": "From جَازَ “to pass”."
+        },
+        {
+          "q": "Where does istiʿārah belong?",
+          "options": ["majāz ʿalāqatuhu al-mushābahah", "al-majāz al-mursal", "al-majāz al-ʿaqlī", "al-ḥaqīqah"],
+          "a": 0,
+          "why": "Its link is comparison."
+        },
+        {
+          "q": "What are the two kinds of majāz whose link is not comparison?",
+          "options": ["al-mursal and al-ʿaqlī", "taṣrīḥiyyah and makniyyah", "ḍimnī and maqlūb", "ījāz and iṭnāb"],
+          "a": 0,
+          "why": "Covered in this chapter."
+        },
+        {
+          "q": "Is tashbīh balīgh a kind of majāz?",
+          "options": ["Yes, with comparison as its link", "No, it is ḥaqīqah", "Yes, majāz mursal", "Yes, majāz ʿaqlī"],
+          "a": 0,
+          "why": "It uses metaphorical language."
+        }
+      ]
+    },
+    "b3-mursal": {
+      "blocks": [
+        { "t": "p", "x": "**Al-majāz al-mursal** uses a word for something related to it, but not by comparison. Many such links exist; here are seven common ones." },
+        {
+          "t": "table",
+          "head": ["Device", "Link", "Example"],
+          "rows": [
+            ["**al-musabbabiyyah**", "The result is named for its cause", "[[وَيُنَزِّلُ لَكُم مِّنَ السَّمَاءِ رِزْقًا]] (40:13): rain comes down; provision grows from it"],
+            ["**al-juzʾiyyah**", "A part stands for the whole", "[[فَتَحْرِيرُ رَقَبَةٍ]] (4:92): freeing a neck, i.e. a person"],
+            ["**al-kulliyyah**", "The whole stands for a part", "[[يَجْعَلُونَ أَصَابِعَهُمْ فِي آذَانِهِم]] (2:19): fingertips, not whole fingers"],
+            ["**iʿtibār mā kān**", "Named for what it was", "[[وَآتُوا الْيَتَامَىٰ أَمْوَالَهُمْ]] (4:2): given when they are no longer orphans"],
+            ["**iʿtibār mā yakūn**", "Named for what it will be", "[[إِنِّي أَرَانِي أَعْصِرُ خَمْرًا]] (12:36): pressing grapes that will become wine"],
+            ["**al-maḥalliyyah**", "A place stands for those in it", "[[فَلْيَدْعُ نَادِيَهُ]] (96:17): his council, i.e. its members"],
+            ["**al-ḥāliyyah**", "What is in a place stands for the place", "[[فَفِي رَحْمَةِ اللَّهِ هُمْ فِيهَا خَالِدُونَ]] (3:107): mercy, i.e. Paradise where it dwells"]
+          ]
+        },
+        { "t": "note", "x": "Ask: what is really meant, and how is it linked to the word used? The link names the device." }
+      ],
+      "practice": [
+        { "q": "Which device of al-majāz al-mursal is [[نَادِيَهُ]]?", "a": "**Al-maḥalliyyah**: the meeting place stands for the people in it.", "surah": 96, "ayah": 17, "rich": true },
+        { "q": "Why is [[أَعْصِرُ خَمْرًا]] figurative, and which device is it?", "a": "He presses grapes, not wine: **iʿtibār mā yakūn**, named for what it will become.", "surah": 12, "ayah": 36, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "A part stands for the whole. Which device?",
+          "options": ["al-juzʾiyyah", "al-kulliyyah", "al-maḥalliyyah", "al-ḥāliyyah"],
+          "a": 0,
+          "why": "As [[رَقَبَة]]."
+        },
+        {
+          "q": "Orphans are called orphans after they have grown up. Which device?",
+          "options": ["iʿtibār mā kān", "iʿtibār mā yakūn", "al-musabbabiyyah", "al-juzʾiyyah"],
+          "a": 0,
+          "why": "Named for what they were."
+        },
+        {
+          "q": "In [[يُنَزِّلُ … رِزْقًا]], what really comes down?",
+          "options": ["Rain, the cause of provision", "Food", "Angels", "Nothing"],
+          "a": 0,
+          "why": "al-musabbabiyyah."
+        },
+        {
+          "q": "Which device names a place for its people?",
+          "options": ["al-maḥalliyyah", "al-ḥāliyyah", "al-kulliyyah", "iʿtibār mā kān"],
+          "a": 0,
+          "why": "As [[نَادِيَهُ]]."
+        },
+        {
+          "q": "Is al-majāz al-mursal based on comparison?",
+          "options": ["No", "Yes", "Only with an adāt", "Only in poetry"],
+          "a": 0,
+          "why": "Its link is something else."
+        }
+      ]
+    },
+    "b3-aqli": {
+      "blocks": [
+        { "t": "p", "x": "In **al-majāz al-ʿaqlī** the words themselves are literal, but an action is attributed to something that is **not its real doer**: a time, a place, a cause, or the one who ordered it." },
+        { "t": "note", "x": "This is the difference from other majāz: the fiʿl keeps its literal meaning. What is figurative is who it is pinned on." },
+        {
+          "t": "table",
+          "head": ["Attributed to", "Example"],
+          "rows": [
+            ["The one who ordered it", "[[يُذَبِّحُ أَبْنَاءَهُمْ]] “he slaughters their sons” (28:4): Pharaoh’s soldiers did it at his command"],
+            ["Time", "[[بَلْ مَكْرُ اللَّيْلِ وَالنَّهَارِ]] “rather, the plotting of night and day” (34:33): plotting done by people by night and day"],
+            ["A quality of the doer given to the thing", "[[فَهُوَ فِي عِيشَةٍ رَّاضِيَةٍ]] “he will be in a pleased life” (69:21): the person is pleased, not the life"]
+          ]
+        },
+        { "t": "p", "x": "The main benefit of al-majāz al-ʿaqlī is **succinctness**: a whole situation is packed into a short phrase." }
+      ],
+      "practice": [
+        { "q": "Who really slaughtered the sons, and why is the act attributed to Pharaoh?", "a": "His soldiers did; it is pinned on Pharaoh as **the one who ordered it**: al-majāz al-ʿaqlī.", "surah": 28, "ayah": 4, "rich": true },
+        { "q": "What is figurative in [[عِيشَةٍ رَّاضِيَةٍ]]?", "a": "Being pleased belongs to the person, but it is given to the life: **al-majāz al-ʿaqlī**.", "surah": 69, "ayah": 21, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "In al-majāz al-ʿaqlī, is the fiʿl figurative?",
+          "options": ["No, it keeps its literal meaning", "Yes, always", "Only in the past", "Only with إِنَّ"],
+          "a": 0,
+          "why": "The attribution is figurative."
+        },
+        {
+          "q": "What is attributed wrongly in al-majāz al-ʿaqlī?",
+          "options": ["The action, to something other than its real doer", "A trait borrowed by comparison", "A part for the whole", "A rhyme"],
+          "a": 0,
+          "why": "Time, place, cause or commander."
+        },
+        {
+          "q": "In [[مَكْرُ اللَّيْلِ وَالنَّهَارِ]], to what is the plotting attributed?",
+          "options": ["Time", "A place", "A tool", "The plotters"],
+          "a": 0,
+          "why": "Night and day do not plot."
+        },
+        {
+          "q": "What is the main benefit of al-majāz al-ʿaqlī?",
+          "options": ["Succinctness", "Rhyme", "Doubt", "Politeness"],
+          "a": 0,
+          "why": "A lot in few words."
+        },
+        {
+          "q": "Which is al-majāz al-ʿaqlī?",
+          "options": ["يُذَبِّحُ أَبْنَاءَهُمْ", "فَتَحْرِيرُ رَقَبَةٍ", "وَاسْأَلِ الْقَرْيَةَ", "كَالْفَرَاشِ الْمَبْثُوثِ"],
+          "a": 0,
+          "why": "Pinned on the one who ordered it."
+        }
+      ]
+    },
+    "b4-kinayah": {
+      "blocks": [
+        { "t": "p", "x": "**Al-kināyah** is saying something **indirectly**: calling it to mind without naming it. It is the maṣdar of [[كَنَى يَكْنِي]] “to allude”, the root met in al-istiʿārah al-makniyyah. It is also known as **at-taʿrīḍ**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "كَثِيرُ الرَّمَادِ", "tr": "kathīr ar-ramād", "en": "“Much ash”: someone who cooks often for guests, so generous" }
+          ]
+        },
+        { "t": "h", "x": "Why allude?" },
+        { "t": "p", "x": "The reason is found by context and reflection. In the Quran, kināyah often keeps **dignity** when speaking of private matters." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَوْ جَاءَ أَحَدٌ مِّنكُم مِّنَ الْغَائِطِ", "tr": "al-ghāʾiṭ", "en": "Or one of you comes from the low ground. (4:43)" },
+            { "ar": "وَقَدْ أَفْضَىٰ بَعْضُكُمْ إِلَىٰ بَعْضٍ", "tr": "afḍā", "en": "When you have gone in to one another. (4:21)" }
+          ]
+        },
+        { "t": "note", "x": "[[الْغَائِط]] is low land where people went for privacy; it alludes to relieving oneself. [[أَفْضَىٰ]] alludes to marital intimacy." },
+        { "t": "p", "x": "It is not only for dignity. A physical action can express an **inner feeling**, or an ordinary fact can point to a deeper one." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "فَأَصْبَحَ يُقَلِّبُ كَفَّيْهِ عَلَىٰ مَا أَنفَقَ فِيهَا", "tr": "regret", "en": "He began turning his palms over what he had spent on it. (18:42)" },
+            { "ar": "كَانَا يَأْكُلَانِ الطَّعَامَ", "tr": "they were human, with human needs", "en": "They both used to eat food. (5:75)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "What does [[يُقَلِّبُ كَفَّيْهِ]] allude to?", "a": "**Regret**: a physical action expressing an inner feeling. A kināyah.", "surah": 18, "ayah": 42, "rich": true },
+        { "q": "What is the kināyah in [[كَانَا يَأْكُلَانِ الطَّعَامَ]]?", "a": "Eating food points to being **human and in need**, so neither ʿĪsā nor his mother is divine.", "surah": 5, "ayah": 75, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is al-kināyah?",
+          "options": ["Saying something indirectly", "A comparison", "A reversed simile", "Repetition"],
+          "a": 0,
+          "why": "Calling it to mind without naming it."
+        },
+        {
+          "q": "What is another name for kināyah in the book?",
+          "options": ["at-taʿrīḍ", "at-tamthīl", "at-tajrīd", "al-ibdāl"],
+          "a": 0,
+          "why": "Alternatively known as at-taʿrīḍ."
+        },
+        {
+          "q": "Why does the Quran often use kināyah for private matters?",
+          "options": ["To keep dignity and respect", "To rhyme", "To shorten the ayah", "To ask a question"],
+          "a": 0,
+          "why": "As [[الْغَائِط]]."
+        },
+        {
+          "q": "What does [[كَثِيرُ الرَّمَادِ]] allude to?",
+          "options": ["Generosity", "Laziness", "Poverty", "Anger"],
+          "a": 0,
+          "why": "Much cooking for guests."
+        },
+        {
+          "q": "How is the reason for a kināyah found?",
+          "options": ["By context and reflection", "By its iʿrāb", "By its root", "It is always the same"],
+          "a": 0,
+          "why": "Each case differs."
+        }
+      ]
+    },
+    "b4-bayan": {
+      "blocks": [
+        { "t": "p", "x": "Tashbīh, istiʿārah, majāz and kināyah are the four devices of **ʿilm al-bayān**. All involve non-literal speech. When you meet one, ask:" },
+        {
+          "t": "table",
+          "head": ["Question", "If yes"],
+          "rows": [
+            ["Is there a comparison?", "Tashbīh or istiʿārah (majāz by comparison)."],
+            ["Are both pillars there?", "**Tashbīh**; check the adāt and wajh to name its variety."],
+            ["Is one pillar missing?", "**Istiʿārah**: taṣrīḥiyyah, makniyyah, or tamthīliyyah if it is a sentence."],
+            ["No comparison, but a word stands for something linked to it?", "**Al-majāz al-mursal**; name the link."],
+            ["Literal words, but the action is pinned on the wrong doer?", "**Al-majāz al-ʿaqlī**."],
+            ["Can you read something between the lines?", "**Kināyah**."]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَيَوْمَ يَعَضُّ الظَّالِمُ عَلَىٰ يَدَيْهِ", "tr": "kināyah", "en": "The Day the wrongdoer will bite his hands. (25:27)" },
+            { "ar": "وَأُشْرِبُوا فِي قُلُوبِهِمُ الْعِجْلَ", "tr": "istiʿārah", "en": "And they were made to drink the calf into their hearts. (2:93)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Which device is [[وَأُشْرِبُوا فِي قُلُوبِهِمُ الْعِجْلَ]]?", "a": "**Istiʿārah**: love of the calf soaking the heart is pictured as a drink; the drink itself is not named, only its trait [[أُشْرِبُوا]].", "surah": 2, "ayah": 93, "rich": true },
+        { "q": "Which device is biting the hands, and what does it express?", "a": "**Kināyah**: biting one’s hands expresses deep **regret**.", "surah": 25, "ayah": 27, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What do the four devices of ʿilm al-bayān share?",
+          "options": ["Non-literal speech", "Rhyme", "Repetition", "Changed word order"],
+          "a": 0,
+          "why": "Tashbīh, istiʿārah, majāz, kināyah."
+        },
+        {
+          "q": "Comparison with both pillars present is …",
+          "options": ["tashbīh", "istiʿārah", "majāz mursal", "kināyah"],
+          "a": 0,
+          "why": "Then name its variety."
+        },
+        {
+          "q": "Comparison with one pillar missing is …",
+          "options": ["istiʿārah", "tashbīh", "majāz ʿaqlī", "kināyah"],
+          "a": 0,
+          "why": "Then name its type."
+        },
+        {
+          "q": "No comparison; a place stands for its people. Which device?",
+          "options": ["al-majāz al-mursal", "al-majāz al-ʿaqlī", "kināyah", "tashbīh"],
+          "a": 0,
+          "why": "al-maḥalliyyah."
+        },
+        {
+          "q": "Something is read between the lines. Which device?",
+          "options": ["kināyah", "tashbīh", "istiʿārah", "majāz ʿaqlī"],
+          "a": 0,
+          "why": "Indirect expression."
+        }
+      ]
+    }
+  }
+}

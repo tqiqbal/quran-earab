@@ -22,9 +22,15 @@ export function useCourse() {
     const lessons = computed(() => levels.value.flatMap(level => level.lessons.map(lesson => ({ ...lesson, level }))));
     const doneCount = computed(() => lessons.value.filter(lesson => lesson.done).length);
     const next = computed(() => lessons.value.find(lesson => !lesson.done));
+    const tracks = computed(() => (curriculum.value?.tracks || []).map(track => {
+        const trackLevels = levels.value.filter(level => level.track === track.name);
+        const trackLessons = lessons.value.filter(lesson => lesson.level.track === track.name);
+        const done = trackLessons.filter(lesson => lesson.done).length;
+        return { ...track, levels: trackLevels, done, total: trackLessons.length, percent: trackLessons.length ? Math.round(done / trackLessons.length * 100) : 0, next: trackLessons.find(lesson => !lesson.done) };
+    }));
     const started = computed(() => doneCount.value > 0 || Object.keys(progress.lessons).length > 0);
 
-    return { levels, lessons, doneCount, next, started, error, reload: load, loaded: computed(() => Boolean(curriculum.value)) };
+    return { tracks, levels, lessons, doneCount, next, started, error, reload: load, loaded: computed(() => Boolean(curriculum.value)) };
 }
 
 export { allLessons };

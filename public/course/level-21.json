@@ -1,0 +1,417 @@
+{
+  "lessons": {
+    "b1-components": {
+      "blocks": [
+        { "t": "h", "x": "What tashbīh is" },
+        { "t": "p", "x": "**At-tashbīh** is likening one thing to another thing of a different kind because they share a trait: “He is like a lion in bravery.” It makes a description vivid and easy to grasp. English calls it a simile. It is also known as **at-tamthīl**." },
+        { "t": "note", "x": "The root [[ش ب ه]] means likeness. In Family II, [[شَبَّهَ يُشَبِّهُ]] means “to liken”. It takes a mafʿūl bihi and a [[بِـ]]: [[شَبَّهْتُهُ بِالْقَمَرِ]] “I likened him to the moon.”" },
+        { "t": "h", "x": "The four components" },
+        {
+          "t": "table",
+          "head": ["Component", "Meaning", "In “He is like a lion in bravery”"],
+          "rows": [
+            ["**al-mushabbah**", "That which is being compared (an ism mafʿūl)", "he"],
+            ["**al-mushabbah bihi**", "That to which it is compared; it takes the [[بِـ]] after [[شَبَّهَ]]", "a lion"],
+            ["**adāt at-tashbīh**", "The tool of comparison: [[كَـ]], [[كَأَنَّ]], [[مِثْل]]", "like"],
+            ["**wajh ash-shabah**", "The way in which they are similar", "in bravery"]
+          ]
+        },
+        { "t": "p", "x": "The mushabbah and mushabbah bihi are the **pillars**: without both there is no tashbīh. The adāt and the wajh can be left out, and leaving them out changes the effect." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "عَرْضُهَا كَعَرْضِ السَّمَاءِ وَالْأَرْضِ", "tr": "ʿarḍuhā ka-ʿarḍi s-samāʾ", "en": "Its width is like the width of the heaven and the earth. (57:21)" }
+          ]
+        },
+        { "t": "note", "x": "Mushabbah: the garden’s width; mushabbah bihi: the width of the heaven and earth; adāt: [[كَـ]]; wajh: width itself, [[عَرْض]]." }
+      ],
+      "practice": [
+        { "q": "Name the mushabbah, the mushabbah bihi and the adāt.", "a": "Mushabbah [[النَّاسُ]]; mushabbah bihi [[الْفَرَاشِ الْمَبْثُوثِ]]; adāt [[كَـ]].", "surah": 101, "ayah": 4, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is at-tashbīh?",
+          "options": ["Likening one thing to another that shares a trait", "Saying something indirectly", "Repeating a word", "Changing word order"],
+          "a": 0,
+          "why": "A simile."
+        },
+        {
+          "q": "Which two components are the pillars?",
+          "options": ["Mushabbah and mushabbah bihi", "Adāt and wajh", "Mushabbah and adāt", "Wajh and mushabbah bihi"],
+          "a": 0,
+          "why": "Without them there is no tashbīh."
+        },
+        {
+          "q": "What is wajh ash-shabah?",
+          "options": ["The way in which the two are similar", "The tool of comparison", "The thing compared", "The thing compared to"],
+          "a": 0,
+          "why": "“in bravery”."
+        },
+        {
+          "q": "Which is an adāt at-tashbīh?",
+          "options": ["كَأَنَّ", "إِنَّ", "لَمْ", "قَدْ"],
+          "a": 0,
+          "why": "Also [[كَـ]] and [[مِثْل]]."
+        },
+        {
+          "q": "Why is it called al-mushabbah bihi?",
+          "options": ["After شَبَّهَ it takes the بِـ", "It is the doer", "It is always first", "It is a ḥarf"],
+          "a": 0,
+          "why": "[[شَبَّهْتُهُ بِـ …]]."
+        }
+      ]
+    },
+    "b1-varieties": {
+      "blocks": [
+        { "t": "p", "x": "With the two pillars fixed, the adāt and the wajh can each be present or missing. That gives four varieties, each named with an ism mafʿūl." },
+        {
+          "t": "table",
+          "head": ["Variety", "Adāt", "Wajh", "Effect"],
+          "rows": [
+            ["**mursal mufaṣṣal**", "✓", "✓", "The standard: nothing added beyond the simile"],
+            ["**mursal mujmal**", "✓", "—", "The way they are alike is left open to the imagination; most common in the Quran"],
+            ["**muʾakkad mufaṣṣal**", "—", "✓", "More emphatic: “he is a lion in bravery”; found in poetry, not the Quran"],
+            ["**balīgh**", "—", "—", "Both effects: emphatic and open; the most powerful"]
+          ]
+        },
+        {
+          "t": "table",
+          "head": ["Term", "Literally", "Here"],
+          "rows": [
+            ["[[مُرْسَل]]", "released", "the adāt is present, not held back"],
+            ["[[مُؤَكَّد]]", "emphasised", "no adāt, so it sounds stronger"],
+            ["[[مُفَصَّل]]", "detailed", "the wajh is given"],
+            ["[[مُجْمَل]]", "summarised", "the wajh is missing"],
+            ["[[بَلِيغ]]", "eloquent, reaching", "it reaches the mind and heart"]
+          ]
+        },
+        { "t": "h", "x": "Examples" },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "يَوْمَ يَكُونُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوثِ وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنفُوشِ", "tr": "mursal mujmal", "en": "The Day people will be like scattered moths, and the mountains like fluffed wool. (101:4–5)" },
+            { "ar": "هُنَّ لِبَاسٌ لَّكُمْ وَأَنتُمْ لِبَاسٌ لَّهُنَّ", "tr": "balīgh", "en": "They are a garment for you and you are a garment for them. (2:187)" }
+          ]
+        },
+        { "t": "note", "x": "In 101:4 we are not told how people resemble moths: scattered, weak, confused, drawn helplessly. The reader fills it in." },
+        { "t": "h", "x": "Tashbīh balīgh in other forms" },
+        { "t": "p", "x": "A tashbīh balīgh is often a mubtadaʾ and khabar, but it can also appear as a **ḥāl**, an **iḍāfah** (with the mushabbah bihi first), or a **mafʿūl muṭlaq**." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّا أَرْسَلْنَاكَ شَاهِدًا … وَسِرَاجًا مُّنِيرًا", "tr": "ḥāl", "en": "We sent you as a witness … and an illuminating lamp. (33:45–46)" },
+            { "ar": "وَلِبَاسُ التَّقْوَىٰ ذَٰلِكَ خَيْرٌ", "tr": "iḍāfah", "en": "And the garment of taqwā, that is best. (7:26)" },
+            { "ar": "وَهِيَ تَمُرُّ مَرَّ السَّحَابِ", "tr": "mafʿūl muṭlaq", "en": "While they pass as the clouds pass. (27:88)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Which variety of tashbīh is this, and what is gained?", "a": "**Tashbīh balīgh**: no adāt and no wajh, so it is emphatic and open: closeness, covering, comfort, protection.", "surah": 2, "ayah": 187, "rich": true },
+        { "q": "In [[لِبَاسُ التَّقْوَىٰ]], which is the mushabbah and which the mushabbah bihi?", "a": "Mushabbah **taqwā**; mushabbah bihi **a garment**, placed first in the iḍāfah.", "surah": 7, "ayah": 26, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "Adāt present, wajh missing. Which variety?",
+          "options": ["mursal mujmal", "mursal mufaṣṣal", "muʾakkad mufaṣṣal", "balīgh"],
+          "a": 0,
+          "why": "Most common in the Quran."
+        },
+        {
+          "q": "Which variety is the most emphatic?",
+          "options": ["balīgh", "mursal mufaṣṣal", "mursal mujmal", "muʾakkad mufaṣṣal"],
+          "a": 0,
+          "why": "Neither adāt nor wajh."
+        },
+        {
+          "q": "What does a missing wajh do?",
+          "options": ["Leaves the likeness open to the imagination", "Adds emphasis", "Makes it literal", "Makes it a question"],
+          "a": 0,
+          "why": "Mujmal, “summarised”."
+        },
+        {
+          "q": "What does a missing adāt do?",
+          "options": ["Makes it more emphatic", "Leaves it open", "Removes the comparison", "Makes it a duʿāʾ"],
+          "a": 0,
+          "why": "Muʾakkad, “emphasised”."
+        },
+        {
+          "q": "In [[تَمُرُّ مَرَّ السَّحَابِ]], what form does the tashbīh balīgh take?",
+          "options": ["Mafʿūl muṭlaq", "Ḥāl", "Iḍāfah", "Mubtadaʾ and khabar"],
+          "a": 0,
+          "why": "“pass as the clouds pass”."
+        }
+      ]
+    },
+    "b1-other": {
+      "blocks": [
+        { "t": "p", "x": "Three more kinds of tashbīh are not sorted by which components are present." },
+        { "t": "h", "x": "At-tashbīh aḍ-ḍimnī" },
+        { "t": "p", "x": "**Ḍimnī**, “implied”: the comparison does not follow the standard construction but is hidden in the meaning. The listener makes the connection, which gives it great impact and helps it stay. It is excellent for teaching." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُ", "tr": "ḍimnī", "en": "Would one of you like to eat the flesh of his dead brother? You would hate it. (49:12)" }
+          ]
+        },
+        { "t": "note", "x": "Backbiting is never named as the mushabbah. The question lets you see for yourself that it is like eating a dead brother’s flesh." },
+        { "t": "h", "x": "At-tashbīh al-maqlūb" },
+        { "t": "p", "x": "**Maqlūb**, “reversed”: what would normally be the mushabbah bihi is made the mushabbah, because the speaker wants it in focus." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا", "tr": "maqlūb", "en": "Trade is just like interest. (2:275)" }
+          ]
+        },
+        { "t": "note", "x": "Those defending interest would be expected to say “interest is like trade”. Reversing it is a counter-attack: as if trade were the thing that deserved forbidding." },
+        { "t": "h", "x": "Tashbīh at-tamthīl" },
+        { "t": "p", "x": "**Tamthīl**: the two are similar in **more than one way**. The wajh is never stated and must be worked out; often the mushabbah bihi is a long scene. Unlike a mursal mujmal, whose wajh is usually obvious (a lion: bravery), a tamthīl puts several possibilities on an equal footing and can fit many situations." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "مَّثَلُ الَّذِينَ يُنفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنبَتَتْ سَبْعَ سَنَابِلَ", "tr": "tamthīl", "en": "The example of those who spend their wealth in the way of Allah is like a grain that grows seven ears. (2:261)" },
+            { "ar": "مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ ثُمَّ لَمْ يَحْمِلُوهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا", "tr": "tamthīl", "en": "Those entrusted with the Torah who did not carry it are like a donkey carrying volumes. (62:5)" }
+          ]
+        }
+      ],
+      "practice": [
+        { "q": "Why is this tashbīh at-tamthīl? Give two ways the two are alike.", "a": "The wajh is **several** and unstated: carrying something heavy without benefit, not understanding what is carried, labour with no reward.", "surah": 62, "ayah": 5, "rich": true },
+        { "q": "Why does this count as tashbīh ḍimnī?", "a": "The comparison of backbiting to eating a dead brother’s flesh is **implied** through a question, not built with the four components.", "surah": 49, "ayah": 12, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is at-tashbīh aḍ-ḍimnī?",
+          "options": ["A comparison implied in the meaning", "A comparison with reversed parts", "A comparison with several wajh", "A comparison with no adāt"],
+          "a": 0,
+          "why": "The listener connects it."
+        },
+        {
+          "q": "What happens in at-tashbīh al-maqlūb?",
+          "options": ["The mushabbah bihi is made the mushabbah", "The adāt is removed", "The wajh is repeated", "The comparison is a question"],
+          "a": 0,
+          "why": "For focus."
+        },
+        {
+          "q": "Which kind has more than one wajh, never stated?",
+          "options": ["tamthīl", "maqlūb", "ḍimnī", "mursal mufaṣṣal"],
+          "a": 0,
+          "why": "Often with a long mushabbah bihi."
+        },
+        {
+          "q": "In [[إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا]], what is expected order?",
+          "options": ["Interest is like trade", "Trade is like trade", "Interest is not trade", "Trade is like charity"],
+          "a": 0,
+          "why": "Reversed for attack."
+        },
+        {
+          "q": "Why is tashbīh ḍimnī good for teaching?",
+          "options": ["Reaching the conclusion oneself leaves a deeper mark", "It is short", "It has no wajh", "It is easy to translate"],
+          "a": 0,
+          "why": "It aids retention."
+        }
+      ]
+    },
+    "b2-istiarah": {
+      "blocks": [
+        { "t": "h", "x": "A tashbīh with a pillar removed" },
+        { "t": "p", "x": "In a tashbīh, even the balīgh, the mushabbah and the mushabbah bihi are both present. When **either pillar is removed**, it is no longer tashbīh but **al-istiʿārah**: a trait is **borrowed** and given to something it does not belong to, without naming the source. English calls it a metaphor." },
+        { "t": "note", "x": "The root [[ع و ر]] in Family X, [[اِسْتَعَارَ]], means “to borrow”." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "هُوَ كَالْأَسَدِ فِي الشَّجَاعَةِ", "en": "tashbīh: both pillars" },
+            { "ar": "هُوَ أَسَدٌ", "en": "tashbīh balīgh: both pillars" },
+            { "ar": "رَأَيْتُ أَسَدًا يَخْطُبُ", "en": "istiʿārah: the man is not named" }
+          ],
+          "compact": true
+        },
+        { "t": "h", "x": "Tashbīh balīgh or istiʿārah?" },
+        {
+          "t": "table",
+          "head": ["Ask", "If yes"],
+          "rows": [
+            ["Is there metaphorical usage?", "It is tashbīh balīgh or istiʿārah."],
+            ["Are both the mushabbah and the mushabbah bihi mentioned?", "**Tashbīh balīgh**: [[لِبَاسُ التَّقْوَىٰ]]."],
+            ["Is one of them missing?", "**Istiʿārah**."]
+          ]
+        },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا", "tr": "ḥabl Allāh", "en": "And hold fast, all together, to the rope of Allah. (3:103)" }
+          ]
+        },
+        { "t": "note", "x": "What Allah’s rope stands for (His Book, His covenant) is not named: only the rope, the mushabbah bihi, is there. So this is istiʿārah." }
+      ],
+      "practice": [
+        { "q": "Is [[حَبْلِ اللَّهِ]] tashbīh balīgh or istiʿārah? Why?", "a": "**Istiʿārah**: the mushabbah (the Book or covenant) is **not mentioned**; only the rope is.", "surah": 3, "ayah": 103, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "When does a tashbīh become istiʿārah?",
+          "options": ["When one pillar is removed", "When the adāt is removed", "When the wajh is removed", "When it is repeated"],
+          "a": 0,
+          "why": "Mushabbah or mushabbah bihi."
+        },
+        {
+          "q": "What does istiʿārah literally mean?",
+          "options": ["Borrowing", "Comparing", "Hiding", "Reversing"],
+          "a": 0,
+          "why": "From اِسْتَعَارَ."
+        },
+        {
+          "q": "Which is istiʿārah, not tashbīh balīgh?",
+          "options": ["رَأَيْتُ أَسَدًا يَخْطُبُ", "هُوَ أَسَدٌ", "هُوَ كَالْأَسَدِ", "لِبَاسُ التَّقْوَى"],
+          "a": 0,
+          "why": "The man is not named."
+        },
+        {
+          "q": "In tashbīh balīgh, what is present?",
+          "options": ["Both pillars", "Only the mushabbah", "Only the mushabbah bihi", "The adāt"],
+          "a": 0,
+          "why": "Neither adāt nor wajh, but both pillars."
+        },
+        {
+          "q": "What is the closest English device to istiʿārah?",
+          "options": ["Metaphor", "Simile", "Rhyme", "Irony"],
+          "a": 0,
+          "why": "Tashbīh is the simile."
+        }
+      ]
+    },
+    "b2-types": {
+      "blocks": [
+        { "t": "p", "x": "Since there are two pillars, there are two types of istiʿārah." },
+        {
+          "t": "table",
+          "head": ["Type", "Removed", "Remains"],
+          "rows": [
+            ["**al-istiʿārah at-taṣrīḥiyyah**", "the mushabbah", "the mushabbah bihi, stated openly"],
+            ["**al-istiʿārah al-makniyyah**", "the mushabbah bihi", "the mushabbah, with a trait of the missing one"]
+          ]
+        },
+        { "t": "h", "x": "At-taṣrīḥiyyah" },
+        { "t": "p", "x": "Only the mushabbah bihi is said: [[تَصْرِيح]] is making something plain. It states the image as if it were literal, which makes it vivid, and it leaves open what exactly it stands for, as long as other texts support the reading." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "اللَّهُ وَلِيُّ الَّذِينَ آمَنُوا يُخْرِجُهُم مِّنَ الظُّلُمَاتِ إِلَى النُّورِ", "tr": "aẓ-ẓulumāt … an-nūr", "en": "Allah is the protector of those who believe; He brings them out of darkness into light. (2:257)" }
+          ]
+        },
+        { "t": "note", "x": "Misguidance and guidance are never named. Darkness can hold misguidance, ignorance, fear and despair; light the opposite." },
+        { "t": "h", "x": "Al-makniyyah" },
+        { "t": "p", "x": "The mushabbah bihi is dropped, and only **alluded to** by one of its traits: [[مَكْنِيّ]] means “alluded to”. It is also called **al-istiʿārah bil-kināyah**. It says more in fewer words and is a stronger hyperbole than a tashbīh." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَاشْتَعَلَ الرَّأْسُ شَيْبًا", "tr": "ishtaʿala r-raʾs", "en": "And the head has blazed with white hair. (19:4)" },
+            { "ar": "وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ", "tr": "janāḥ adh-dhull", "en": "And lower to them the wing of humility out of mercy. (17:24)" }
+          ]
+        },
+        { "t": "note", "x": "In 19:4 the head is likened to fuel that catches fire, but fire is never named; only its trait, [[اشْتَعَلَ]], is. In 17:24 humility is likened to a bird lowering its wing over its young." }
+      ],
+      "practice": [
+        { "q": "Which type of istiʿārah is [[وَاشْتَعَلَ الرَّأْسُ]]? What is missing, and what trait shows it?", "a": "**Makniyyah**: the mushabbah bihi (fire) is missing; its trait [[اشْتَعَلَ]] alludes to it.", "surah": 19, "ayah": 4, "rich": true },
+        { "q": "Which type of istiʿārah are [[الظُّلُمَاتِ]] and [[النُّورِ]]?", "a": "**Taṣrīḥiyyah**: the mushabbah (misguidance, guidance) is removed; the mushabbah bihi is stated.", "surah": 2, "ayah": 257, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "In al-istiʿārah at-taṣrīḥiyyah, what is removed?",
+          "options": ["The mushabbah", "The mushabbah bihi", "The adāt", "Nothing"],
+          "a": 0,
+          "why": "The mushabbah bihi is stated openly."
+        },
+        {
+          "q": "In al-istiʿārah al-makniyyah, what is removed?",
+          "options": ["The mushabbah bihi", "The mushabbah", "The wajh only", "Both pillars"],
+          "a": 0,
+          "why": "It is alluded to by a trait."
+        },
+        {
+          "q": "What is another name for al-istiʿārah al-makniyyah?",
+          "options": ["al-istiʿārah bil-kināyah", "at-tashbīh al-maqlūb", "al-majāz al-ʿaqlī", "at-tamthīl"],
+          "a": 0,
+          "why": "Makniyy: alluded to."
+        },
+        {
+          "q": "In [[جَنَاحَ الذُّلِّ]], what is the missing mushabbah bihi?",
+          "options": ["A bird", "A wall", "A rope", "A lamp"],
+          "a": 0,
+          "why": "Its trait, the wing, remains."
+        },
+        {
+          "q": "What does taṣrīḥiyyah add?",
+          "options": ["A vivid, matter-of-fact image open to supported readings", "A question", "A condition", "A rhyme"],
+          "a": 0,
+          "why": "The image sounds literal."
+        }
+      ]
+    },
+    "b2-clues": {
+      "blocks": [
+        { "t": "h", "x": "How do we know it is figurative?" },
+        { "t": "p", "x": "Sometimes it is obvious. At other times **context clues** in the text show that a word cannot be literal. In “the lion fought his enemies with a sword”, the sword tells you the lion is a man." },
+        {
+          "t": "table",
+          "head": ["Clue in …", "Is called"],
+          "rows": [
+            ["an istiʿārah taṣrīḥiyyah", "**at-tarshīḥ**"],
+            ["an istiʿārah makniyyah", "**at-tajrīd**"]
+          ]
+        },
+        { "t": "p", "x": "A clue may be **explicit in the text** or **circumstantial**, understood from the situation." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ فَمَا رَبِحَت تِّجَارَتُهُمْ", "tr": "ishtaraw … tijāratuhum", "en": "They bought error with guidance, so their trade did not profit. (2:16)" }
+          ]
+        },
+        { "t": "note", "x": "Choosing error over guidance is pictured as a purchase. [[فَمَا رَبِحَت تِّجَارَتُهُمْ]] keeps the trade image going and shows that no real buying is meant." },
+        { "t": "h", "x": "Al-istiʿārah at-tamthīliyyah" },
+        { "t": "p", "x": "When the remaining component is not one word but a **full sentence**, the istiʿārah is **tamthīliyyah**: a whole scene stands for a state." },
+        {
+          "t": "examples",
+          "items": [
+            { "ar": "وَلَا تَجْعَلْ يَدَكَ مَغْلُولَةً إِلَىٰ عُنُقِكَ وَلَا تَبْسُطْهَا كُلَّ الْبَسْطِ", "tr": "tamthīliyyah", "en": "Do not keep your hand chained to your neck, nor stretch it out completely. (17:29)" }
+          ]
+        },
+        { "t": "note", "x": "The chained hand is the miser; the hand stretched all the way open is the spendthrift. Neither is named." }
+      ],
+      "practice": [
+        { "q": "Find the context clue that keeps the trade image going.", "a": "[[فَمَا رَبِحَت تِّجَارَتُهُمْ]]: profit and trade show the buying is figurative.", "surah": 2, "ayah": 16, "rich": true },
+        { "q": "Why is this al-istiʿārah at-tamthīliyyah?", "a": "The remaining component is a **full sentence**, a scene of a hand chained or fully open, standing for miserliness and extravagance.", "surah": 17, "ayah": 29, "rich": true }
+      ],
+      "quiz": [
+        {
+          "q": "What is a context clue in an istiʿārah taṣrīḥiyyah called?",
+          "options": ["at-tarshīḥ", "at-tajrīd", "at-tamthīl", "al-kināyah"],
+          "a": 0,
+          "why": "As the book names it."
+        },
+        {
+          "q": "What is a context clue in an istiʿārah makniyyah called?",
+          "options": ["at-tajrīd", "at-tarshīḥ", "al-iʿtirāḍ", "at-tadhyīl"],
+          "a": 0,
+          "why": "As the book names it."
+        },
+        {
+          "q": "When is an istiʿārah tamthīliyyah?",
+          "options": ["When the remaining component is a full sentence", "When the adāt is present", "When it is reversed", "When it is a question"],
+          "a": 0,
+          "why": "A scene stands for a state."
+        },
+        {
+          "q": "In “the lion fought with a sword”, what is the clue?",
+          "options": ["The sword", "The lion", "Fighting", "The enemies"],
+          "a": 0,
+          "why": "Lions do not use swords."
+        },
+        {
+          "q": "Which two kinds of clue are there?",
+          "options": ["Explicit in the text, or circumstantial", "Spoken or written", "Arabic or English", "Long or short"],
+          "a": 0,
+          "why": "From the words or from the situation."
+        }
+      ]
+    }
+  }
+}

@@ -1,10 +1,18 @@
 {
+  "tracks": [
+    { "id": "reading", "name": "Reading", "arabic": "الْقِرَاءَة", "summary": "The Arabic script: letters, joining, vowels and marks, up to sounding out the opening of the Quran." },
+    { "id": "nahw", "name": "Nahw", "arabic": "النَّحْو", "summary": "Grammar: what each word does in a sentence and how its ending shows it. Follows the Nahw book chapter by chapter, then its extra chapters on Quranic style." },
+    { "id": "sarf", "name": "Sarf", "arabic": "الصَّرْف", "summary": "Morphology: how words are built from roots and patterns, and what each pattern means. Follows the Sarf book chapter by chapter." },
+    { "id": "balaghah", "name": "Balāghah", "arabic": "الْبَلَاغَة", "summary": "Rhetoric: why the Quran says things the way it does, through imagery, emphasis, brevity, word order and sound. Follows the Balāghah book chapter by chapter." },
+    { "id": "iraab", "name": "Iʿrab", "arabic": "الْإِعْرَاب", "summary": "Nahw, Sarf and Balāghah together on whole passages, studied ayah by ayah." }
+  ],
   "levels": [
     {
       "id": 1,
+      "track": "Reading",
+      "number": 1,
       "title": "Reading the script",
       "arabic": "الْقِرَاءَة",
-      "track": "Reading",
       "summary": "Learn the 28 letters, how they join, and the marks that tell you how each one sounds. By the end you can sound out the opening ayahs of the Quran.",
       "file": "course/level-1.json",
       "lessons": [
@@ -18,9 +26,10 @@
     },
     {
       "id": 2,
+      "track": "Nahw",
+      "number": 1,
       "title": "Chapters 1–2: words and status",
       "arabic": "الْكَلِمَة وَالْإِعْرَاب",
-      "track": "Nahw",
       "summary": "The three types of words, then status, the first property of an ism: how to tell it, light and heavy, flexibility and pronouns.",
       "file": "course/level-2.json",
       "lessons": [
@@ -34,9 +43,10 @@
     },
     {
       "id": 3,
+      "track": "Nahw",
+      "number": 2,
       "title": "Chapter 2: status in action",
       "arabic": "الْمُرَكَّبَات",
-      "track": "Nahw",
       "summary": "Fragments put status into action: al-jārr wal-majrūr, a ḥarf of naṣb and its ism, and the iḍāfah.",
       "file": "course/level-3.json",
       "lessons": [
@@ -48,9 +58,10 @@
     },
     {
       "id": 4,
+      "track": "Nahw",
+      "number": 3,
       "title": "Chapters 3–4: gender, number, type and more fragments",
       "arabic": "الْجِنْس وَالْعَدَد وَالْقِسْم",
-      "track": "Nahw",
       "summary": "The other three properties of an ism, then the ism in action: mawṣūf and ṣifah, pointers, and connector letters.",
       "file": "course/level-4.json",
       "lessons": [
@@ -64,9 +75,10 @@
     },
     {
       "id": 5,
+      "track": "Nahw",
+      "number": 4,
       "title": "Chapter 5: al-jumlah al-ismiyyah",
       "arabic": "الْجُمْلَة الِاسْمِيَّة",
-      "track": "Nahw",
       "summary": "Finding the invisible “is”, labeling mubtadaʾ, khabar and mutaʿalliq bil-khabar, and the abnormal and complex patterns.",
       "file": "course/level-5.json",
       "lessons": [
@@ -80,9 +92,10 @@
     },
     {
       "id": 6,
+      "track": "Nahw",
+      "number": 5,
       "title": "Chapter 6: al-jumlah al-fiʿliyyah",
       "arabic": "الْجُمْلَة الْفِعْلِيَّة",
-      "track": "Nahw",
       "summary": "Fiʿl, fāʿil and the six kinds of mafʿūl, then abnormal order, complex sentences and question words.",
       "file": "course/level-6.json",
       "lessons": [
@@ -98,9 +111,10 @@
     },
     {
       "id": 7,
+      "track": "Nahw",
+      "number": 6,
       "title": "Chapter 7: al-fiʿl al-muḍāriʿ",
       "arabic": "الْفِعْل الْمُضَارِع",
-      "track": "Nahw",
       "summary": "The present-tense chart, its normal, light and lightest forms, commanding and forbidding, and nūn al-tawkīd.",
       "file": "course/level-7.json",
       "lessons": [
@@ -114,9 +128,10 @@
     },
     {
       "id": 8,
+      "track": "Nahw",
+      "number": 7,
       "title": "Chapters 8–9: passive and negation",
       "arabic": "الْمَجْهُول وَالنَّفْي",
-      "track": "Nahw",
       "summary": "The passive fiʿl and nāʾib al-fāʿil, then the tools of negation for both kinds of sentence.",
       "file": "course/level-8.json",
       "lessons": [
@@ -130,9 +145,10 @@
     },
     {
       "id": 9,
+      "track": "Nahw",
+      "number": 8,
       "title": "Chapters 10–11: kāna and the compound ism",
       "arabic": "كَانَ وَأَخَوَاتُهَا",
-      "track": "Nahw",
       "summary": "Al-afʿāl al-nāqiṣah and how to label, translate and negate them; then compound isms made with أَنْ, أَنَّ and the ẓurūf.",
       "file": "course/level-9.json",
       "lessons": [
@@ -150,94 +166,12 @@
     },
     {
       "id": 10,
-      "title": "Sarf chapters 1–2: the root and families II–IV",
-      "arabic": "الْجِذْر وَالْبَاب",
-      "track": "Sarf",
-      "summary": "What ṣarf studies; the jidhr, the bāb and its ten ṣiyagh; mujarrad and mazīd fīh; the ṣarf ṣaghīr; then the first three mazīd fīh families.",
-      "file": "course/level-10.json",
-      "lessons": [
-        { "id": "s1-1-intro", "title": "1.1–1.2 Ṣarf; jāmid and mushtaqq", "summary": "What ṣarf studies, and words that are derived or not." },
-        { "id": "s1-3-root", "title": "1.3 Contents and container", "summary": "The jidhr, the pattern, the bāb and its ṣiyagh: the ten family members." },
-        { "id": "s1-4-mujarrad", "title": "1.4–1.5 Mujarrad and mazīd fīh", "summary": "Families with and without extra letters, and the members only mujarrad has." },
-        { "id": "s2-1-intro", "title": "2.1 al-Ṣarf al-ṣaghīr", "summary": "The recitation template for every family, using فعل as a placeholder." },
-        { "id": "s2-2-tafil", "title": "2.2 Family II: bāb tafʿīl", "summary": "A shaddah family and a ḍammah family: فَعَّلَ يُفَعِّلُ تَفْعِيلًا." },
-        { "id": "s2-3-mufaala", "title": "2.3 Family III: bāb mufāʿalah", "summary": "An alif family and a ḍammah family, with two maṣdars." },
-        { "id": "s2-4-ifal", "title": "2.4 Family IV: bāb ifʿāl", "summary": "A hamzah family and a ḍammah family: أَفْعَلَ يُفْعِلُ إِفْعَالًا." }
-      ]
-    },
-    {
-      "id": 11,
-      "title": "Sarf chapter 2: families V–X",
-      "arabic": "الثُّلَاثِيّ الْمَزِيد فِيه",
-      "track": "Sarf",
-      "summary": "The remaining mazīd fīh families, their features and meanings, and a summary of all nine.",
-      "file": "course/level-11.json",
-      "lessons": [
-        { "id": "s2-5-tafaul", "title": "2.5 Family V: bāb tafaʿʿul", "summary": "A tāʾ, shaddah and fatḥah family: تَفَعَّلَ يَتَفَعَّلُ." },
-        { "id": "s2-6-tafaaul", "title": "2.6 Family VI: bāb tafāʿul", "summary": "A tāʾ, alif and fatḥah family: تَفَاعَلَ يَتَفَاعَلُ." },
-        { "id": "s2-7-infial", "title": "2.7 Family VII: bāb infiʿāl", "summary": "The اِنْـ family with hamzat al-waṣl; always lāzim." },
-        { "id": "s2-8-iftial", "title": "2.8 Family VIII: bāb iftiʿāl", "summary": "The اِ…تَـ family: اِفْتَعَلَ يَفْتَعِلُ." },
-        { "id": "s2-9-ifilal", "title": "2.9 Family IX: bāb ifʿilāl", "summary": "The colour family: اِفْعَلَّ يَفْعَلُّ." },
-        { "id": "s2-10-istifal", "title": "2.10 Family X: bāb istifʿāl", "summary": "The اِسْتَـ family: wanting, seeking, trying." },
-        { "id": "s2-11-summary", "title": "2.11 Summary", "summary": "All nine families side by side, and how to recognise a mazīd fīh word." }
-      ]
-    },
-    {
-      "id": 12,
-      "title": "Sarf chapters 3–4: family I and irregularities",
-      "arabic": "الثُّلَاثِيّ الْمُجَرَّد",
-      "track": "Sarf",
-      "summary": "The six clans of the thulāthī mujarrad, the ṣiyagh that never change, and the three kinds of irregular root.",
-      "file": "course/level-12.json",
-      "lessons": [
-        { "id": "s3-1-intro", "title": "3.1 al-Thulāthī al-mujarrad", "summary": "Family I: the forms that never change, and the maṣdar that must be memorised." },
-        { "id": "s3-2-fatha", "title": "3.2–3.4 The clans نَصَرَ, ضَرَبَ, فَتَحَ", "summary": "A fatḥah on the ʿayn in the māḍī, with ḍammah, kasrah or fatḥah in the muḍāriʿ." },
-        { "id": "s3-5-kasra", "title": "3.5–3.7 The clans سَمِعَ, حَسِبَ, كَرُمَ", "summary": "A kasrah or ḍammah on the ʿayn in the māḍī." },
-        { "id": "s3-8-clans", "title": "3.8 Differentiating the clans", "summary": "Finding a word’s clan, and why it matters." },
-        { "id": "s3-9-other", "title": "3.9 Other ṣiyagh", "summary": "Ism tafḍīl, ism ṣifah and the five patterns of ism mubālaghah." },
-        { "id": "s4-irregular", "title": "4 Irregularities", "summary": "Mahmūz, muḍāʿaf and muʿtall roots." }
-      ]
-    },
-    {
-      "id": 13,
-      "title": "Sarf chapters 5–11: irregular roots and rubāʿī",
-      "arabic": "الْمَهْمُوز وَالْمُعْتَلّ وَالرُّبَاعِيّ",
-      "track": "Sarf",
-      "summary": "Mahmūz, mithāl, muḍāʿaf, ajwaf, nāqiṣ and lafīf roots through the families, then four-letter roots.",
-      "file": "course/level-13.json",
-      "lessons": [
-        { "id": "s5-mahmuz", "title": "5 al-Mahmūz", "summary": "A hamzah among the root letters: mazīd fīh, mujarrad and the ṣarf kabīr." },
-        { "id": "s6-mithal", "title": "6 al-Mithāl", "summary": "A weak first root letter: wāwī and yāʾī." },
-        { "id": "s7-mudaaf", "title": "7 al-Muḍāʿaf", "summary": "Same ʿayn and lām: fusion, and the three lightest forms." },
-        { "id": "s8-ajwaf", "title": "8 al-Ajwaf", "summary": "A weak middle root letter: wāwī and yāʾī." },
-        { "id": "s9-naqis", "title": "9 al-Nāqiṣ", "summary": "A weak last root letter." },
-        { "id": "s10-lafif", "title": "10 al-Lafīf", "summary": "Two weak root letters: mafrūq and maqrūn." },
-        { "id": "s11-rubai", "title": "11 al-Rubāʿī", "summary": "Four-letter roots: rubāʿī mujarrad and rubāʿī mazīd fīh." }
-      ]
-    },
-    {
-      "id": 14,
-      "title": "Sarf chapters 12–13: uses of ṣarf words and plurals",
-      "arabic": "اسْتِعْمَال الصِّيَغ وَالْجُمُوع",
-      "track": "Sarf",
-      "summary": "Ṣarf words as ṣifah, isms that act like a fiʿl, the maṣdar as mafʿūl lahu and mafʿūl muṭlaq, compound isms, and broken plural patterns.",
-      "file": "course/level-14.json",
-      "lessons": [
-        { "id": "s12-1-sifah", "title": "12.1–12.2 Words used as ṣifah", "summary": "Ism mafʿūl, ism ṣifah and ism fāʿil as descriptions." },
-        { "id": "s12-3-fil", "title": "12.3 Isms that behave like a fiʿl", "summary": "Ism fāʿil, ism mafʿūl and maṣdar with their own fāʿil or mafʿūl." },
-        { "id": "s12-4-masdar", "title": "12.4 Uses of the maṣdar", "summary": "Mafʿūl lahu and mafʿūl muṭlaq." },
-        { "id": "s12-5-compound", "title": "12.5 The compound ism", "summary": "أَنْ + jumla fiʿliyya and أَنَّ + jumla ismiyya standing as a maṣdar." },
-        { "id": "s13-1-mushtaqq", "title": "13.1–13.4 Plural patterns that are mushtaqq", "summary": "Broken plurals you can trace back to a singular pattern." },
-        { "id": "s13-5-other", "title": "13.5 Other patterns", "summary": "Broken plurals of jāmid words, to be memorised." }
-      ]
-    },
-    {
-      "id": 15,
+      "track": "Nahw",
+      "number": 9,
       "title": "Chapters 12–13: relative ism and compound ṣifah",
       "arabic": "الْمَوْصُول وَالصِّفَة",
-      "track": "Nahw",
       "summary": "The ism mawṣūl and its ṣilah, the ʿāʾid, and sentences and fragments used as a ṣifah.",
-      "file": "course/level-15.json",
+      "file": "course/level-10.json",
       "lessons": [
         { "id": "n12-1-intro", "title": "12.1 al-Ism al-mawṣūl wa-ṣilatuhu", "summary": "The two parts of the compound ism, and the relative isms." },
         { "id": "n12-2-usage", "title": "12.2 Usage", "summary": "The roles an ism mawṣūl and its ṣilah can play." },
@@ -249,12 +183,13 @@
       ]
     },
     {
-      "id": 16,
+      "id": 11,
+      "track": "Nahw",
+      "number": 10,
       "title": "Chapters 14–16: sharṭ, ḥāl and tamyīz",
       "arabic": "الشَّرْط وَالْحَال وَالتَّمْيِيز",
-      "track": "Nahw",
       "summary": "Conditional sentences and amr with its jawāb; the ḥāl in its three forms; and the tamyīz after isms and afʿāl.",
-      "file": "course/level-16.json",
+      "file": "course/level-11.json",
       "lessons": [
         { "id": "n14-1-intro", "title": "14.1 al-Jumlah al-sharṭiyyah", "summary": "Sharṭ, jawāb al-sharṭ and the two groups of tools." },
         { "id": "n14-2-jazimah", "title": "14.2 Adawāt jāzimah", "summary": "إِنْ, مَنْ, مَا, أَيْنَمَا: rules, the فَـ on the jawāb, and min al-bayāniyyah." },
@@ -269,12 +204,13 @@
       ]
     },
     {
-      "id": 17,
+      "id": 12,
+      "track": "Nahw",
+      "number": 11,
       "title": "Chapters 17–20: numbers, shurūʿ, taʿajjub and badal",
       "arabic": "الْعَدَد وَالتَّعَجُّب وَالْبَدَل",
-      "track": "Nahw",
       "summary": "Numbers in the Quran from one to a hundred thousand, ordinals and fractions; afʿāl al-shurūʿ; expressions of amazement; and the badal.",
-      "file": "course/level-17.json",
+      "file": "course/level-12.json",
       "lessons": [
         { "id": "n17-1-small", "title": "17.1–17.3 Numbers 1–10", "summary": "ʿAdad and maʿdūd; 1–2 as ṣifah; 3–10 with opposite gender." },
         { "id": "n17-4-middle", "title": "17.4–17.7 Numbers 11–99", "summary": "Compound numbers, the tens, and the maʿdūd as tamyīz." },
@@ -287,27 +223,13 @@
       ]
     },
     {
-      "id": 18,
-      "title": "Beyond the books: exception, munādā, special isms, oaths, nisbah",
-      "arabic": "زِيَادَات",
+      "id": 13,
       "track": "Nahw",
-      "summary": "Topics the Nahw and Sarf books do not give chapters of their own: exception with إِلَّا, the one being called, special isms, oaths, and nisbah with the diminutive. Kept from the earlier course.",
-      "file": "course/level-18.json",
-      "lessons": [
-        { "id": "a-exception", "title": "Exception with إِلَّا", "summary": "“None… except…”" },
-        { "id": "a-munada", "title": "Calling: the vocative", "summary": "يَا, أَيُّهَا, رَبَّنَا and اللَّهُمَّ." },
-        { "id": "a-special-isms", "title": "Partly flexible words", "summary": "Isms that resist the usual endings." },
-        { "id": "x-qasam", "title": "Oaths", "summary": "وَ, بِـ, تَـ and the answer to an oath." },
-        { "id": "sarf-nisbah", "title": "Nisbah and diminutive", "summary": "عَرَبِيّ and بُنَيّ." }
-      ]
-    },
-    {
-      "id": 19,
-      "title": "Quranic style: extra chapters 1–10",
+      "number": 12,
+      "title": "Extra chapters 1–10: Quranic style",
       "arabic": "أَسَالِيبُ الْقُرْآن",
-      "track": "Nahw",
       "summary": "The Nahw book’s extra chapters: al-mutaʿaddī bi-ḥarf, kinds of مَا, special pronouns, fāʾ al-sababiyyah, إِنْ and أَنْ, ishtighāl, naʿt sababī, the two tenses, functions of ال, and plurals.",
-      "file": "course/level-19.json",
+      "file": "course/level-13.json",
       "lessons": [
         { "id": "x-prepositions", "title": "1 al-Mutaʿaddī bi-ḥarf", "summary": "Making a lāzim fiʿl passive through its ḥarf, and the ism mafʿūl from it." },
         { "id": "x-ma", "title": "2 Kinds of mā", "summary": "The five kinds of مَا already met, then zāʾidah, maṣdariyyah, ẓarfiyyah and kāffah." },
@@ -322,12 +244,196 @@
       ]
     },
     {
+      "id": 14,
+      "track": "Nahw",
+      "number": 13,
+      "title": "Beyond the book: exception, munādā, special isms, oaths",
+      "arabic": "زِيَادَات",
+      "summary": "Topics the Nahw book does not give chapters of their own: exception with إِلَّا, the one being called, special isms, and oaths. Kept from the earlier course.",
+      "file": "course/level-14.json",
+      "lessons": [
+        { "id": "a-exception", "title": "Exception with إِلَّا", "summary": "“None… except…”" },
+        { "id": "a-munada", "title": "Calling: the vocative", "summary": "يَا, أَيُّهَا, رَبَّنَا and اللَّهُمَّ." },
+        { "id": "a-special-isms", "title": "Partly flexible words", "summary": "Isms that resist the usual endings." },
+        { "id": "x-qasam", "title": "Oaths", "summary": "وَ, بِـ, تَـ and the answer to an oath." }
+      ]
+    },
+    {
+      "id": 15,
+      "track": "Sarf",
+      "number": 1,
+      "title": "Chapters 1–2: the root and families II–IV",
+      "arabic": "الْجِذْر وَالْبَاب",
+      "summary": "What ṣarf studies; the jidhr, the bāb and its ten ṣiyagh; mujarrad and mazīd fīh; the ṣarf ṣaghīr; then the first three mazīd fīh families.",
+      "file": "course/level-15.json",
+      "lessons": [
+        { "id": "s1-1-intro", "title": "1.1–1.2 Ṣarf; jāmid and mushtaqq", "summary": "What ṣarf studies, and words that are derived or not." },
+        { "id": "s1-3-root", "title": "1.3 Contents and container", "summary": "The jidhr, the pattern, the bāb and its ṣiyagh: the ten family members." },
+        { "id": "s1-4-mujarrad", "title": "1.4–1.5 Mujarrad and mazīd fīh", "summary": "Families with and without extra letters, and the members only mujarrad has." },
+        { "id": "s2-1-intro", "title": "2.1 al-Ṣarf al-ṣaghīr", "summary": "The recitation template for every family, using فعل as a placeholder." },
+        { "id": "s2-2-tafil", "title": "2.2 Family II: bāb tafʿīl", "summary": "A shaddah family and a ḍammah family: فَعَّلَ يُفَعِّلُ تَفْعِيلًا." },
+        { "id": "s2-3-mufaala", "title": "2.3 Family III: bāb mufāʿalah", "summary": "An alif family and a ḍammah family, with two maṣdars." },
+        { "id": "s2-4-ifal", "title": "2.4 Family IV: bāb ifʿāl", "summary": "A hamzah family and a ḍammah family: أَفْعَلَ يُفْعِلُ إِفْعَالًا." }
+      ]
+    },
+    {
+      "id": 16,
+      "track": "Sarf",
+      "number": 2,
+      "title": "Chapter 2: families V–X",
+      "arabic": "الثُّلَاثِيّ الْمَزِيد فِيه",
+      "summary": "The remaining mazīd fīh families, their features and meanings, and a summary of all nine.",
+      "file": "course/level-16.json",
+      "lessons": [
+        { "id": "s2-5-tafaul", "title": "2.5 Family V: bāb tafaʿʿul", "summary": "A tāʾ, shaddah and fatḥah family: تَفَعَّلَ يَتَفَعَّلُ." },
+        { "id": "s2-6-tafaaul", "title": "2.6 Family VI: bāb tafāʿul", "summary": "A tāʾ, alif and fatḥah family: تَفَاعَلَ يَتَفَاعَلُ." },
+        { "id": "s2-7-infial", "title": "2.7 Family VII: bāb infiʿāl", "summary": "The اِنْـ family with hamzat al-waṣl; always lāzim." },
+        { "id": "s2-8-iftial", "title": "2.8 Family VIII: bāb iftiʿāl", "summary": "The اِ…تَـ family: اِفْتَعَلَ يَفْتَعِلُ." },
+        { "id": "s2-9-ifilal", "title": "2.9 Family IX: bāb ifʿilāl", "summary": "The colour family: اِفْعَلَّ يَفْعَلُّ." },
+        { "id": "s2-10-istifal", "title": "2.10 Family X: bāb istifʿāl", "summary": "The اِسْتَـ family: wanting, seeking, trying." },
+        { "id": "s2-11-summary", "title": "2.11 Summary", "summary": "All nine families side by side, and how to recognise a mazīd fīh word." }
+      ]
+    },
+    {
+      "id": 17,
+      "track": "Sarf",
+      "number": 3,
+      "title": "Chapters 3–4: family I and irregularities",
+      "arabic": "الثُّلَاثِيّ الْمُجَرَّد",
+      "summary": "The six clans of the thulāthī mujarrad, the ṣiyagh that never change, and the three kinds of irregular root.",
+      "file": "course/level-17.json",
+      "lessons": [
+        { "id": "s3-1-intro", "title": "3.1 al-Thulāthī al-mujarrad", "summary": "Family I: the forms that never change, and the maṣdar that must be memorised." },
+        { "id": "s3-2-fatha", "title": "3.2–3.4 The clans نَصَرَ, ضَرَبَ, فَتَحَ", "summary": "A fatḥah on the ʿayn in the māḍī, with ḍammah, kasrah or fatḥah in the muḍāriʿ." },
+        { "id": "s3-5-kasra", "title": "3.5–3.7 The clans سَمِعَ, حَسِبَ, كَرُمَ", "summary": "A kasrah or ḍammah on the ʿayn in the māḍī." },
+        { "id": "s3-8-clans", "title": "3.8 Differentiating the clans", "summary": "Finding a word’s clan, and why it matters." },
+        { "id": "s3-9-other", "title": "3.9 Other ṣiyagh", "summary": "Ism tafḍīl, ism ṣifah and the five patterns of ism mubālaghah." },
+        { "id": "s4-irregular", "title": "4 Irregularities", "summary": "Mahmūz, muḍāʿaf and muʿtall roots." }
+      ]
+    },
+    {
+      "id": 18,
+      "track": "Sarf",
+      "number": 4,
+      "title": "Chapters 5–11: irregular roots and rubāʿī",
+      "arabic": "الْمَهْمُوز وَالْمُعْتَلّ وَالرُّبَاعِيّ",
+      "summary": "Mahmūz, mithāl, muḍāʿaf, ajwaf, nāqiṣ and lafīf roots through the families, then four-letter roots.",
+      "file": "course/level-18.json",
+      "lessons": [
+        { "id": "s5-mahmuz", "title": "5 al-Mahmūz", "summary": "A hamzah among the root letters: mazīd fīh, mujarrad and the ṣarf kabīr." },
+        { "id": "s6-mithal", "title": "6 al-Mithāl", "summary": "A weak first root letter: wāwī and yāʾī." },
+        { "id": "s7-mudaaf", "title": "7 al-Muḍāʿaf", "summary": "Same ʿayn and lām: fusion, and the three lightest forms." },
+        { "id": "s8-ajwaf", "title": "8 al-Ajwaf", "summary": "A weak middle root letter: wāwī and yāʾī." },
+        { "id": "s9-naqis", "title": "9 al-Nāqiṣ", "summary": "A weak last root letter." },
+        { "id": "s10-lafif", "title": "10 al-Lafīf", "summary": "Two weak root letters: mafrūq and maqrūn." },
+        { "id": "s11-rubai", "title": "11 al-Rubāʿī", "summary": "Four-letter roots: rubāʿī mujarrad and rubāʿī mazīd fīh." }
+      ]
+    },
+    {
+      "id": 19,
+      "track": "Sarf",
+      "number": 5,
+      "title": "Chapters 12–13: uses of ṣarf words and plurals",
+      "arabic": "اسْتِعْمَال الصِّيَغ وَالْجُمُوع",
+      "summary": "Ṣarf words as ṣifah, isms that act like a fiʿl, the maṣdar as mafʿūl lahu and mafʿūl muṭlaq, compound isms, and broken plural patterns.",
+      "file": "course/level-19.json",
+      "lessons": [
+        { "id": "s12-1-sifah", "title": "12.1–12.2 Words used as ṣifah", "summary": "Ism mafʿūl, ism ṣifah and ism fāʿil as descriptions." },
+        { "id": "s12-3-fil", "title": "12.3 Isms that behave like a fiʿl", "summary": "Ism fāʿil, ism mafʿūl and maṣdar with their own fāʿil or mafʿūl." },
+        { "id": "s12-4-masdar", "title": "12.4 Uses of the maṣdar", "summary": "Mafʿūl lahu and mafʿūl muṭlaq." },
+        { "id": "s12-5-compound", "title": "12.5 The compound ism", "summary": "أَنْ + jumla fiʿliyya and أَنَّ + jumla ismiyya standing as a maṣdar." },
+        { "id": "s13-1-mushtaqq", "title": "13.1–13.4 Plural patterns that are mushtaqq", "summary": "Broken plurals you can trace back to a singular pattern." },
+        { "id": "s13-5-other", "title": "13.5 Other patterns", "summary": "Broken plurals of jāmid words, to be memorised." }
+      ]
+    },
+    {
       "id": 20,
+      "track": "Sarf",
+      "number": 6,
+      "title": "Beyond the book: nisbah and the diminutive",
+      "arabic": "النِّسْبَة وَالتَّصْغِير",
+      "summary": "Two patterns the Sarf book does not cover: the ـِيّ of relation and the diminutive. Kept from the earlier course.",
+      "file": "course/level-20.json",
+      "lessons": [
+        { "id": "sarf-nisbah", "title": "Nisbah and diminutive", "summary": "عَرَبِيّ and بُنَيّ." }
+      ]
+    },
+    {
+      "id": 21,
+      "track": "Balāghah",
+      "number": 1,
+      "title": "Chapters 1–2: tashbīh and istiʿārah",
+      "arabic": "التَّشْبِيه وَالِاسْتِعَارَة",
+      "summary": "Similes and their four components and varieties, then metaphor: a tashbīh with one pillar removed.",
+      "file": "course/level-21.json",
+      "lessons": [
+        { "id": "b1-components", "title": "1 at-Tashbīh: components", "summary": "Likening one thing to another, and the four parts of a tashbīh." },
+        { "id": "b1-varieties", "title": "1 at-Tashbīh: four varieties", "summary": "Mursal mufaṣṣal, mursal mujmal, muʾakkad mufaṣṣal and balīgh." },
+        { "id": "b1-other", "title": "1 at-Tashbīh: other kinds", "summary": "At-tashbīh aḍ-ḍimnī, al-maqlūb and at-tamthīl." },
+        { "id": "b2-istiarah", "title": "2 al-Istiʿārah: borrowing a trait", "summary": "A tashbīh with one pillar removed, and how it differs from tashbīh balīgh." },
+        { "id": "b2-types", "title": "2 al-Istiʿārah: taṣrīḥiyyah and makniyyah", "summary": "Which pillar is removed, and what each type adds." },
+        { "id": "b2-clues", "title": "2 al-Istiʿārah: context clues", "summary": "Tarshīḥ and tajrīd, and a whole sentence used as a metaphor." }
+      ]
+    },
+    {
+      "id": 22,
+      "track": "Balāghah",
+      "number": 2,
+      "title": "Chapters 3–4: majāz and kināyah",
+      "arabic": "الْمَجَاز وَالْكِنَايَة",
+      "summary": "Literal and figurative speech, al-majāz al-mursal and al-ʿaqlī, allusion, and telling the four devices of ʿilm al-bayān apart.",
+      "file": "course/level-22.json",
+      "lessons": [
+        { "id": "b3-majaz", "title": "3 al-Ḥaqīqah wal-majāz", "summary": "Literal and figurative speech, and the map of majāz." },
+        { "id": "b3-mursal", "title": "3 al-Majāz al-mursal", "summary": "Seven common devices of figurative speech without comparison." },
+        { "id": "b3-aqli", "title": "3 al-Majāz al-ʿaqlī", "summary": "An action attributed to something other than its real doer." },
+        { "id": "b4-kinayah", "title": "4 al-Kināyah", "summary": "Saying something indirectly, and why." },
+        { "id": "b4-bayan", "title": "4 The four devices of ʿilm al-bayān", "summary": "Telling tashbīh, istiʿārah, majāz and kināyah apart." }
+      ]
+    },
+    {
+      "id": 23,
+      "track": "Balāghah",
+      "number": 3,
+      "title": "Chapters 5–8: khabar, inshāʾ, ījāz, iṭnāb, taqdīm",
+      "arabic": "الْخَبَر وَالْإِنْشَاء وَالْإِيجَاز وَالْإِطْنَاب",
+      "summary": "Matching emphasis to the listener, commands and questions used in new ways, saying much in little, saying more for a purpose, and word order.",
+      "file": "course/level-23.json",
+      "lessons": [
+        { "id": "b5-khabar", "title": "5 al-Khabar: three kinds", "summary": "Statements of fact, and matching emphasis to the listener." },
+        { "id": "b5-insha", "title": "5 al-Inshāʾ", "summary": "Speech that is neither true nor false, and its non-standard uses." },
+        { "id": "b6-ijaz", "title": "6 al-Ījāz: musāwāh, ījāz and iṭnāb", "summary": "Expected, short and extended speech, and ījāz al-qaṣr." },
+        { "id": "b6-hadhf", "title": "6 Ījāz al-ḥadhf: dropping parts of a sentence", "summary": "Omitting a ḥarf, muḍāf, mawṣūf, ṣifah, mubtadaʾ, khabar, fiʿl, mafʿūl or jawāb." },
+        { "id": "b6-letters", "title": "6 Ījāz al-ḥadhf: dropping letters", "summary": "The ن of يَكُنْ, the ت of تَتَفَعَّلُ, the ي of ijtizāʾ, and ibdāl." },
+        { "id": "b7-itnab-1", "title": "7 al-Iṭnāb: clarifying, repeating, guarding", "summary": "Al-īḍāḥ baʿd al-ibhām, at-takrār and al-iḥtirās." },
+        { "id": "b7-itnab-2", "title": "7 al-Iṭnāb: interjecting, appending, specifying", "summary": "Al-iʿtirāḍ, at-tadhyīl, and the specific with the general." },
+        { "id": "b8-taqdim", "title": "8 at-Taqdīm wat-taʾkhīr", "summary": "Breaking the standard word order, before the ʿāmil or not." }
+      ]
+    },
+    {
+      "id": 24,
+      "track": "Balāghah",
+      "number": 4,
+      "title": "Chapters 9–13: devices that beautify speech",
+      "arabic": "الْمُحَسِّنَات",
+      "summary": "Jinās, rhymed prose, opposites side by side, the style of the wise, and sarcastic irony.",
+      "file": "course/level-24.json",
+      "lessons": [
+        { "id": "b9-jinas", "title": "9 al-Jinās", "summary": "Words that sound alike: complete and incomplete jinās." },
+        { "id": "b10-saj", "title": "10 as-Sajʿ", "summary": "Rhymed prose: the fāṣilah, changes in rhyme, and word order." },
+        { "id": "b11-tibaq", "title": "11 aṭ-Ṭibāq wal-muqābalah", "summary": "Placing opposites side by side." },
+        { "id": "b12-hakim", "title": "12 Uslūb al-ḥakīm", "summary": "Answering a question in an unexpected, wiser way." },
+        { "id": "b13-tahakkum", "title": "13 at-Tahakkum", "summary": "Sarcastic irony in afʿāl, isms, questions, commands and praise." }
+      ]
+    },
+    {
+      "id": 25,
+      "track": "Iʿrab",
+      "number": 1,
       "title": "Quran Iʿrab",
       "arabic": "إِعْرَابُ الْقُرْآن",
-      "track": "Iʿrab",
       "summary": "Put everything together on real ayahs. Study every ayah of a passage in Ayah Study, with word meanings, roots, roles and the full Iʿrab, to complete it.",
-      "file": "course/level-20.json",
+      "file": "course/level-25.json",
       "lessons": [
         { "id": "q-fatihah", "title": "Al-Fātiḥah", "summary": "1:1–7. Every phrase type in seven ayahs." },
         { "id": "q-ikhlas", "title": "Al-Ikhlāṣ", "summary": "112:1–4. Nominal and verbal sentences." },

@@ -4,16 +4,17 @@ import { RouterLink } from 'vue-router';
 import { NButton, NCard, NStatistic, NProgress, NGrid, NGi, NIcon, NTag, NSkeleton, NSpace } from 'naive-ui';
 import { SchoolOutline, BarbellOutline, BookOutline, StatsChartOutline, ArrowForward, RefreshOutline } from '@vicons/ionicons5';
 import { useCourse } from '../lib/useCourse.js';
+import { levelName } from '../lib/course.js';
 import { progress, streak, xp, lastAyah, auth, accountsEnabled } from '../store/progress.js';
 
-const { levels, lessons, doneCount, next, started, loaded } = useCourse();
+const { tracks, lessons, doneCount, next, started, loaded } = useCourse();
 const review = computed(() => Object.keys(progress.missed).length);
 const ayahsStudied = computed(() => Object.keys(progress.ayahs).length);
 const resume = computed(() => lastAyah());
 const percent = computed(() => lessons.value.length ? Math.round(doneCount.value / lessons.value.length * 100) : 0);
 
 const features = [
-    { icon: SchoolOutline, title: 'A complete course', text: 'Twenty levels and over 140 lessons, from the alphabet through Nahw and Sarf to full Iʿrab.', to: '/learn' },
+    { icon: SchoolOutline, title: 'A complete course', text: 'Separate studies of Nahw, Sarf and Balāghah, each following its book, from the alphabet to full Iʿrab.', to: '/learn' },
     { icon: BarbellOutline, title: 'Quizzes and drills', text: 'Check every lesson, write conjugations by hand, and review your mistakes.', to: '/practice' },
     { icon: BookOutline, title: 'Ayah Study', text: 'Any ayah word by word, with roots, grammatical roles and the classical Iʿrab.', to: '/ayah' },
     { icon: StatsChartOutline, title: 'Track your progress', text: 'Streaks, an activity calendar, scores and what to study next.', to: '/progress' }
@@ -60,7 +61,7 @@ const features = [
             <div class="grid-auto continue-row">
                 <n-card title="Course progress" size="small">
                     <n-progress type="line" :percentage="percent" indicator-placement="inside" :height="18" />
-                    <p class="muted small">Next: {{ next ? `${next.title} · Level ${next.level.id}` : 'You have completed every lesson.' }}</p>
+                    <p class="muted small">Next: {{ next ? `${next.title} · ${levelName(next.level)}` : 'You have completed every lesson.' }}</p>
                 </n-card>
                 <router-link to="/practice" class="card-link">
                     <n-card size="small" title="Review mistakes">
@@ -80,18 +81,18 @@ const features = [
             </p>
         </template>
 
-        <h2 class="section-title">One path, {{ levels.length || 20 }} levels</h2>
-        <div v-if="!loaded" class="grid-auto"><n-skeleton v-for="i in 7" :key="i" height="120px" :sharp="false" /></div>
+        <h2 class="section-title">Five studies</h2>
+        <div v-if="!loaded" class="grid-auto"><n-skeleton v-for="i in 5" :key="i" height="140px" :sharp="false" /></div>
         <div v-else class="grid-auto">
-            <router-link v-for="level in levels" :key="level.id" :to="`/learn?level=${level.id}`" class="card-link">
+            <router-link v-for="track in tracks" :key="track.id" :to="`/learn?track=${track.id}`" class="card-link">
                 <n-card size="small" class="level-card">
                     <div class="level-top">
-                        <span class="kicker">Level {{ level.id }}</span>
-                        <span class="level-ar" lang="ar" dir="rtl">{{ level.arabic }}</span>
+                        <span class="kicker">{{ track.levels.length }} level{{ track.levels.length === 1 ? '' : 's' }} · {{ track.total }} lessons</span>
+                        <span class="level-ar" lang="ar" dir="rtl">{{ track.arabic }}</span>
                     </div>
-                    <h3>{{ level.title }}</h3>
-                    <p class="muted small">{{ level.lessons.length }} lessons</p>
-                    <n-progress v-if="level.done" type="line" :percentage="level.percent" :height="6" :show-indicator="false" style="margin-top: .6rem" />
+                    <h3>{{ track.name }}</h3>
+                    <p class="muted small">{{ track.summary }}</p>
+                    <n-progress v-if="track.done" type="line" :percentage="track.percent" :height="6" :show-indicator="false" style="margin-top: .6rem" />
                 </n-card>
             </router-link>
         </div>
