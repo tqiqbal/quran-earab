@@ -1,7 +1,7 @@
 /* Offline support: network first, falling back to the last saved copy. */
-const CACHE = 'bayan-v8';
+const CACHE = 'bayan-v9';
 const LEVELS = 25;
-const SHELL = ['./', 'index.html', 'surah.json', 'course/curriculum.json', 'course/drills.json', 'course/glossary.json',
+const SHELL = ['./', 'index.html', 'surah.json', 'course/curriculum.json', 'course/drills.json', 'course/balaghah-drills.json', 'course/glossary.json',
     ...Array.from({ length: LEVELS }, (_, i) => `course/level-${i + 1}.json`), 'manifest.webmanifest', 'icons/icon.svg'];
 
 self.addEventListener('install', event => {

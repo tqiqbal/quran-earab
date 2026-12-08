@@ -6,8 +6,8 @@ import {
     NIcon, NTabs, NTabPane, NAlert, NProgress, useMessage
 } from 'naive-ui';
 import { ArrowBack, ArrowForward, CheckmarkCircle, EllipseOutline, OpenOutline } from '@vicons/ionicons5';
-import { loadCurriculum, findLesson, loadLessonContent, loadDrills, rich, label, levelName, trackOf } from '../lib/course.js';
-import { progress, recordQuiz, setLessonDone, PASS_MARK } from '../store/progress.js';
+import { loadCurriculum, findLesson, loadLessonContent, loadDrills, loadSpotDrills, spotQuestion, shuffle, rich, label, levelName, trackOf } from '../lib/course.js';
+import { progress, recordQuiz, recordDrill, setLessonDone, PASS_MARK } from '../store/progress.js';
 import LessonBlocks from '../components/LessonBlocks.vue';
 import QuizRunner from '../components/QuizRunner.vue';
 import DrillRunner from '../components/DrillRunner.vue';
@@ -19,6 +19,9 @@ const message = useMessage();
 const lesson = ref(null);
 const content = ref(null);
 const drills = ref(null);
+const spot = ref([]);
+const spotRound = ref(0);
+let spotData = null;
 const failed = ref(false);
 const tab = ref('quiz');
 const result = ref(null);
@@ -41,6 +44,11 @@ async function load() {
             drills.value = null;
             tab.value = 'quiz';
         }
+        spot.value = [];
+        if (lesson.value.level.track === 'Balāghah') {
+            spotData = await loadSpotDrills();
+            newSpot();
+        }
     } catch {
         failed.value = true;
     }
@@ -62,6 +70,13 @@ watch(lesson, value => {
         nextLesson.value = flat[index + 1] || null;
     });
 });
+
+/* ---------- Balāghah: spot the device for this lesson's devices ---------- */
+function newSpot() {
+    const items = spotData.drills.filter(item => spotData.devices[item.device].lessons.includes(lesson.value.id));
+    spot.value = shuffle(items).map(item => spotQuestion(item, spotData));
+    spotRound.value += 1;
+}
 
 /* ---------- passages (Iʿrab level) ---------- */
 const passageAyahs = computed(() => {
@@ -159,6 +174,21 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
                 <n-tabs v-model:value="tab" type="line" animated>
                     <n-tab-pane v-if="drills?.items.length" name="drills" :tab="`Writing drills (${drills.items.length})`">
                         <drill-runner :drills="drills.items" :topics="drills.topics" />
+                    </n-tab-pane>
+                    <n-tab-pane v-if="spot.length" name="spot" :tab="`Spot the device (${spot.length})`">
+                        <quiz-runner :key="spotRound" :questions="spot" @answer="answer => recordDrill(answer.ref, answer.right)">
+                            <template #result="{ answers }">
+                                <n-result :status="answers.every(a => a.right) ? 'success' : 'info'" :title="`${answers.filter(a => a.right).length} of ${answers.length} correct`"
+                                    description="More ayahs from every chapter are in Practice.">
+                                    <template #footer>
+                                        <n-space justify="center">
+                                            <n-button @click="newSpot">Try again</n-button>
+                                            <router-link to="/practice?tab=spot"><n-button type="primary" secondary>Practise all devices</n-button></router-link>
+                                        </n-space>
+                                    </template>
+                                </n-result>
+                            </template>
+                        </quiz-runner>
                     </n-tab-pane>
                     <n-tab-pane name="quiz" tab="Lesson check">
                         <quiz-runner :questions="content.quiz" @finish="finishQuiz">

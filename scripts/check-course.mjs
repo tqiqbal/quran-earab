@@ -50,8 +50,33 @@ for (const drill of drills.drills) {
 }
 for (const [id, topic] of drillTopics) if (!drills.drills.some(drill => drill.topic === topic)) problems.push(`${id}: no drills for topic ${topic}`);
 
+// Balāghah spot-the-device drills: known devices and lessons, and Arabic that matches the local ayah text exactly.
+const spot = read('course/balaghah-drills.json');
+const spotIds = new Set();
+const ayahText = {};
+const localAyah = (surah, ayah) => {
+    ayahText[surah] ??= read(`data/surah-${surah}.json`).ayahs;
+    return ayahText[surah].find(item => item.ayahNo === ayah)?.arabic || '';
+};
+for (const [key, device] of Object.entries(spot.devices)) {
+    if (!spot.branches[device.branch]) problems.push(`Device ${key} has unknown branch ${device.branch}`);
+    for (const lesson of device.lessons) if (!ids.has(lesson)) problems.push(`Device ${key} links to missing lesson ${lesson}`);
+    if (spot.drills.filter(item => item.device === key).length < 2) problems.push(`Device ${key} has fewer than two drills`);
+}
+for (const branch of Object.keys(spot.branches)) if (Object.values(spot.devices).filter(device => device.branch === branch).length < 4) problems.push(`Branch ${branch} needs four devices for the options`);
+for (const item of spot.drills) {
+    if (spotIds.has(item.id)) problems.push(`Duplicate spot drill ${item.id}`);
+    spotIds.add(item.id);
+    if (!spot.devices[item.device]) problems.push(`Spot drill ${item.id} has unknown device ${item.device}`);
+    for (const field of ['look', 'why', 'ar']) if (!item[field]) problems.push(`Spot drill ${item.id} has no ${field}`);
+    const parts = String(item.ar).split(/\s*﴿[٠-٩]+﴾\s*/);
+    const last = item.to || item.ayah;
+    if (parts.length !== last - item.ayah + 1) problems.push(`Spot drill ${item.id}: one excerpt per ayah`);
+    parts.forEach((part, i) => { if (!localAyah(item.surah, item.ayah + i).includes(part)) problems.push(`Spot drill ${item.id}: text not found in ${item.surah}:${item.ayah + i}`); });
+}
+
 if (problems.length) {
     console.error(problems.join('\n'));
     process.exit(1);
 }
-console.log(`Course OK: ${curriculum.levels.length} levels, ${lessons} lessons, ${questions} quiz questions, ${drills.drills.length} drills, ${glossary.length} glossary terms.`);
+console.log(`Course OK: ${curriculum.levels.length} levels, ${lessons} lessons, ${questions} quiz questions, ${drills.drills.length} Sarf drills, ${spot.drills.length} Balāghah drills, ${glossary.length} glossary terms.`);

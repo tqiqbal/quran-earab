@@ -1,0 +1,524 @@
+{
+  "branches": {
+    "bayan": "ʿIlm al-bayān: imagery",
+    "maani": "ʿIlm al-maʿānī: shaping the sentence",
+    "badi": "ʿIlm al-badīʿ: beautifying speech"
+  },
+  "devices": {
+    "tashbih": {
+      "name": "Tashbīh",
+      "arabic": "تَشْبِيه",
+      "branch": "bayan",
+      "lessons": [
+        "b1-components",
+        "b1-varieties",
+        "b1-other",
+        "b4-bayan"
+      ]
+    },
+    "istiarah": {
+      "name": "Istiʿārah",
+      "arabic": "اسْتِعَارَة",
+      "branch": "bayan",
+      "lessons": [
+        "b2-istiarah",
+        "b2-types",
+        "b2-clues",
+        "b4-bayan"
+      ]
+    },
+    "mursal": {
+      "name": "Majāz mursal",
+      "arabic": "مَجَاز مُرْسَل",
+      "branch": "bayan",
+      "lessons": [
+        "b3-majaz",
+        "b3-mursal",
+        "b4-bayan"
+      ]
+    },
+    "aqli": {
+      "name": "Majāz ʿaqlī",
+      "arabic": "مَجَاز عَقْلِيّ",
+      "branch": "bayan",
+      "lessons": [
+        "b3-aqli",
+        "b4-bayan"
+      ]
+    },
+    "kinayah": {
+      "name": "Kināyah",
+      "arabic": "كِنَايَة",
+      "branch": "bayan",
+      "lessons": [
+        "b4-kinayah",
+        "b4-bayan"
+      ]
+    },
+    "khabar": {
+      "name": "Emphasised khabar",
+      "arabic": "خَبَر مُؤَكَّد",
+      "branch": "maani",
+      "lessons": [
+        "b5-khabar"
+      ]
+    },
+    "insha": {
+      "name": "Inshāʾ for another purpose",
+      "arabic": "إِنْشَاء لِغَرَضٍ آخَر",
+      "branch": "maani",
+      "lessons": [
+        "b5-insha"
+      ]
+    },
+    "ijaz": {
+      "name": "Ījāz al-qiṣar",
+      "arabic": "إِيجَاز الْقِصَر",
+      "branch": "maani",
+      "lessons": [
+        "b6-ijaz"
+      ]
+    },
+    "hadhf": {
+      "name": "Ījāz al-ḥadhf",
+      "arabic": "إِيجَاز الْحَذْف",
+      "branch": "maani",
+      "lessons": [
+        "b6-hadhf",
+        "b6-letters"
+      ]
+    },
+    "itnab": {
+      "name": "Iṭnāb",
+      "arabic": "إِطْنَاب",
+      "branch": "maani",
+      "lessons": [
+        "b7-itnab-1",
+        "b7-itnab-2"
+      ]
+    },
+    "taqdim": {
+      "name": "Taqdīm",
+      "arabic": "تَقْدِيم",
+      "branch": "maani",
+      "lessons": [
+        "b8-taqdim"
+      ]
+    },
+    "jinas": {
+      "name": "Jinās",
+      "arabic": "جِنَاس",
+      "branch": "badi",
+      "lessons": [
+        "b9-jinas"
+      ]
+    },
+    "saj": {
+      "name": "Sajʿ",
+      "arabic": "سَجْع",
+      "branch": "badi",
+      "lessons": [
+        "b10-saj"
+      ]
+    },
+    "tibaq": {
+      "name": "Ṭibāq or muqābalah",
+      "arabic": "طِبَاق / مُقَابَلَة",
+      "branch": "badi",
+      "lessons": [
+        "b11-tibaq"
+      ]
+    },
+    "hakim": {
+      "name": "Uslūb al-ḥakīm",
+      "arabic": "أُسْلُوب الْحَكِيم",
+      "branch": "badi",
+      "lessons": [
+        "b12-hakim"
+      ]
+    },
+    "tahakkum": {
+      "name": "Tahakkum",
+      "arabic": "تَهَكُّم",
+      "branch": "badi",
+      "lessons": [
+        "b13-tahakkum"
+      ]
+    }
+  },
+  "drills": [
+    {
+      "id": "ships-mountains",
+      "device": "tashbih",
+      "surah": 55,
+      "ayah": 24,
+      "ar": "فِى ٱلْبَحْرِ كَٱلْأَعْلَـٰمِ",
+      "look": "the ships at sea",
+      "why": "The ships are the mushabbah and towering landmarks the mushabbah bihi, joined by the adāt كَ. Their size is the unstated wajh ash-shabah, so this is a tashbīh mujmal."
+    },
+    {
+      "id": "wool",
+      "device": "tashbih",
+      "surah": 101,
+      "ayah": 5,
+      "ar": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ",
+      "look": "the mountains on the Last Day",
+      "why": "Both pillars are named, the mountains and carded wool, with كَ between them. Nothing is borrowed: it is a stated likeness, so it is tashbīh."
+    },
+    {
+      "id": "locusts",
+      "device": "tashbih",
+      "surah": 54,
+      "ayah": 7,
+      "ar": "كَأَنَّهُمْ جَرَادٌ مُّنتَشِرٌ",
+      "look": "the people leaving their graves",
+      "why": "كَأَنَّ is an adāt of tashbīh. People pouring out in great numbers are likened to spreading locusts."
+    },
+    {
+      "id": "night-garment",
+      "device": "tashbih",
+      "surah": 78,
+      "ayah": 10,
+      "ar": "وَجَعَلْنَا ٱلَّيْلَ لِبَاسًا",
+      "look": "the night",
+      "why": "The night is likened to clothing that covers. There is no adāt and no wajh: a tashbīh balīgh, the most compressed kind."
+    },
+    {
+      "id": "kindled-fire",
+      "device": "tashbih",
+      "surah": 2,
+      "ayah": 17,
+      "ar": "مَثَلُهُمْ كَمَثَلِ ٱلَّذِى ٱسْتَوْقَدَ نَارًا",
+      "look": "the hypocrites",
+      "why": "A whole scene, someone who lights a fire and is then left in darkness, is likened to the hypocrites' state. A likeness drawn from a scene is tashbīh at-tamthīl."
+    },
+    {
+      "id": "darkness-light",
+      "device": "istiarah",
+      "surah": 14,
+      "ayah": 1,
+      "ar": "لِتُخْرِجَ ٱلنَّاسَ مِنَ ٱلظُّلُمَـٰتِ إِلَى ٱلنُّورِ",
+      "look": "darkness and light",
+      "why": "Misguidance and guidance are not named. Only the borrowed words, darkness and light, remain. The mushabbah is dropped, so this is an istiʿārah taṣrīḥiyyah."
+    },
+    {
+      "id": "anger-silent",
+      "device": "istiarah",
+      "surah": 7,
+      "ayah": 154,
+      "ar": "وَلَمَّا سَكَتَ عَن مُّوسَى ٱلْغَضَبُ",
+      "look": "the anger",
+      "why": "Anger is spoken of as a person who falls silent. The person is never named, only one of its traits, silence: an istiʿārah makniyyah."
+    },
+    {
+      "id": "strip-day",
+      "device": "istiarah",
+      "surah": 36,
+      "ayah": 37,
+      "ar": "ٱلَّيْلُ نَسْلَخُ مِنْهُ ٱلنَّهَارَ",
+      "look": "the night and the day",
+      "why": "نَسْلَخُ is used for stripping a hide. Daylight is peeled away from the night like a skin, and only the borrowed verb shows the likeness."
+    },
+    {
+      "id": "truth-hurled",
+      "device": "istiarah",
+      "surah": 21,
+      "ayah": 18,
+      "ar": "بَلْ نَقْذِفُ بِٱلْحَقِّ عَلَى ٱلْبَـٰطِلِ فَيَدْمَغُهُۥ",
+      "look": "truth and falsehood",
+      "why": "Truth is hurled like a missile that strikes falsehood's skull. Neither the missile nor the head is named; only the verbs borrowed from them are kept."
+    },
+    {
+      "id": "fingers-ears",
+      "device": "mursal",
+      "surah": 71,
+      "ayah": 7,
+      "ar": "جَعَلُوٓا۟ أَصَـٰبِعَهُمْ فِىٓ ءَاذَانِهِمْ",
+      "look": "the fingers",
+      "why": "Only fingertips go into ears, yet the whole finger is named. The whole stands for a part. The link is not likeness, so it is majāz mursal."
+    },
+    {
+      "id": "free-neck",
+      "device": "mursal",
+      "surah": 90,
+      "ayah": 13,
+      "ar": "فَكُّ رَقَبَةٍ",
+      "look": "the neck",
+      "why": "Freeing a neck means freeing a slave. A part, the neck, stands for the whole person: majāz mursal."
+    },
+    {
+      "id": "tongue-honour",
+      "device": "mursal",
+      "surah": 26,
+      "ayah": 84,
+      "ar": "وَٱجْعَل لِّى لِسَانَ صِدْقٍ فِى ٱلْـَٔاخِرِينَ",
+      "look": "the tongue",
+      "why": "The tongue is the tool of speech, so \"a tongue of truth\" means honest praise spoken by later generations. The tool stands for what it produces."
+    },
+    {
+      "id": "in-bliss",
+      "device": "mursal",
+      "surah": 82,
+      "ayah": 13,
+      "ar": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ",
+      "look": "the bliss",
+      "why": "The righteous are \"in bliss\", meaning in the Garden where bliss is found. The state stands for its place."
+    },
+    {
+      "id": "trade-profit",
+      "device": "aqli",
+      "surah": 2,
+      "ayah": 16,
+      "ar": "فَمَا رَبِحَت تِّجَـٰرَتُهُمْ",
+      "look": "the trade",
+      "why": "Trade does not profit; traders do. The verb is pinned on the trade, something tied to the doer, not the doer itself: majāz ʿaqlī."
+    },
+    {
+      "id": "day-grey",
+      "device": "aqli",
+      "surah": 73,
+      "ayah": 17,
+      "ar": "يَوْمًا يَجْعَلُ ٱلْوِلْدَٰنَ شِيبًا",
+      "look": "the Day",
+      "why": "Allah is the real doer. Whitening children's hair is attributed to the Day, the time in which it happens: majāz ʿaqlī."
+    },
+    {
+      "id": "verses-faith",
+      "device": "aqli",
+      "surah": 8,
+      "ayah": 2,
+      "ar": "وَإِذَا تُلِيَتْ عَلَيْهِمْ ءَايَـٰتُهُۥ زَادَتْهُمْ إِيمَـٰنًا",
+      "look": "the verses",
+      "why": "The increase in faith is attributed to the verses, its cause, not to Allah who grants it: majāz ʿaqlī."
+    },
+    {
+      "id": "hands-spread",
+      "device": "kinayah",
+      "surah": 5,
+      "ayah": 64,
+      "ar": "يَدُ ٱللَّهِ مَغْلُولَةٌ ۚ غُلَّتْ أَيْدِيهِمْ وَلُعِنُوا۟ بِمَا قَالُوا۟ ۘ بَلْ يَدَاهُ مَبْسُوطَتَانِ",
+      "look": "the hands",
+      "why": "A chained hand is not about hands: the claim is an indirect way of saying stingy, and the reply \"His hands are spread wide\" says generous. Meaning reached by a known consequence is kināyah."
+    },
+    {
+      "id": "bite-fingertips",
+      "device": "kinayah",
+      "surah": 3,
+      "ayah": 119,
+      "ar": "عَضُّوا۟ عَلَيْكُمُ ٱلْأَنَامِلَ مِنَ ٱلْغَيْظِ",
+      "look": "the biting",
+      "why": "Biting fingertips is what an enraged person does. The ayah names the action to convey the fury behind it: kināyah."
+    },
+    {
+      "id": "we-guard",
+      "device": "khabar",
+      "surah": 15,
+      "ayah": 9,
+      "ar": "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَـٰفِظُونَ",
+      "look": "the statement",
+      "why": "إِنَّ twice, the pronoun نَحْنُ and the lām on لَحَافِظُونَ stack emphasis. This is speech shaped for listeners who doubt it, a khabar inkārī."
+    },
+    {
+      "id": "sincere-advisers",
+      "device": "khabar",
+      "surah": 12,
+      "ayah": 11,
+      "ar": "وَإِنَّا لَهُۥ لَنَـٰصِحُونَ",
+      "look": "the brothers' claim",
+      "why": "إِنَّ and the lām of emphasis answer a father they expect to doubt them. The level of emphasis fits a doubting listener."
+    },
+    {
+      "id": "how-disbelieve",
+      "device": "insha",
+      "surah": 2,
+      "ayah": 28,
+      "ar": "كَيْفَ تَكْفُرُونَ بِٱللَّهِ",
+      "look": "the question",
+      "why": "No answer is sought. The question expresses astonishment and rebuke at disbelief, a question used for another purpose."
+    },
+    {
+      "id": "reward-good",
+      "device": "insha",
+      "surah": 55,
+      "ayah": 60,
+      "ar": "هَلْ جَزَآءُ ٱلْإِحْسَـٰنِ إِلَّا ٱلْإِحْسَـٰنُ",
+      "look": "the question",
+      "why": "هَلْ with إِلَّا means \"the reward of good is nothing but good\". A question used to state a negation."
+    },
+    {
+      "id": "be-stones",
+      "device": "insha",
+      "surah": 17,
+      "ayah": 50,
+      "ar": "قُلْ كُونُوا۟ حِجَارَةً أَوْ حَدِيدًا",
+      "look": "the command",
+      "why": "They cannot become stone or iron. The command shows their helplessness, not a task to carry out: a command used for another purpose."
+    },
+    {
+      "id": "take-pardon",
+      "device": "ijaz",
+      "surah": 7,
+      "ayah": 199,
+      "ar": "خُذِ ٱلْعَفْوَ وَأْمُرْ بِٱلْعُرْفِ وَأَعْرِضْ عَنِ ٱلْجَـٰهِلِينَ",
+      "look": "the whole ayah",
+      "why": "In a few words the ayah gathers forgiving, commanding good and not answering the ignorant: a whole code of conduct. Many meanings packed into few words, with nothing dropped, is ījāz al-qiṣar."
+    },
+    {
+      "id": "strike-rock",
+      "device": "hadhf",
+      "surah": 2,
+      "ayah": 60,
+      "ar": "فَقُلْنَا ٱضْرِب بِّعَصَاكَ ٱلْحَجَرَ ۖ فَٱنفَجَرَتْ",
+      "look": "what happens between the command and the gushing",
+      "why": "\"So he struck, and\" is left out between the command and the gushing. A dropped sentence the reader supplies is ījāz al-ḥadhf."
+    },
+    {
+      "id": "never-cease",
+      "device": "hadhf",
+      "surah": 12,
+      "ayah": 85,
+      "ar": "تَٱللَّهِ تَفْتَؤُا۟ تَذْكُرُ يُوسُفَ",
+      "look": "the verb تَفْتَؤُا",
+      "why": "تَفْتَؤُا means \"you will never cease\", with the negating لَا dropped after the oath. Dropping a letter is a form of ījāz al-ḥadhf."
+    },
+    {
+      "id": "angels-spirit",
+      "device": "itnab",
+      "surah": 97,
+      "ayah": 4,
+      "ar": "تَنَزَّلُ ٱلْمَلَـٰٓئِكَةُ وَٱلرُّوحُ",
+      "look": "the angels and the Spirit",
+      "why": "The Spirit, Jibrīl, is one of the angels, yet he is named again after them. Naming the special after the general to honour it is iṭnāb."
+    },
+    {
+      "id": "you-will-know",
+      "device": "itnab",
+      "surah": 102,
+      "ayah": 3,
+      "to": 4,
+      "ar": "كَلَّا سَوْفَ تَعْلَمُونَ ﴿٣﴾ ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+      "look": "the repeated warning",
+      "why": "The same warning comes twice, the second time with ثُمَّ. Repetition for warning and emphasis is iṭnāb by takrār."
+    },
+    {
+      "id": "to-us-return",
+      "device": "taqdim",
+      "surah": 88,
+      "ayah": 25,
+      "ar": "إِنَّ إِلَيْنَآ إِيَابَهُمْ",
+      "look": "the word order",
+      "why": "إِلَيْنَا comes before إِيَابَهُمْ, its subject. Bringing it forward means \"to Us alone is their return\": taqdīm for exclusivity."
+    },
+    {
+      "id": "on-allah-rely",
+      "device": "taqdim",
+      "surah": 7,
+      "ayah": 89,
+      "ar": "عَلَى ٱللَّهِ تَوَكَّلْنَا",
+      "look": "the word order",
+      "why": "عَلَى ٱللَّهِ is brought before its verb. The sense becomes \"on Allah alone we rely\": taqdīm for exclusivity."
+    },
+    {
+      "id": "forbid-avoid",
+      "device": "jinas",
+      "surah": 6,
+      "ayah": 26,
+      "ar": "وَهُمْ يَنْهَوْنَ عَنْهُ وَيَنْـَٔوْنَ عَنْهُ",
+      "look": "يَنْهَوْنَ and يَنْـَٔوْنَ",
+      "why": "The two verbs differ in a single letter, hā and hamzah, while their meanings differ: forbidding others, and keeping away themselves. Near-identical words side by side are jinās."
+    },
+    {
+      "id": "raised-thrones",
+      "device": "saj",
+      "surah": 88,
+      "ayah": 13,
+      "to": 14,
+      "ar": "فِيهَا سُرُرٌ مَّرْفُوعَةٌ ﴿١٣﴾ وَأَكْوَابٌ مَّوْضُوعَةٌ",
+      "look": "the two ayah endings",
+      "why": "مَّرْفُوعَةٌ and مَّوْضُوعَةٌ share a pattern and a rhyme, closing two short ayahs alike. Matching endings are sajʿ, called fāṣilah in the Quran."
+    },
+    {
+      "id": "awake-asleep",
+      "device": "tibaq",
+      "surah": 18,
+      "ayah": 18,
+      "ar": "وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُودٌ",
+      "look": "أَيْقَاظًا and رُقُودٌ",
+      "why": "Awake and asleep, two opposites set side by side: ṭibāq."
+    },
+    {
+      "id": "good-foul",
+      "device": "tibaq",
+      "surah": 7,
+      "ayah": 157,
+      "ar": "وَيُحِلُّ لَهُمُ ٱلطَّيِّبَـٰتِ وَيُحَرِّمُ عَلَيْهِمُ ٱلْخَبَـٰٓئِثَ",
+      "look": "the two halves",
+      "why": "Makes lawful against forbids, and good things against foul things. A series of opposites matched in order is muqābalah."
+    },
+    {
+      "id": "lord-of-worlds",
+      "device": "hakim",
+      "surah": 26,
+      "ayah": 23,
+      "to": 24,
+      "ar": "قَالَ فِرْعَوْنُ وَمَا رَبُّ ٱلْعَـٰلَمِينَ ﴿٢٣﴾ قَالَ رَبُّ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَآ",
+      "look": "Mūsā's answer",
+      "why": "Firʿawn asks \"what\" the Lord is, as if about a substance. Mūsā answers with what can be known, His lordship over all creation. Turning a question to the more fitting answer is uslūb al-ḥakīm."
+    },
+    {
+      "id": "tidings-pain",
+      "device": "tahakkum",
+      "surah": 4,
+      "ayah": 138,
+      "ar": "بَشِّرِ ٱلْمُنَـٰفِقِينَ بِأَنَّ لَهُمْ عَذَابًا أَلِيمًا",
+      "look": "the word بَشِّرْ",
+      "why": "Glad tidings are for good news, yet here they announce painful punishment. Using the words of honour to mock is tahakkum."
+    },
+    {
+      "id": "justice-goodness",
+      "device": "ijaz",
+      "surah": 16,
+      "ayah": 90,
+      "ar": "إِنَّ ٱللَّهَ يَأْمُرُ بِٱلْعَدْلِ وَٱلْإِحْسَـٰنِ وَإِيتَآئِ ذِى ٱلْقُرْبَىٰ",
+      "look": "the three commands",
+      "why": "Justice, excellence and giving to relatives cover a person's duties to everyone around them in a handful of words. Wide meaning in few words is ījāz al-qiṣar."
+    },
+    {
+      "id": "saba-naba",
+      "device": "jinas",
+      "surah": 27,
+      "ayah": 22,
+      "ar": "وَجِئْتُكَ مِن سَبَإٍۭ بِنَبَإٍ يَقِينٍ",
+      "look": "سَبَإٍ and بِنَبَإٍ",
+      "why": "Saba' and naba' (news) match in sound but for their first letter, and their meanings are unrelated. Sound alike, sense apart: jinās."
+    },
+    {
+      "id": "dignity-stages",
+      "device": "saj",
+      "surah": 71,
+      "ayah": 13,
+      "to": 14,
+      "ar": "مَّا لَكُمْ لَا تَرْجُونَ لِلَّهِ وَقَارًا ﴿١٣﴾ وَقَدْ خَلَقَكُمْ أَطْوَارًا",
+      "look": "the two ayah endings",
+      "why": "وَقَارًا and أَطْوَارًا end on the same sound, closing the two ayahs in rhyme: sajʿ, or fāṣilah."
+    },
+    {
+      "id": "new-moons",
+      "device": "hakim",
+      "surah": 2,
+      "ayah": 189,
+      "ar": "يَسْـَٔلُونَكَ عَنِ ٱلْأَهِلَّةِ ۖ قُلْ هِىَ مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ",
+      "look": "the answer",
+      "why": "They ask about the new moons, perhaps why they wax and wane. The answer turns to what benefits them: the moons mark times for people and for Hajj. A wiser answer than the question asked for is uslūb al-ḥakīm."
+    },
+    {
+      "id": "forbearing",
+      "device": "tahakkum",
+      "surah": 11,
+      "ayah": 87,
+      "ar": "إِنَّكَ لَأَنتَ ٱلْحَلِيمُ ٱلرَّشِيدُ",
+      "look": "how they address Shuʿayb",
+      "why": "His people call him forbearing and right-minded right after mocking his prayer. The praise is meant as a sneer: tahakkum."
+    }
+  ]
+}
