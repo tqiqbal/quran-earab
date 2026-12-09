@@ -1,8 +1,9 @@
 <script setup>
-import { computed, ref } from 'vue';
+import { computed, onBeforeUnmount, ref } from 'vue';
 import { RouterLink } from 'vue-router';
-import { NCard, NForm, NFormItem, NInput, NButton, NSpace, NAlert, NStatistic, NTabs, NTab, NDivider, NSpin } from 'naive-ui';
-import { auth, authRedirect, accountsEnabled, googleSignIn, displayName, streak, progress } from '../store/progress.js';
+import { NCard, NForm, NFormItem, NInput, NButton, NSpace, NAlert, NStatistic, NTabs, NTab, NDivider, NSpin, NIcon, useDialog } from 'naive-ui';
+import { CloudDoneOutline, CloudOfflineOutline, CloudUploadOutline, SyncOutline, DownloadOutline, PushOutline } from '@vicons/ionicons5';
+import { auth, sync, syncNow, exportProgress, importProgress, authRedirect, accountsEnabled, googleSignIn, displayName, streak, progress } from '../store/progress.js';
 
 const tab = ref('signin');
 const form = ref({ name: '', email: '', password: '' });
@@ -73,6 +74,52 @@ async function google() {
     }
 }
 const avatar = computed(() => auth.user?.user_metadata?.avatar_url || '');
+
+// "Synced 3 minutes ago", refreshed each half minute.
+const now = ref(Date.now());
+const clock = setInterval(() => { now.value = Date.now(); }, 30000);
+onBeforeUnmount(() => clearInterval(clock));
+function ago(iso) {
+    const seconds = Math.max(0, (now.value - new Date(iso)) / 1000);
+    if (seconds < 60) return 'just now';
+    const minutes = Math.round(seconds / 60);
+    if (minutes < 60) return `${minutes} minute${minutes === 1 ? '' : 's'} ago`;
+    const hours = Math.round(minutes / 60);
+    if (hours < 24) return `${hours} hour${hours === 1 ? '' : 's'} ago`;
+    return `on ${new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}`;
+}
+const syncLine = computed(() => {
+    switch (sync.status) {
+        case 'syncing': return 'Syncing…';
+        case 'pending': return 'Saving your latest changes…';
+        case 'offline': return 'Offline. Saved here, and will sync when you reconnect.';
+        case 'error': return `Could not sync: ${sync.error}`;
+        default: return sync.syncedAt ? `Synced ${ago(sync.syncedAt)}` : 'Not synced yet';
+    }
+});
+
+const dialog = useDialog();
+const picker = ref(null);
+async function restore(event) {
+    const file = event.target.files?.[0];
+    event.target.value = '';
+    if (!file) return;
+    try {
+        const gained = await importProgress(file);
+        notice.value = { type: 'success', text: gained
+            ? `Backup added: ${gained} more completed lesson${gained === 1 ? '' : 's'}.`
+            : 'Backup added. Nothing in it was new, so your progress is unchanged.' };
+    } catch (error) {
+        notice.value = { type: 'error', text: error.message };
+    }
+}
+const chooseBackup = () => dialog.info({
+    title: 'Add progress from a backup?',
+    content: 'The backup is combined with the progress you have now. Completed lessons and best scores are kept from both, so nothing is lost.',
+    positiveText: 'Choose file',
+    negativeText: 'Cancel',
+    onPositiveClick: () => picker.value?.click()
+});
 const signOut = () => auth.client.auth.signOut();
 </script>
 
@@ -122,7 +169,17 @@ const signOut = () => auth.client.auth.signOut();
                         <p class="muted small">{{ auth.user.email }}</p>
                     </div>
                 </div>
-                <p class="muted">Your progress syncs to every device where you sign in.</p>
+                <div class="sync-row" :class="sync.status" role="status">
+                    <n-icon size="18" aria-hidden="true">
+                        <sync-outline v-if="sync.status === 'syncing' || sync.status === 'pending'" class="spin" />
+                        <cloud-offline-outline v-else-if="sync.status === 'offline' || sync.status === 'error'" />
+                        <cloud-done-outline v-else-if="sync.syncedAt" />
+                        <cloud-upload-outline v-else />
+                    </n-icon>
+                    <span>{{ syncLine }}</span>
+                    <n-button v-if="!['syncing', 'pending'].includes(sync.status)" text size="small" class="sync-now" @click="syncNow">Sync now</n-button>
+                </div>
+                <p class="muted small">Your progress syncs to every device where you sign in.</p>
                 <n-space style="margin-top: 1rem">
                     <router-link to="/learn"><n-button type="primary">Continue learning</n-button></router-link>
                     <n-button @click="signOut">Sign out</n-button>
@@ -169,6 +226,21 @@ const signOut = () => auth.client.auth.signOut();
                 </div>
             </template>
         </n-card>
+
+        <n-card title="Backup" class="backup">
+            <p class="muted">Download your progress as a file to keep a copy, or to move it to a browser where you don't sign in. Adding a backup combines it with your current progress.</p>
+            <n-space style="margin-top: .75rem">
+                <n-button @click="exportProgress">
+                    <template #icon><n-icon><download-outline /></n-icon></template>
+                    Download backup
+                </n-button>
+                <n-button @click="chooseBackup">
+                    <template #icon><n-icon><push-outline /></n-icon></template>
+                    Add from backup
+                </n-button>
+            </n-space>
+            <input ref="picker" type="file" accept="application/json,.json" hidden @change="restore">
+        </n-card>
     </div>
 </template>
 
@@ -182,6 +254,14 @@ const signOut = () => auth.client.auth.signOut();
 .forgot { display: flex; justify-content: flex-end; margin: .35rem 0 1rem; }
 .signed-in { display: flex; align-items: center; gap: .85rem; margin-bottom: .75rem; }
 .signed-in .small { margin: 0; }
+.sync-row { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; padding: .6rem .8rem; border-radius: 8px; background: var(--surface-2); color: var(--ink-2); font-size: .9rem; }
+.sync-row.synced .n-icon, .sync-row.idle .n-icon { color: var(--right); }
+.sync-row.offline .n-icon, .sync-row.error .n-icon { color: var(--accent); }
+.sync-now { margin-left: auto; }
+.spin { animation: spin 1.2s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spin { animation: none; } }
+.backup { margin-top: 1rem; }
 .avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; }
 .avatar.initial { display: grid; place-items: center; background: var(--brand-soft); color: var(--brand); font-weight: 600; font-size: 1.1rem; }
 .small { font-size: .875rem; margin-top: .4rem; }
