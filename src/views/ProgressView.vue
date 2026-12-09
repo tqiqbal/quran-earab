@@ -3,6 +3,7 @@ import { computed, h } from 'vue';
 import { RouterLink } from 'vue-router';
 import { NCard, NGrid, NGi, NStatistic, NProgress, NHeatmap, NDataTable, NButton, NEmpty, NSpace, NTag, useDialog, useMessage } from 'naive-ui';
 import { useCourse } from '../lib/useCourse.js';
+import SignInPrompt from '../components/SignInPrompt.vue';
 import { drillKind, hasCheckpoint, curriculum } from '../lib/course.js';
 import { progress, streak, longestStreak, xp, resetProgress, auth, review } from '../store/progress.js';
 
@@ -72,6 +73,8 @@ function confirmReset() {
             <h1>Your progress</h1>
             <p>Everything you complete is saved {{ auth.user ? 'to your account and synced across devices' : 'in this browser' }}.</p>
         </header>
+
+        <sign-in-prompt />
 
         <n-grid cols="2 s:3 l:6" responsive="screen" :x-gap="12" :y-gap="12">
             <n-gi><n-card size="small"><n-statistic label="Lessons" :value="doneCount"><template #suffix>/ {{ lessons.length }}</template></n-statistic></n-card></n-gi>
