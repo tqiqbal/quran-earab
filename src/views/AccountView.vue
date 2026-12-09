@@ -1,8 +1,8 @@
 <script setup>
-import { computed, onBeforeUnmount, ref } from 'vue';
+import { computed, onBeforeUnmount, ref, watch } from 'vue';
 import { RouterLink } from 'vue-router';
 import { NCard, NForm, NFormItem, NInput, NButton, NSpace, NAlert, NStatistic, NTabs, NTab, NDivider, NSpin, NIcon, useDialog } from 'naive-ui';
-import { CloudDoneOutline, CloudOfflineOutline, CloudUploadOutline, SyncOutline, DownloadOutline, PushOutline } from '@vicons/ionicons5';
+import { CloudDoneOutline, CloudOfflineOutline, CloudUploadOutline, SyncOutline, DownloadOutline, PushOutline, KeyOutline, MailOutline, ArrowBackOutline } from '@vicons/ionicons5';
 import { auth, sync, syncNow, deleteAccount, exportProgress, importProgress, authRedirect, accountsEnabled, googleSignIn, displayName, streak, progress } from '../store/progress.js';
 
 const tab = ref('signin');
@@ -21,7 +21,9 @@ const friendly = error => /fetch|network/i.test(error.message)
 // A reset link sets auth.recovering; a sign-in link that failed (expired, or opened in another browser) sets auth.error.
 const recovering = computed({ get: () => auth.recovering, set: value => { auth.recovering = value; } });
 if (auth.error) {
-    notice.value = { type: 'error', text: `${auth.error}. Sign in again, or ask for a new link.` };
+    notice.value = { type: 'error', text: /expired|invalid/i.test(auth.error)
+        ? 'That link has expired or was already used. Links work once, for an hour, in the browser that asked for them. Sign in, or ask for a new link.'
+        : `${auth.error}. Sign in again, or ask for a new link.` };
     auth.error = null;
 }
 
@@ -45,23 +47,74 @@ async function submit() {
     }
 }
 
-async function reset() {
-    if (!form.value.email) {
-        notice.value = { type: 'warning', text: 'Enter your email first, then choose “Forgot password?”.' };
-        return;
-    }
-    const { error } = await auth.client.auth.resetPasswordForEmail(form.value.email, { redirectTo: authRedirect('/account') });
-    notice.value = error ? { type: 'error', text: friendly(error) } : { type: 'success', text: 'If that address has an account, a reset link is on its way.' };
+// Forgot password: 'form' is sign in / create account, 'reset' asks for the email, 'sent' says what to do next.
+const mode = ref('form');
+const sentTo = ref('');
+const cooldown = ref(0);
+let cooldownTimer = null;
+function startCooldown() {
+    cooldown.value = 60;
+    clearInterval(cooldownTimer);
+    cooldownTimer = setInterval(() => {
+        if (--cooldown.value <= 0) clearInterval(cooldownTimer);
+    }, 1000);
+}
+watch(() => auth.user, user => {
+    if (user) mode.value = 'form';
+});
+function forgot() {
+    notice.value = null;
+    mode.value = 'reset';
+}
+function backToSignIn() {
+    notice.value = null;
+    tab.value = 'signin';
+    mode.value = 'form';
 }
 
-async function savePassword() {
-    if (newPassword.value.length < 8) return;
-    const { error } = await auth.client.auth.updateUser({ password: newPassword.value });
-    if (error) notice.value = { type: 'error', text: friendly(error) };
-    else {
-        recovering.value = false;
-        notice.value = { type: 'success', text: 'Password updated.' };
+async function sendReset() {
+    const email = form.value.email.trim();
+    if (!/^\S+@\S+\.\S+$/.test(email)) {
+        notice.value = { type: 'warning', text: 'Enter the email address you signed up with.' };
+        return;
     }
+    busy.value = true;
+    notice.value = null;
+    const { error } = await auth.client.auth.resetPasswordForEmail(email, { redirectTo: authRedirect('/account') });
+    busy.value = false;
+    if (error) {
+        notice.value = { type: 'error', text: /rate|seconds/i.test(error.message)
+            ? 'A link was sent a moment ago. Wait a minute before asking for another.'
+            : friendly(error) };
+        return;
+    }
+    sentTo.value = email;
+    mode.value = 'sent';
+    startCooldown();
+}
+
+const confirmPassword = ref('');
+const mismatch = computed(() => confirmPassword.value.length > 0 && confirmPassword.value !== newPassword.value);
+const canSave = computed(() => newPassword.value.length >= 8 && confirmPassword.value === newPassword.value);
+async function savePassword() {
+    if (!canSave.value) return;
+    busy.value = true;
+    const { error } = await auth.client.auth.updateUser({ password: newPassword.value });
+    busy.value = false;
+    if (error) {
+        notice.value = { type: 'error', text: /different from the old/i.test(error.message)
+            ? 'That is your current password. Choose a different one, or keep it and skip this step.'
+            : friendly(error) };
+        return;
+    }
+    recovering.value = false;
+    newPassword.value = confirmPassword.value = '';
+    notice.value = { type: 'success', text: 'Your password has been changed. You are signed in.' };
+}
+function keepPassword() {
+    recovering.value = false;
+    newPassword.value = confirmPassword.value = '';
+    notice.value = null;
 }
 
 const leaving = ref(false);
@@ -73,12 +126,19 @@ async function google() {
         notice.value = { type: 'error', text: friendly(error) };
     }
 }
+const heading = computed(() => {
+    if (recovering.value) return 'Reset your password';
+    return auth.user ? `Assalāmu ʿalaykum, ${displayName.value}` : 'Your account';
+});
 const avatar = computed(() => auth.user?.user_metadata?.avatar_url || '');
 
 // "Synced 3 minutes ago", refreshed each half minute.
 const now = ref(Date.now());
 const clock = setInterval(() => { now.value = Date.now(); }, 30000);
-onBeforeUnmount(() => clearInterval(clock));
+onBeforeUnmount(() => {
+    clearInterval(clock);
+    clearInterval(cooldownTimer);
+});
 function ago(iso) {
     const seconds = Math.max(0, (now.value - new Date(iso)) / 1000);
     if (seconds < 60) return 'just now';
@@ -143,16 +203,18 @@ const signOut = () => auth.client.auth.signOut();
     <div class="account">
         <header class="page-head">
             <p class="kicker">Account</p>
-            <h1>{{ auth.user ? `Assalāmu ʿalaykum, ${displayName}` : 'Your account' }}</h1>
+            <h1>{{ heading }}</h1>
         </header>
 
         <n-card>
+            <template v-if="!recovering && mode === 'form'">
             <n-space size="large" class="summary">
                 <n-statistic label="Lessons completed" :value="done" />
                 <n-statistic label="Day streak" :value="streak" />
                 <n-statistic label="Ayahs studied" :value="Object.keys(progress.ayahs).length" />
             </n-space>
             <n-divider />
+            </template>
 
             <n-alert v-if="notice" :type="notice.type" style="margin-bottom: 1rem" closable @close="notice = null">{{ notice.text }}</n-alert>
 
@@ -168,12 +230,62 @@ const signOut = () => auth.client.auth.signOut();
             </template>
 
             <template v-else-if="recovering">
-                <n-form @submit.prevent="savePassword">
-                    <n-form-item label="New password">
-                        <n-input v-model:value="newPassword" type="password" show-password-on="click" :input-props="{ autocomplete: 'new-password' }" placeholder="At least 8 characters" />
-                    </n-form-item>
-                    <n-button type="primary" attr-type="submit" :disabled="newPassword.length < 8">Save password</n-button>
-                </n-form>
+                <div class="account-form step">
+                    <n-icon size="32" class="step-icon" aria-hidden="true"><key-outline /></n-icon>
+                    <h2>Choose a new password</h2>
+                    <p class="muted">You opened a password reset link<template v-if="auth.user?.email"> for <strong>{{ auth.user.email }}</strong></template>. Enter a new password to finish.</p>
+                    <n-form class="email-form" @submit.prevent="savePassword">
+                        <!-- Lets password managers save the new password against the right account. -->
+                        <input type="email" name="email" autocomplete="username" :value="auth.user?.email || ''" hidden readonly>
+                        <n-form-item label="New password" :feedback="newPassword && newPassword.length < 8 ? 'At least 8 characters' : ''" :validation-status="newPassword && newPassword.length < 8 ? 'warning' : undefined">
+                            <n-input v-model:value="newPassword" type="password" show-password-on="click" :input-props="{ autocomplete: 'new-password' }" placeholder="At least 8 characters" />
+                        </n-form-item>
+                        <n-form-item label="Confirm new password" :feedback="mismatch ? 'The passwords do not match' : ''" :validation-status="mismatch ? 'error' : undefined">
+                            <n-input v-model:value="confirmPassword" type="password" show-password-on="click" :input-props="{ autocomplete: 'new-password' }" placeholder="Type it again" />
+                        </n-form-item>
+                        <n-button block size="large" type="primary" attr-type="submit" :disabled="!canSave" :loading="busy">Save new password</n-button>
+                    </n-form>
+                    <n-button text size="small" class="step-back" @click="keepPassword">Skip and keep my current password</n-button>
+                </div>
+            </template>
+
+            <template v-else-if="!auth.user && mode === 'reset'">
+                <div class="account-form step">
+                    <n-icon size="32" class="step-icon" aria-hidden="true"><key-outline /></n-icon>
+                    <h2>Reset your password</h2>
+                    <p class="muted">Enter the email you signed up with and we'll send you a link to choose a new password.</p>
+                    <n-form class="email-form" @submit.prevent="sendReset">
+                        <n-form-item label="Email">
+                            <n-input v-model:value="form.email" placeholder="you@example.com" :input-props="{ type: 'email', autocomplete: 'email', autofocus: true }" />
+                        </n-form-item>
+                        <n-button block size="large" type="primary" attr-type="submit" :loading="busy">Send reset link</n-button>
+                    </n-form>
+                    <n-button text size="small" class="step-back" @click="backToSignIn">
+                        <template #icon><n-icon><arrow-back-outline /></n-icon></template>
+                        Back to sign in
+                    </n-button>
+                </div>
+            </template>
+
+            <template v-else-if="!auth.user && mode === 'sent'">
+                <div class="account-form step">
+                    <n-icon size="32" class="step-icon" aria-hidden="true"><mail-outline /></n-icon>
+                    <h2>Check your email</h2>
+                    <p>If <strong>{{ sentTo }}</strong> has a Bayān account, a reset link is on its way.</p>
+                    <ol class="steps muted">
+                        <li>Open the password reset email. It comes from Supabase Auth, the service Bayān uses for sign-in.</li>
+                        <li>Choose its <em>Reset Password</em> link, in this browser. The link works once, for about an hour.</li>
+                        <li>You'll come back here to choose a new password.</li>
+                    </ol>
+                    <p class="muted small">No email after a few minutes? Check your spam folder, or send it again.</p>
+                    <n-space vertical :size="12" style="margin-top: 1rem">
+                        <n-button block :disabled="cooldown > 0" :loading="busy" @click="sendReset">{{ cooldown > 0 ? `Send again in ${cooldown}s` : 'Send again' }}</n-button>
+                        <n-button text size="small" class="step-back" @click="backToSignIn">
+                            <template #icon><n-icon><arrow-back-outline /></n-icon></template>
+                            Back to sign in
+                        </n-button>
+                    </n-space>
+                </div>
             </template>
 
             <template v-else-if="auth.user">
@@ -235,7 +347,7 @@ const signOut = () => auth.client.auth.signOut();
                             :input-props="{ autocomplete: tab === 'signup' ? 'new-password' : 'current-password' }" />
                     </n-form-item>
                     <div v-if="tab === 'signin'" class="forgot">
-                        <n-button text size="small" @click="reset">Forgot password?</n-button>
+                        <n-button text size="small" @click="forgot">Forgot password?</n-button>
                     </div>
                     <n-button block size="large" type="primary" attr-type="submit" :loading="busy">{{ tab === 'signup' ? 'Create account' : 'Sign in with email' }}</n-button>
                 </n-form>
@@ -243,7 +355,7 @@ const signOut = () => auth.client.auth.signOut();
             </template>
         </n-card>
 
-        <n-card title="Backup" class="backup">
+        <n-card v-if="!recovering && mode === 'form'" title="Backup" class="backup">
             <p class="muted">Download your progress as a file to keep a copy, or to move it to a browser where you don't sign in. Adding a backup combines it with your current progress.</p>
             <n-space style="margin-top: .75rem">
                 <n-button @click="exportProgress">
@@ -258,11 +370,11 @@ const signOut = () => auth.client.auth.signOut();
             <input ref="picker" type="file" accept="application/json,.json" hidden @change="restore">
         </n-card>
 
-        <n-card v-if="auth.user" title="Delete account" class="danger">
+        <n-card v-if="auth.user && !recovering" title="Delete account" class="danger">
             <p class="muted">Permanently delete your account and the progress saved with it. See the <router-link to="/privacy">privacy policy</router-link> for what is stored.</p>
             <n-button type="error" ghost style="margin-top: .75rem" @click="removeAccount">Delete account</n-button>
         </n-card>
-        <p v-else-if="accountsEnabled" class="muted small policy">Signing in stores your email and progress. Read the <router-link to="/privacy">privacy policy</router-link>.</p>
+        <p v-else-if="accountsEnabled && !recovering" class="muted small policy">Signing in stores your email and progress. Read the <router-link to="/privacy">privacy policy</router-link>.</p>
     </div>
 </template>
 
@@ -288,4 +400,8 @@ const signOut = () => auth.client.auth.signOut();
 .avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; }
 .avatar.initial { display: grid; place-items: center; background: var(--brand-soft); color: var(--brand); font-weight: 600; font-size: 1.1rem; }
 .small { font-size: .875rem; margin-top: .4rem; }
+.step h2 { font-size: 1.35rem; margin: .5rem 0 .35rem; }
+.step-icon { color: var(--brand); }
+.step-back { margin-top: 1rem; }
+.steps { padding-left: 1.25rem; margin: .75rem 0; line-height: 1.6; }
 </style>

@@ -379,7 +379,8 @@ export async function deleteAccount() {
     clearTimeout(pushTimer);
     const { error } = await auth.client.rpc('delete_account');
     if (error) {
-        throw new Error(error.code === 'PGRST202' || /function/i.test(error.message)
+        // PGRST202: the function is not installed. Any other error (permission, network) is shown as it is.
+        throw new Error(error.code === 'PGRST202'
             ? 'Account deletion is not set up on the server yet. Email the address on the Privacy page and it will be done for you.'
             : error.message);
     }
