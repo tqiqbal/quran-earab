@@ -1,5 +1,5 @@
 <script setup>
-import { computed, h, onBeforeUnmount, onMounted, ref } from 'vue';
+import { computed, h, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { RouterLink, RouterView, useRoute, useRouter } from 'vue-router';
 import { NLayout, NLayoutSider, NLayoutHeader, NLayoutContent, NMenu, NButton, NIcon, NDrawer, NDrawerContent, NTooltip, NTag } from 'naive-ui';
 import {
@@ -12,6 +12,13 @@ import BrandMark from './BrandMark.vue';
 
 const route = useRoute();
 const router = useRouter();
+
+// After a sign-in link has been used, reopen the page the learner started from.
+watch(() => auth.returnTo, route => {
+    if (!route) return;
+    auth.returnTo = null;
+    router.replace(route);
+}, { immediate: true });
 
 // "/" opens search from anywhere, unless the learner is typing in a field.
 function onKey(event) {

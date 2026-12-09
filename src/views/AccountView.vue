@@ -2,13 +2,12 @@
 import { computed, ref } from 'vue';
 import { RouterLink } from 'vue-router';
 import { NCard, NForm, NFormItem, NInput, NButton, NSpace, NAlert, NStatistic, NTabs, NTab, NDivider, NSpin } from 'naive-ui';
-import { auth, authReady, accountsEnabled, googleSignIn, displayName, streak, progress } from '../store/progress.js';
+import { auth, authRedirect, accountsEnabled, googleSignIn, displayName, streak, progress } from '../store/progress.js';
 
 const tab = ref('signin');
 const form = ref({ name: '', email: '', password: '' });
 const busy = ref(false);
 const notice = ref(null);
-const recovering = ref(false);
 const newPassword = ref('');
 
 const done = computed(() => Object.values(progress.lessons).filter(lesson => lesson.done).length);
@@ -18,11 +17,12 @@ const friendly = error => /fetch|network/i.test(error.message)
     ? 'The account service could not be reached. Check your connection and try again.'
     : error.message;
 
-authReady.then(client => {
-    client?.auth.onAuthStateChange(event => {
-        if (event === 'PASSWORD_RECOVERY') recovering.value = true;
-    });
-});
+// A reset link sets auth.recovering; a sign-in link that failed (expired, or opened in another browser) sets auth.error.
+const recovering = computed({ get: () => auth.recovering, set: value => { auth.recovering = value; } });
+if (auth.error) {
+    notice.value = { type: 'error', text: `${auth.error}. Sign in again, or ask for a new link.` };
+    auth.error = null;
+}
 
 async function submit() {
     const { name, email, password } = form.value;
@@ -34,7 +34,7 @@ async function submit() {
     notice.value = null;
     const client = auth.client;
     const { data, error } = tab.value === 'signup'
-        ? await client.auth.signUp({ email, password, options: { data: { display_name: name.trim() }, emailRedirectTo: location.href.split('#')[0] + '#/account' } })
+        ? await client.auth.signUp({ email, password, options: { data: { display_name: name.trim() }, emailRedirectTo: authRedirect('/account') } })
         : await client.auth.signInWithPassword({ email, password });
     busy.value = false;
     if (error) notice.value = { type: 'error', text: friendly(error) };
@@ -49,7 +49,7 @@ async function reset() {
         notice.value = { type: 'warning', text: 'Enter your email first, then choose “Forgot password?”.' };
         return;
     }
-    const { error } = await auth.client.auth.resetPasswordForEmail(form.value.email, { redirectTo: location.href.split('#')[0] + '#/account' });
+    const { error } = await auth.client.auth.resetPasswordForEmail(form.value.email, { redirectTo: authRedirect('/account') });
     notice.value = error ? { type: 'error', text: friendly(error) } : { type: 'success', text: 'If that address has an account, a reset link is on its way.' };
 }
 
@@ -63,7 +63,7 @@ async function savePassword() {
     }
 }
 
-const google = () => auth.client.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.href.split('#')[0] + '#/account' } });
+const google = () => auth.client.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: authRedirect('/account') } });
 const signOut = () => auth.client.auth.signOut();
 </script>
 
