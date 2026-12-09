@@ -32,6 +32,7 @@ Built with [Vue 3](https://vuejs.org), [Naive UI](https://www.naiveui.com) and [
 | Checkpoint | `#/checkpoint/:level` | A 15-question test drawn evenly from a level's lesson checks, new each attempt. 80% masters the level; missed questions join Review and the lessons they came from are listed |
 | Search | `#/search` | Lessons (titles, summaries and body text), glossary terms and surahs, ignoring vowel marks and accents. `2:255` opens that ayah. Press `/` anywhere, or use the header button |
 | Account | `#/account` | Optional sign-in and cross-device sync |
+| Privacy | `#/privacy` | Privacy policy (also at `privacy.html`, for Google's consent screen) |
 
 The studies, each numbered from level 1: **Reading** (1 level) · **Nahw** (13: chapters 1–20, the extra chapters on Quranic style, and topics beyond the book) · **Sarf** (6: chapters 1–13 and nisbah) · **Balāghah** (4: chapters 1–13) · **Iʿrab** (3: famous short surahs and ayahs, the rest of Juz ʿAmma, and longer passages; notes cite Nahw, Sarf and Balāghah sections). `curriculum.json` lists the studies under `tracks`; each level has a `track` and a `number` within it, and its `id` names its file. Each study follows its book chapter by chapter, using the book's terms and labels: in Nahw, mubtadaʾ, khabar and mutaʿalliq bil-khabar, the six kinds of mafʿūl, normal, light and lightest; in Sarf, jidhr, bāb and ṣīghah, the ṣarf ṣaghīr and Families II–X by their bāb names; in Balāghah, the four components of tashbīh, istiʿārah taṣrīḥiyyah and makniyyah, majāz mursal and ʿaqlī, khabar and inshāʾ, ījāz and iṭnāb, through to jinās, sajʿ and tahakkum. Explanations and examples are original; examples are taken from the Quran.
 
@@ -77,7 +78,7 @@ Run `npm run check:course` after editing. Lesson text is original to this projec
 
 Progress is saved in the browser. Accounts are optional and add sign-in and sync across devices through [Supabase](https://supabase.com).
 
-1. Create a Supabase project and run `supabase/schema.sql` in its SQL editor. It creates one `progress` table with row level security, so learners can only read and write their own row.
+1. Create a Supabase project and run `supabase/schema.sql` in its SQL editor. It creates one `progress` table with row level security, so learners can only read and write their own row, and a `delete_account()` function that lets a signed-in learner delete their own account (their progress row goes with it).
 2. Under Authentication → URL Configuration, add the site address as the site URL and as a redirect URL.
 3. Copy `.env.example` to `.env.local` and fill in the project URL and anon key. For GitHub Pages, add the same names as repository **variables** (Settings → Secrets and variables → Actions → Variables).
 4. Set `VITE_GOOGLE_SIGN_IN=true` only after enabling the Google provider in Supabase.

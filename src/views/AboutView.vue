@@ -1,4 +1,5 @@
 <script setup>
+import { RouterLink } from 'vue-router';
 import { NCard, NAlert } from 'naive-ui';
 </script>
 
@@ -27,8 +28,7 @@ import { NCard, NAlert } from 'naive-ui';
         </n-card>
 
         <n-card title="Privacy" class="section">
-            <p>Study progress is saved in your browser. If you create an account, your email address and progress are stored so they can follow you between devices; nothing else is collected and there is no tracking.</p>
-            <p>Ayah Study requests word meanings directly from Quran.com from your device; see their privacy policy for how requests are handled.</p>
+            <p>Study progress is saved in your browser. If you create an account, your email address and progress are stored so they can follow you between devices; nothing else is collected and there is no tracking. Read the full <router-link to="/privacy">privacy policy</router-link>.</p>
         </n-card>
 
         <n-card title="Contact" class="section">

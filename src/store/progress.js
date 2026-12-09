@@ -373,6 +373,31 @@ async function push() {
 
 export const syncNow = () => pull();
 
+// Deletes the learner's account and the progress stored with it (supabase/schema.sql, delete_account), then clears this browser.
+export async function deleteAccount() {
+    if (!auth.client || !auth.user) return;
+    clearTimeout(pushTimer);
+    const { error } = await auth.client.rpc('delete_account');
+    if (error) {
+        throw new Error(error.code === 'PGRST202' || /function/i.test(error.message)
+            ? 'Account deletion is not set up on the server yet. Email the address on the Privacy page and it will be done for you.'
+            : error.message);
+    }
+    // The server session went with the account, so only this browser's copy needs clearing.
+    await auth.client.auth.signOut({ scope: 'local' }).catch(() => {});
+    signedIn(null);
+    clearTimeout(pushTimer);
+    resetProgress();
+    for (const key of [OWNER_KEY, SYNCED_KEY]) {
+        try {
+            localStorage.removeItem(key);
+        } catch {
+            // Nothing stored to remove.
+        }
+    }
+    sync.syncedAt = '';
+}
+
 // Pick up changes made on other devices when the learner comes back to this tab or reconnects.
 let lastFocusSync = 0;
 function resync() {
