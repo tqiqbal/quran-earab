@@ -8,6 +8,7 @@ import { reactive, computed, watch } from 'vue';
 export const PASS_MARK = 0.8;
 const KEY = 'bayanProgress';
 const OWNER_KEY = 'bayanProgressOwner';
+const SYNCED_KEY = 'bayanLastSync';
 
 const config = {
     url: import.meta.env.VITE_SUPABASE_URL || '',
@@ -47,6 +48,18 @@ function load() {
 
 export const progress = reactive(load());
 export const auth = reactive({ user: null, client: null, ready: false, syncing: false, recovering: false, returnTo: null, error: null });
+
+// What the learner sees about cloud sync. status: idle, syncing, synced, pending (a change is waiting to go up),
+// offline or error. syncedAt is the last time this browser and the account matched.
+export const sync = reactive({ status: 'idle', syncedAt: readSyncedAt(), error: '' });
+
+function readSyncedAt() {
+    try {
+        return localStorage.getItem(SYNCED_KEY) || '';
+    } catch {
+        return '';
+    }
+}
 
 function logActivity(points = 1) {
     const day = today();
@@ -227,9 +240,11 @@ function save() {
 }
 
 let pushTimer;
+let applying = false;
 watch(progress, () => {
     save();
-    if (auth.user) {
+    if (auth.user && !applying) {
+        sync.status = 'pending';
         clearTimeout(pushTimer);
         pushTimer = setTimeout(push, 1000);
     }
@@ -280,12 +295,43 @@ function merge(a, b) {
     return out;
 }
 
+function failed(error) {
+    const offline = typeof navigator !== 'undefined' && navigator.onLine === false;
+    const network = offline || /fetch|network|load failed/i.test(error?.message || '');
+    sync.status = network ? 'offline' : 'error';
+    sync.error = network ? '' : error?.message || 'Sync failed';
+}
+
+function synced() {
+    sync.status = 'synced';
+    sync.error = '';
+    sync.syncedAt = new Date().toISOString();
+    try {
+        localStorage.setItem(SYNCED_KEY, sync.syncedAt);
+    } catch {
+        // Shown for this visit only.
+    }
+}
+
+// Replace progress with merged data without queueing another upload for it.
+function apply(data) {
+    if (JSON.stringify(data) === JSON.stringify(progress)) return;
+    applying = true;
+    Object.assign(progress, data);
+    save();
+    setTimeout(() => { applying = false; }, 0);
+}
+
+// Fetch the account's copy, merge it with this browser's, and upload the result.
 async function pull() {
     if (!auth.client || !auth.user) return;
+    if (auth.syncing) return;
     auth.syncing = true;
+    sync.status = 'syncing';
+    clearTimeout(pushTimer);
     try {
         const { data, error } = await auth.client.from('progress').select('data').eq('user_id', auth.user.id).maybeSingle();
-        if (error) return;
+        if (error) return failed(error);
         const remote = normalise(data?.data);
         let owner = null;
         try {
@@ -295,17 +341,77 @@ async function pull() {
             // Sync still works for this visit.
         }
         // Guest progress joins the account; another learner's progress does not.
-        const merged = owner && owner !== auth.user.id ? remote : merge(progress, remote);
-        Object.assign(progress, merged);
-        await push();
+        apply(owner && owner !== auth.user.id ? remote : merge(progress, remote));
+        await upload();
+    } catch (error) {
+        failed(error);
     } finally {
         auth.syncing = false;
     }
 }
 
+async function upload() {
+    const { error } = await auth.client.from('progress').upsert({ user_id: auth.user.id, data: JSON.parse(JSON.stringify(progress)), updated_at: new Date().toISOString() });
+    if (error) failed(error);
+    else synced();
+}
+
 async function push() {
     if (!auth.client || !auth.user) return;
-    await auth.client.from('progress').upsert({ user_id: auth.user.id, data: JSON.parse(JSON.stringify(progress)), updated_at: new Date().toISOString() });
+    // A sync already running uploads the latest progress when it finishes.
+    if (auth.syncing) {
+        pushTimer = setTimeout(push, 1000);
+        return;
+    }
+    sync.status = 'syncing';
+    try {
+        await upload();
+    } catch (error) {
+        failed(error);
+    }
+}
+
+export const syncNow = () => pull();
+
+// Pick up changes made on other devices when the learner comes back to this tab or reconnects.
+let lastFocusSync = 0;
+function resync() {
+    if (!auth.user || document.visibilityState === 'hidden') return;
+    if (Date.now() - lastFocusSync < 30000 && !['offline', 'error'].includes(sync.status)) return;
+    lastFocusSync = Date.now();
+    pull();
+}
+if (typeof window !== 'undefined') {
+    document.addEventListener('visibilitychange', resync);
+    window.addEventListener('online', () => { lastFocusSync = 0; resync(); });
+    window.addEventListener('offline', () => { if (auth.user) sync.status = 'offline'; });
+}
+
+/* ---------- backup file ---------- */
+
+export function exportProgress() {
+    const file = { app: 'bayan', version: 1, exported: new Date().toISOString(), progress: JSON.parse(JSON.stringify(progress)) };
+    const blob = new Blob([JSON.stringify(file, null, 2)], { type: 'application/json' });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = `bayan-progress-${today()}.json`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+}
+
+// Adds a backup to the current progress; nothing already done is lost. Returns the number of completed lessons gained.
+export async function importProgress(file) {
+    let parsed;
+    try {
+        parsed = JSON.parse(await file.text());
+    } catch {
+        throw new Error('That file is not a Bayān progress backup.');
+    }
+    const data = parsed?.app === 'bayan' ? parsed.progress : null;
+    if (!data || typeof data !== 'object' || typeof data.lessons !== 'object') throw new Error('That file is not a Bayān progress backup.');
+    const before = Object.values(progress.lessons).filter(lesson => lesson.done).length;
+    Object.assign(progress, merge(progress, normalise(data)));
+    return Object.values(progress.lessons).filter(lesson => lesson.done).length - before;
 }
 
 // Sign-in links (Google, email confirmation, password reset) come back to the site root with ?code=, which the
@@ -348,9 +454,13 @@ function signedIn(user) {
     auth.user = user || null;
     if (auth.user && auth.user.id !== pulledFor) {
         pulledFor = auth.user.id;
+        lastFocusSync = Date.now();
         setTimeout(pull, 0);
     }
-    if (!auth.user) pulledFor = null;
+    if (!auth.user) {
+        pulledFor = null;
+        sync.status = 'idle';
+    }
 }
 
 export const authReady = (async () => {

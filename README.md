@@ -82,6 +82,10 @@ Progress is saved in the browser. Accounts are optional and add sign-in and sync
 3. Copy `.env.example` to `.env.local` and fill in the project URL and anon key. For GitHub Pages, add the same names as repository **variables** (Settings → Secrets and variables → Actions → Variables).
 4. Set `VITE_GOOGLE_SIGN_IN=true` only after enabling the Google provider in Supabase.
 
+Sign-in links (Google, email confirmation, password reset) use the PKCE flow and return to the site root with `?code=`; the page to reopen is kept in `sessionStorage`. In the Google Cloud OAuth client, the authorised redirect URI is the Supabase callback, `https://<project>.supabase.co/auth/v1/callback`.
+
+Sync merges the account's copy with the browser's on sign-in, when the tab comes back into view (at most every 30 seconds), and on reconnecting; each change uploads a second later. The Account page shows when progress last synced, with **Sync now**, and the header shows a cloud icon while sync is offline or failing. Anyone, signed in or not, can download progress as a JSON backup and add one back; adding merges, so nothing already done is lost.
+
 ## Deploying
 
 `.github/workflows/deploy.yml` validates the course, builds, and publishes `dist/` to GitHub Pages on every push to `main`. In the repository settings, set **Pages → Source** to **GitHub Actions**. For the custom domain, set it under Pages settings or add `public/CNAME`.

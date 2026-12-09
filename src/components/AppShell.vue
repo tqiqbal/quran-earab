@@ -4,10 +4,10 @@ import { RouterLink, RouterView, useRoute, useRouter } from 'vue-router';
 import { NLayout, NLayoutSider, NLayoutHeader, NLayoutContent, NMenu, NButton, NIcon, NDrawer, NDrawerContent, NTooltip, NTag } from 'naive-ui';
 import {
     HomeOutline, SchoolOutline, BarbellOutline, BookOutline, StatsChartOutline, LibraryOutline,
-    PersonCircleOutline, InformationCircleOutline, MoonOutline, SunnyOutline, MenuOutline, FlameOutline, SearchOutline
+    PersonCircleOutline, InformationCircleOutline, MoonOutline, SunnyOutline, MenuOutline, FlameOutline, SearchOutline, CloudOfflineOutline
 } from '@vicons/ionicons5';
 import { theme, toggleTheme } from '../lib/theme.js';
-import { auth, displayName, streak, accountsEnabled } from '../store/progress.js';
+import { auth, sync, displayName, streak, accountsEnabled } from '../store/progress.js';
 import BrandMark from './BrandMark.vue';
 
 const route = useRoute();
@@ -116,6 +116,14 @@ const mobileTabs = items.slice(0, 5);
                             <n-icon><sunny-outline v-if="theme.mode === 'dark'" /><moon-outline v-else /></n-icon>
                         </template>
                     </n-button>
+                    <n-tooltip v-if="auth.user && ['offline', 'error'].includes(sync.status)">
+                        <template #trigger>
+                            <router-link to="/account" class="sync-alert" :aria-label="sync.status === 'offline' ? 'Offline: progress will sync when you reconnect' : 'Progress could not sync'">
+                                <n-icon size="20"><cloud-offline-outline /></n-icon>
+                            </router-link>
+                        </template>
+                        {{ sync.status === 'offline' ? 'Offline. Your progress is saved here and will sync when you reconnect.' : 'Your progress could not sync. Open Account to try again.' }}
+                    </n-tooltip>
                     <router-link to="/account" class="desktop-only">
                         <n-button size="small" :type="auth.user ? 'default' : 'primary'" :secondary="!auth.user">
                             {{ auth.user ? displayName : accountsEnabled ? 'Sign in' : 'Account' }}

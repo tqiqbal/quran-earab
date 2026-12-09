@@ -74,6 +74,7 @@ a { color: var(--brand); }
 .header-actions { margin-left: auto; display: flex; align-items: center; gap: .5rem; }
 .header-actions a { text-decoration: none; }
 .streak-tag { font-weight: 700; }
+.sync-alert { display: inline-flex; padding: .25rem; color: var(--accent); }
 
 .shell-content-inner {
     max-width: 76rem;
