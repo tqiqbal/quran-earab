@@ -1,7 +1,7 @@
 <script setup>
 import { computed, ref } from 'vue';
 import { RouterLink } from 'vue-router';
-import { NCard, NForm, NFormItem, NInput, NButton, NSpace, NAlert, NStatistic, NTabs, NTabPane, NDivider, NSpin } from 'naive-ui';
+import { NCard, NForm, NFormItem, NInput, NButton, NSpace, NAlert, NStatistic, NTabs, NTab, NDivider, NSpin } from 'naive-ui';
 import { auth, authReady, accountsEnabled, googleSignIn, displayName, streak, progress } from '../store/progress.js';
 
 const tab = ref('signin');
@@ -115,15 +115,15 @@ const signOut = () => auth.client.auth.signOut();
             <template v-else>
                 <p class="muted">Sign in to keep your progress on every device. Progress made as a guest on this device is added to your account.</p>
                 <n-tabs v-model:value="tab" type="segment" style="margin-top: 1rem; max-width: 26rem">
-                    <n-tab-pane name="signin" tab="Sign in" />
-                    <n-tab-pane name="signup" tab="Create account" />
+                    <n-tab name="signin">Sign in</n-tab>
+                    <n-tab name="signup">Create account</n-tab>
                 </n-tabs>
                 <n-form class="account-form" @submit.prevent="submit">
                     <n-form-item v-if="tab === 'signup'" label="Name">
-                        <n-input v-model:value="form.name" :input-props="{ autocomplete: 'name' }" />
+                        <n-input v-model:value="form.name" placeholder="Your name" :input-props="{ autocomplete: 'name' }" />
                     </n-form-item>
                     <n-form-item label="Email">
-                        <n-input v-model:value="form.email" :input-props="{ type: 'email', autocomplete: 'email' }" />
+                        <n-input v-model:value="form.email" placeholder="you@example.com" :input-props="{ type: 'email', autocomplete: 'email' }" />
                     </n-form-item>
                     <n-form-item label="Password">
                         <n-input v-model:value="form.password" type="password" show-password-on="click" placeholder="At least 8 characters"
