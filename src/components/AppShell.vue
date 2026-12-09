@@ -141,6 +141,7 @@ const mobileTabs = items.slice(0, 5);
                     <span>Bayān · Quranic Arabic study</span>
                     <nav>
                         <router-link to="/about">About</router-link>
+                        <router-link to="/privacy">Privacy</router-link>
                         <a href="haadi.html">Haadi</a>
                     </nav>
                 </footer>

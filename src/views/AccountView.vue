@@ -3,7 +3,7 @@ import { computed, onBeforeUnmount, ref } from 'vue';
 import { RouterLink } from 'vue-router';
 import { NCard, NForm, NFormItem, NInput, NButton, NSpace, NAlert, NStatistic, NTabs, NTab, NDivider, NSpin, NIcon, useDialog } from 'naive-ui';
 import { CloudDoneOutline, CloudOfflineOutline, CloudUploadOutline, SyncOutline, DownloadOutline, PushOutline } from '@vicons/ionicons5';
-import { auth, sync, syncNow, exportProgress, importProgress, authRedirect, accountsEnabled, googleSignIn, displayName, streak, progress } from '../store/progress.js';
+import { auth, sync, syncNow, deleteAccount, exportProgress, importProgress, authRedirect, accountsEnabled, googleSignIn, displayName, streak, progress } from '../store/progress.js';
 
 const tab = ref('signin');
 const form = ref({ name: '', email: '', password: '' });
@@ -113,6 +113,22 @@ async function restore(event) {
         notice.value = { type: 'error', text: error.message };
     }
 }
+const removeAccount = () => dialog.warning({
+    title: 'Delete your account?',
+    content: 'This permanently deletes your Bayān account and the progress saved with it, and clears progress in this browser. It cannot be undone. Download a backup first if you want to keep a copy.',
+    positiveText: 'Delete account',
+    negativeText: 'Cancel',
+    positiveButtonProps: { type: 'error' },
+    onPositiveClick: async () => {
+        try {
+            await deleteAccount();
+            notice.value = { type: 'success', text: 'Your account and its progress have been deleted.' };
+        } catch (error) {
+            notice.value = { type: 'error', text: friendly(error) };
+        }
+    }
+});
+
 const chooseBackup = () => dialog.info({
     title: 'Add progress from a backup?',
     content: 'The backup is combined with the progress you have now. Completed lessons and best scores are kept from both, so nothing is lost.',
@@ -241,6 +257,12 @@ const signOut = () => auth.client.auth.signOut();
             </n-space>
             <input ref="picker" type="file" accept="application/json,.json" hidden @change="restore">
         </n-card>
+
+        <n-card v-if="auth.user" title="Delete account" class="danger">
+            <p class="muted">Permanently delete your account and the progress saved with it. See the <router-link to="/privacy">privacy policy</router-link> for what is stored.</p>
+            <n-button type="error" ghost style="margin-top: .75rem" @click="removeAccount">Delete account</n-button>
+        </n-card>
+        <p v-else-if="accountsEnabled" class="muted small policy">Signing in stores your email and progress. Read the <router-link to="/privacy">privacy policy</router-link>.</p>
     </div>
 </template>
 
@@ -261,7 +283,8 @@ const signOut = () => auth.client.auth.signOut();
 .spin { animation: spin 1.2s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .spin { animation: none; } }
-.backup { margin-top: 1rem; }
+.backup, .danger { margin-top: 1rem; }
+.policy { margin-top: 1rem; }
 .avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; }
 .avatar.initial { display: grid; place-items: center; background: var(--brand-soft); color: var(--brand); font-weight: 600; font-size: 1.1rem; }
 .small { font-size: .875rem; margin-top: .4rem; }
