@@ -11,6 +11,7 @@ import { progress, recordQuiz, recordDrill, setLessonDone, PASS_MARK } from '../
 import LessonBlocks from '../components/LessonBlocks.vue';
 import QuizRunner from '../components/QuizRunner.vue';
 import DrillRunner from '../components/DrillRunner.vue';
+import SignInPrompt from '../components/SignInPrompt.vue';
 
 const route = useRoute();
 const router = useRouter();
@@ -233,6 +234,8 @@ const ayahLink = item => `/ayah/${item.surah}/${item.ayah}` + (item.word ? `?wor
                     </n-tab-pane>
                 </n-tabs>
             </n-card>
+
+            <sign-in-prompt v-if="record.done" />
 
             <nav class="lesson-nav">
                 <router-link v-if="previousLesson" :to="`/learn/${previousLesson.id}`">
