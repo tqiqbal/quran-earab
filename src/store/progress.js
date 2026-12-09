@@ -46,7 +46,7 @@ function load() {
 }
 
 export const progress = reactive(load());
-export const auth = reactive({ user: null, client: null, ready: false, syncing: false });
+export const auth = reactive({ user: null, client: null, ready: false, syncing: false, recovering: false, returnTo: null, error: null });
 
 function logActivity(points = 1) {
     const day = today();
@@ -308,20 +308,66 @@ async function push() {
     await auth.client.from('progress').upsert({ user_id: auth.user.id, data: JSON.parse(JSON.stringify(progress)), updated_at: new Date().toISOString() });
 }
 
+// Sign-in links (Google, email confirmation, password reset) come back to the site root with ?code=, which the
+// PKCE flow exchanges for a session. The app's own #/ routes would hide tokens put in the fragment, so the
+// page to return to is kept in sessionStorage instead and reopened once the code is used.
+const RETURN_KEY = 'bayanAuthReturn';
+export function authRedirect(route = '/account') {
+    try {
+        sessionStorage.setItem(RETURN_KEY, route);
+    } catch {
+        // The learner lands on the home page instead.
+    }
+    return location.origin + location.pathname;
+}
+
+// Read before the client starts: Supabase removes ?code= from the address while it signs in.
+const returning = typeof location !== 'undefined'
+    && ['code', 'error', 'error_description'].some(name => new URLSearchParams(location.search).has(name));
+
+function finishRedirect() {
+    if (!returning) return;
+    const params = new URLSearchParams(location.search);
+    const problem = params.get('error_description');
+    if (problem) auth.error = problem.replace(/\+/g, ' ');
+    for (const name of ['code', 'error', 'error_code', 'error_description']) params.delete(name);
+    const query = params.toString();
+    history.replaceState(history.state, '', location.pathname + (query ? `?${query}` : '') + location.hash);
+    let route = null;
+    try {
+        route = sessionStorage.getItem(RETURN_KEY);
+        sessionStorage.removeItem(RETURN_KEY);
+    } catch {
+        // Stay on the current page.
+    }
+    auth.returnTo = route || '/account';
+}
+
+let pulledFor = null;
+function signedIn(user) {
+    auth.user = user || null;
+    if (auth.user && auth.user.id !== pulledFor) {
+        pulledFor = auth.user.id;
+        setTimeout(pull, 0);
+    }
+    if (!auth.user) pulledFor = null;
+}
+
 export const authReady = (async () => {
     if (!accountsEnabled) return null;
     try {
         const { createClient } = await import('@supabase/supabase-js');
-        const client = createClient(config.url, config.key);
+        const client = createClient(config.url, config.key, { auth: { flowType: 'pkce' } });
         auth.client = client;
-        const { data } = await client.auth.getSession();
-        auth.user = data.session?.user || null;
+        // Listen before the first getSession, so the events from using a ?code= (such as PASSWORD_RECOVERY) are heard.
         client.auth.onAuthStateChange((event, session) => {
-            const previous = auth.user?.id;
-            auth.user = session?.user || null;
-            if (auth.user && auth.user.id !== previous) setTimeout(pull, 0);
+            if (event === 'PASSWORD_RECOVERY') auth.recovering = true;
+            signedIn(session?.user);
         });
-        if (auth.user) pull();
+        const { data, error } = await client.auth.getSession();
+        if (error) auth.error = error.message;
+        signedIn(data.session?.user);
+        finishRedirect();
         return client;
     } catch {
         return null;

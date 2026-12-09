@@ -2,13 +2,12 @@
 import { computed, ref } from 'vue';
 import { RouterLink } from 'vue-router';
 import { NCard, NForm, NFormItem, NInput, NButton, NSpace, NAlert, NStatistic, NTabs, NTab, NDivider, NSpin } from 'naive-ui';
-import { auth, authReady, accountsEnabled, googleSignIn, displayName, streak, progress } from '../store/progress.js';
+import { auth, authRedirect, accountsEnabled, googleSignIn, displayName, streak, progress } from '../store/progress.js';
 
 const tab = ref('signin');
 const form = ref({ name: '', email: '', password: '' });
 const busy = ref(false);
 const notice = ref(null);
-const recovering = ref(false);
 const newPassword = ref('');
 
 const done = computed(() => Object.values(progress.lessons).filter(lesson => lesson.done).length);
@@ -18,11 +17,12 @@ const friendly = error => /fetch|network/i.test(error.message)
     ? 'The account service could not be reached. Check your connection and try again.'
     : error.message;
 
-authReady.then(client => {
-    client?.auth.onAuthStateChange(event => {
-        if (event === 'PASSWORD_RECOVERY') recovering.value = true;
-    });
-});
+// A reset link sets auth.recovering; a sign-in link that failed (expired, or opened in another browser) sets auth.error.
+const recovering = computed({ get: () => auth.recovering, set: value => { auth.recovering = value; } });
+if (auth.error) {
+    notice.value = { type: 'error', text: `${auth.error}. Sign in again, or ask for a new link.` };
+    auth.error = null;
+}
 
 async function submit() {
     const { name, email, password } = form.value;
@@ -34,7 +34,7 @@ async function submit() {
     notice.value = null;
     const client = auth.client;
     const { data, error } = tab.value === 'signup'
-        ? await client.auth.signUp({ email, password, options: { data: { display_name: name.trim() }, emailRedirectTo: location.href.split('#')[0] + '#/account' } })
+        ? await client.auth.signUp({ email, password, options: { data: { display_name: name.trim() }, emailRedirectTo: authRedirect('/account') } })
         : await client.auth.signInWithPassword({ email, password });
     busy.value = false;
     if (error) notice.value = { type: 'error', text: friendly(error) };
@@ -49,7 +49,7 @@ async function reset() {
         notice.value = { type: 'warning', text: 'Enter your email first, then choose “Forgot password?”.' };
         return;
     }
-    const { error } = await auth.client.auth.resetPasswordForEmail(form.value.email, { redirectTo: location.href.split('#')[0] + '#/account' });
+    const { error } = await auth.client.auth.resetPasswordForEmail(form.value.email, { redirectTo: authRedirect('/account') });
     notice.value = error ? { type: 'error', text: friendly(error) } : { type: 'success', text: 'If that address has an account, a reset link is on its way.' };
 }
 
@@ -63,7 +63,16 @@ async function savePassword() {
     }
 }
 
-const google = () => auth.client.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.href.split('#')[0] + '#/account' } });
+const leaving = ref(false);
+async function google() {
+    leaving.value = true;
+    const { error } = await auth.client.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: authRedirect('/account') } });
+    if (error) {
+        leaving.value = false;
+        notice.value = { type: 'error', text: friendly(error) };
+    }
+}
+const avatar = computed(() => auth.user?.user_metadata?.avatar_url || '');
 const signOut = () => auth.client.auth.signOut();
 </script>
 
@@ -105,7 +114,15 @@ const signOut = () => auth.client.auth.signOut();
             </template>
 
             <template v-else-if="auth.user">
-                <p>Signed in as <strong>{{ auth.user.email }}</strong>. Your progress syncs to every device where you sign in.</p>
+                <div class="signed-in">
+                    <img v-if="avatar" :src="avatar" alt="" class="avatar" referrerpolicy="no-referrer">
+                    <span v-else class="avatar initial" aria-hidden="true">{{ displayName.charAt(0).toUpperCase() }}</span>
+                    <div>
+                        <strong>{{ displayName }}</strong>
+                        <p class="muted small">{{ auth.user.email }}</p>
+                    </div>
+                </div>
+                <p class="muted">Your progress syncs to every device where you sign in.</p>
                 <n-space style="margin-top: 1rem">
                     <router-link to="/learn"><n-button type="primary">Continue learning</n-button></router-link>
                     <n-button @click="signOut">Sign out</n-button>
@@ -114,27 +131,42 @@ const signOut = () => auth.client.auth.signOut();
 
             <template v-else>
                 <p class="muted">Sign in to keep your progress on every device. Progress made as a guest on this device is added to your account.</p>
-                <n-tabs v-model:value="tab" type="segment" style="margin-top: 1rem; max-width: 26rem">
+                <div class="account-form">
+                <template v-if="googleSignIn">
+                    <n-button block size="large" class="google" :loading="leaving" @click="google">
+                        <template #icon>
+                            <svg viewBox="0 0 48 48" aria-hidden="true">
+                                <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
+                                <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
+                                <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
+                                <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
+                            </svg>
+                        </template>
+                        Continue with Google
+                    </n-button>
+                    <div class="or" role="separator"><span>or use email</span></div>
+                </template>
+                <n-tabs v-model:value="tab" type="segment">
                     <n-tab name="signin">Sign in</n-tab>
                     <n-tab name="signup">Create account</n-tab>
                 </n-tabs>
-                <n-form class="account-form" @submit.prevent="submit">
+                <n-form class="email-form" @submit.prevent="submit">
                     <n-form-item v-if="tab === 'signup'" label="Name">
                         <n-input v-model:value="form.name" placeholder="Your name" :input-props="{ autocomplete: 'name' }" />
                     </n-form-item>
                     <n-form-item label="Email">
                         <n-input v-model:value="form.email" placeholder="you@example.com" :input-props="{ type: 'email', autocomplete: 'email' }" />
                     </n-form-item>
-                    <n-form-item label="Password">
+                    <n-form-item label="Password" :show-feedback="tab !== 'signin'">
                         <n-input v-model:value="form.password" type="password" show-password-on="click" placeholder="At least 8 characters"
                             :input-props="{ autocomplete: tab === 'signup' ? 'new-password' : 'current-password' }" />
                     </n-form-item>
-                    <n-space>
-                        <n-button type="primary" attr-type="submit" :loading="busy">{{ tab === 'signup' ? 'Create account' : 'Sign in' }}</n-button>
-                        <n-button v-if="googleSignIn" @click="google">Continue with Google</n-button>
-                        <n-button v-if="tab === 'signin'" text @click="reset">Forgot password?</n-button>
-                    </n-space>
+                    <div v-if="tab === 'signin'" class="forgot">
+                        <n-button text size="small" @click="reset">Forgot password?</n-button>
+                    </div>
+                    <n-button block size="large" type="primary" attr-type="submit" :loading="busy">{{ tab === 'signup' ? 'Create account' : 'Sign in with email' }}</n-button>
                 </n-form>
+                </div>
             </template>
         </n-card>
     </div>
@@ -142,6 +174,15 @@ const signOut = () => auth.client.auth.signOut();
 
 <style scoped>
 .account { max-width: 40rem; }
-.account-form { margin-top: 1rem; max-width: 26rem; }
+.account-form { margin-top: 1.25rem; max-width: 24rem; }
+.email-form { margin-top: 1rem; }
+.google :deep(svg) { width: 18px; height: 18px; }
+.or { display: flex; align-items: center; gap: .75rem; margin: 1.25rem 0 1rem; color: var(--ink-3); font-size: .8125rem; }
+.or::before, .or::after { content: ''; flex: 1; border-top: 1px solid var(--line); }
+.forgot { display: flex; justify-content: flex-end; margin: .35rem 0 1rem; }
+.signed-in { display: flex; align-items: center; gap: .85rem; margin-bottom: .75rem; }
+.signed-in .small { margin: 0; }
+.avatar { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; }
+.avatar.initial { display: grid; place-items: center; background: var(--brand-soft); color: var(--brand); font-weight: 600; font-size: 1.1rem; }
 .small { font-size: .875rem; margin-top: .4rem; }
 </style>
